@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 352 819">
+<text x="0" y="30" class="style-heading-xs g-t" text-anchor="start">North Star Metric</text>
+<text x="0" y="51" class="style-caption g-m" text-anchor="start">Es contexto, no un nivel del árbol. Mide a toda la</text>
+<text x="0" y="69" class="style-caption g-m" text-anchor="start">compañía y confirma tarde.</text>
+<path d="M0 167L350 167" class="g-r"/>
+<text x="0" y="197" class="style-heading-xs g-t" text-anchor="start">Outcome</text>
+<text x="0" y="218" class="style-caption g-m" text-anchor="start">Cambio de comportamiento que Producto se</text>
+<text x="0" y="236" class="style-caption g-m" text-anchor="start">compromete a mover. Uno por trimestre.</text>
+<path d="M0 334L350 334" class="g-r"/>
+<text x="0" y="364" class="style-heading-xs g-t" text-anchor="start">Oportunidades</text>
+<text x="0" y="385" class="style-caption g-m" text-anchor="start">Problemas del usuario que, si se resuelven, mueven el</text>
+<text x="0" y="403" class="style-caption g-m" text-anchor="start">Outcome.</text>
+<path d="M0 501L350 501" class="g-r"/>
+<text x="0" y="531" class="style-heading-xs g-t" text-anchor="start">Soluciones</text>
+<text x="0" y="552" class="style-caption g-m" text-anchor="start">Mínimo dos por oportunidad. Con borde naranja van a</text>
+<text x="0" y="570" class="style-caption g-m" text-anchor="start">Discovery; en oscuro, a Delivery.</text>
+<path d="M0 668L350 668" class="g-r"/>
+<text x="0" y="698" class="style-heading-xs g-t" text-anchor="start">Experimentos</text>
+<text x="0" y="719" class="style-caption g-m" text-anchor="start">La prueba más chica que valida una solución de</text>
+<text x="0" y="737" class="style-caption g-m" text-anchor="start">Discovery. Uno a la vez.</text>
+<rect x="105" y="95" width="140" height="54" rx="8" class="g-n"/>
+<text x="175" y="117.5" class="style-caption g-t" text-anchor="middle">Cuentas activas</text>
+<text x="175" y="135.5" class="style-caption g-m" text-anchor="middle">indicador rezagado</text>
+<rect x="105" y="262" width="140" height="54" rx="8" class="g-n"/>
+<text x="175" y="284.5" class="style-caption g-t" text-anchor="middle">Outcome</text>
+<text x="175" y="302.5" class="style-caption g-m" text-anchor="middle">indicador adelantado</text>
+<rect x="10" y="429" width="152" height="54" rx="8" class="g-n"/>
+<text x="86" y="451.5" class="style-caption g-t" text-anchor="middle">Oportunidad 1</text>
+<text x="86" y="469.5" class="style-caption g-m" text-anchor="middle">+ hipótesis causal</text>
+<rect x="188" y="429" width="152" height="54" rx="8" class="g-n"/>
+<text x="264" y="451.5" class="style-caption g-t" text-anchor="middle">Oportunidad 2</text>
+<text x="264" y="469.5" class="style-caption g-m" text-anchor="middle">+ hipótesis causal</text>
+<rect x="2" y="596" width="82" height="54" rx="8" class="g-d"/>
+<text x="43" y="618.5" class="style-caption g-t" text-anchor="middle">Solución A</text>
+<text x="43" y="636.5" class="style-caption g-m" text-anchor="middle">a probar</text>
+<rect x="90" y="596" width="82" height="54" rx="8" class="g-x"/>
+<text x="131" y="618.5" class="style-caption g-m" text-anchor="middle">Solución B</text>
+<text x="131" y="636.5" class="style-caption g-m" text-anchor="middle">no elegida</text>
+<rect x="178" y="596" width="82" height="54" rx="8" class="g-v"/>
+<text x="219" y="618.5" class="style-caption g-tv" text-anchor="middle">Solución C</text>
+<text x="219" y="636.5" class="style-caption g-mv" text-anchor="middle">a construir</text>
+<rect x="266" y="596" width="82" height="54" rx="8" class="g-x"/>
+<text x="307" y="618.5" class="style-caption g-m" text-anchor="middle">Solución D</text>
+<text x="307" y="636.5" class="style-caption g-m" text-anchor="middle">no elegida</text>
+<rect x="0" y="763" width="120" height="54" rx="8" class="g-d"/>
+<text x="60" y="785.5" class="style-caption g-t" text-anchor="middle">Experimento 1</text>
+<text x="60" y="803.5" class="style-caption g-m" text-anchor="middle">hipótesis y meta</text>
+</svg>

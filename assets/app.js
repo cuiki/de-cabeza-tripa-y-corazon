@@ -1,6 +1,6 @@
 /* ===========================================================================
    app.js — motor del wiki
-   Router por hash · breadcrumb · back/forward · render Markdown · Mermaid
+   Router por hash · menú · Markdown · buscador · gráficos · tema
    =========================================================================== */
 (function () {
   "use strict";
@@ -8,28 +8,24 @@
   const W = window.WIKI;
   const HOME = W.home;
 
-  /* ---- Acentos por sección (sincroniza con styles.css :root) ---- */
-  const ACCENTS = {
-    home:       { a: "#f1b211", d: "#9a6e12", t: "#fbeac0", i: "#241a05" },
-    cabeza:     { a: "#3d6fb4", d: "#10243f", t: "#dceafe", i: "#10243f" },
-    tripa:      { a: "#d39400", d: "#9a6e12", t: "#f7e3a8", i: "#241a05" },
-    corazon:    { a: "#c0567f", d: "#3a1020", t: "#fbe0ec", i: "#3a1020" },
-    plantillas: { a: "#7a8a3a", d: "#45501c", t: "#eaeccf", i: "#45501c" },
-  };
-
   /* ---- Aplanado del árbol (orden de lectura) + índice por id ---- */
   const FLAT = [];      // páginas reales, en orden, para prev/next
-  const BY_ID = {};     // id -> nodo (incluye grupos)
+  const BY_ID = {};     // id -> nodo (incluye atajos)
   const PARENT = {};    // id -> id del padre
 
-  (function walk(nodes, parentId) {
+  (function walk(nodes, parentId, inherited) {
     nodes.forEach((n) => {
       BY_ID[n.id] = n;
       if (parentId) PARENT[n.id] = parentId;
-      if (!n.group) FLAT.push(n);            // los grupos no son páginas
-      if (n.children) walk(n.children, n.id);
+      if (!n.va) FLAT.push(n);               // un atajo no es una página
+      if (n.estado === undefined && !n.va && !n.hijos) n.estado = inherited;
+      if (n.children) walk(n.children, n.id, n.hijos || n.estado);
     });
   })(W.tree, null);
+
+  const small = matchMedia("(max-width: 899px)");
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const wait = (name) => calm.matches ? 0 : parseFloat(getComputedStyle(document.documentElement).getPropertyValue(name)) || 0;   // duraciones de styles.css
 
   /* ---- Helpers ---- */
   const $ = (sel, ctx) => (ctx || document).querySelector(sel);
@@ -40,7 +36,9 @@
     return e;
   };
   const routeOf = () => {
-    let h = location.hash.replace(/^#\/?/, "").trim();
+    let h = location.hash.replace(/^#\/?/, "").replace(/\/+$/, "").trim();
+    try { h = decodeURIComponent(h); } catch (e) { /* dirección mal escrita: se busca tal cual */ }
+    h = h.replace(/^(cabeza|tripa|corazon)(?=\/|$)/, (old) => ({ cabeza: "evidencia", tripa: "desarrollo", corazon: "disciplinas" })[old]);   // direcciones de antes
     return h || HOME;
   };
   const ancestors = (id) => {
@@ -53,119 +51,75 @@
     return chain;
   };
 
-  /* ---- Estado de expansión (persistente entre navegaciones) ----
-     Set de ids expandidos. Expandir/colapsar un nodo NO afecta a los demás (sin
-     acordeón). Al navegar se AÑADE la rama activa, pero nunca se cierra lo que el
-     usuario abrió manualmente. El sidebar se re-renderiza desde este Set. */
-  const EXPANDED = new Set();
+  /* ---- Estado de una página: campo «estado» en manifest.js. Sin estado, no se marca nada ----
+     En el menú solo se señala lo que no está listo; lo probado se dice en su página. */
+  const STATES = {
+    probado: { label: "Probado", note: "Un equipo real ya trabajó con esto." },
+    revision: { label: "En revisión", note: "Viene de X-Workflow y puede cambiar: falta que lo revise su autor.", off: true },
+    inactivo: { label: "Por completar", off: true },
+  };
 
-  /* ---- Sidebar estilo Notion (recursivo + colapsable) ----
-     - Marcador: emoji si lo tiene; si no, ícono Phosphor (node.icon); si no, "•".
-     - El row de un nodo CON página es un <a> que navega (#/id); el expandir/
-       colapsar es EXCLUSIVO del botón-chevron (stopPropagation/preventDefault).
-     - Un nodo con hijos pero SIN página (group:true) alterna con el row entero.
-     - En hover de la fila (solo si tiene hijos) el marcador se reemplaza por el
-       botón-chevron (▾ abierto · ▸ cerrado), con su propio afford de hover.
-     - Antes de un top-level con topDivider:true dibuja <hr> y, si trae overline,
-       un encabezado overline no interactivo (p. ej. "Recursos"). */
-  function buildSidebar(activeId) {
+  /* ---- Menú ----
+     Se arma una vez. Al navegar solo cambia la página activa y se abre su rama:
+     lo que la persona abrió o cerró se queda como estaba. El nombre navega y el
+     botón de la flecha abre o cierra. */
+  const NODES = {};      // id -> { row, link, open(bool) }
+  function buildSidebar() {
     const nav = $("#nav");
-    nav.innerHTML = "";
-    // abre la rama activa sin cerrar lo que el usuario ya abrió
-    ancestors(activeId).forEach((id) => EXPANDED.add(id));
+    let list;
     W.tree.forEach((node) => {
-      if (node.topDivider) nav.appendChild(el("hr", "nav-divider"));
-      if (node.overline) {
-        const ov = el("div", "nav-section-label", esc(node.overline));
-        ov.setAttribute("aria-hidden", "true");
-        nav.appendChild(ov);
+      if (node.overline || !list) {
+        if (node.overline) nav.appendChild(el("p", "nav-section-label style-label-m", esc(node.overline)));
+        list = nav.appendChild(el("ul"));
       }
-      nav.appendChild(navNode(node, activeId));
+      list.appendChild(navNode(node));
     });
   }
 
-  // Marcador del nodo: emoji → ícono Phosphor → bullet
-  function markerInner(node) {
-    if (node.emoji) return node.emoji;
-    if (node.icon) return '<i class="ph ' + node.icon + '" aria-hidden="true"></i>';
-    return "•";
+  function navNode(node) {
+    const item = el("li", "nav-node");
+    const row = item.appendChild(el("div", "nav-row"));
+    const chev = node.children && row.appendChild(el("button", "marker-chev", '<i class="ph ph-caret-right" aria-hidden="true"></i>'));
+    const link = row.appendChild(el("a", "nav-link style-body-s", '<span class="label">' + esc(node.navLabel || node.title) + "</span>"));
+    link.href = "#/" + node.id;
+    link.dataset.id = node.id;
+    const state = STATES[node.estado];
+    if (state && state.off) {
+      row.classList.add("off");
+      link.appendChild(el("span", "state style-body-s", state.label));
+    }
+    NODES[node.id] = { row, link };
+    if (!node.children) return item;
+
+    const kids = el("ul", "nav-children t-acc-panel-inner");
+    node.children.forEach((c) => kids.appendChild(navNode(c)));
+    chev.type = "button";
+    chev.setAttribute("aria-label", "Páginas de " + (node.navLabel || node.title));
+    const open = (on) => {
+      item.dataset.open = on;
+      chev.setAttribute("aria-expanded", on);
+    };
+    chev.addEventListener("click", () => open(item.dataset.open !== "true"));
+    NODES[node.id].open = open;
+    open(false);
+    item.classList.add("t-acc");
+    item.appendChild(el("div", "nav-children-wrap t-acc-panel")).appendChild(kids);
+    return item;
   }
 
-  function navNode(node, activeId) {
-    const hasChildren = !!(node.children && node.children.length);
-    const navigable = !node.group;            // los group:true no tienen página
-    const expanded = !hasChildren || EXPANDED.has(node.id);
-
-    const wrap = el("div", "nav-node");
-    if (hasChildren && !expanded) wrap.classList.add("collapsed");
-
-    // ----- el row: <a> navegable, o <div role=button> para grupos -----
-    let row;
-    if (navigable) {
-      row = el("a", "nav-row " + (hasChildren ? "nav-branch" : "nav-leaf"));
-      row.href = "#/" + node.id;
-    } else {
-      row = el("div", "nav-row nav-branch nav-group");
-      row.setAttribute("role", "button");
-      row.setAttribute("tabindex", "0");
-    }
-    if (node.id === activeId) row.classList.add("active");
-    row.dataset.id = node.id;
-
-    // ----- marcador (emoji/ícono/bullet) + chevron apilados -----
-    const marker = el("span", "nav-marker" + (hasChildren ? " has-chev" : ""));
-    const icon = el("span", "marker-icon", markerInner(node));
-    icon.setAttribute("aria-hidden", "true");
-    marker.appendChild(icon);
-    let chev = null;
-    if (hasChildren) {
-      chev = el("span", "marker-chev");
-      marker.appendChild(chev);
-    }
-    row.appendChild(marker);
-    row.appendChild(el("span", "label", esc(node.navLabel || node.title)));
-
-    // ----- hijos (recursivo) -----
-    let kids = null;
-    if (hasChildren) {
-      kids = el("div", "nav-children");
-      node.children.forEach((c) => kids.appendChild(navNode(c, activeId)));
-    }
-
-    // ----- comportamiento expandir/colapsar (bidireccional, vía el Set) -----
-    if (hasChildren) {
-      // el control del toggle es el chevron (navegable) o el row entero (grupo)
-      const control = navigable ? chev : row;
-      control.setAttribute("aria-label", "Expandir o colapsar " + (node.navLabel || node.title));
-      control.setAttribute("aria-expanded", String(expanded));
-      if (navigable) {
-        chev.setAttribute("role", "button");
-        chev.setAttribute("tabindex", "0");
-      } else {
-        chev.setAttribute("aria-hidden", "true"); // decorativo: el row es el botón
-      }
-
-      const setOpen = (open) => {
-        wrap.classList.toggle("collapsed", !open);
-        control.setAttribute("aria-expanded", String(open));
-        if (open) EXPANDED.add(node.id); else EXPANDED.delete(node.id);
-      };
-      const onToggle = (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        setOpen(wrap.classList.contains("collapsed")); // colapsado → abre · abierto → cierra
-      };
-
-      const target = navigable ? chev : row;
-      target.addEventListener("click", onToggle);
-      target.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") onToggle(e);
-      });
-    }
-
-    wrap.appendChild(row);
-    if (kids) wrap.appendChild(kids);
-    return wrap;
+  function markActive(id) {
+    Object.values(NODES).forEach(({ row, link }) => { row.classList.remove("active"); link.removeAttribute("aria-current"); });
+    const on = NODES[id];
+    if (!on) return;
+    ancestors(id).forEach((a) => NODES[a].open && NODES[a].open(true));
+    on.row.classList.add("active");
+    on.link.setAttribute("aria-current", "page");
+    // si quedó fuera de la vista, el menú se mueve lo justo; la página no
+    setTimeout(() => {
+      const box = $(".sidebar-inner"), b = box.getBoundingClientRect(), r = on.row.getBoundingClientRect();
+      if (r.top < b.top + 8) box.scrollTop -= b.top - r.top + 48;
+      else if (r.bottom > b.bottom - 8) box.scrollTop += r.bottom - b.bottom + 48;
+    }, wait("--duration-fast"));
   }
 
   /* ---- Breadcrumb ---- */
@@ -181,14 +135,12 @@
       const node = BY_ID[cid];
       if (!node) return;
       const last = i === chain.length - 1;
-      const label = (node.emoji ? node.emoji + " " : "") + (node.navLabel || node.title);
+      const label = node.navLabel || node.title;
       if (last) {
         c.appendChild(el("span", "current", esc(label)));
       } else {
-        const a = el("a", null, esc(label));
-        a.href = "#/" + node.id;
-        c.appendChild(a);
-        c.appendChild(el("span", "sep", "›"));
+        const step = el("span", "step", '<a href="#/' + cid + '">' + esc(label) + '</a><span class="sep" aria-hidden="true">/</span>');
+        c.appendChild(step);
       }
     });
   }
@@ -200,39 +152,68 @@
     const prev = FLAT[idx - 1];
     const next = FLAT[idx + 1];
     const block = (node, dir, cls) => {
-      if (!node) return '<a class="' + cls + ' empty" aria-hidden="true"></a>';
+      if (!node) return '<span class="empty"></span>';
       return (
         '<a class="' + cls + '" href="#/' + node.id + '">' +
-        '<span class="dir">' + (dir === "prev" ? "‹ Anterior" : "Siguiente ›") + "</span>" +
-        '<span class="ttl">' + (node.emoji || "") + " " + esc(node.navLabel || node.title) + "</span>" +
+        '<span class="dir style-body-s">' + (dir === "prev" ? "Anterior" : "Siguiente") + "</span>" +
+        '<span class="ttl style-label-m">' + esc(node.navLabel || node.title) + "</span>" +
         "</a>"
       );
     };
     return (
-      '<nav class="page-nav">' +
+      '<nav class="page-nav" aria-label="Página anterior y siguiente">' +
       block(prev, "prev", "prev") +
       block(next, "next", "next") +
       "</nav>"
     );
   }
 
-  /* ---- Acento por sección ---- */
-  function applyAccent(section) {
-    const a = ACCENTS[section] || ACCENTS.home;
-    const r = document.documentElement.style;
-    r.setProperty("--accent", a.a);
-    r.setProperty("--accent-deep", a.d);
-    r.setProperty("--accent-tint", a.t);
-    r.setProperty("--accent-ink", a.i);
-  }
-
   /* ---- Markdown ---- */
   function renderMarkdown(src) {
-    marked.setOptions({ gfm: true, breaks: false, headerIds: true, mangle: false });
-    let html = marked.parse(src);
-    return html;
+    return marked.parse(src, { gfm: true, breaks: false });
   }
+
+  /* ---- Tipografía: cada elemento recibe su estilo de Tipo (tipo.css) ---- */
+  const STYLES = [
+    ["h1", "heading-l"], ["h2", "heading-m"], ["h3", "heading-s"], ["h4, h5, h6", "heading-xs"],
+    ["p, li, td, blockquote", "body-m"], ["th", "overline"], ["code, pre", "code"],
+  ];
+  const FIGURE = /^[≈~<>≤≥+\-−$]*\d[\d.,:/–-]*\s?(%|pp|px|h|min|k|K|M|MXN|USD)?$/;   // celda que es solo un número
+  function applyType(md, id) {
+    STYLES.forEach(([sel, style]) => md.querySelectorAll(sel).forEach((n) => n.classList.add("style-" + style)));
+    md.querySelectorAll("td").forEach((td) => {
+      const text = td.textContent.trim();
+      if (FIGURE.test(text) && !(td.cellIndex === 0 && /^\d+$/.test(text))) td.classList.replace("style-body-m", "style-body-figures");
+      if (/^D\d( a D\d| y D\d)?( · \w+)?$/.test(text)) td.classList.add("short");       // «D1 · Discover» no se parte
+    });
+    md.querySelectorAll("ul").forEach((ul) => {
+      if ([...ul.children].every((li) => /^\d+(\.\d+)? · /.test(li.textContent.trim()))) ul.classList.add("numbered");
+    });
+
+    // línea de contexto bajo el título; si solo repite la ruta, sobra
+    let next = md.querySelector("h1")?.nextElementSibling;
+    if (next?.matches("p") && next.children.length === 1 && next.firstElementChild.matches("em") &&
+        next.textContent.trim() === next.firstElementChild.textContent.trim()) {
+      next.classList.replace("style-body-m", "style-body-s");
+      next.classList.add("meta");
+      if (/^Sección de/.test(next.textContent)) next.hidden = true;
+      next = next.nextElementSibling;
+      if (next?.matches("hr")) next = next.nextElementSibling;
+    }
+    // la frase de entrada solo va en la portada
+    if (id === HOME && next?.matches("p")) {
+      next.classList.replace("style-body-m", "style-body-l");
+      next.classList.add("lead");
+    }
+    md.querySelectorAll("strong, b").forEach((n) => {
+      if (n.closest("h1, h2, h3, h4, h5, h6, th, .meta")) return;      // heredan
+      n.classList.add(n.closest(".lead") ? "style-body-l-semibold" : "style-body-m-semibold");
+    });
+  }
+
   function postProcess(container) {
+    // casillas: se anuncian con el texto de su línea
+    container.querySelectorAll("li > input[type=checkbox]").forEach((c) => c.setAttribute("aria-label", c.parentElement.textContent.trim().slice(0, 120)));
     // enlaces externos → nueva pestaña
     container.querySelectorAll("a[href]").forEach((a) => {
       const href = a.getAttribute("href");
@@ -241,94 +222,354 @@
         a.rel = "noopener noreferrer";
       }
     });
+    // tablas: se desplazan dentro de su caja, no la página
+    container.querySelectorAll("table").forEach((t) => {
+      const box = el("div", "table-wrap");
+      const cols = t.rows[0] ? t.rows[0].cells.length : 1;
+      t.style.setProperty("--cols", cols);
+      box.classList.toggle("dense", cols >= 6);
+      if (cols === 2 && /^(Campo|Elemento|)$/.test(t.rows[0].cells[0].textContent.trim())) t.classList.add("record");
+      t.replaceWith(box);
+      box.appendChild(t);
+    });
     // bloques mermaid: <pre><code class="language-mermaid">
     container.querySelectorAll("pre code.language-mermaid").forEach((code) => {
-      const div = el("div", "mermaid", code.textContent);
+      const div = el("div", "mermaid");
+      div.textContent = code.textContent;
       code.closest("pre").replaceWith(div);
     });
-    if (window.mermaid) {
+    return drawDiagrams(container.querySelectorAll(".mermaid"));
+  }
+
+  /* ---- Gráficos: el SVG se inserta en la página para que siga al tema y a la tipografía ---- */
+  const graphics = {};
+  const getGraphic = (src) => graphics[src] ||= fetch(src).then((r) => r.ok ? r.text() : Promise.reject(r.status))
+    .catch((e) => { delete graphics[src]; throw e; });
+  async function placeGraphics(body) {
+    await Promise.all([...body.querySelectorAll('img[src^="assets/graficos/"]')].map(async (img) => {
+      const src = img.getAttribute("src");
       try {
-        const nodes = container.querySelectorAll(".mermaid");
-        if (nodes.length) window.mermaid.run({ nodes });
-      } catch (e) { /* noop */ }
+        const both = await Promise.all([getGraphic(src), getGraphic(src.replace(".svg", "-vertical.svg"))]);
+        const fig = el("figure", "grafico");
+        fig.setAttribute("role", "img");
+        fig.setAttribute("aria-label", img.alt);
+        fig.innerHTML = both.join("");
+        fig.lastElementChild.classList.add("vertical");
+        (img.closest("p") || img).replaceWith(fig);
+      } catch (e) { console.error("No se pudo cargar un gráfico", src, e); }   // queda el texto alternativo
+    }));
+  }
+
+  /* ---- Lo que no cabe a lo ancho se desvanece en el borde y se puede recorrer con el teclado ---- */
+  function markOverflow() {
+    document.querySelectorAll(".table-wrap, .mermaid, .grafico, .md pre").forEach((box) => {
+      const extra = box.scrollWidth - box.clientWidth;
+      const named = box.matches(".grafico");                   // el gráfico ya trae su descripción
+      if (extra > 1) {
+        box.tabIndex = 0;                                     // se recorre con el teclado, y el lector dice qué es
+        if (!named) {
+          box.setAttribute("role", "group");
+          box.setAttribute("aria-label", (box.matches("pre") ? "Código" : box.matches(".table-wrap") ? "Tabla" : "Diagrama") + " que se desplaza hacia los lados");
+        }
+        if (!box.onscroll) box.onscroll = markOverflow;
+      } else (named ? ["tabindex"] : ["tabindex", "role", "aria-label"]).forEach((a) => box.removeAttribute(a));
+      box.classList.toggle("more", extra - box.scrollLeft > 4);
+    });
+  }
+
+  /* ---- Diagramas: Mermaid pesa 3 MB y solo se pide si la página trae uno.
+     Mide el texto, así que necesita la fuente ya cargada ---- */
+  let mermaidLib;
+  const loadMermaid = () => mermaidLib ||= new Promise((ok, fail) => {
+    const tag = el("script");
+    tag.src = "https://cdn.jsdelivr.net/npm/mermaid@10.9.8/dist/mermaid.min.js";
+    tag.onload = ok;
+    tag.onerror = () => { mermaidLib = null; fail(new Error("sin conexión")); };
+    document.head.appendChild(tag);
+  });
+  async function drawDiagrams(nodes) {
+    if (!nodes.length) return;
+    const probe = document.body.appendChild(el("span", "style-body-s", "Aa"));
+    const { fontFamily, fontSize } = getComputedStyle(probe);
+    probe.remove();
+    try {
+      await Promise.all([loadMermaid(), document.fonts.load(fontSize + " " + fontFamily)]);
+      window.mermaid.initialize({
+        startOnLoad: false, theme: "base", securityLevel: "strict",
+        themeVariables: { fontFamily, fontSize },
+        flowchart: { useMaxWidth: false, padding: 22 },
+      });
+      await window.mermaid.run({ nodes });
+      markOverflow();
+    } catch (e) {
+      console.error("No se pudo dibujar un diagrama", e);
+      nodes.forEach((n) => { if (!n.dataset.processed) n.replaceWith(el("p", "none style-body-s", "El diagrama no cargó. Vuelve a abrir la página con conexión.")); });
     }
   }
 
-  /* ---- Render de página ---- */
-  let currentReq = 0;
-  async function render(id) {
+  /* ---- En esta página ---- */
+  let tocItems = [];
+  function buildToc(body) {
+    const toc = $("#toc");
+    toc.innerHTML = "";
+    const heads = body ? [...body.querySelectorAll(":scope > h2, :scope > .sheet > h2")] : [];
+    tocItems = heads.length < 2 ? [] : heads.map((h) => {
+      const b = el("button", "style-body-s", esc(h.textContent));
+      b.type = "button";
+      b.addEventListener("click", () => {
+        h.tabIndex = -1;
+        h.focus({ preventScroll: true });
+        h.scrollIntoView({ behavior: calm.matches ? "auto" : "smooth" });
+      });
+      return { h, b };
+    });
+    if (!tocItems.length) return;
+    toc.appendChild(el("h2", "style-overline", "En esta página"));
+    const list = toc.appendChild(el("div", "toc-list"));
+    tocItems.forEach((t) => list.appendChild(t.b));
+    list.appendChild(el("span", "toc-mark"));
+    markToc();
+  }
+  function markToc() {
+    if (!tocItems.length) return;
+    let on = tocItems.filter((t) => t.h.getBoundingClientRect().top < 140).pop() || tocItems[0];
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2 && scrollY > 0) on = tocItems[tocItems.length - 1];
+    tocItems.forEach((t) => t === on ? t.b.setAttribute("aria-current", "true") : t.b.removeAttribute("aria-current"));
+    const bar = $(".toc-mark");
+    bar.style.transform = "translateY(" + on.b.offsetTop + "px) scaleY(" + on.b.offsetHeight / 100 + ")";
+    if (!bar.classList.contains("ready")) requestAnimationFrame(() => bar.classList.add("ready"));   // la primera vez aparece en su lugar
+  }
+
+  /* ---- Render de página ----
+     La página anterior se queda a la vista hasta que la nueva está lista. */
+  let currentReq = 0, busy = false;
+  async function render(id, first) {
     const node = BY_ID[id];
     const reqId = ++currentReq;
-
-    // sección/acento
-    const section = node ? node.section : "home";
-    applyAccent(section);
-    document.body.dataset.section = section;
-
-    // nav: se reconstruye con el id activo (marca activo + expande su rama)
-    buildSidebar(id);
-
-    buildCrumbs(id);
-
     const main = $("#content");
-    main.innerHTML = '<div class="page"><p style="color:var(--ink-faint)">Cargando…</p></div>';
-    window.scrollTo({ top: 0 });
 
-    // página inexistente en el manifest
-    if (!node) {
-      main.innerHTML = placeholder("Página no encontrada", "🤔",
-        "La ruta <code>#/" + esc(id) + "</code> no existe en el mapa del sitio.");
-      return;
+    if (node && node.va) {                       // el recurso vive en una sección de otra página
+      pending = { id: node.va[0], text: node.va[1] };
+      return location.replace("#/" + node.va[0]);
     }
+    busy = true;
+    const y = history.state && history.state.y || 0;       // al volver atrás, donde se quedó
+    markActive(id);
+    main.setAttribute("aria-busy", "true");
 
-    // intentar cargar el markdown
-    let md = null;
+    const finish = (content, body, drawn) => {
+      $(".crumbbar .split")?.remove();
+      buildCrumbs(id);
+      document.title = (node ? (id === HOME ? "" : node.title + " · ") : "Página no encontrada · ") + W.title;
+      main.replaceChildren(...content);
+      main.removeAttribute("aria-busy");
+      buildToc(body);
+      markOverflow();
+      busy = false;
+      if (body && goToHeading(body, drawn)) return;
+      window.scrollTo(0, y);
+      if (y) Promise.resolve(drawn).then(() => { if (reqId === currentReq) window.scrollTo(0, y); });
+      const h1 = main.querySelector("h1");
+      if (h1 && !first) { h1.tabIndex = -1; h1.focus({ preventScroll: true }); }        // el lector de pantalla anuncia la página nueva
+    };
+    const message = (title, text, tail) => {
+      const box = el("div", null, placeholder(title, text) + (tail || ""));
+      finish(box.childNodes);
+      return box;
+    };
+
+    if (!node) return message("Página no encontrada", "No hay nada en <code>#/" + esc(id) + '</code>. Búscala arriba o empieza por <a href="#/' + HOME + '">El sistema</a>.');
+
+    let md, status = 0;
     try {
       const res = await fetch("content/" + id + ".md", { cache: "no-cache" });
+      status = res.status;
       if (res.ok) md = await res.text();
-    } catch (e) { /* sin contenido aún */ }
+    } catch (e) { /* sin conexión */ }
+    if (reqId !== currentReq) return;                      // ya se pidió otra página
 
-    if (reqId !== currentReq) return; // navegación más reciente ganó
-
-    if (md == null || md.trim() === "") {
-      main.innerHTML = placeholder(
-        (node.emoji || "") + " " + node.title, "🚧",
-        "Esta página todavía no tiene contenido. Vive en <code>content/" + esc(id) + ".md</code>.<br>Se rellenará en una capa posterior."
-      ) + '<div class="page" style="padding-top:0">' + buildPageNav(id) + "</div>";
-      return;
+    if (!md || !md.trim()) {
+      if (md !== undefined || status === 404) return message(esc(node.title), "Esta página está por escribirse.", buildPageNav(id) + footer(node));
+      message("No se pudo cargar la página", 'Revisa tu conexión. <button class="retry style-body-m-semibold" type="button">Volver a intentar</button>');
+      return main.querySelector(".retry").addEventListener("click", () => render(id));
     }
 
+    const body = el("div", "md", renderMarkdown(md));
+    await placeGraphics(body);
+    if (reqId !== currentReq) return;
     const page = el("div", "page");
-    const tag = el("div", "section-tag", sectionTag(section));
-    const body = el("div", "md");
-    body.innerHTML = renderMarkdown(md);
-    page.appendChild(tag);
     page.appendChild(body);
-    page.insertAdjacentHTML("beforeend", buildPageNav(id));
-    main.innerHTML = "";
-    main.appendChild(page);
-    postProcess(body);
+    body.querySelectorAll("[data-contacto]").forEach((n) => { n.outerHTML = contact("Sobre Cabeza, Tripa y Corazón"); });
+    page.insertAdjacentHTML("beforeend", buildPageNav(id) + footer(node));
+    if (id.startsWith("plantillas/")) wrapTemplate(body);
+    applyType(body, id);
+    placeTools(body, node, md);
+    main.replaceChildren(page);                            // los diagramas se miden ya dentro del documento
+    finish([page], body, postProcess(body));
+    if (!body.querySelector(".split")) $(".crumbbar").appendChild(splitButton(node, md));
   }
 
-  function sectionTag(section) {
-    const map = {
-      home: "🌮 El sistema",
-      cabeza: "🧠 Práctica compartida · Cabeza",
-      tripa: "🔥 Práctica compartida · Tripa",
-      corazon: "❤️ Capa disciplinar · Corazón",
-      plantillas: "🧰 Repositorio · la despensa",
+  /* ---- Bajo el título: estado de la página y salidas de la plantilla.
+     En las demás páginas, las salidas van en la línea de la ruta. ---- */
+  function placeTools(body, node, md) {
+    const state = STATES[node.estado];
+    const tpl = node.id.startsWith("plantillas/") ? templateOf(md) : null;
+    if (node.estado === "inactivo") {
+      const call = el("div", "invite",
+        '<p class="style-body-m-semibold">Falta quien lo complete</p>' +
+        '<p class="style-body-m">Si este es tu oficio y quieres escribir lo que falta, búscame.</p>' +
+        contact("Quiero contribuir: " + node.title));
+      (body.querySelector("h1 + .meta") || body.querySelector("h1")).after(call);
+    }
+    if (!(state && state.note) && !tpl) return;
+    const box = el("div", "tools");
+    if (tpl) box.appendChild(splitButton(node, md, tpl));
+    if (state && state.note) box.appendChild(el("p", "state-note style-body-s", '<span class="state style-body-s">' + state.label + "</span> " + state.note));
+    const meta = body.querySelector("h1 + .meta");
+    (meta || body.querySelector("h1")).after(box);
+  }
+
+  /* Botón de copiar y, en su flecha, las otras salidas de la página */
+  function splitButton(node, md, tpl) {
+    const base = location.href.split("#")[0].replace(/[^/]*$/, "");
+    const file = base + "content/" + node.id + ".md";
+    const ask = encodeURIComponent("Lee " + file + " y ayúdame a usarlo con mi equipo. Empieza por preguntarme lo que necesites saber.");
+    const clean = md.replace(/<!--[\s\S]*?-->\n?/g, "").replace(/<div data-contacto><\/div>\n?/g, "").replace(/\]\(#\//g, "](" + base + "#/").replace(/\]\(assets\//g, "](" + base + "assets/");
+    const page = "Fuente: " + base + "#/" + node.id + "\n\n" + clean;
+    const label = tpl ? "Copiar plantilla" : "Copiar página";
+
+    const box = el("div", "split" + (tpl ? " main-action" : ""));
+    const b = box.appendChild(el("button", "copy style-body-s-semibold",
+      iconSwap("ph-copy", "ph-check") + '<span class="t-text-swap" aria-live="polite">' + label + "</span>"));
+    b.type = "button";
+    if (!tpl) b.title = "Copia el texto para pegarlo en una IA o en tus notas";
+    const icons = b.firstElementChild, text = b.lastElementChild;
+    let back;
+    const copy = async (work, done) => {
+      clearTimeout(back);
+      try { await work(); icons.dataset.state = "b"; swapText(text, done); }
+      catch (e) { swapText(text, "Tu navegador no dejó copiar"); }
+      back = setTimeout(() => { icons.dataset.state = "a"; swapText(text, label); }, 3500);
     };
-    return map[section] || "Documento";
+    b.addEventListener("click", () => tpl ? copy(() => copyTemplate(tpl), "Copiada. Pégala en tu documento") : copy(() => navigator.clipboard.writeText(page), "Copiada"));
+
+    const more = box.appendChild(el("button", "more-btn", '<i class="ph ph-caret-down" aria-hidden="true"></i>'));
+    more.type = "button";
+    more.setAttribute("aria-label", "Más formas de llevarte esta página");
+    more.setAttribute("aria-expanded", "false");
+    const menu = box.appendChild(el("div", "menu t-dropdown"));
+    menu.hidden = true;
+    const row = (icon, name) => '<i class="ph ' + icon + '" aria-hidden="true"></i>' + name;
+    if (tpl) {
+      const all = menu.appendChild(el("button", "style-body-s", row("ph-copy", "Copiar la página completa")));
+      all.type = "button";
+      all.addEventListener("click", () => { toggle(false); copy(() => navigator.clipboard.writeText(page), "Página copiada"); });
+    }
+    [["ph-markdown-logo", "Ver en Markdown", file], ["ph-arrow-square-out", "Abrir en Claude", "https://claude.ai/new?q=" + ask], ["ph-arrow-square-out", "Abrir en ChatGPT", "https://chatgpt.com/?q=" + ask]].forEach(([icon, name, href]) => {
+      const a = menu.appendChild(el("a", "style-body-s", row(icon, name)));
+      a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer";
+      a.addEventListener("click", () => toggle(false));
+    });
+    const items = [...menu.children];
+    let shut;
+    const toggle = (open) => {
+      clearTimeout(shut);
+      if (open) { menu.hidden = false; void menu.offsetHeight; menu.classList.remove("is-closing"); menu.classList.add("is-open"); }
+      else if (menu.classList.contains("is-open")) {
+        menu.classList.replace("is-open", "is-closing");
+        shut = setTimeout(() => { menu.hidden = true; menu.classList.remove("is-closing"); }, wait("--dropdown-close-dur"));
+      }
+      more.setAttribute("aria-expanded", String(open));
+    };
+    more.addEventListener("click", () => toggle(more.getAttribute("aria-expanded") !== "true"));
+    box.addEventListener("keydown", (e) => {
+      if (more.getAttribute("aria-expanded") !== "true") return;
+      const at = items.indexOf(document.activeElement);
+      if (e.key === "Escape") { toggle(false); more.focus(); }
+      else if (e.key === "ArrowDown") { e.preventDefault(); items[(at + 1) % items.length].focus(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); items[(at <= 0 ? items.length : at) - 1].focus(); }
+    });
+    box.addEventListener("focusout", (e) => { if (e.relatedTarget && !box.contains(e.relatedTarget)) toggle(false); });
+    box.shut = () => toggle(false);
+    return box;
+  }
+  document.addEventListener("pointerdown", (e) => document.querySelectorAll(".split").forEach((b) => { if (!b.contains(e.target)) b.shut(); }));
+
+  /* La plantilla va en su propia hoja: lo de afuera explica, lo de adentro se copia */
+  function wrapTemplate(body) {
+    const marks = [...body.childNodes].filter((n) => n.nodeType === 8 && /^\s*\/?plantilla\s*$/.test(n.data));
+    const start = marks[0] || body.querySelector("pre > code.language-markdown")?.parentElement;
+    if (!start) return;
+    const sheet = el("section", "sheet");
+    sheet.setAttribute("aria-label", "Plantilla");
+    const inside = [];
+    if (marks[0]) { for (let n = start.nextSibling; n && n !== marks[1]; n = n.nextSibling) inside.push(n); }
+    else inside.push(start);
+    start.before(sheet);
+    sheet.append(...inside);
+    while (sheet.lastElementChild?.matches("hr")) sheet.lastElementChild.remove();
+    while (sheet.firstElementChild?.matches("hr")) sheet.firstElementChild.remove();
+    if (sheet.previousElementSibling?.matches("hr")) sheet.previousElementSibling.remove();
+    if (sheet.nextElementSibling?.matches("hr")) sheet.nextElementSibling.remove();
   }
 
-  function placeholder(title, big, body) {
-    return (
-      '<div class="page"><div class="wip">' +
-      '<div class="big">' + big + "</div>" +
-      "<h2>" + title + "</h2>" +
-      "<p>" + body + "</p>" +
-      "</div></div>"
-    );
+  /* La zona que se copia va entre <!-- plantilla --> y <!-- /plantilla --> (o el final).
+     Si la plantilla es un bloque ```markdown, se copia ese bloque tal cual. */
+  function templateOf(md) {
+    const zone = md.match(/<!-- plantilla -->([\s\S]*?)(?:<!-- \/plantilla -->|$)/);
+    if (zone) {
+      const title = (md.match(/^# (.+)$/m) || ["", ""])[1];
+      return { rich: true, text: "# " + title + "\n\n" + zone[1].trim().replace(/\n+---\s*$/, "") + "\n" };
+    }
+    const block = md.match(/```markdown\n([\s\S]*?)\n```/);
+    return block && { rich: false, text: block[1] + "\n" };
+  }
+  async function copyTemplate({ text, rich }) {
+    if (!rich || !window.ClipboardItem) return navigator.clipboard.writeText(text);
+    // los enlaces internos se vuelven direcciones completas para que sirvan fuera del wiki
+    text = text.replace(/\]\(#\//g, "](" + location.href.split("#")[0] + "#/");
+    const doc = el("div", null, renderMarkdown(text));
+    doc.querySelectorAll("table").forEach((t) => { t.border = "1"; });
+    doc.querySelectorAll("li > input[type=checkbox]").forEach((c) => c.replaceWith(c.checked ? "☑" : "☐"));   // muchos editores descartan las casillas
+    return navigator.clipboard.write([new ClipboardItem({
+      "text/plain": new Blob([text], { type: "text/plain" }),
+      "text/html": new Blob([doc.innerHTML], { type: "text/html" }),
+    })]);
+  }
+
+  /* ---- Cambios de ícono y de texto en su lugar (transitions.dev) ---- */
+  const iconSwap = (a, b) => '<span class="t-icon-swap" data-state="a" aria-hidden="true"><i class="t-icon ph ' + a + '" data-icon="a"></i><i class="t-icon ph ' + b + '" data-icon="b"></i></span>';
+  function swapText(n, next) {
+    clearTimeout(n.swap);
+    n.classList.add("is-exit");
+    n.swap = setTimeout(() => {
+      n.textContent = next;
+      n.classList.replace("is-exit", "is-enter-start");
+      void n.offsetHeight;
+      n.classList.remove("is-enter-start");
+    }, wait("--text-swap-dur"));
+  }
+
+  /* ---- Contacto: los canales viven en manifest.js; el asunto dice de qué página viene ---- */
+  function contact(subject) {
+    const { correo, linkedin, github } = W.contacto;
+    const s = encodeURIComponent(subject);
+    const link = (href, icon, text) => '<li><a href="' + esc(href) + '"' + (/^http/.test(href) ? ' target="_blank" rel="noopener noreferrer"' : "") +
+      ' class="style-body-s-semibold"><i class="ph ' + icon + '" aria-hidden="true"></i>' + text + "</a></li>";
+    return '<ul class="contact">' +
+      (correo ? link("mailto:" + correo + "?subject=" + s, "ph-envelope-simple", correo) : "") +
+      (linkedin ? link(linkedin, "ph-linkedin-logo", "LinkedIn") : "") +
+      (github ? link(github + "?title=" + s, "ph-github-logo", "Abre un tema en GitHub") : "") + "</ul>";
+  }
+  function footer(node) {
+    const mail = "mailto:" + W.contacto.correo + "?subject=" + encodeURIComponent("Cómo nos fue con: " + node.title);
+    return '<footer class="foot style-body-s">' +
+      (node.id === "acerca" ? "" : '<p>¿Tu equipo ya probó esto? <a href="' + esc(mail) + '">Cuéntame cómo les fue</a>.</p>') +      // ahí ya está el contacto completo
+      '<p>Por <a href="#/acerca">Darío Muñoz</a>. Úsalo y adáptalo dando crédito: <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC&nbsp;BY&nbsp;4.0</a>.</p></footer>';
+  }
+
+  function placeholder(title, body) {
+    return '<div class="empty-page"><h1 class="style-heading-l">' + title + '</h1><p class="style-body-m">' + body + "</p></div>";
   }
 
   function esc(s) {
@@ -337,60 +578,282 @@
     );
   }
 
-  /* ---- Búsqueda rápida (filtra el sidebar) ---- */
-  function wireSearch() {
-    const input = $("#search");
-    if (!input) return;
-    const nav = $("#nav");
-    input.addEventListener("input", () => {
-      const q = input.value.trim().toLowerCase();
-      if (!q) {
-        // limpiar: restaura el estado de colapso por defecto de la ruta actual
-        nav.classList.remove("searching");
-        buildSidebar(routeOf());
-        return;
-      }
-      // mientras se busca, se expande todo y se filtran solo las hojas
-      nav.classList.add("searching");
-      nav.querySelectorAll(".nav-leaf").forEach((a) => {
-        const hit = a.textContent.toLowerCase().includes(q);
-        a.style.display = hit ? "" : "none";
+  /* ---- Búsqueda en todo el contenido ----
+     El índice se arma en el navegador la primera vez que alguien usa el buscador:
+     no hay paso de construcción ni archivo que se quede viejo. */
+  const norm = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const plain = (md) => md
+    .replace(/<!--[\s\S]*?-->|<[^>]+>/g, " ")
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/^\s*(\||[-*+]\s(\[[ x]\]\s)?|\d+\.\s|>+)/gm, " ")
+    .replace(/:?-{3,}:?/g, " ").replace(/\|/g, " · ").replace(/[*`_]{1,3}(?=\S)|(\S)[*`_]{1,3}/g, "$1")
+    .replace(/( · ?)+\s*(?=\n|$)/g, " ").replace(/\s+/g, " ").trim();
+
+  let index = null;
+  function loadIndex() {
+    return index ||= Promise.all(FLAT.map(async (node) => {
+      let md = "";
+      try { const r = await fetch("content/" + node.id + ".md"); if (r.ok) md = await r.text(); } catch (e) { /* sin conexión: queda el título */ }
+      const out = [{ node, n: 0, head: "", body: "" }];
+      let fence = false, n = -1;
+      md.split("\n").forEach((line) => {
+        if (/^```/.test(line)) { fence = !fence; if (/mermaid/.test(line)) out.skip = true; if (!fence) out.skip = false; return; }
+        const h = !fence && line.match(/^#{1,6} (.+)$/);
+        if (h) { n++; if (n) out.push({ node, n, head: plain(h[1]), body: "" }); }
+        else if (!out.skip) out[out.length - 1].body += line + "\n";
       });
+      out.forEach((s) => {
+        s.body = plain(s.body);
+        s.nt = norm(node.title); s.nh = norm(s.head); s.nb = norm(s.body);
+      });
+      return out;
+    })).then((all) => all.flat());
+  }
+
+  function find(sections, q) {
+    const terms = norm(q).split(/\s+/).filter(Boolean).map((t) => new RegExp("(^|[^a-z0-9])" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+    const best = {};
+    sections.forEach((s) => {
+      let score = 0;
+      for (const t of terms) {
+        const v = t.test(s.nt) ? (s.n ? 6 : 40) : t.test(s.nh) ? 15 : t.test(s.nb) ? 4 : 0;
+        if (!v) return;
+        score += v;
+      }
+      if (norm(q).trim() === s.nt) score += s.n ? 0 : 60;
+      const phrase = norm(q).trim();                                           // las palabras juntas pesan más que sueltas
+      if (s.n && s.nh.includes(phrase)) score += 10;
+      score += 2 * Math.min(4, s.nb.split(phrase).length - 1);
+      if (s.n && !terms.some((t) => t.test(s.nh) || t.test(s.nb))) return;     // solo coincide el título: basta la página
+      (best[s.node.id] ||= []).push({ s, score });
+    });
+    return Object.values(best)
+      .map((l) => l.sort((a, b) => b.score - a.score || a.s.n - b.s.n).slice(0, 2))
+      .sort((a, b) => b[0].score - a[0].score).slice(0, 10).flat()
+      .map(({ s }) => ({ s, terms }));
+  }
+
+  /* fragmento alrededor de la primera coincidencia, con las palabras marcadas */
+  function mark(text, terms) {
+    const nt = norm(text), hits = [];
+    if (nt.length !== text.length) return esc(text);
+    terms.forEach((t) => { for (const m of nt.matchAll(new RegExp(t.source, "g"))) hits.push([m.index + m[1].length, m.index + m[0].length]); });
+    hits.sort((a, b) => a[0] - b[0]);
+    let out = "", at = 0;
+    hits.forEach(([a, b]) => { if (a >= at) { out += esc(text.slice(at, a)) + "<mark>" + esc(text.slice(a, b)) + "</mark>"; at = b; } });
+    return out + esc(text.slice(at));
+  }
+  function snippet({ body, nb }, terms) {
+    const at = Math.min(...terms.map((t) => { const m = nb.match(t); return m ? m.index : Infinity; }));
+    let from = at === Infinity ? 0 : Math.max(0, at - 40);
+    if (from) from = body.indexOf(" ", from) + 1;
+    const to = from + 130 < body.length ? body.lastIndexOf(" ", from + 130) : body.length;
+    return (from ? "…" : "") + mark(body.slice(from, to), terms) + (to < body.length ? "…" : "");
+  }
+
+  let pending = null;       // encabezado al que se llega desde un resultado o un atajo
+  function goToHeading(body, drawn) {
+    const p = pending;
+    pending = null;
+    if (!p || p.id !== routeOf()) return false;
+    const heads = [...body.querySelectorAll("h1, h2, h3, h4, h5, h6")];
+    const h = p.text ? heads.find((x) => x.textContent.startsWith(p.text)) : heads[p.n];
+    if (!h || h === heads[0]) return false;
+    const go = () => h.scrollIntoView();
+    go();
+    h.tabIndex = -1;
+    h.focus({ preventScroll: true });
+    const y = scrollY;
+    Promise.resolve(drawn).then(() => { if (scrollY === y) go(); });   // los diagramas pueden mover la página
+    return true;
+  }
+
+  function wireSearch() {
+    const input = $("#search"), panel = $("#results");
+    const mac = /Mac|iPhone|iPad/.test(navigator.platform);
+    $("#searchKey").textContent = mac ? "⌘K" : "Ctrl K";
+    let items = [], on = -1, turn = 0;
+
+    let shut;
+    const show = (open) => {
+      clearTimeout(shut);
+      if (open) {
+        const was = panel.hidden;
+        panel.hidden = false;
+        if (was) void panel.offsetHeight;                  // para que la entrada se anime
+        panel.classList.remove("is-closing");
+        panel.classList.add("is-open");
+      } else if (panel.classList.contains("is-open")) {
+        panel.classList.replace("is-open", "is-closing");
+        shut = setTimeout(() => { panel.hidden = true; panel.classList.remove("is-closing"); }, wait("--dropdown-close-dur"));
+      }
+      input.setAttribute("aria-expanded", String(open));
+      if (!open) { on = -1; input.removeAttribute("aria-activedescendant"); }
+    };
+    const isOpen = () => panel.classList.contains("is-open");
+    const pick = (i) => {
+      if (!items.length) return;
+      on = (i + items.length) % items.length;
+      items.forEach((a, k) => a.setAttribute("aria-selected", String(k === on)));
+      items[on].scrollIntoView({ block: "nearest" });
+      input.setAttribute("aria-activedescendant", items[on].id);
+    };
+    const run = async () => {
+      const q = input.value.trim(), mine = ++turn;
+      if (!q) return show(false);
+      const slow = setTimeout(() => { if (mine === turn) { panel.innerHTML = '<p class="none style-body-s">Buscando…</p>'; items = []; show(true); } }, 150);
+      const found = find(await loadIndex(), q);
+      clearTimeout(slow);
+      if (mine !== turn) return;
+      panel.innerHTML = found.length ? "" : '<p class="none style-body-s">Nada con «' + esc(q) + "». Prueba con menos palabras o con otra.</p>";
+      items = found.map(({ s, terms }, k) => {
+        const up = BY_ID[PARENT[s.node.id]];
+        const a = el("a", "hit",
+          '<span class="ttl style-body-s-semibold">' + mark(s.head || s.node.title, terms) + "</span>" +
+          '<span class="where style-body-s">' + esc([up && (up.navLabel || up.title), s.head && s.node.title].filter(Boolean).join(" / ")) + "</span>" +
+          '<span class="txt style-body-s">' + snippet(s, terms) + "</span>");
+        a.href = "#/" + s.node.id;
+        a.id = "hit-" + k;
+        a.tabIndex = -1;
+        a.setAttribute("role", "option");
+        a.setAttribute("aria-selected", "false");
+        a.addEventListener("click", (e) => {
+          if (e.metaKey || e.ctrlKey) return;               // abrir en otra pestaña
+          pending = { id: s.node.id, n: s.n };
+          input.value = "";
+          show(false);
+          input.blur();
+          if (routeOf() === s.node.id) { e.preventDefault(); openNav(false); if (!goToHeading($("#content .md"))) window.scrollTo(0, 0); }
+        });
+        panel.appendChild(a);
+        return a;
+      });
+      panel.scrollTop = 0;
+      show(true);
+      if (items.length) pick(0);
+    };
+
+    document.addEventListener("keydown", (e) => {
+      if ((mac ? e.metaKey : e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        openSearch();
+      }
+    });
+    const openSearch = () => {
+      if (small.matches) openNav(true);
+      input.focus();
+      input.select();
+    };
+    $("#searchToggle").addEventListener("click", openSearch);
+    input.addEventListener("focus", () => { loadIndex(); if (input.value.trim()) run(); });
+    input.addEventListener("input", run);
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowDown") { e.preventDefault(); pick(on + 1); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); pick(on - 1); }
+      else if (e.key === "Enter" && isOpen() && items[on]) { e.preventDefault(); items[on].click(); }
+      else if (e.key === "Escape" && isOpen()) { e.preventDefault(); e.stopPropagation(); show(false); }
+    });
+    document.addEventListener("pointerdown", (e) => { if (!e.target.closest(".search, #results")) show(false); });
+  }
+
+  /* ---- Ancho del menú: se arrastra el borde derecho o se ajusta con las flechas ---- */
+  function wireResize() {
+    const handle = $("#sidebarResize"), root = document.documentElement;
+    const MIN = 220, MAX = 600;
+    let width = 280;
+    const set = (w) => {
+      width = Math.max(MIN, Math.min(MAX, w));
+      root.style.setProperty("--sidebar", width + "px");
+      handle.setAttribute("aria-valuenow", width);
+    };
+    handle.setAttribute("aria-valuemin", MIN);
+    handle.setAttribute("aria-valuemax", MAX);
+    handle.setAttribute("aria-valuenow", width);
+    handle.addEventListener("pointerdown", (e) => {
+      e.preventDefault();
+      handle.setPointerCapture(e.pointerId);
+      document.body.classList.add("resizing");
+      handle.onpointermove = (m) => set(m.clientX);
+    });
+    handle.addEventListener("lostpointercapture", () => { handle.onpointermove = null; document.body.classList.remove("resizing"); markOverflow(); });
+    handle.addEventListener("keydown", (e) => {
+      const step = { ArrowLeft: -16, ArrowRight: 16 }[e.key];
+      if (step) { e.preventDefault(); set(width + step); markOverflow(); }
     });
   }
 
-  /* ---- Navegación móvil + botones back/forward ---- */
+  /* ---- Navegación móvil + botones atrás/adelante ---- */
+  function openNav(open) {
+    const app = $("#app"), b = $("#menuToggle"), was = app.classList.contains("nav-open");
+    open = open && small.matches;
+    if (open === was) return;
+    app.classList.toggle("nav-open", open);
+    $(".main").inert = open;                               // con el menú abierto, el teclado no se va a la página
+    b.setAttribute("aria-expanded", String(open));
+    b.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    b.firstElementChild.dataset.state = open ? "b" : "a";
+  }
   function wireChrome() {
-    const app = $("#app");
-    $("#menuToggle").addEventListener("click", () => app.classList.toggle("nav-open"));
-    $("#scrim").addEventListener("click", () => app.classList.remove("nav-open"));
-    // cerrar drawer al navegar (deleg.) — solo enlaces reales, no el chevron
+    $("#menuToggle").addEventListener("click", () => openNav(!$("#app").classList.contains("nav-open")));
+    $("#scrim").addEventListener("click", () => openNav(false));
+    small.addEventListener("change", () => openNav(false));
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && $("#app").classList.contains("nav-open")) { openNav(false); $("#menuToggle").focus(); }
+    });
+    // cerrar al navegar — solo enlaces reales, no el chevron
     document.addEventListener("click", (e) => {
-      if (e.target.closest("a[href^='#/']")) app.classList.remove("nav-open");
+      if (e.target.closest("a[href^='#/']")) openNav(false);
+    });
+    $(".skip").addEventListener("click", (e) => {
+      e.preventDefault();                                  // «#content» no es una ruta del wiki
+      const h1 = $("#content h1");
+      if (h1) { h1.tabIndex = -1; h1.focus(); }
     });
     $("#back").addEventListener("click", () => history.back());
     $("#fwd").addEventListener("click", () => history.forward());
+    let t;
+    window.addEventListener("scroll", () => {
+      markToc();
+      clearTimeout(t);
+      const at = location.hash;
+      t = setTimeout(() => { if (!busy && at === location.hash) history.replaceState({ y: Math.round(scrollY) }, ""); }, 120);
+    }, { passive: true });
+    window.addEventListener("resize", () => { markOverflow(); markToc(); });
+  }
+
+  /* ---- Tema claro u oscuro: sigue al sistema hasta que la persona elige ---- */
+  function wireTheme() {
+    const root = document.documentElement;
+    const system = matchMedia("(prefers-color-scheme: dark)");
+    const isDark = () => root.dataset.tema ? root.dataset.tema === "oscuro" : system.matches;
+    const b = $("#themeToggle");
+    const paint = () => {
+      const label = isDark() ? "Usar tema claro" : "Usar tema oscuro";
+      b.firstElementChild.dataset.state = isDark() ? "b" : "a";
+      b.title = label;
+      b.setAttribute("aria-label", label);
+    };
+    b.addEventListener("click", () => {
+      root.dataset.tema = isDark() ? "claro" : "oscuro";
+      try { localStorage.setItem("tema", root.dataset.tema); } catch (e) { /* sin almacenamiento */ }
+      paint();
+    });
+    system.addEventListener("change", paint);
+    paint();
   }
 
   /* ---- Arranque ---- */
   function start() {
-    if (window.mermaid) {
-      window.mermaid.initialize({
-        startOnLoad: false,
-        theme: "base",
-        themeVariables: {
-          primaryColor: "#F1B211", primaryBorderColor: "#9A6E12",
-          primaryTextColor: "#241A05", lineColor: "#6B6B6B",
-          fontFamily: "Hanken Grotesk, sans-serif",
-        },
-        securityLevel: "loose",
-      });
-    }
-    buildSidebar(routeOf());
+    history.scrollRestoration = "manual";
+    document.querySelectorAll("[data-swap]").forEach((b) => { b.innerHTML = iconSwap(...b.dataset.swap.split(" ")); });
+    buildSidebar();
     wireSearch();
+    wireResize();
     wireChrome();
+    wireTheme();
     window.addEventListener("hashchange", () => render(routeOf()));
-    render(routeOf());
+    render(routeOf(), true);
+    requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add("ready")));   // la carga inicial no se anima
   }
 
   if (document.readyState === "loading") {

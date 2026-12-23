@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 842 588">
+<text x="0" y="38" class="style-heading-xs g-t" text-anchor="start">North Star Metric</text>
+<text x="0" y="60" class="style-caption g-m" text-anchor="start">Es contexto, no un nivel del árbol.</text>
+<text x="0" y="78" class="style-caption g-m" text-anchor="start">Mide a toda la compañía y confirma</text>
+<text x="0" y="96" class="style-caption g-m" text-anchor="start">tarde.</text>
+<path d="M0 118L840 118" class="g-r"/>
+<text x="0" y="156" class="style-heading-xs g-t" text-anchor="start">Outcome</text>
+<text x="0" y="178" class="style-caption g-m" text-anchor="start">Cambio de comportamiento que</text>
+<text x="0" y="196" class="style-caption g-m" text-anchor="start">Producto se compromete a mover.</text>
+<text x="0" y="214" class="style-caption g-m" text-anchor="start">Uno por trimestre.</text>
+<path d="M0 236L840 236" class="g-r"/>
+<text x="0" y="274" class="style-heading-xs g-t" text-anchor="start">Oportunidades</text>
+<text x="0" y="296" class="style-caption g-m" text-anchor="start">Problemas del usuario que, si se</text>
+<text x="0" y="314" class="style-caption g-m" text-anchor="start">resuelven, mueven el Outcome.</text>
+<path d="M0 354L840 354" class="g-r"/>
+<text x="0" y="392" class="style-heading-xs g-t" text-anchor="start">Soluciones</text>
+<text x="0" y="414" class="style-caption g-m" text-anchor="start">Mínimo dos por oportunidad. Con</text>
+<text x="0" y="432" class="style-caption g-m" text-anchor="start">borde naranja van a Discovery; en</text>
+<text x="0" y="450" class="style-caption g-m" text-anchor="start">oscuro, a Delivery.</text>
+<path d="M0 472L840 472" class="g-r"/>
+<text x="0" y="510" class="style-heading-xs g-t" text-anchor="start">Experimentos</text>
+<text x="0" y="532" class="style-caption g-m" text-anchor="start">La prueba más chica que valida una</text>
+<text x="0" y="550" class="style-caption g-m" text-anchor="start">solución de Discovery. Uno a la vez.</text>
+<rect x="475" y="32" width="140" height="54" rx="8" class="g-n"/>
+<text x="545" y="54.5" class="style-caption g-t" text-anchor="middle">Cuentas activas</text>
+<text x="545" y="72.5" class="style-caption g-m" text-anchor="middle">indicador rezagado</text>
+<path d="M545 147L545 89" class="g-l g-b"/>
+<path d="M540.5 94L545 89L549.5 94" class="g-l"/>
+<rect x="475" y="150" width="140" height="54" rx="8" class="g-n"/>
+<text x="545" y="172.5" class="style-caption g-t" text-anchor="middle">Outcome</text>
+<text x="545" y="190.5" class="style-caption g-m" text-anchor="middle">indicador adelantado</text>
+<path d="M545 204L545 265" class="g-l"/>
+<path d="M540.5 260L545 265L549.5 260" class="g-l"/>
+<path d="M545 244L545 248Q545 252 541 252L354.5 252Q348 252 348 258.5L348 265" class="g-l"/>
+<path d="M343.5 260L348 265L352.5 260" class="g-l"/>
+<path d="M545 244L545 248Q545 252 549 252L735.5 252Q742 252 742 258.5L742 265" class="g-l"/>
+<path d="M737.5 260L742 265L746.5 260" class="g-l"/>
+<rect x="280" y="268" width="136" height="54" rx="8" class="g-n"/>
+<text x="348" y="290.5" class="style-caption g-t" text-anchor="middle">Oportunidad 1</text>
+<text x="348" y="308.5" class="style-caption g-m" text-anchor="middle">+ hipótesis causal</text>
+<rect x="477" y="268" width="136" height="54" rx="8" class="g-n"/>
+<text x="545" y="290.5" class="style-caption g-t" text-anchor="middle">Oportunidad 2</text>
+<text x="545" y="308.5" class="style-caption g-m" text-anchor="middle">+ hipótesis causal</text>
+<rect x="674" y="268" width="136" height="54" rx="8" class="g-n"/>
+<text x="742" y="290.5" class="style-caption g-t" text-anchor="middle">Oportunidad 3</text>
+<text x="742" y="308.5" class="style-caption g-m" text-anchor="middle">+ hipótesis causal</text>
+<path d="M348 322L348 362" class="g-l"/>
+<path d="M348 362L348 366Q348 370 344 370L305.5 370Q299 370 299 376.5L299 383" class="g-l"/>
+<path d="M294.5 378L299 383L303.5 378" class="g-l"/>
+<path d="M348 362L348 366Q348 370 352 370L390.5 370Q397 370 397 376.5L397 383" class="g-l"/>
+<path d="M392.5 378L397 383L401.5 378" class="g-l"/>
+<rect x="254" y="386" width="90" height="54" rx="8" class="g-d"/>
+<text x="299" y="408.5" class="style-caption g-t" text-anchor="middle">Solución A</text>
+<text x="299" y="426.5" class="style-caption g-m" text-anchor="middle">a probar</text>
+<rect x="352" y="386" width="90" height="54" rx="8" class="g-x"/>
+<text x="397" y="408.5" class="style-caption g-m" text-anchor="middle">Solución B</text>
+<text x="397" y="426.5" class="style-caption g-m" text-anchor="middle">no elegida</text>
+<path d="M545 322L545 362" class="g-l"/>
+<path d="M545 362L545 366Q545 370 541 370L502.5 370Q496 370 496 376.5L496 383" class="g-l"/>
+<path d="M491.5 378L496 383L500.5 378" class="g-l"/>
+<path d="M545 362L545 366Q545 370 549 370L587.5 370Q594 370 594 376.5L594 383" class="g-l"/>
+<path d="M589.5 378L594 383L598.5 378" class="g-l"/>
+<rect x="451" y="386" width="90" height="54" rx="8" class="g-v"/>
+<text x="496" y="408.5" class="style-caption g-tv" text-anchor="middle">Solución C</text>
+<text x="496" y="426.5" class="style-caption g-mv" text-anchor="middle">a construir</text>
+<rect x="549" y="386" width="90" height="54" rx="8" class="g-x"/>
+<text x="594" y="408.5" class="style-caption g-m" text-anchor="middle">Solución D</text>
+<text x="594" y="426.5" class="style-caption g-m" text-anchor="middle">no elegida</text>
+<path d="M742 322L742 362" class="g-l"/>
+<path d="M742 362L742 366Q742 370 738 370L699.5 370Q693 370 693 376.5L693 383" class="g-l"/>
+<path d="M688.5 378L693 383L697.5 378" class="g-l"/>
+<path d="M742 362L742 366Q742 370 746 370L784.5 370Q791 370 791 376.5L791 383" class="g-l"/>
+<path d="M786.5 378L791 383L795.5 378" class="g-l"/>
+<rect x="648" y="386" width="90" height="54" rx="8" class="g-d"/>
+<text x="693" y="408.5" class="style-caption g-t" text-anchor="middle">Solución E</text>
+<text x="693" y="426.5" class="style-caption g-m" text-anchor="middle">a probar</text>
+<rect x="746" y="386" width="90" height="54" rx="8" class="g-x"/>
+<text x="791" y="408.5" class="style-caption g-m" text-anchor="middle">Solución F</text>
+<text x="791" y="426.5" class="style-caption g-m" text-anchor="middle">no elegida</text>
+<path d="M299 440L299 501" class="g-l"/>
+<path d="M294.5 496L299 501L303.5 496" class="g-l"/>
+<rect x="239" y="504" width="120" height="54" rx="8" class="g-d"/>
+<text x="299" y="526.5" class="style-caption g-t" text-anchor="middle">Experimento 1</text>
+<text x="299" y="544.5" class="style-caption g-m" text-anchor="middle">hipótesis y meta</text>
+<path d="M693 440L693 501" class="g-l"/>
+<path d="M688.5 496L693 501L697.5 496" class="g-l"/>
+<rect x="633" y="504" width="120" height="54" rx="8" class="g-d"/>
+<text x="693" y="526.5" class="style-caption g-t" text-anchor="middle">Experimento 2</text>
+<text x="693" y="544.5" class="style-caption g-m" text-anchor="middle">hipótesis y meta</text>
+</svg>

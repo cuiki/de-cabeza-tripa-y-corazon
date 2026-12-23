@@ -1,33 +1,12 @@
-# ✨ Craft / especialidad
+# Craft / especialidad
 
-*Parte del repositorio del sistema [Producto de Cabeza, Tripa y Corazón](#/inicio)*
+El craft es el oficio fino de cada disciplina: buena UI, motion, microcopy, técnicas de análisis, métodos de research. Es el sazón, y no se aprende llenando un molde. Los moldes están en [Plantillas](#/plantillas) y las recetas, en [Guías de proceso](#/guias).
 
-| | |
-| --- | --- |
-| **Versión** | v0.1 — Esqueleto |
-| **Estado** | En construcción. Índice completo; mayoría de recursos por crecer o en curaduría |
-| **Audiencia** | Quien quiere afilar el oficio fino de su disciplina |
-| **Aplica a** | Todo equipo que opere el sistema, sin importar su tamaño |
-
----
-
-## ✨ Qué es el craft
-
-El **craft / especialidad táctica** es **cómo hacer bien el oficio fino de cada disciplina**: buena UI, motion, microcopy, técnicas de análisis, métodos de research. Es el *sazón* que no se aprende llenando un molde — el saber hacer que distingue un trabajo correcto de uno excelente.
-
-Es una de las tres clases de recurso de la barra del repositorio, junto con las **[Plantillas](#/plantillas)** (el molde) y las **[Guías de proceso](#/guias)** (la receta de la actividad). El encuadre general de la barra —qué es el repositorio, los dos ejes de organización y la **leyenda de estado** (✅ 🟡 ⏳ 🌱)— vive en la página principal de [Plantillas](#/plantillas).
-
----
-
-## Recursos de craft
-
-| Recurso | Disciplina | Estado |
+| Recurso | Disciplina | Qué hay |
 | --- | --- | --- |
-| [Catálogo de métodos de research](#/craft/catalogo-metodos) | Research | ✅ |
-| [Técnicas de análisis](#/craft/tecnicas-analisis) | Research | ✅ |
-| [Craft de UI · motion · microcopy](#/craft/ui-motion-microcopy) | Diseño | 🌱 |
-| [Biblioteca de recursos](#/craft/biblioteca-recursos) | Curaduría compartida | 🟡 |
+| [Catálogo de métodos de research](#/craft/catalogo-metodos) | Research | Cuándo aplica cada método, qué da y qué no |
+| [Técnicas de análisis](#/craft/tecnicas-analisis) | Research | Seis técnicas, con sus pasos y ejemplos |
+| [Biblioteca de recursos](#/craft/biblioteca-recursos) | Todas | Lecturas, autores y comunidades |
+| [Craft de UI, motion y microcopy](#/craft/ui-motion-microcopy) | Diseño | Está por escribirse |
 
----
-
-> 🚧 **Estado del esqueleto.** El índice de craft está completo. El **[Catálogo de métodos](#/craft/catalogo-metodos)** y las **[Técnicas de análisis](#/craft/tecnicas-analisis)** ya tienen página; el resto está reservado a propósito y se rellenará en capas posteriores. Para los moldes y los rituales, ver [Plantillas](#/plantillas) y [Guías](#/guias).
+Este estante es el más vacío de la barra. Se va a ir llenando.

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 352 594">
+<rect x="0" y="0" width="350" height="116" rx="12" class="g-lv"/>
+<text x="18" y="34" class="style-heading-xs g-t" text-anchor="start">Lo que comparten todas</text>
+<rect x="18" y="48" width="151" height="52" rx="8" class="g-p"/>
+<text x="93.5" y="69.5" class="style-caption g-t" text-anchor="middle">Evidencia</text>
+<text x="93.5" y="87.5" class="style-caption g-m" text-anchor="middle">lo que sabemos</text>
+<rect x="181" y="48" width="151" height="52" rx="8" class="g-p"/>
+<text x="256.5" y="69.5" class="style-caption g-t" text-anchor="middle">Estrategia</text>
+<text x="256.5" y="87.5" class="style-caption g-m" text-anchor="middle">NSM y Outcomes</text>
+<path d="M175 116L175 145" class="g-l"/>
+<path d="M170.5 140L175 145L179.5 140" class="g-l"/>
+<rect x="10" y="148" width="104.667" height="444" rx="12" class="g-lv"/>
+<text x="62.3333" y="556" class="style-caption g-t" text-anchor="middle">Gremio de</text>
+<text x="62.3333" y="574" class="style-caption g-t" text-anchor="middle">Producto</text>
+<rect x="122.667" y="148" width="104.667" height="444" rx="12" class="g-lv"/>
+<text x="175" y="556" class="style-caption g-t" text-anchor="middle">Gremio de</text>
+<text x="175" y="574" class="style-caption g-t" text-anchor="middle">Diseño</text>
+<rect x="235.333" y="148" width="104.667" height="444" rx="12" class="g-lv"/>
+<text x="287.667" y="556" class="style-caption g-t" text-anchor="middle">Gremio de</text>
+<text x="287.667" y="574" class="style-caption g-t" text-anchor="middle">Ingeniería</text>
+<rect x="0" y="148" width="350" height="118" rx="12" class="g-c"/>
+<rect x="1" y="149" width="348" height="44" rx="11" class="g-bg"/>
+<text x="12" y="176" class="style-heading-xs g-t" text-anchor="start">Célula A</text>
+<text x="338" y="176" class="style-caption g-m" text-anchor="end">mueve el Outcome 1</text>
+<rect x="14" y="204" width="96.6667" height="48" rx="8" class="g-p"/>
+<text x="62.3333" y="232.5" class="style-caption g-t" text-anchor="middle">Producto</text>
+<rect x="126.667" y="204" width="96.6667" height="48" rx="8" class="g-p"/>
+<text x="175" y="232.5" class="style-caption g-t" text-anchor="middle">Diseño</text>
+<rect x="239.333" y="204" width="96.6667" height="48" rx="8" class="g-p"/>
+<text x="287.667" y="232.5" class="style-caption g-t" text-anchor="middle">Ingeniería</text>
+<rect x="0" y="280" width="350" height="118" rx="12" class="g-c"/>
+<rect x="1" y="281" width="348" height="44" rx="11" class="g-bg"/>
+<text x="12" y="308" class="style-heading-xs g-t" text-anchor="start">Célula B</text>
+<text x="338" y="308" class="style-caption g-m" text-anchor="end">mueve el Outcome 2</text>
+<rect x="14" y="336" width="96.6667" height="48" rx="8" class="g-p"/>
+<text x="62.3333" y="364.5" class="style-caption g-t" text-anchor="middle">Producto</text>
+<rect x="126.667" y="336" width="96.6667" height="48" rx="8" class="g-p"/>
+<text x="175" y="364.5" class="style-caption g-t" text-anchor="middle">Diseño</text>
+<rect x="239.333" y="336" width="96.6667" height="48" rx="8" class="g-p"/>
+<text x="287.667" y="364.5" class="style-caption g-t" text-anchor="middle">Ingeniería</text>
+<rect x="0" y="412" width="350" height="118" rx="12" class="g-c g-b"/>
+<rect x="1" y="413" width="348" height="44" rx="11" class="g-bg"/>
+<text x="12" y="440" class="style-heading-xs g-m" text-anchor="start">Otra célula</text>
+<text x="338" y="440" class="style-caption g-m" text-anchor="end">mismo sistema, otro Outcome</text>
+<rect x="14" y="468" width="96.6667" height="48" rx="8" class="g-p g-b"/>
+<rect x="126.667" y="468" width="96.6667" height="48" rx="8" class="g-p g-b"/>
+<rect x="239.333" y="468" width="96.6667" height="48" rx="8" class="g-p g-b"/>
+</svg>

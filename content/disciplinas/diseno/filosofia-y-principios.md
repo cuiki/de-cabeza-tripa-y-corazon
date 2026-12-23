@@ -1,0 +1,99 @@
+# 1 · Filosofía y principios
+
+*Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
+
+## 1.1 · La función de diseño
+
+La función de diseño de producto existe para **convertir problemas reales del negocio en soluciones validadas que los usuarios adopten y que muevan métricas.**
+
+**Qué produce.** Decisiones de diseño documentadas, prototipos validados, especificaciones que ingeniería puede implementar sin ambigüedad, evidencia de usuarios para el roadmap y un design system que evita que el equipo se vuelva lento cuando el producto crece.
+
+**Para quién.** En orden de prioridad: los usuarios finales, el PM y el equipo de producto, los desarrolladores y el liderazgo ejecutivo. Cuando los cuatro están alineados en un problema, el diseño tiene poder real. Cuando no, es decoración.
+
+**Cómo se mide.** Por el progreso de cada persona contra las [rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas) y por la salud de la función contra [métricas cualitativas](#/disciplinas/diseno/metricas). Contar pantallas entregadas u horas en Figma no dice nada. Si una métrica se puede manipular sin generar valor, es la equivocada.
+
+## 1.2 · Scientific Design: la postura de fondo
+
+En este sistema el Diseño se practica como **scientific design**: diseñar empieza por conocer, y el buen gusto viene después.
+
+Eso no le quita lo creativo. El diseño **inventa lo que debería ser**: propone soluciones que todavía no existen. La ciencia **descubre lo que es**: observa, mide y valida contra la realidad. Un diseñador que solo inventa construye cosas hermosas que nadie pidió. Uno que solo mide nunca propone nada nuevo. El oficio está en sostener las dos.
+
+Por eso el diseñador trabaja como facilitador e investigador, y deja el papel de gurú. No es el dueño de la verdad sobre el usuario; la busca con método. Product Design facilita el [Motor de Evidencia](#/evidencia) por esa razón: su oficio es convertir ideas en hipótesis y ponerlas a prueba. *(Estas ideas vienen del scientific design de Dr. Nick Fine.)*
+
+## 1.2.1 · Los siete principios fundacionales
+
+Cuando una decisión es difícil y no hay tiempo de consultar al manager, el diseñador debería poder sacar la respuesta de aquí.
+
+### Resolver por significado antes que por estética
+
+El trabajo del diseño es atender necesidades humanas reales. El impacto se mide por cuánto le facilita la vida al usuario. Una pantalla fea que resuelve el problema correcto le gana siempre a una bella que resuelve el equivocado.
+
+### Liderar haciendo, con evidencia
+
+La influencia viene de lo que haces, más que del título. Muestra el trabajo, explica cómo lo pensaste e invita a los demás. Tu opinión pesa menos que un prototipo probado con tres usuarios reales.
+
+### Balancear fricción y foco
+
+El buen diseño combina colaboración abierta con ratos de trabajo individual profundo. El puro consenso diluye y el lobo solitario se desconecta.
+
+### Cuidar la ejecución (craft con rigor)
+
+Tiene que verse bien y funcionar bien. Ejecutar con calidad es una forma de respeto: al usuario, a quienes van a implementar tu trabajo y al oficio. El descuido se nota, y la gente deja de confiar.
+
+### Aprovechar las restricciones
+
+Las condiciones ideales no llegan. La ambigüedad, los recursos limitados, las restricciones técnicas y el caos de la organización son la materia prima. Si tienes una función de diseño pequeña, poca capacidad de ingeniería o mucha carga de mantenimiento, este playbook parte de ahí.
+
+### Hablar de impacto
+
+El diseño se gana la confianza cuando se conecta con metas de negocio, realidades técnicas y tiempos del mercado. Si le hablas a Liderazgo de pantallas, componentes y pixeles, lo pierdes. Háblale de retención, adopción, ingreso y costo.
+
+### Dejar que la evidencia guíe
+
+Construye para aprender. Observa antes de opinar. Cada hipótesis es una pregunta abierta hasta que los datos la cierran.
+
+## 1.3 · La IA es parte del oficio
+
+**Dominar herramientas de IA es parte del nivel.** Es una de las seis dimensiones de las [rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas) (AI Fluency & Systems Thinking), y sin fluidez con IA un diseñador no pasa de Designer II a Senior.
+
+El equipo es chico, el producto es complejo y el mercado no espera. Un diseñador con IA produce con más calidad y puede *codificar* sus decisiones en un sistema que las ejecuta bien aunque él no esté en la sala. Esa es la idea del [Agentic Design System](#/disciplinas/diseno/agentic-design-system). Antes, lo primero que se cortaba para producir y lanzar era la validación. Ahora, el tiempo que se ahorra al producir se puede invertir en validar.
+
+Aplica para todos, los que están y los que lleguen. Si a alguien no le acomoda esta dirección, se trabaja de frente en su PDP.
+
+## 1.4 · Calidad de la decisión y calidad del resultado
+
+Mike Davidson, ex-Head of Design en Twitter, propone algo que adoptamos aquí: **se evalúa la calidad de la decisión, aunque el resultado haya salido mal**.
+
+Hacer producto se parece más al póker que al ajedrez. En el ajedrez, el mejor jugador gana 100 de 100 partidas. En el póker pierde seguido, porque la suerte pesa mucho en cada mano. Lo que distingue a un buen jugador es que decide bien a lo largo del tiempo.
+
+Si un diseñador tomó la mejor decisión posible con la información que tenía y el resultado falló por algo fuera de su control (cambiaron las prioridades, hubo un problema técnico, se movió el mercado), eso no cuenta en su contra. Si decidió mal y salió bien por suerte, tampoco cuenta a su favor.
+
+Lo que evaluamos es: ¿buscó la información correcta?, ¿consideró alternativas?, ¿documentó su razonamiento?, ¿involucró a quien debía?, ¿aprendió del resultado, haya sido bueno o malo?
+
+Así nadie paga por lo que no controla, y el estándar sube donde importa: en cómo se decide.
+
+## 1.5 · Los cinco no-negociables
+
+El Marco de Desarrollo ya tiene [controles entre fases](#/desarrollo/mecanismos-de-validacion-y-control) (D1→D2, D2→D3, D3→D4, D4→D5). Estos cinco dicen cómo se viven desde Diseño, y suman lo que es propio de la disciplina.
+
+### Ningún diseño parte sin un PRD aprobado
+
+Es el control D1→D2: "No se diseña nada sin evidencia". Si el problema no está documentado en el D1 del Initiative Spec y aprobado por el PM, PD no abre Figma. Lo que sigue es escribir el PRD.
+
+### Ningún handoff a desarrollo sin pasar el Kick-off y el Product Jam
+
+Es el control D2→D3. El Kick-off requiere los cuatro artefactos de D2 publicados (Product Design Brief, Reporte de Hallazgos, RFC y Product Design Spec); en un [D2 ligero](#/desarrollo/la-bifurcacion-discovery-vs-delivery), solo los dos últimos. En el Product Jam (gate D3), PD le presenta los diseños finales a ingeniería. Sin esos dos gates, no se construye.
+
+### Evidencia antes que opinión
+
+Cuando hay desacuerdo y nadie tiene datos, lo que sigue es ir por evidencia: una entrevista, un test de Maze, una mirada a analytics, una revisión de tickets. "Yo sé porque llevo más tiempo en esto" no vale. Es la misma cadena del Marco de Desarrollo: sin evidencia nada sube al OST, sin OST no hay Outcome, y sin Outcome no hay una decisión de producto legítima.
+
+### Todo lo que ingeniería implementa es un componente del Design System o va en camino de serlo
+
+Este es propio de la disciplina. Nada se queda hardcodeado como excepción permanente. Si se hace una excepción, se documenta como deuda de diseño y entra al backlog del [Design System](#/disciplinas/diseno/agentic-design-system). Así se evita el drift que mata a los sistemas.
+
+### Product Design responde por lo que sale a producción
+
+El trabajo no termina en Figma. En D3, PD está en los dos Design Reviews (mitad y cierre de Sprint), y en D4 es R de verificar que la implementación final respete el estándar de diseño. Si lo que salió no es lo que se diseñó, PD lo rastrea, entiende por qué y lo arregla.
+
+Los cinco no se votan. Quien no los acepte, no es match con esta función de diseño.

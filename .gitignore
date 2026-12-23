@@ -1,3 +1,7 @@
 _fuentes/
 .DS_Store
 **/.DS_Store
+
+# Contexto privado del proyecto (Fiel): no se publica
+docs/
+CLAUDE.md

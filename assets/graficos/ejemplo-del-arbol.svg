@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 842 466">
+<rect x="230" y="0" width="380" height="70" rx="8" class="g-n"/>
+<text x="420" y="21.5" class="style-caption g-t" text-anchor="middle">Outcome del Q2 2026</text>
+<text x="420" y="39.5" class="style-caption g-m" text-anchor="middle">Del 40 % al 60 % de administradores nuevos generan su</text>
+<text x="420" y="57.5" class="style-caption g-m" text-anchor="middle">primer reporte en 14 días</text>
+<path d="M420 70L420 107" class="g-l"/>
+<path d="M415.5 102L420 107L424.5 102" class="g-l"/>
+<path d="M420 86L420 90Q420 94 416 94L139.5 94Q133 94 133 100.5L133 107" class="g-l"/>
+<path d="M128.5 102L133 107L137.5 102" class="g-l"/>
+<path d="M420 86L420 90Q420 94 424 94L700.5 94Q707 94 707 100.5L707 107" class="g-l"/>
+<path d="M702.5 102L707 107L711.5 102" class="g-l"/>
+<rect x="0" y="110" width="266" height="70" rx="8" class="g-n"/>
+<text x="133" y="131.5" class="style-caption g-t" text-anchor="middle">Activación incompleta</text>
+<text x="133" y="149.5" class="style-caption g-m" text-anchor="middle">El administrador nuevo no termina de</text>
+<text x="133" y="167.5" class="style-caption g-m" text-anchor="middle">configurar sin ayuda.</text>
+<path d="M133 180L133 190" class="g-l"/>
+<path d="M133 190L133 194Q133 198 129 198L70.5 198Q64 198 64 204.5L64 211" class="g-l"/>
+<path d="M59.5 206L64 211L68.5 206" class="g-l"/>
+<path d="M133 190L133 194Q133 198 137 198L195.5 198Q202 198 202 204.5L202 211" class="g-l"/>
+<path d="M197.5 206L202 211L206.5 206" class="g-l"/>
+<rect x="0" y="214" width="128" height="70" rx="8" class="g-n"/>
+<text x="64" y="253.5" class="style-caption g-t" text-anchor="middle">Pasos poco claros</text>
+<rect x="138" y="214" width="128" height="70" rx="8" class="g-x"/>
+<text x="202" y="235.5" class="style-caption g-m" text-anchor="middle">Se bloquea en la</text>
+<text x="202" y="253.5" class="style-caption g-m" text-anchor="middle">estructura</text>
+<text x="202" y="271.5" class="style-caption g-m" text-anchor="middle">sin soluciones aún</text>
+<path d="M64 284L64 315" class="g-l"/>
+<path d="M59.5 310L64 315L68.5 310" class="g-l"/>
+<path d="M64 294L64 298Q64 302 68 302L195.5 302Q202 302 202 308.5L202 315" class="g-l"/>
+<path d="M197.5 310L202 315L206.5 310" class="g-l"/>
+<rect x="0" y="318" width="128" height="52" rx="8" class="g-v"/>
+<text x="64" y="339.5" class="style-caption g-tv" text-anchor="middle">Checklist de</text>
+<text x="64" y="357.5" class="style-caption g-tv" text-anchor="middle">onboarding</text>
+<rect x="138" y="318" width="128" height="52" rx="8" class="g-d"/>
+<text x="202" y="348.5" class="style-caption g-t" text-anchor="middle">Guía interactiva</text>
+<path d="M202 370L202 391" class="g-l"/>
+<path d="M197.5 386L202 391L206.5 386" class="g-l"/>
+<rect x="138" y="394" width="128" height="70" rx="8" class="g-d"/>
+<text x="202" y="415.5" class="style-caption g-t" text-anchor="middle">70 % de quienes la</text>
+<text x="202" y="433.5" class="style-caption g-t" text-anchor="middle">ven completan el</text>
+<text x="202" y="451.5" class="style-caption g-t" text-anchor="middle">paso (hoy, 55 %)</text>
+<rect x="287" y="110" width="266" height="70" rx="8" class="g-n"/>
+<text x="420" y="131.5" class="style-caption g-t" text-anchor="middle">Desconfianza en los datos</text>
+<text x="420" y="149.5" class="style-caption g-m" text-anchor="middle">No entiende cómo se calcula su reporte</text>
+<text x="420" y="167.5" class="style-caption g-m" text-anchor="middle">de cobro.</text>
+<path d="M420 180L420 190" class="g-l"/>
+<path d="M420 190L420 194Q420 198 416 198L357.5 198Q351 198 351 204.5L351 211" class="g-l"/>
+<path d="M346.5 206L351 211L355.5 206" class="g-l"/>
+<path d="M420 190L420 194Q420 198 424 198L482.5 198Q489 198 489 204.5L489 211" class="g-l"/>
+<path d="M484.5 206L489 211L493.5 206" class="g-l"/>
+<rect x="287" y="214" width="128" height="70" rx="8" class="g-n"/>
+<text x="351" y="244.5" class="style-caption g-t" text-anchor="middle">Pendiente vs.</text>
+<text x="351" y="262.5" class="style-caption g-t" text-anchor="middle">vencido</text>
+<rect x="425" y="214" width="128" height="70" rx="8" class="g-x"/>
+<text x="489" y="244.5" class="style-caption g-m" text-anchor="middle">La gráfica engaña</text>
+<text x="489" y="262.5" class="style-caption g-m" text-anchor="middle">sin soluciones aún</text>
+<path d="M351 284L351 315" class="g-l"/>
+<path d="M346.5 310L351 315L355.5 310" class="g-l"/>
+<path d="M351 294L351 298Q351 302 355 302L482.5 302Q489 302 489 308.5L489 315" class="g-l"/>
+<path d="M484.5 310L489 315L493.5 310" class="g-l"/>
+<rect x="287" y="318" width="128" height="52" rx="8" class="g-v"/>
+<text x="351" y="339.5" class="style-caption g-tv" text-anchor="middle">Tooltips en cada</text>
+<text x="351" y="357.5" class="style-caption g-tv" text-anchor="middle">campo</text>
+<rect x="425" y="318" width="128" height="52" rx="8" class="g-v"/>
+<text x="489" y="339.5" class="style-caption g-tv" text-anchor="middle">«¿Cómo se calcula</text>
+<text x="489" y="357.5" class="style-caption g-tv" text-anchor="middle">esto?»</text>
+<rect x="574" y="110" width="266" height="70" rx="8" class="g-n"/>
+<text x="707" y="131.5" class="style-caption g-t" text-anchor="middle">Baja adopción de módulos</text>
+<text x="707" y="149.5" class="style-caption g-m" text-anchor="middle">Lleva más de 6 meses y no usa módulos</text>
+<text x="707" y="167.5" class="style-caption g-m" text-anchor="middle">que le ahorrarían tiempo.</text>
+<path d="M707 180L707 294" class="g-l"/>
+<path d="M707 294L707 298Q707 302 703 302L644.5 302Q638 302 638 308.5L638 315" class="g-l"/>
+<path d="M633.5 310L638 315L642.5 310" class="g-l"/>
+<path d="M707 294L707 298Q707 302 711 302L769.5 302Q776 302 776 308.5L776 315" class="g-l"/>
+<path d="M771.5 310L776 315L780.5 310" class="g-l"/>
+<rect x="574" y="318" width="128" height="52" rx="8" class="g-d"/>
+<text x="638" y="339.5" class="style-caption g-t" text-anchor="middle">Campaña de</text>
+<text x="638" y="357.5" class="style-caption g-t" text-anchor="middle">re-engagement</text>
+<rect x="712" y="318" width="128" height="52" rx="8" class="g-d"/>
+<text x="776" y="348.5" class="style-caption g-t" text-anchor="middle">Feature highlights</text>
+<path d="M638 370L638 391" class="g-l"/>
+<path d="M633.5 386L638 391L642.5 386" class="g-l"/>
+<rect x="574" y="394" width="128" height="70" rx="8" class="g-d"/>
+<text x="638" y="415.5" class="style-caption g-t" text-anchor="middle">30 % abre el</text>
+<text x="638" y="433.5" class="style-caption g-t" text-anchor="middle">módulo en una</text>
+<text x="638" y="451.5" class="style-caption g-t" text-anchor="middle">semana</text>
+<path d="M776 370L776 391" class="g-l"/>
+<path d="M771.5 386L776 391L780.5 386" class="g-l"/>
+<rect x="712" y="394" width="128" height="70" rx="8" class="g-d"/>
+<text x="776" y="424.5" class="style-caption g-t" text-anchor="middle">25 % hace clic en</text>
+<text x="776" y="442.5" class="style-caption g-t" text-anchor="middle">7 días</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 352 1152">
+<text x="0" y="18" class="style-heading-xs g-t" text-anchor="start">Visión</text>
+<text x="68" y="18" class="style-caption g-m" text-anchor="start">Liderazgo</text>
+<text x="36" y="56" class="style-heading-xs g-t" text-anchor="start">Objetivos de la compañía</text>
+<text x="36" y="75" class="style-caption g-m" text-anchor="start">Liderazgo · cada trimestre</text>
+<text x="72" y="114" class="style-heading-xs g-t" text-anchor="start">Outcome del trimestre</text>
+<text x="72" y="133" class="style-caption g-m" text-anchor="start">PM, PD y EM, con Data &amp; Analytics</text>
+<path d="M12 28L12 41Q12 50 21 50L30 50" class="g-l"/>
+<path d="M25 45.5L30 50L25 54.5" class="g-l"/>
+<path d="M48 84L48 99Q48 108 57 108L66 108" class="g-l"/>
+<path d="M61 103.5L66 108L61 112.5" class="g-l"/>
+<path d="M84 143L84 151.5Q84 160 92.5 160L166 160Q175 160 175 169L175 178" class="g-l"/>
+<path d="M170.5 173L175 178L179.5 173" class="g-l"/>
+<text x="175" y="198" class="style-overline g-m" text-anchor="middle">D1 · Discover</text>
+<rect x="95" y="210" width="160" height="44" rx="8" class="g-n"/>
+<text x="175" y="236.5" class="style-caption g-t" text-anchor="middle">Opportunity Mapping</text>
+<path d="M95 232L89 232Q83 232 83 238L83 276" class="g-l"/>
+<path d="M255 232L261 232Q267 232 267 238L267 276" class="g-l"/>
+<text x="83" y="292" class="style-caption g-t" text-anchor="middle">Alta incertidumbre</text>
+<text x="267" y="292" class="style-caption g-t" text-anchor="middle">Baja incertidumbre</text>
+<path d="M83 300L83 317" class="g-l"/>
+<path d="M78.5 312L83 317L87.5 312" class="g-l"/>
+<path d="M267 300L267 567" class="g-l"/>
+<path d="M262.5 562L267 567L271.5 562" class="g-l"/>
+<rect x="0" y="320" width="167" height="320" rx="12" class="g-ld"/>
+<text x="12" y="347" class="style-heading-xs g-t" text-anchor="start">Discovery</text>
+<text x="12" y="366" class="style-overline g-m" text-anchor="start">D2 · Design</text>
+<rect x="12" y="378" width="143" height="50" rx="8" class="g-d"/>
+<text x="83.5" y="398.5" class="style-caption g-t" text-anchor="middle">Discovery board</text>
+<text x="83.5" y="416.5" class="style-caption g-m" text-anchor="middle">por validar</text>
+<rect x="12" y="442" width="143" height="50" rx="8" class="g-d"/>
+<text x="83.5" y="462.5" class="style-caption g-t" text-anchor="middle">Design Brief</text>
+<text x="83.5" y="480.5" class="style-caption g-m" text-anchor="middle">apuestas</text>
+<path d="M83 428L83 440" class="g-l"/>
+<path d="M78.5 435L83 440L87.5 435" class="g-l"/>
+<rect x="12" y="506" width="143" height="50" rx="8" class="g-d"/>
+<text x="83.5" y="526.5" class="style-caption g-t" text-anchor="middle">Research</text>
+<text x="83.5" y="544.5" class="style-caption g-m" text-anchor="middle">evidencia</text>
+<path d="M83 492L83 504" class="g-l"/>
+<path d="M78.5 499L83 504L87.5 499" class="g-l"/>
+<rect x="12" y="570" width="143" height="50" rx="8" class="g-d"/>
+<text x="83.5" y="590.5" class="style-caption g-t" text-anchor="middle">Design Spec y RFC</text>
+<text x="83.5" y="608.5" class="style-caption g-m" text-anchor="middle">solución</text>
+<path d="M83 556L83 568" class="g-l"/>
+<path d="M78.5 563L83 568L87.5 563" class="g-l"/>
+<rect x="195" y="570" width="144" height="50" rx="8" class="g-n"/>
+<text x="267" y="590.5" class="style-caption g-t" text-anchor="middle">Design Spec y RFC</text>
+<text x="267" y="608.5" class="style-caption g-m" text-anchor="middle">D2 ligero</text>
+<path d="M83 640L83 670Q83 680 93 680L165 680Q175 680 175 690L175 707" class="g-l"/>
+<path d="M170.5 702L175 707L179.5 702" class="g-l"/>
+<path d="M267 620L267 670Q267 680 257 680L175 680" class="g-l"/>
+<rect x="143.706" y="652" width="62.5871" height="20" class="g-bg"/>
+<text x="175" y="666.5" class="style-caption g-t" text-anchor="middle">Kick-off</text>
+<rect x="0" y="710" width="350" height="188" rx="12" class="g-lv"/>
+<text x="12" y="737" class="style-heading-xs g-t" text-anchor="start">Delivery</text>
+<text x="98" y="736" class="style-overline g-m" text-anchor="start">D3 · Develop</text>
+<rect x="12" y="752" width="151" height="54" rx="8" class="g-v"/>
+<text x="87.5" y="774.5" class="style-caption g-tv" text-anchor="middle">Delivery board</text>
+<text x="87.5" y="792.5" class="style-caption g-mv" text-anchor="middle">por construir</text>
+<rect x="187" y="752" width="151" height="54" rx="8" class="g-v"/>
+<text x="262.5" y="774.5" class="style-caption g-tv" text-anchor="middle">Product Jam</text>
+<text x="262.5" y="792.5" class="style-caption g-mv" text-anchor="middle">alineación</text>
+<rect x="12" y="832" width="151" height="54" rx="8" class="g-v"/>
+<text x="87.5" y="854.5" class="style-caption g-tv" text-anchor="middle">Delivery Planning</text>
+<text x="87.5" y="872.5" class="style-caption g-mv" text-anchor="middle">plan</text>
+<rect x="187" y="832" width="151" height="54" rx="8" class="g-v"/>
+<text x="262.5" y="854.5" class="style-caption g-tv" text-anchor="middle">Dev Cycle</text>
+<text x="262.5" y="872.5" class="style-caption g-mv" text-anchor="middle">construcción</text>
+<path d="M163 779L184 779" class="g-l"/>
+<path d="M179 774.5L184 779L179 783.5" class="g-l"/>
+<path d="M262 806L262 814Q262 819 257 819L93 819Q88 819 88 824L88 829" class="g-l"/>
+<path d="M83.5 824L88 829L92.5 824" class="g-l"/>
+<path d="M163 859L184 859" class="g-l"/>
+<path d="M179 854.5L184 859L179 863.5" class="g-l"/>
+<path d="M175 898L175 915" class="g-l"/>
+<path d="M170.5 910L175 915L179.5 910" class="g-l"/>
+<rect x="95" y="918" width="160" height="50" rx="8" class="g-n"/>
+<text x="175" y="938.5" class="style-caption g-t" text-anchor="middle">Release a producción</text>
+<text x="175" y="956.5" class="style-caption g-m" text-anchor="middle">D4 · Deploy</text>
+<path d="M175 968L175 985" class="g-l"/>
+<path d="M170.5 980L175 985L179.5 980" class="g-l"/>
+<rect x="95" y="988" width="160" height="50" rx="8" class="g-n"/>
+<text x="175" y="1008.5" class="style-caption g-t" text-anchor="middle">Medir y aprender</text>
+<text x="175" y="1026.5" class="style-caption g-m" text-anchor="middle">D5 · Deliver</text>
+<path d="M175 1038L175 1055" class="g-l"/>
+<path d="M170.5 1050L175 1055L179.5 1050" class="g-l"/>
+<text x="175" y="1075" class="style-caption g-t" text-anchor="middle">Lo aprendido regresa</text>
+<rect x="0" y="1088" width="110" height="62" rx="8" class="g-x"/>
+<text x="55" y="1108" class="style-caption g-t" text-anchor="middle">Al Outcome</text>
+<text x="55" y="1126" class="style-caption g-m" text-anchor="middle">valida la</text>
+<text x="55" y="1144" class="style-caption g-m" text-anchor="middle">estrategia</text>
+<rect x="120" y="1088" width="110" height="62" rx="8" class="g-x"/>
+<text x="175" y="1108" class="style-caption g-t" text-anchor="middle">A Discovery</text>
+<text x="175" y="1126" class="style-caption g-m" text-anchor="middle">nuevos</text>
+<text x="175" y="1144" class="style-caption g-m" text-anchor="middle">hallazgos</text>
+<rect x="240" y="1088" width="110" height="62" rx="8" class="g-x"/>
+<text x="295" y="1108" class="style-caption g-t" text-anchor="middle">A Delivery</text>
+<text x="295" y="1126" class="style-caption g-m" text-anchor="middle">mejora continua</text>
+</svg>

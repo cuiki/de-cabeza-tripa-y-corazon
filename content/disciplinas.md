@@ -1,0 +1,63 @@
+# Playbooks de Disciplina
+
+Aquí está el oficio de cada disciplina que hace producto: Diseño, Ingeniería, Customer Success, Growth y Data, y Producto.
+
+## Qué son
+
+El [Motor de Evidencia](#/evidencia) (qué construir) y el [Marco de Desarrollo](#/desarrollo) (cómo construimos juntos) son prácticas compartidas. Ahí se juntan todas las áreas. En los playbooks cada disciplina va por separado, con su oficio, sus principios y su forma de operar y de crecer.
+
+Por eso hay un playbook por disciplina. Todos responden las mismas preguntas: ¿en qué creemos?, ¿cómo trabajamos?, ¿qué método llevamos a la mesa?, ¿con qué herramientas?, ¿cómo crecemos?, ¿a quién sumamos?
+
+| Playbook | Estado | Qué falta |
+| --- | --- | --- |
+| [Diseño de Producto](#/disciplinas/diseno) | Completo | Nada |
+| [Ingeniería](#/disciplinas/ingenieria) | En revisión con el autor de X-Workflow | Todo el detalle; por ahora está el índice |
+| [Customer Success](#/disciplinas/soporte) | Tiene el núcleo | Secciones 2, 4, 5 y 6 |
+| [Growth y Data](#/disciplinas/growth-data) | Tiene el núcleo | Secciones 2, 4, 5 y 6 |
+| [Producto](#/disciplinas/producto) | Tiene el núcleo | Secciones 2, 4, 5 y 6 |
+
+## Las seis secciones de un playbook
+
+Todos comparten la misma estructura. Así sabes dónde buscar sin importar la disciplina, y puedes ver qué tan madura está cada área.
+
+1. **Filosofía y principios:** la actitud y las creencias de la disciplina.
+2. **Operación día a día:** cómo trabaja el área en su rutina.
+3. **Qué método aporta a Evidencia y a Desarrollo:** lo que lleva a las mesas compartidas.
+4. **Herramientas:** con qué trabaja.
+5. **Crecimiento profesional:** rúbricas, niveles y cómo se avanza.
+6. **Reclutamiento:** cómo se evalúa y se incorpora talento.
+
+El **núcleo** son la 1 y la 3. Con la filosofía y el método que aporta, una disciplina ya puede sentarse a la mesa. Las otras cuatro se llenan conforme el área madura.
+
+Por eso unos playbooks están llenos y otros no. Diseño e Ingeniería ya tienen métodos maduros. Los demás pueden empezar con el núcleo y crecer después. Ver cuáles están a medias también sirve: dice hacia dónde madurar.
+
+## Una disciplina es una función
+
+Aquí, una disciplina es un oficio que alguien practica, aunque no exista como área en el organigrama. El Playbook de Ingeniería le sirve igual a un área de veinte personas que a alguien que se pone el sombrero de ingeniería dos horas al día.
+
+Los managers y las líneas de reporte quedan **fuera** del sistema. Cada organización pone los suyos según su tamaño, y por eso el mismo playbook le sirve a un equipo formado y a quien trabaja en solitario.
+
+## Cómo se conectan con Evidencia y Desarrollo
+
+Cada disciplina lleva su método a las dos mesas compartidas:
+
+| Disciplina | Aporta a [Evidencia](#/evidencia) | Aporta a [Desarrollo](#/desarrollo) |
+| --- | --- | --- |
+| [Diseño](#/disciplinas/diseno) | Facilita el research, sintetiza insights | Definición de función y forma, design specs |
+| [Ingeniería](#/disciplinas/ingenieria) | Evidencia de viabilidad técnica | X-Workflow: specs, prototipos, capa operativa |
+| [Customer Success](#/disciplinas/soporte) | Voz del cliente, etnografía de tickets | Materiales de autonomía, feedback continuo |
+| [Growth y Data](#/disciplinas/growth-data) | Datos cuantitativos, triangulación | Medición, experimentos, Impact Report |
+| [Producto](#/disciplinas/producto) | Prioridad estratégica de qué investigar | Convoca la mesa, cuida el alcance, decide |
+
+## Dónde están las plantillas y las guías
+
+El método de cada disciplina (cómo se diseña, cómo se ejecuta X-Workflow) está en su playbook. Los moldes que se llenan, como el Product Design Brief, el Spec de Ingeniería o el Design Review Deck, y las guías de proceso están en [Plantillas, Guías y Craft](#/plantillas), y los playbooks los enlazan. Así cada cosa se escribe una sola vez.
+
+## Cómo crear un playbook nuevo
+
+1. Copia el esqueleto de seis secciones.
+2. Llena primero el núcleo: en qué cree tu disciplina y qué lleva a Evidencia y a Desarrollo.
+3. Publica el esbozo aunque esté incompleto. Con el núcleo ya es útil.
+4. Escribe las otras cuatro secciones cuando tu disciplina las necesite.
+
+> Es mejor un esbozo honesto que un documento inflado que finge una madurez que no existe.

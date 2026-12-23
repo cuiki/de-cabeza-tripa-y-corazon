@@ -1,0 +1,86 @@
+# RFC
+
+*Plantilla de Ingeniería · fase D2*
+
+El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Traduce los requerimientos de producto y de diseño a una solución que se puede construir. Lo escribe EM, vive en la sub-página D2 del [Initiative Spec](#/plantillas/initiative-spec) y se aprueba en el Kick-off.
+
+> **Regla:** el RFC no redefine el alcance. Si aparece una capacidad que no está en el [PRD](#/plantillas/prd), EM informa y PM decide.
+
+<!-- plantilla -->
+
+| Campo | Valor |
+| --- | --- |
+| Responsable (EM) | [Nombre] |
+| Estado | [Borrador / En revisión / Aprobado en Kick-off] |
+| Basado en | [PRD] · [Design Spec] |
+
+## 1 · Alcance
+
+**Objetivo:** [qué se va a construir, en una oración.]
+
+| ID del PRD | Requerimiento | Implicación técnica |
+| --- | --- | --- |
+| [RF1] | [Copiado del PRD] | [Qué exige del sistema] |
+| [RN1] | [...] | [...] |
+| [UX1] | [...] | [...] |
+
+## 2 · Arquitectura
+
+| Servicio | Nuevo o modificado | Cambio |
+| --- | --- | --- |
+| [Servicio] | [Nuevo / Modificado] | [Qué cambia] |
+
+## 3 · Modelo de datos
+
+[Tablas, campos, migraciones e índices. Si no hay cambios, dilo.]
+
+## 4 · Endpoints y servicios
+
+| Endpoint o servicio | Acción | Descripción |
+| --- | --- | --- |
+| [Ruta] | [Crear / Modificar / Retirar] | [Qué expone o consume] |
+
+**Dependencias externas:** [lista o «Ninguna».]
+
+## 5 · Frontend
+
+| Vista o componente | Acción | Descripción |
+| --- | --- | --- |
+| [Vista] | [Crear / Modificar / Reutilizar] | [Qué cambia] |
+
+## 6 · Requerimientos no funcionales
+
+| Aspecto | Requerimiento |
+| --- | --- |
+| Performance | [Umbral medible] |
+| Escalabilidad | [Carga esperada] |
+| Seguridad | [Datos sensibles, permisos] |
+| Observabilidad | [Logs, métricas, alertas y eventos] |
+
+## 7 · Riesgos técnicos y mitigaciones
+
+| # | Riesgo | Severidad | Mitigación |
+| --- | --- | --- | --- |
+| R1 | [Riesgo] | [Alta / Media / Baja] | [Mitigación] |
+
+## 8 · Estrategia de despliegue
+
+| Etapa | Acción | Criterio para avanzar |
+| --- | --- | --- |
+| [Etapa] | [Qué se despliega y a quién] | [Qué debe cumplirse] |
+
+**Rollback:** [cómo se revierte, quién lo hace y en cuánto tiempo.]
+
+## 9 · Estimación de esfuerzo
+
+| Pieza | Desarrollo | QA | Total |
+| --- | --- | --- | --- |
+| [Pieza] | [Días] | [Días] | [Días] |
+
+## 10 · Pendientes
+
+| # | Pendiente | Estado | Responsable |
+| --- | --- | --- | --- |
+| P1 | [Qué falta decidir] | [Abierto / Resuelto] | [Nombre] |
+
+_Los pendientes que cambien la solución se cierran antes del Kick-off._

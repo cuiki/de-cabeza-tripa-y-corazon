@@ -1,200 +1,56 @@
-# 📄 Plantillas
+# Plantillas
 
-*La barra de plantillas del sistema [Producto de Cabeza, Tripa y Corazón](#/inicio)*
+Piensa en la barra de un taquero: todo está picado y listo para tomarse. Aquí están las plantillas que usan los marcos y los playbooks. Tómalas cuando las necesites, sin importar el tamaño de tu equipo.
 
-| | |
+[Evidencia](#/evidencia), [Desarrollo](#/desarrollo) y los [playbooks de disciplina](#/disciplinas) son las recetas. Una receta dice *"toma el Brief de la barra"* y lo enlaza. Así, cuando el Brief cambia, cambia una sola vez.
+
+La barra tiene tres cosas:
+
+- **Plantillas**, en esta página. Son el *molde*: documentos con estructura fija que alguien llena.
+- **[Guías de proceso](#/guias).** Son la *receta*: cómo conducir un ritual o una actividad de principio a fin.
+- **[Craft](#/craft).** Es el *sazón*: el oficio fino de cada disciplina, que no se aprende llenando un molde.
+
+## Por fase
+
+Si estás en un momento del flujo y quieres saber qué tomar:
+
+| Fase | Plantilla | Para qué |
+| --- | --- | --- |
+| Todas | [Initiative Spec](#/plantillas/initiative-spec) | Reúne todo lo de una iniciativa, de principio a fin |
+| D1 · Discover | [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) | Decidir qué oportunidades vale la pena perseguir en el trimestre |
+| D1 · Discover | [PRD](#/plantillas/prd) | Definir el problema, la evidencia y los requerimientos de producto |
+| D1 a D3 | [Plan de Investigación](#/plantillas/plan-de-investigacion) | Planear un estudio |
+| D2 · Design | [Product Design Brief](#/plantillas/product-design-brief) | Declarar las apuestas de diseño |
+| D2 · Design | [Research Brief](#/plantillas/research-brief) | Preparar una sesión de research |
+| D2 · Design | [Notas de Sesión](#/plantillas/notas-de-sesion) | Capturar lo que pasa en una sesión |
+| D2 · Design | [Debrief y Síntesis Rápida](#/plantillas/debrief-sintesis) | Cerrar la sesión el mismo día |
+| D2 · Design | [Estrategia de Análisis](#/plantillas/estrategia-de-analisis) | Decidir cómo se procesan los datos |
+| D2 · Design | [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) | Comunicar el veredicto |
+| D2 · Design | [RFC](#/plantillas/rfc) | Proponer la solución técnica |
+| D2 · Design | [Product Design Spec](#/plantillas/product-design-spec) | Especificar la solución y pasarla a ingeniería |
+| D3 · Develop | [Spec de Ingeniería](#/plantillas/spec-ingenieria) | Detallar una pieza técnica antes de implementarla |
+| D3 · Develop | [ADR](#/plantillas/adr), si aplica | Registrar una decisión de arquitectura |
+| D3 · Develop | [Pull Request](#/plantillas/pull-request) | Describir un cambio de código |
+| D3 · Develop | [Diario de Trabajo](#/plantillas/diario-de-trabajo) | Llevar registro del día a día |
+| D3 y D4 | [Design Review Deck](#/plantillas/design-review-deck) | Presentar en los Design Reviews |
+| D4 · Deploy | [Release Checklist](#/plantillas/release-checklist) | Lanzar con todo listo |
+| D5 · Deliver | [Impact Report](#/plantillas/impact-report) | Medir qué cambió |
+| D5 · Deliver | [Post Mortem](#/plantillas/post-mortem), si aplica | Aprender de un incidente o de una iniciativa que no funcionó |
+| Cualquiera | [Probing Questions](#/plantillas/probing-questions) | Tener preguntas a la mano en una sesión moderada |
+| Cualquiera | [Guía de Discusión para Entrevista](#/plantillas/guia-de-discusion) | Llevar una entrevista |
+| Cualquiera | [Script para Prueba de Usabilidad](#/plantillas/script-usabilidad) | Llevar una prueba de usabilidad moderada |
+| Cualquiera | [Preguntas para Investigación de Dashboard](#/plantillas/preguntas-dashboard) | Investigar un dashboard |
+
+## Por disciplina
+
+Si quieres afilar tu oficio, sin importar la fase:
+
+| Disciplina | Plantillas |
 | --- | --- |
-| **Versión** | v0.1 — Esqueleto |
-| **Estado** | En construcción. Encuadre e índices completos; migración de recursos en curso |
-| **Audiencia** | Cualquier persona que haga producto |
-| **Aplica a** | Todo equipo que opere el sistema, sin importar su tamaño |
-
----
-
-## 🌮 Qué es el repositorio — la barra del taquero
-
-Esta página es la **barra de *mise en place*** del sistema: el lugar donde viven, picados y listos para tomarse, todos los recursos reutilizables que las disciplinas y las prácticas compartidas necesitan para trabajar.
-
-Los marcos ([Cabeza](#/cabeza), [Tripa](#/tripa)) y los playbooks ([Corazón](#/corazon)) son las **recetas**. Una receta dice *"toma el Brief de la barra"* — no reimprime el Brief entero. Así, cada recurso vive **en un solo lugar** (esta barra), y todo lo demás lo **referencia**. Si el Brief cambia, cambia una sola vez y todas las recetas quedan al día.
-
-> **Regla del repositorio:** el recurso vive aquí; los marcos y playbooks lo referencian con un *stub* (qué es + cuándo se usa + link). Una sola fuente de verdad, sin romper la lectura de corrido.
-
----
-
-## Los tres tipos de recurso
-
-La barra guarda tres clases de cosa, hoy repartidas en tres categorías del menú. Conviene no confundirlas:
-
-1. 📄 **Plantillas** — artefactos con estructura fija que alguien llena (Brief, Plan de Investigación, Spec, PRD, Release Checklist…). Son el *molde*. **Viven en esta página.**
-2. 🧭 **[Guías de proceso](#/guias)** — cómo conducir un ritual o una actividad de principio a fin. Son la *receta de la actividad*.
-3. ✨ **[Craft / especialidad táctica](#/craft)** — cómo hacer bien el oficio fino de cada disciplina (buena UI, motion, microcopy, técnicas de análisis). Es el *sazón* que no se aprende llenando un molde.
-
-Esta página es la principal de la barra: aquí vive el encuadre general (qué es el repositorio, los dos ejes de organización y la leyenda de estado), que aplica por igual a [Guías](#/guias) y [Craft](#/craft).
-
----
-
-## Los dos ejes de organización
-
-Un recurso se busca de dos maneras, y la barra está indexada por las dos:
-
-- **Por fase de las 5Ds** — para quien está parado en un momento del flujo y pregunta *"¿qué tomo aquí?"*.
-- **Por disciplina** — para quien quiere afilar su oficio sin importar la fase.
-
-Un mismo recurso puede aparecer en **ambos índices**. Los índices son dos puertas a la misma barra, no dos barras.
-
-```mermaid
-flowchart TD
-    R["Recurso en la barra"]
-    EF["Índice por fase (5Ds)"]
-    ED["Índice por disciplina"]
-    R --> EF
-    R --> ED
-    EF --> Q1["¿Qué tomo en este momento del flujo?"]
-    ED --> Q2["¿Cómo afilo mi oficio?"]
-    classDef barra fill:#F1B211,stroke:#9A6E12,color:#241A05;
-    class R barra;
-```
-
----
-
-## Leyenda de estado
-
-Esta leyenda es transversal: vale también para [Guías](#/guias) y [Craft](#/craft).
-
-| Símbolo | Significado |
-| --- | --- |
-| ✅ | **Completo** — migrado a la barra, listo para usarse |
-| 🟡 | **Curaduría** — existe como lista de referencias/links, no como recurso propio |
-| ⏳ | **Plantilla en camino** — referenciada por el sistema pero aún no escrita |
-| 🌱 | **Por crecer** — estante reservado a propósito; aún sin contenido |
-
----
-
-## 🗂️ Plantillas por fase (Discover → Deliver)
-
-Solo plantillas. Las **guías** de cada fase viven en [Guías de proceso](#/guias) y los recursos de **craft** en [Craft / especialidad](#/craft). Las plantillas marcadas ⏳ aún no tienen página (se mencionan como texto plano).
-
-### Discover (D1) — qué construir y por qué
-
-| Recurso | Disciplina dueña | Estado |
-| --- | --- | --- |
-| PRD | Producto | ⏳ |
-| [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) | Producto / equipo | ✅ |
-| [Plan de Investigación](#/plantillas/plan-de-investigacion) | Research *(transversal D1–D3)* | ✅ |
-
-### Design (D2) — función y forma
-
-| Recurso | Disciplina dueña | Estado |
-| --- | --- | --- |
-| [Product Design Brief](#/plantillas/product-design-brief) | Diseño | ✅ |
-| [Product Design Spec](#/plantillas/product-design-spec) | Diseño | ✅ |
-| RFC (solución técnica) | Ingeniería | ⏳ |
-| [Research Brief](#/plantillas/research-brief) | Research | ✅ |
-| [Notas de Sesión](#/plantillas/notas-de-sesion) | Research | ✅ |
-| [Estrategia de Análisis](#/plantillas/estrategia-de-analisis) | Research | ✅ |
-| [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) | Research | ✅ |
-| Voiceover Internal Review | Diseño | ⏳ |
-| [Debrief y Síntesis Rápida](#/plantillas/debrief-sintesis) | Research | ✅ |
-
-### Develop (D3) — construir bien
-
-| Recurso | Disciplina dueña | Estado |
-| --- | --- | --- |
-| [Spec de Ingeniería](#/plantillas/spec-ingenieria) | Ingeniería | ✅ |
-| ADR (si aplica) | Ingeniería | ⏳ |
-| [Pull Request](#/plantillas/pull-request) | Ingeniería | ✅ |
-| [Diario de trabajo](#/plantillas/diario-de-trabajo) | Ingeniería | ✅ |
-| [Design Review Deck](#/plantillas/design-review-deck) | Diseño | ✅ |
-
-### Deploy (D4) — sacarlo a producción
-
-| Recurso | Disciplina dueña | Estado |
-| --- | --- | --- |
-| [Release Checklist](#/plantillas/release-checklist) | Tripa / equipo | ✅ |
-
-### Deliver (D5) — medir y cerrar el loop
-
-| Recurso | Disciplina dueña | Estado |
-| --- | --- | --- |
-| [Impact Report](#/plantillas/impact-report) | Growth / Data | ✅ |
-| Post Mortem (si aplica) | equipo | ⏳ |
-
-### Transversal — no atado a una sola fase
-
-| Recurso | Disciplina dueña | Estado |
-| --- | --- | --- |
-| [Probing Questions](#/plantillas/probing-questions) | Research | ✅ |
-| [Guía de Discusión para Entrevista](#/plantillas/guia-de-discusion) | Research | ✅ |
-| [Script para Prueba de Usabilidad Moderada](#/plantillas/script-usabilidad) | Research | ✅ |
-| [Preguntas para Investigación de Dashboard](#/plantillas/preguntas-dashboard) | Research | ✅ |
-
----
-
-## 🎯 Plantillas por disciplina
-
-Solo plantillas. Para las guías y el craft de cada disciplina, ver [Guías de proceso](#/guias) y [Craft / especialidad](#/craft).
-
-### Producto
-
-| Recurso | Fase | Estado |
-| --- | --- | --- |
-| PRD | D1 | ⏳ |
-| [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) | D1 | ✅ |
-
-### Diseño
-
-| Recurso | Fase | Estado |
-| --- | --- | --- |
-| [Product Design Brief](#/plantillas/product-design-brief) | D2 | ✅ |
-| [Product Design Spec](#/plantillas/product-design-spec) | D2 | ✅ |
-| [Design Review Deck](#/plantillas/design-review-deck) | D3/D4 | ✅ |
-| Voiceover Internal Review | D2 | ⏳ |
-
-### Ingeniería
-
-| Recurso | Fase | Estado |
-| --- | --- | --- |
-| [Spec de Ingeniería](#/plantillas/spec-ingenieria) | D2/D3 | ✅ |
-| RFC | D2 | ⏳ |
-| ADR | D3 | ⏳ |
-| [Pull Request](#/plantillas/pull-request) | Transversal | ✅ |
-| [Diario de trabajo](#/plantillas/diario-de-trabajo) | Transversal | ✅ |
-
-### Research *(práctica de la [Cabeza](#/cabeza), facilitada por Diseño)*
-
-| Recurso | Fase | Estado |
-| --- | --- | --- |
-| [Plan de Investigación](#/plantillas/plan-de-investigacion) | D1–D3 | ✅ |
-| [Research Brief](#/plantillas/research-brief) | D1–D3 | ✅ |
-| [Notas de Sesión](#/plantillas/notas-de-sesion) | D1–D3 | ✅ |
-| [Estrategia de Análisis](#/plantillas/estrategia-de-analisis) | D1–D3 | ✅ |
-| [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) | D2/D3/D5 | ✅ |
-| [Debrief y Síntesis Rápida](#/plantillas/debrief-sintesis) | Post-sesión | ✅ |
-| [Probing Questions](#/plantillas/probing-questions) | Transversal | ✅ |
-| [Guía de Discusión para Entrevista](#/plantillas/guia-de-discusion) | Transversal | ✅ |
-| [Script para Prueba de Usabilidad Moderada](#/plantillas/script-usabilidad) | Transversal | ✅ |
-| [Preguntas para Investigación de Dashboard](#/plantillas/preguntas-dashboard) | Transversal | ✅ |
-
-### Growth / Data
-
-| Recurso | Fase | Estado |
-| --- | --- | --- |
-| [Impact Report](#/plantillas/impact-report) | D5 | ✅ |
-| Plan de medición y KPIs | D2/D5 | 🌱 |
-
-### Soporte / Customer Success
-
-| Recurso | Fase | Estado |
-| --- | --- | --- |
-| Materiales de autonomía del usuario | D4 | 🌱 |
-
-### Tripa *(práctica compartida, no disciplina)*
-
-| Recurso | Fase | Estado |
-| --- | --- | --- |
-| [Release Checklist](#/plantillas/release-checklist) | D4 | ✅ |
-| Post Mortem | D5 | ⏳ |
-
----
-
-> 🚧 **Estado del esqueleto.** Los índices están completos y cada plantilla con página ya existe en el menú. En este checkpoint, el **[Plan de Investigación](#/plantillas/plan-de-investigacion)** está migrado como muestra; el resto de las plantillas se rellenará en capas posteriores. Las [Guías](#/guias) y el [Craft](#/craft) viven en sus propias secciones.
+| Producto | [PRD](#/plantillas/prd), [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) |
+| Diseño | [Product Design Brief](#/plantillas/product-design-brief), [Product Design Spec](#/plantillas/product-design-spec), [Design Review Deck](#/plantillas/design-review-deck) |
+| Ingeniería | [RFC](#/plantillas/rfc), [ADR](#/plantillas/adr), [Spec de Ingeniería](#/plantillas/spec-ingenieria), [Pull Request](#/plantillas/pull-request), [Diario de Trabajo](#/plantillas/diario-de-trabajo) |
+| Research (práctica del [Motor de Evidencia](#/evidencia), facilitada por Diseño) | [Plan de Investigación](#/plantillas/plan-de-investigacion), [Research Brief](#/plantillas/research-brief), [Notas de Sesión](#/plantillas/notas-de-sesion), [Debrief y Síntesis Rápida](#/plantillas/debrief-sintesis), [Estrategia de Análisis](#/plantillas/estrategia-de-analisis), [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos), [Probing Questions](#/plantillas/probing-questions), [Guía de Discusión](#/plantillas/guia-de-discusion), [Script de Usabilidad](#/plantillas/script-usabilidad), [Preguntas para Dashboard](#/plantillas/preguntas-dashboard) |
+| Growth y Data | [Impact Report](#/plantillas/impact-report). Por escribirse: plan de medición y KPIs (D2 y D5) |
+| Customer Success | Por escribirse: materiales de autonomía del usuario (D4) |
+| Todo el equipo ([Marco de Desarrollo](#/desarrollo)) | [Initiative Spec](#/plantillas/initiative-spec), [Release Checklist](#/plantillas/release-checklist), [Post Mortem](#/plantillas/post-mortem) |

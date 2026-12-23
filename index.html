@@ -4,57 +4,62 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Producto de Cabeza, Tripa y Corazón</title>
-  <meta name="description" content="El sistema de producto: Cabeza (evidencia), Tripa (ejecución) y Corazón (craft). Wiki del sistema." />
+  <meta name="description" content="Un marco para construir producto con visión y con evidencia, para una persona sola o un equipo completo. Con plantillas, guías y ejemplos." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f8f4ee" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#262423" media="(prefers-color-scheme: dark)" />
 
-  <!-- Fuentes -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Merriweather:wght@300;400;700&family=Spline+Sans+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <!-- Tema guardado, antes de pintar para que no parpadee -->
+  <script>
+    try { var t = localStorage.getItem("tema"); if (t === "claro" || t === "oscuro") document.documentElement.dataset.tema = t; } catch (e) {}
+  </script>
 
-  <!-- Phosphor Icons (peso regular) — íconos de categorías del menú -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/bitter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
 
+  <!-- tipo.css: exportado de Tipo, no se edita a mano. styles.css: todo lo demás -->
+  <link rel="stylesheet" href="assets/tipo.css" />
+  <link rel="stylesheet" href="assets/iconos.css" />
   <link rel="stylesheet" href="assets/styles.css" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌮%3C/text%3E%3C/svg%3E" />
 </head>
-<body data-section="home">
+<body>
+  <a class="skip style-body-s-semibold" href="#content">Saltar al contenido</a>
   <div class="app" id="app">
 
-    <!-- Topbar -->
     <header class="topbar">
-      <button class="menu-toggle" id="menuToggle" aria-label="Menú">☰</button>
-      <a class="brand" href="#/inicio">
-        <span class="glyph">🌮</span>
-        <span>Cabeza, <b>Tripa</b> y Corazón</span>
-      </a>
-      <div class="navbtns">
-        <button class="navbtn" id="back" title="Atrás" aria-label="Atrás">‹</button>
-        <button class="navbtn" id="fwd" title="Adelante" aria-label="Adelante">›</button>
-      </div>
-      <div class="spacer"></div>
-      <label class="search-mini">
-        <span aria-hidden="true">🔎</span>
-        <input id="search" type="search" placeholder="Buscar página…" autocomplete="off" />
+      <button class="iconbtn menu-toggle" id="menuToggle" data-swap="ph-list ph-x" aria-label="Abrir menú" aria-expanded="false" aria-controls="sidebar"></button>
+      <a class="brand style-title-m" href="#/inicio">Cabeza, Tripa y Corazón</a>
+      <label class="search">
+        <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+        <input class="style-body-m" id="search" type="search" placeholder="Busca en el wiki" aria-label="Busca en el wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" />
+        <kbd class="style-body-s" id="searchKey" aria-hidden="true"></kbd>
       </label>
+      <div class="results t-dropdown" id="results" role="listbox" aria-label="Resultados" hidden></div>
+      <button class="iconbtn search-toggle" id="searchToggle" aria-label="Buscar"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+      <button class="iconbtn theme-toggle" id="themeToggle" data-swap="ph-moon ph-sun"></button>
     </header>
 
-    <!-- Sidebar -->
-    <aside class="sidebar">
-      <nav id="nav"></nav>
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-inner"><nav id="nav" aria-label="Páginas del wiki"></nav></div>
+      <div class="sidebar-resize" id="sidebarResize" role="separator" aria-orientation="vertical" aria-label="Redimensionar menú" tabindex="0"></div>
     </aside>
     <div class="scrim" id="scrim"></div>
 
-    <!-- Main -->
     <main class="main">
-      <div class="crumbs" id="crumbs"></div>
+      <div class="crumbbar">
+        <button class="iconbtn" id="back" aria-label="Atrás" title="Atrás"><i class="ph ph-arrow-left" aria-hidden="true"></i></button>
+        <button class="iconbtn" id="fwd" title="Adelante" aria-label="Adelante"><i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+        <nav class="crumbs style-body-s" id="crumbs" aria-label="Ruta"></nav>
+      </div>
       <div id="content"></div>
     </main>
 
+    <aside class="toc" id="toc" aria-label="En esta página"></aside>
   </div>
 
-  <!-- Librerías (se cargan en el navegador, no requieren build) -->
-  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <!-- Markdown a HTML: marked 15.0.12, servido desde el sitio -->
+  <script src="assets/marked.min.js"></script>
 
   <!-- App -->
   <script src="assets/manifest.js"></script>

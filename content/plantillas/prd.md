@@ -1,0 +1,112 @@
+# PRD
+
+*Plantilla de Producto · fase D1*
+
+El PRD (Product Requirements Document) define **el problema y qué debe lograr la solución**. Es la sub-página D1 del [Initiative Spec](#/plantillas/initiative-spec). Sin PRD aprobado no se diseña nada.
+
+| | |
+| --- | --- |
+| Quién lo aprueba | PM, que también es su autor principal |
+| Quién aporta | Data & Analytics ayuda a redactarlo · PD y Customer Success llevan evidencia · EM informa límites técnicos |
+| Cuándo se escribe | Al aprobarse la iniciativa en el [Opportunity Mapping](#/plantillas/opportunity-solution-tree) |
+| Qué dispara | El [Product Design Brief](#/plantillas/product-design-brief), o el [RFC](#/plantillas/rfc) y el [Design Spec](#/plantillas/product-design-spec) si la incertidumbre es baja |
+
+> **Regla:** el PRD describe el problema, y la solución se queda fuera. Si menciona componentes de UI, pantallas o tecnologías, está invadiendo el dominio de PD o de EM.
+
+<!-- plantilla -->
+
+## 1 · Contexto
+
+[1 o 2 párrafos: qué está pasando, desde cuándo, a quién le pasa y por qué atenderlo ahora.]
+
+## 2 · JTBD
+
+_El trabajo que el usuario intenta resolver, en el formato de Alan Klement._
+
+**Cuando** [situación], **quiero** [motivación], **así puedo** [resultado].
+
+## 3 · Evidencia
+
+| Fuente | Tipo | Dato concreto | Fecha |
+| --- | --- | --- | --- |
+| [De dónde sale] | [Cuantitativa / Cualitativa] | [El dato, sin conclusiones] | [AAAA-MM-DD] |
+
+**Lo que estos datos no prueban:** [límites de la evidencia: muestra, método, lo que todavía es suposición.]
+
+## 4 · Hipótesis de valor
+
+Si [el usuario puede hacer algo que hoy no puede], entonces [qué cambia para él], resultando en [qué observaremos].
+
+## 5 · Hipótesis causal
+
+_Conecta el problema con el Outcome del trimestre. Sin ella, la iniciativa no entra al árbol._
+
+"Creemos que [problema del usuario] impide [comportamiento que el Outcome busca mover] porque [evidencia concreta]. Si resolvemos este problema, [comportamiento] mejorará, lo que moverá el Outcome del trimestre."
+
+## 6 · Requerimientos de producto
+
+_Qué debe hacer el sistema, nunca cómo se ve ni cómo se construye. Las seis categorías, con ejemplos, están en [Tipos de requerimientos](#/desarrollo/tipos-de-requerimientos-y-separacion-de-dominios). La que no aplique se marca «No aplica»._
+
+| ID | Categoría | Requerimiento |
+| --- | --- | --- |
+| RF1 | Funcional | [Qué capacidad debe tener el sistema] |
+| RN1 | Regla de negocio | [La lógica comercial específica] |
+| UX1 | Objetivo de experiencia | [Qué debe lograr el usuario, sin decir cómo] |
+| RD1 | De datos | [Qué información se captura, persiste y muestra] |
+| RC1 | De cumplimiento | [Marco legal o regulatorio que aplica] |
+| RI1 | De integración | [Qué sistema externo participa y qué se intercambia] |
+
+## 7 · Alcance
+
+**Dentro:** [lo que esta iniciativa se compromete a resolver.]
+
+**Fuera:** [lo que alguien podría esperar y no se hará, con su razón.]
+
+_Después del Kick-off, todo cambio de alcance pasa por el Scope Creep Log del [Initiative Spec](#/plantillas/initiative-spec)._
+
+## 8 · Supuestos críticos
+
+_Lo que damos por cierto sin haberlo comprobado. Es crítico si, al ser falso, tumba la iniciativa._
+
+| Supuesto | ¿Crítico? | Cómo lo validamos |
+| --- | --- | --- |
+| [Supuesto] | [Sí / No] | [Método y momento] |
+
+## 9 · Criterios de éxito comprometidos
+
+| Criterio | Métrica asociada | Evento de analytics | Línea base | Meta |
+| --- | --- | --- | --- | --- |
+| [Qué tiene que pasar] | [Cómo se mide] | `[nombre_del_evento]` | [Valor y fecha] | [Valor y fecha] |
+
+> **Regla:** estos criterios se copian tal cual al [Impact Report](#/plantillas/impact-report). No se redefinen después de ver los datos.
+
+### Contramétrica
+
+_Lo que no debe empeorar mientras mejora lo demás._
+
+- **Métrica:** [qué vigilamos y su valor de hoy]
+- **Evento de analytics:** `[nombre_del_evento]`
+- **Umbral de alerta:** [valor en el que nos detenemos a revisar]
+
+### Enfoque de medición
+
+- [ ] **Continuo:** la adopción se puede medir semana a semana
+- [ ] **Periódico:** el impacto tarda más; se mide al mes 1 y al mes 3
+
+**Justificación:** [por qué este enfoque.]
+
+## 10 · Definition of Ready · gate D1 → D2
+
+- [ ] Hipótesis causal redactada y anclada al Outcome del trimestre
+- [ ] Evidencia confirmada con al menos dos fuentes independientes
+- [ ] JTBD escrito
+- [ ] Requerimientos de producto y alcance definidos
+- [ ] Supuestos críticos identificados, con su forma de validarlos
+- [ ] Criterios de éxito con línea base, meta y evento de analytics
+- [ ] Contramétrica y enfoque de medición definidos
+- [ ] RICE Score calculado en la página raíz del Initiative Spec
+- [ ] PM define el carril y aprueba el paso a D2
+
+---
+
+**Fuentes:** [lista de documentos, tableros y sesiones, con fecha.]

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 352 716">
+<rect x="0" y="0" width="350" height="144" rx="12" class="g-lv"/>
+<text x="18" y="34" class="style-heading-xs g-t" text-anchor="start">Antes</text>
+<text x="18" y="62" class="style-caption g-t" text-anchor="start">PM define el Outcome</text>
+<text x="18" y="80" class="style-caption g-m" text-anchor="start">con Liderazgo</text>
+<text x="18" y="112" class="style-caption g-t" text-anchor="start">Cada rol prepara</text>
+<text x="18" y="130" class="style-caption g-m" text-anchor="start">sus oportunidades, con evidencia</text>
+<path d="M175 144L175 161" class="g-l"/>
+<path d="M170.5 156L175 161L179.5 156" class="g-l"/>
+<rect x="0" y="164" width="350" height="366" rx="12" class="g-ld"/>
+<text x="18" y="198" class="style-heading-xs g-t" text-anchor="start">En la sesión</text>
+<text x="20" y="233" class="style-heading-xs g-a" text-anchor="start">1</text>
+<text x="48" y="230" class="style-caption g-t" text-anchor="start">PM presenta el Outcome</text>
+<text x="48" y="248" class="style-caption g-m" text-anchor="start">Solo se hacen preguntas para aclararlo.</text>
+<path d="M18 266L332 266" class="g-r"/>
+<text x="20" y="295" class="style-heading-xs g-a" text-anchor="start">2</text>
+<text x="48" y="292" class="style-caption g-t" text-anchor="start">El equipo mapea oportunidades</text>
+<text x="48" y="310" class="style-caption g-m" text-anchor="start">Sin filtro inicial: se trata de abrir el espacio.</text>
+<path d="M18 328L332 328" class="g-r"/>
+<text x="20" y="357" class="style-heading-xs g-a" text-anchor="start">3</text>
+<text x="48" y="354" class="style-caption g-t" text-anchor="start">PM prioriza las oportunidades</text>
+<text x="48" y="372" class="style-caption g-m" text-anchor="start">Por su impacto en el Outcome y su evidencia.</text>
+<path d="M18 390L332 390" class="g-r"/>
+<text x="20" y="419" class="style-heading-xs g-a" text-anchor="start">4</text>
+<text x="48" y="416" class="style-caption g-t" text-anchor="start">El equipo propone soluciones</text>
+<text x="48" y="434" class="style-caption g-m" text-anchor="start">Mínimo dos por oportunidad.</text>
+<path d="M18 452L332 452" class="g-r"/>
+<text x="20" y="481" class="style-heading-xs g-a" text-anchor="start">5</text>
+<text x="48" y="478" class="style-caption g-t" text-anchor="start">PM define la bifurcación</text>
+<text x="48" y="496" class="style-caption g-m" text-anchor="start">Alta incertidumbre, a Discovery. Baja, a</text>
+<text x="48" y="514" class="style-caption g-m" text-anchor="start">Delivery.</text>
+<path d="M175 530L175 553" class="g-l"/>
+<path d="M170.5 548L175 553L179.5 548" class="g-l"/>
+<rect x="0" y="556" width="350" height="158" rx="12" class="g-lv"/>
+<text x="18" y="590" class="style-heading-xs g-t" text-anchor="start">Entregable</text>
+<text x="18" y="618" class="style-caption g-t" text-anchor="start">El árbol del trimestre</text>
+<text x="18" y="650" class="style-caption g-t" text-anchor="start">La lista de iniciativas</text>
+<text x="18" y="682" class="style-caption g-t" text-anchor="start">Un resumen de las apuestas</text>
+<text x="18" y="700" class="style-caption g-m" text-anchor="start">para todo el equipo</text>
+</svg>

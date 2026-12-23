@@ -1,127 +1,110 @@
-# 📝 Guía de transcripción de contenido — Cabeza, Tripa y Corazón
+# Guía de contenido
 
-Cómo convertir un **documento fuente** en una **página del wiki** (`content/*.md`),
-con el mismo criterio con que se transcribieron Inicio, Corazón y Cabeza. Pensada
-para ejecutarse con Claude Code: lee esta guía + el documento fuente, y escribe el
-`.md` destino.
+Cómo se escribe y se edita una página del wiki. Sirve para una persona y para un agente.
 
----
+## Reglas que no se rompen
 
-## 0 · Reglas de oro (no romper)
+1. **No inventes contenido.** Ni datos, ni cifras, ni citas, ni ejemplos presentados como reales. Si falta algo, dilo en la página o pregunta.
+2. **Al editar, conserva la información.** Reglas, cifras, plazos, responsables, citas y enlaces se quedan. Lo que cambia es la redacción.
+3. **Los ejemplos son del tianguis** (administrador, marchante, mesa directiva). No uses clientes ni empresas reales.
+4. **Nada confidencial.** El repositorio es público: ni nombres de clientes, ni de sus personas, ni sus números.
+5. **Un archivo por página**, en `content/`, con la misma ruta que su `id` en `assets/manifest.js`.
 
-1. **Fidelidad ante todo.** Se transcribe el contenido fuente tal cual: mismo texto, mismas tablas, mismos diagramas, mismo orden. No se resume, no se reinterpreta, no se "mejora" la redacción. Esto es transcripción, no autoría.
-2. **Los ejemplos se conservan literales** (son de tipo tianguis / administrador / marchante). No cambiarlos.
-3. **No inventar contenido.** Si una sección del fuente está marcada como pendiente o esbozo, se transcribe ese estado (con su marca 🌱 o 🚧), no se rellena.
-4. **Una página = un archivo Markdown** en `content/`, cuya ruta coincide con el `id` del nodo en `assets/manifest.js`.
+Si transcribes un documento que ya existe, respeta su texto. Pulirlo es otro paso y se hace aparte.
 
----
+## Cómo se llaman las tres piezas
 
-## 1 · Anatomía de una página
+| En el menú y al vuelo | Nombre completo | De dónde viene |
+| --- | --- | --- |
+| Evidencia | Motor de Evidencia | La cabeza |
+| Desarrollo | Marco de Desarrollo | La tripa |
+| Disciplinas | Playbooks de Disciplina | El corazón |
 
-Toda página sigue este patrón (ver `content/cabeza.md` o `content/corazon.md` como referencia viva):
+Cabeza, Tripa y Corazón es el nombre del marco. La relación con las tres piezas se cuenta en la portada y en Acerca, y en ningún otro lado.
+
+## Cómo suena
+
+Como Cuiki explicándole a un colega: directo, en español de México, de tú y con humor cuando sale solo.
+
+- Empieza por lo que la persona necesita saber. Sin calentamiento.
+- Una frase, una idea. Palabras comunes.
+- Los términos del oficio se quedan en inglés cuando así se usan en los equipos (research, discovery, scope).
+- Explica el porqué de una regla cuando ayude a cumplirla.
+
+Lo que delata un texto hecho con IA, y aquí no va:
+
+| Evita | Haz |
+| --- | --- |
+| Rayas para meter incisos | Punto, coma, dos puntos o paréntesis |
+| "No es X, es Y". También "X, no Y", "X y no Y", "más que X, Y", "en lugar de X, Y" y "no solo X" | Di Y. Si X hace falta para entender, va en su propia oración |
+| Frases de remate y aforismos | Termina en el último dato útil |
+| Fragmentos para dar drama ("Y punto. Siempre.") | Una oración completa |
+| Tres adjetivos o tres ejemplos por costumbre | Los que hagan falta |
+| "Vive en", "es dueño de", "potencia" en cada párrafo | Está, se encarga, ayuda |
+| Negritas a media frase para enfatizar | Negritas solo para nombrar algo o iniciar un punto de una lista |
+| Emojis | Nada |
+| Un resumen al final de lo que se acaba de leer | Quítalo |
+
+Las instrucciones se quedan aunque lleven un "no": *"critica la idea, no a la persona"* le dice a alguien qué hacer.
+
+Prueba rápida: si la frase le quedaría igual a cualquier otro marco de producto, sobra o le falta algo concreto.
+
+## Cómo se arma una página
 
 ```markdown
-# <emoji> <Título de la página>
+# Título
 
-*<Línea de contexto en cursiva, con enlace al sistema o al marco padre>*
+*Línea de contexto, solo si dice algo que la ruta no dice*
 
-| | |
-| --- | --- |
-| **Versión** | … |
-| **Estado** | … |
-| **Audiencia** | … |
+Uno o dos párrafos: qué es y para qué sirve.
 
----
-
-## <emoji> <Sección 1>
-… contenido …
+## Primera sección
 ```
 
-- **No** agregar un "section-tag" ni breadcrumb en el Markdown: la app los pone sola según la sección del manifest.
-- Cerrar el documento con la línea de cierre del fuente si la tiene (p. ej. `*— Fin del … —*`).
+- Un solo `#` por página. Las secciones numeradas llevan punto medio: `## 6.4 · Nombre`.
+- No pongas versión, estado ni audiencia. El estado se maneja en el manifest.
+- No pongas migas de pan ni índice: la app los arma.
+- Los rangos van con "a": 6 a 8 sesiones.
+- Antes de una lista deja una línea en blanco si el texto anterior es un párrafo.
 
----
+## Enlaces
 
-## 2 · Enlaces cruzados (lo más importante)
+- A otra página: `[Marco de Desarrollo](#/desarrollo)`. El `id` tiene que existir en `assets/manifest.js`.
+- A una sección de la misma página o de otra, escribe el número como texto: "§7.3". No hay anclas.
+- Un recurso que es una sección de otra página no lleva archivo propio. Se declara en el manifest con `va: ["id", "inicio del encabezado"]` y el menú lleva ahí. Si cambias ese encabezado, cambia también el `va`.
 
-Las referencias internas del fuente se convierten en enlaces de navegación del wiki, con ruta `#/<id>`. Mapa de conversión:
+## Plantillas que se copian
 
-| En el fuente aparece… | Se enlaza a |
-| --- | --- |
-| El sistema / "Producto de Cabeza, Tripa y Corazón" | `#/inicio` |
-| Cabeza / Motor de Evidencia | `#/cabeza` |
-| Tripa / Marco de Desarrollo (de Producto) | `#/tripa` |
-| Corazón / Playbooks de disciplina | `#/corazon` |
-| Playbook de Diseño | `#/corazon/diseno` |
-| Playbook de Ingeniería | `#/corazon/ingenieria` |
-| Playbook de Producto / Growth y Data / Soporte | `#/corazon/producto` · `#/corazon/growth-data` · `#/corazon/soporte` |
-| Repositorio / barra de plantillas | `#/plantillas` |
-| Una plantilla concreta (Plan de Investigación, Research Brief, etc.) | `#/plantillas/<slug>` |
-| Una guía de proceso | `#/guias/<slug>` |
-| Un recurso de craft | `#/craft/<slug>` |
+El botón "Copiar plantilla" copia lo que está entre `<!-- plantilla -->` y `<!-- /plantilla -->`. Sin la segunda marca, copia hasta el final. Si la plantilla es un bloque `markdown`, copia ese bloque y no hacen falta marcas.
 
-Los `<slug>` exactos están en `assets/manifest.js` — **úsalo como fuente de verdad de los ids.** Nunca enlaces a un id que no exista en el manifest.
+Esa misma zona se ve dentro de una hoja blanca. Lo que explica la plantilla (para qué sirve, quién la llena, cuándo) va afuera, antes de la primera marca.
 
-**Regla de las referencias dentro de la misma página** (del tipo "ver §4" o "§11.2"):
-se dejan como **texto plano**, NO como enlaces. No se fabrican anclas internas (se romperían). Solo se enlazan referencias a *otras* páginas.
+Lo que se llena va entre corchetes: `[Nombre · rol]`. Las instrucciones para quien llena van en cursiva o entre corchetes, cortas.
 
-**Recursos sin página aún** (marcados ⏳ en el manifest, como PRD, RFC, ADR, Voiceover, Post Mortem): se mencionan como **texto plano**, sin enlace.
+## Estado de una página
 
----
+Va en `estado`, en `assets/manifest.js`. Las páginas de adentro lo heredan.
 
-## 3 · Diagramas Mermaid
+| Valor | Cuándo | Qué se ve |
+| --- | --- | --- |
+| `"probado"` | Un equipo real ya trabajó con eso | "Probado" en la página |
+| `"revision"` | Está escrito y falta que lo revise su autor | "En revisión" en el menú y en la página |
+| `"inactivo"` | Falta quien lo complete | "Por completar" y una invitación a escribir |
+| `null` | No aplica, como un glosario | Nada |
 
-- Se conservan los bloques ```` ```mermaid ````.
-- **Quitar** la directiva `%%{init: {...}}%%` si el fuente la trae: el tema global ya está configurado en `assets/app.js`.
-- **Conservar** las líneas `classDef … fill:… stroke:… color:…` y las asignaciones `class …`: eso da el color por sección (azul Cabeza, dorado Tripa, rosa Corazón).
-- Si un diagrama del fuente es muy ancho/complejo, se puede simplificar la sintaxis manteniendo el sentido — pero solo si hace falta para que renderice.
+Marca como probado solo lo que de verdad se usó con un equipo.
 
----
+## Gráficos y diagramas
 
-## 4 · Tablas, código y listas
+- Los gráficos grandes son SVG en `assets/graficos/`. No se editan a mano: se cambian en `herramientas/graficos.py`, que explica cómo generarlos.
+- Se insertan con un texto alternativo que cuente lo que se ve: `![Qué muestra](assets/graficos/cascada.svg)`. En pantallas angostas la app pone sola la versión vertical.
+- Un color significa lo mismo en todos: borde naranja, Discovery; relleno oscuro, Delivery; punteado, descartado o fuera.
+- Los diagramas chicos van en bloques `mermaid`, sin colores ni `init`. Para destacar un nodo usa `class X acento;` o `class X firme;`.
 
-- **Tablas:** Markdown GFM (`| col | col |`). Si el fuente trae una tabla "llave-valor" sin encabezado claro, ponerle encabezado `| Campo | Detalle |` y dejar la primera columna en **negritas** (ver las tablas de plantillas en `content/cabeza.md` §12).
-- **Bloques de código / diagramas ASCII:** fence triple sin lenguaje (o con el lenguaje si es código real).
-- **Checkboxes:** `- [ ]` se conservan (GFM las renderiza).
+## Antes de guardar
 
----
-
-## 5 · Emojis — con gusto, no de adorno
-
-- **Un** emoji relevante al inicio de cada sección H2 numerada (🧠 fundamentos, 🔬 análisis, etc.). Mira cómo quedó `content/cabeza.md`.
-- Emojis puntuales en callouts importantes (🌟 regla de oro, 🚩 red flag, ⚠️ advertencia, 🌱 por documentar).
-- **No** poner emoji en cada bullet ni en cada subtítulo. Si en duda, menos es más.
-
----
-
-## 6 · Mapa de páginas pendientes (en orden del documento general)
-
-| Orden | Página (id) | Archivo destino | Documento fuente |
-| --- | --- | --- | --- |
-| 1 | `tripa` | `content/tripa.md` | `Tripa___Marco_de_Desarrollo_de_Producto.md` |
-| 2 | `corazon/diseno` | `content/corazon/diseno.md` | `Corazo_n___Playbook_de_Disen_o_de_Producto.md` |
-| 3 | `corazon/ingenieria` | `content/corazon/ingenieria.md` | `Corazo_n___Playbook_de_Ingenieri_a.md` |
-| 4 | Plantillas, guías y craft (varias) | `content/plantillas/*.md`, `content/guias/*.md`, `content/craft/*.md` | `Plantillas_Guias_y_Craft.md` (una sección del fuente → un archivo) |
-
-**Ya completas (no tocar salvo edición):** `inicio`, `cabeza`, `corazon`, `corazon/producto`, `corazon/growth-data`, `corazon/soporte`, `plantillas` (índice), `plantillas/plan-de-investigacion`.
-
-Para el documento de Plantillas: cada plantilla/guía/recurso es una sección dentro del fuente único. Se ubica la sección por su título y se transcribe al archivo cuyo `id` (en el manifest) coincide con ese título. Empezar replicando el patrón de `content/plantillas/plan-de-investigacion.md`, que ya está hecho como muestra.
-
-> **Nota sobre el Playbook de Diseño:** transcríbelo tal cual está en el fuente, incluida su sección "Agentic Design System". (Hay un refactor futuro previsto para esa sección, pero NO es parte de esta transcripción — se transcribe el estado actual.)
-
----
-
-## 7 · Después de escribir cada página: validar
-
-1. **Enlaces:** que todo `#/<id>` exista en `assets/manifest.js`. Comando útil desde la raíz del repo:
-   ```bash
-   node -e 'global.window={};require("./assets/manifest.js");const I=new Set();(function w(n){n.forEach(x=>{I.add(x.id);if(x.children)w(x.children)})})(window.WIKI.tree);const fs=require("fs"),p=require("path");function f(d){return fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>{const q=p.join(d,e.name);return e.isDirectory()?f(q):(q.endsWith(".md")?[q]:[])})}let bad=[];for(const x of f("content")){const t=fs.readFileSync(x,"utf8"),re=/\]\(#\/([^)\s]+)\)/g;let m;while(m=re.exec(t))if(!I.has(m[1]))bad.push(x+" → #/"+m[1])}console.log(bad.length?bad.join("\n"):"OK enlaces")'
-   ```
-2. **Preview:** levantar el server local y abrir la página recién escrita para ver que renderice (tablas, diagramas, enlaces).
-3. **Commit + push** cuando se vea bien.
-
----
-
-## 8 · Dónde viven los documentos fuente
-
-Los fuentes son el "manuscrito" — **no se publican** en el repo. Mantenlos en una carpeta ignorada por git (p. ej. `_fuentes/`) y añade `_fuentes/` al `.gitignore`. Claude Code los lee de ahí para transcribir, pero nunca se commitean.
+1. `node herramientas/enlaces.js` no reporta errores.
+2. Abre la página en claro, en oscuro y en celular.
+3. Si es una plantilla, cópiala y pégala en un documento.
+4. `node herramientas/estilo.js` marca contrastes, rayas, emojis y relleno. Son candidatos: revisa uno por uno.
+5. Busca nombres de clientes.

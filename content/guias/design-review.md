@@ -1,0 +1,50 @@
+# Cómo llevar un Design Review
+
+*Guía de proceso del repositorio [Plantillas, Guías y Craft](#/plantillas) · disciplina Diseño · fases D3 y D4*
+
+## Cuándo
+
+- **Checkpoint 1 (Mid-Sprint):** a mitad del Sprint de D3. Es **correctivo**: las desviaciones se detectan a tiempo para arreglarlas.
+- **Checkpoint 2 (Cierre D3):** al final del Sprint de D3. Es un **gate formal**: si no se respetó el diseño, el feature no entra a Deploy.
+
+## Quién
+
+| Rol | Asistencia |
+| --- | --- |
+| PD (presenta) | Obligatoria |
+| EM | Obligatoria |
+| PM / Liderazgo | Obligatoria |
+| Data & Analytics | Recomendada |
+| Tech (devs implementadores) | Obligatoria |
+
+## Agenda (60 min)
+
+| Bloque | Tiempo | Actividad |
+| --- | --- | --- |
+| Apertura | 5 min | PD recuerda el problema, las hipótesis, el Design Spec aprobado en Kick-off. |
+| Demo | 15 min | PD muestra la implementación actual contra el Design Spec. |
+| Hallazgos de PD | 10 min | PD nombra las desviaciones que detectó, sin culpar a Eng. |
+| Discusión | 20 min | EM explica por qué hubo desviaciones (técnicas, de scope, de tiempo). Decisiones acordadas: aceptar / corregir / parquear. |
+| Cierre | 10 min | Lista de acciones con owner y deadline. |
+
+## Criterios de aprobación
+
+**Checkpoint 1 (correctivo):**
+- Aprobación condicional. Lista de correcciones acordadas.
+- Si las desviaciones son de fondo y comprometen la hipótesis, escalar a Liderazgo y considerar volver a D2.
+
+**Checkpoint 2 (gate formal):**
+- **Aprobado:** el feature pasa a D4 (Deploy). PD completa la Sección 3 del [Release Checklist](#/plantillas/release-checklist).
+- **No aprobado:** el feature **no entra a Deploy** hasta resolver. Re-Design Review en [N] días.
+
+## Output del Design Review
+
+- Notas de sesión publicadas en la sub-página D3 del [Initiative Spec](#/desarrollo/el-initiative-spec).
+- Lista de acciones acordadas con owner + deadline.
+- Decisión formal del checkpoint (aprobado / aprobado condicional / no aprobado).
+
+## Anti-patrones a evitar
+
+- **Quedarse callados cuando no cabe todo.** Si Ingeniería no alcanza a implementar todo, se decide en voz alta qué se corta.
+- **Design Review como reunión de quejas.** Se va a decidir. Las quejas sueltas se quedan fuera.
+- **Saltarse el checkpoint 1.** Corregir a tiempo evita el pleito del checkpoint 2. Si te lo brincas, es casi seguro que el gate falle.

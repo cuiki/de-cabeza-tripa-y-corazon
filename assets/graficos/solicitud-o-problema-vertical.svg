@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 352 754">
+<text x="0" y="20" class="style-heading-xs g-t" text-anchor="start">Solicitudes de feature</text>
+<rect x="100" y="40" width="150" height="40" rx="8" class="g-n"/>
+<text x="175" y="64.5" class="style-caption g-t" text-anchor="middle">Outcome del trimestre</text>
+<path d="M175 80L175 113" class="g-l"/>
+<path d="M170.5 108L175 113L179.5 108" class="g-l"/>
+<path d="M175 92L175 96Q175 100 171 100L62.1667 100Q55.6667 100 55.6667 106.5L55.6667 113" class="g-l"/>
+<path d="M51.1667 108L55.6667 113L60.1667 108" class="g-l"/>
+<path d="M175 92L175 96Q175 100 179 100L287.833 100Q294.333 100 294.333 106.5L294.333 113" class="g-l"/>
+<path d="M289.833 108L294.333 113L298.833 108" class="g-l"/>
+<rect x="0" y="116" width="111.333" height="104" rx="8" class="g-x"/>
+<text x="55.6667" y="136.5" class="style-caption g-m" text-anchor="middle">Lanzar el</text>
+<text x="55.6667" y="154.5" class="style-caption g-m" text-anchor="middle">módulo de</text>
+<text x="55.6667" y="172.5" class="style-caption g-m" text-anchor="middle">pagos</text>
+<text x="55.6667" y="190.5" class="style-caption g-m" text-anchor="middle">ya es una</text>
+<text x="55.6667" y="208.5" class="style-caption g-m" text-anchor="middle">solución</text>
+<path d="M55.6667 220L55.6667 239" class="g-l"/>
+<path d="M51.1667 234L55.6667 239L60.1667 234" class="g-l"/>
+<text x="55.6667" y="258" class="style-caption g-m" text-anchor="middle">¿?</text>
+<rect x="119.333" y="116" width="111.333" height="104" rx="8" class="g-x"/>
+<text x="175" y="145.5" class="style-caption g-m" text-anchor="middle">Mejorar la</text>
+<text x="175" y="163.5" class="style-caption g-m" text-anchor="middle">experiencia</text>
+<text x="175" y="181.5" class="style-caption g-m" text-anchor="middle">no se puede</text>
+<text x="175" y="199.5" class="style-caption g-m" text-anchor="middle">medir</text>
+<path d="M175 220L175 239" class="g-l"/>
+<path d="M170.5 234L175 239L179.5 234" class="g-l"/>
+<text x="175" y="258" class="style-caption g-m" text-anchor="middle">¿?</text>
+<rect x="238.667" y="116" width="111.333" height="104" rx="8" class="g-x"/>
+<text x="294.333" y="154.5" class="style-caption g-m" text-anchor="middle">Hacer lo que</text>
+<text x="294.333" y="172.5" class="style-caption g-m" text-anchor="middle">pidió el cliente</text>
+<text x="294.333" y="190.5" class="style-caption g-m" text-anchor="middle">no es estrategia</text>
+<path d="M294.333 220L294.333 239" class="g-l"/>
+<path d="M289.833 234L294.333 239L298.833 234" class="g-l"/>
+<text x="294.333" y="258" class="style-caption g-m" text-anchor="middle">¿?</text>
+<rect x="0" y="276" width="350" height="84" rx="12" class="g-lv"/>
+<text x="16" y="302" class="style-caption g-m" text-anchor="start">¿Qué experimento lo valida?</text>
+<text x="16" y="322" class="style-caption g-t" text-anchor="start">No se puede definir.</text>
+<text x="16" y="342" class="style-caption g-m" text-anchor="start">No hay problema ni hipótesis que probar.</text>
+<text x="0" y="412" class="style-heading-xs g-t" text-anchor="start">Problemas del usuario</text>
+<rect x="100" y="432" width="150" height="40" rx="8" class="g-n"/>
+<text x="175" y="456.5" class="style-caption g-t" text-anchor="middle">Outcome del trimestre</text>
+<path d="M175 472L175 505" class="g-l"/>
+<path d="M170.5 500L175 505L179.5 500" class="g-l"/>
+<path d="M175 484L175 488Q175 492 171 492L62.1667 492Q55.6667 492 55.6667 498.5L55.6667 505" class="g-l"/>
+<path d="M51.1667 500L55.6667 505L60.1667 500" class="g-l"/>
+<path d="M175 484L175 488Q175 492 179 492L287.833 492Q294.333 492 294.333 498.5L294.333 505" class="g-l"/>
+<path d="M289.833 500L294.333 505L298.833 500" class="g-l"/>
+<rect x="0" y="508" width="111.333" height="104" rx="8" class="g-n"/>
+<text x="55.6667" y="537.5" class="style-caption g-t" text-anchor="middle">No entiende su</text>
+<text x="55.6667" y="555.5" class="style-caption g-t" text-anchor="middle">reporte de</text>
+<text x="55.6667" y="573.5" class="style-caption g-t" text-anchor="middle">cobro</text>
+<text x="55.6667" y="591.5" class="style-caption g-m" text-anchor="middle">problema</text>
+<path d="M55.6667 612L55.6667 631" class="g-l"/>
+<path d="M51.1667 626L55.6667 631L60.1667 626" class="g-l"/>
+<text x="55.6667" y="650" class="style-caption g-t" text-anchor="middle">Soluciones</text>
+<rect x="119.333" y="508" width="111.333" height="104" rx="8" class="g-n"/>
+<text x="175" y="537.5" class="style-caption g-t" text-anchor="middle">Tarda en ver los</text>
+<text x="175" y="555.5" class="style-caption g-t" text-anchor="middle">adeudos</text>
+<text x="175" y="573.5" class="style-caption g-t" text-anchor="middle">vencidos</text>
+<text x="175" y="591.5" class="style-caption g-m" text-anchor="middle">fricción</text>
+<path d="M175 612L175 631" class="g-l"/>
+<path d="M170.5 626L175 631L179.5 626" class="g-l"/>
+<text x="175" y="650" class="style-caption g-t" text-anchor="middle">Soluciones</text>
+<rect x="238.667" y="508" width="111.333" height="104" rx="8" class="g-n"/>
+<text x="294.333" y="537.5" class="style-caption g-t" text-anchor="middle">No sabe cómo</text>
+<text x="294.333" y="555.5" class="style-caption g-t" text-anchor="middle">reportar a su</text>
+<text x="294.333" y="573.5" class="style-caption g-t" text-anchor="middle">mesa directiva</text>
+<text x="294.333" y="591.5" class="style-caption g-m" text-anchor="middle">necesidad</text>
+<path d="M294.333 612L294.333 631" class="g-l"/>
+<path d="M289.833 626L294.333 631L298.833 626" class="g-l"/>
+<text x="294.333" y="650" class="style-caption g-t" text-anchor="middle">Soluciones</text>
+<rect x="0" y="668" width="350" height="84" rx="12" class="g-ld"/>
+<text x="16" y="694" class="style-caption g-m" text-anchor="start">¿Qué experimento lo valida?</text>
+<text x="16" y="714" class="style-caption g-t" text-anchor="start">Se define fácil.</text>
+<text x="16" y="734" class="style-caption g-m" text-anchor="start">Hay un problema y una hipótesis causal.</text>
+</svg>

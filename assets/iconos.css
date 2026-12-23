@@ -1,0 +1,20 @@
+/* Phosphor Icons 2.1.1, peso regular (licencia MIT), recortado a los íconos que usa el sitio.
+   Generado por herramientas/iconos.py; no se edita a mano. */
+@font-face { font-family: "Phosphor"; src: url("fonts/phosphor.woff2") format("woff2"); font-display: block; }
+.ph { font-family: "Phosphor"; font-style: normal; font-weight: 400; line-height: 1; -webkit-font-smoothing: antialiased; }
+.ph-arrow-left::before { content: "\e058"; }
+.ph-arrow-right::before { content: "\e06c"; }
+.ph-arrow-square-out::before { content: "\e5de"; }
+.ph-caret-down::before { content: "\e136"; }
+.ph-caret-right::before { content: "\e13a"; }
+.ph-check::before { content: "\e182"; }
+.ph-copy::before { content: "\e1ca"; }
+.ph-envelope-simple::before { content: "\e218"; }
+.ph-github-logo::before { content: "\e576"; }
+.ph-linkedin-logo::before { content: "\e2ee"; }
+.ph-list::before { content: "\e2f0"; }
+.ph-magnifying-glass::before { content: "\e30c"; }
+.ph-markdown-logo::before { content: "\e508"; }
+.ph-moon::before { content: "\e330"; }
+.ph-sun::before { content: "\e472"; }
+.ph-x::before { content: "\e4f6"; }

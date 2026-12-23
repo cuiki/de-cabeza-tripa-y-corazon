@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 352 634">
+<text x="0" y="18" class="style-heading-xs g-t" text-anchor="start">Ciclo 1</text>
+<text x="0" y="42" class="style-caption g-m" text-anchor="start">Sprint · 3 semanas</text>
+<text x="267" y="42" class="style-caption g-m" text-anchor="start">Cooldown</text>
+<text x="0" y="74" class="style-overline g-m" text-anchor="start">Discovery</text>
+<rect x="0" y="82" width="261" height="48" rx="8" class="g-d"/>
+<text x="130.5" y="110.5" class="style-caption g-t" text-anchor="middle">Validar qué construir</text>
+<rect x="267" y="82" width="83" height="48" rx="8" class="g-n"/>
+<text x="308.5" y="110.5" class="style-caption g-t" text-anchor="middle">Insights</text>
+<text x="0" y="156" class="style-overline g-m" text-anchor="start">Delivery</text>
+<rect x="0" y="164" width="261" height="48" rx="8" class="g-v"/>
+<text x="130.5" y="192.5" class="style-caption g-tv" text-anchor="middle">Construir bien</text>
+<rect x="267" y="164" width="83" height="48" rx="8" class="g-n"/>
+<text x="308.5" y="183.5" class="style-caption g-t" text-anchor="middle">Deuda</text>
+<text x="308.5" y="201.5" class="style-caption g-t" text-anchor="middle">técnica</text>
+<text x="0" y="238" class="style-overline g-m" text-anchor="start">Todo el equipo</text>
+<rect x="0" y="246" width="261" height="48" rx="8" class="g-n"/>
+<text x="130.5" y="274.5" class="style-caption g-t" text-anchor="middle">Standup diario</text>
+<rect x="267" y="246" width="83" height="48" rx="8" class="g-n"/>
+<text x="308.5" y="274.5" class="style-caption g-t" text-anchor="middle">+ 2 retros</text>
+<text x="0" y="346" class="style-heading-xs g-t" text-anchor="start">Ciclo 2</text>
+<rect x="0" y="360" width="261" height="40" rx="8" class="g-n"/>
+<text x="130.5" y="384.5" class="style-caption g-t" text-anchor="middle">Sprint</text>
+<rect x="267" y="360" width="83" height="40" rx="8" class="g-n"/>
+<text x="308.5" y="384.5" class="style-caption g-t" text-anchor="middle">Cooldown</text>
+<path d="M308 426L308 406" class="g-l"/>
+<path d="M303.5 411L308 406L312.5 411" class="g-l"/>
+<text x="350" y="444" class="style-caption g-t" text-anchor="end">Opportunity Mapping</text>
+<text x="350" y="462" class="style-caption g-m" text-anchor="end">del siguiente trimestre</text>
+<text x="0" y="510" class="style-heading-xs g-t" text-anchor="start">Ciclo 3</text>
+<rect x="0" y="524" width="261" height="40" rx="8" class="g-n"/>
+<text x="130.5" y="548.5" class="style-caption g-t" text-anchor="middle">Sprint</text>
+<rect x="267" y="524" width="83" height="40" rx="8" class="g-n"/>
+<text x="308.5" y="548.5" class="style-caption g-t" text-anchor="middle">Cooldown</text>
+<path d="M14 590L14 570" class="g-l"/>
+<path d="M9.5 575L14 570L18.5 575" class="g-l"/>
+<text x="0" y="608" class="style-caption g-t" text-anchor="start">Checkpoint</text>
+<text x="0" y="626" class="style-caption g-m" text-anchor="start">¿Las apuestas siguen siendo válidas?</text>
+</svg>
