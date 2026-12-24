@@ -48,7 +48,7 @@ En Platzi Business sostuvimos el ritmo poco más de un año. La adquisición de 
 | --- | --- |
 | [Marty Cagan](https://www.linkedin.com/in/cagan/) | El dual-track del [Marco de Desarrollo](#/desarrollo) |
 | [Teresa Torres](https://www.linkedin.com/in/teresatorres/) | El [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) y el descubrimiento continuo |
-| [37 Signals](https://37signals.com/06) | Shape Up, una de las referencias del [Marco de Desarrollo](#/desarrollo) |
+| [37signals](https://37signals.com/06) | Shape Up, una de las referencias del [Marco de Desarrollo](#/desarrollo) |
 | [Dr. Nick Fine](https://www.linkedin.com/in/drnickfine/) | El diseño como práctica científica, base de todo el [sistema](#/inicio) |
 | [Adrián Solca](https://www.linkedin.com/in/adriansolca/) | El vocabulario de investigación del [Motor de Evidencia](#/evidencia) y el paso de datos a hallazgos e insights |
 | [Cristian Morales Achiardi](https://www.linkedin.com/in/cristian-morales-achiardi/) | El [sistema de diseño agéntico](#/disciplinas/diseno/agentic-design-system) del playbook de Diseño |

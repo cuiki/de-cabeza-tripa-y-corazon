@@ -53,7 +53,7 @@ Las demás están en [Plantillas, Guías y Craft](#/plantillas).
 
 - Dual-Track Agile (Marty Cagan)
 - Opportunity Solution Tree (Teresa Torres)
-- Shape Up (Basecamp)
+- Shape Up (37signals)
 - Product-Led Growth (Wes Bush / Reforge)
 - Software as a Science (Dan Martell)
 - Growth Levers and How to Find Them (Matt Lerner)

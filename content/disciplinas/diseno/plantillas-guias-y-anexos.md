@@ -47,7 +47,7 @@ Otros documentos de la función que cada equipo arma por su cuenta:
 - *Hoja de ruta para 2026 de líderes de diseño*. Estrategia, alineación y cultura de feedback.
 - *Dual-Track Agile Framework*, Marty Cagan. Base del Marco de Desarrollo.
 - *Continuous Discovery Habits* y el Opportunity Solution Tree, Teresa Torres. Base del Opportunity Mapping.
-- *Shape Up*, Basecamp. Base de la cadencia Sprint + Cooldown.
+- *Shape Up*, 37signals. Base de la cadencia Sprint + Cooldown.
 - [Designer Archetypes](https://vanschneider.com/blog/edition-272/), Tobias van Schneider.
 
 ### Comunidades
