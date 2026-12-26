@@ -1,6 +1,6 @@
 # De Cabeza, Tripa y Corazón
 
-Un marco para construir producto con visión y con evidencia, publicado como wiki: <https://cuiki.github.io/de-cabeza-tripa-y-corazon/>
+Un marco para decidir qué se lanza, qué se investiga antes y qué se queda fuera, y sacarlo adelante. Está publicado como wiki: <https://cuiki.github.io/de-cabeza-tripa-y-corazon/>
 
 Este repositorio es el sitio. El contenido está en Markdown y el navegador lo convierte en páginas. No hay que compilar nada ni instalar dependencias.
 
@@ -23,14 +23,14 @@ GitHub Pages sirve la rama `main` desde la raíz (Settings → Pages → Deploy 
 ```
 index.html              estructura de la página
 assets/
-  manifest.js           el mapa del sitio: menú, estados y contacto
+  manifest.js           el mapa del sitio: menú de arriba, menú lateral, estados y contacto
   app.js                navegación, buscador, copiar plantilla, diagramas
   styles.css            color, espacio y movimiento, claro y oscuro
   tipo.css              tipografía exportada de Tipo; no se edita a mano
   marked.min.js         convierte el Markdown en HTML
   iconos.css, fonts/    íconos y fuentes, con sus licencias
   graficos/             los gráficos del marco, en SVG
-content/                una página por archivo .md
+content/                una página por archivo .md; la portada es inicio.html
 herramientas/
   graficos.py           genera los gráficos
   iconos.py             genera la fuente de íconos
@@ -43,6 +43,8 @@ Mermaid es lo único que viene de fuera (jsDelivr) y solo se carga en las págin
 ## Cambiar algo
 
 - **Un texto:** edita su `.md` en `content/`. La forma de escribir está en [CONTENT-GUIDE.md](CONTENT-GUIDE.md).
+- **La portada:** edita `content/inicio.html`. El texto va entre las etiquetas. Los testimonios que digan «Testimonio pendiente» solo se ven en tu computadora.
+- **El menú de arriba y la palabra junto al nombre:** `menu` y `complemento`, en `assets/manifest.js`.
 - **Una página nueva:** agrega su nodo en `assets/manifest.js` y crea `content/<id>.md`. El menú y la navegación se actualizan solos.
 - **La tipografía:** exporta de nuevo desde Tipo, reemplaza `assets/tipo.css` y quítale la línea `@import`. `app.js` le pone a cada elemento su clase `.style-*`.
 - **Los colores:** son variables al inicio de `assets/styles.css`.

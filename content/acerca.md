@@ -6,7 +6,7 @@ Esta es la última versión de ese trabajo. Es gratis y es para la comunidad: pa
 
 ## Por qué lo hice
 
-Los equipos con los que trabajé batallaban para equilibrar el diseño con la entrega. Los diseñadores siempre andaban cortos de tiempo y tenían que elegir entre investigar o producir entregables, arriesgando la validez de sus decisiones. Se les presiona, porque de ahí sale lo que se construye.
+Los equipos con los que trabajé batallaban para equilibrar el diseño con la entrega. Los diseñadores siempre andaban cortos de tiempo y tenían que elegir entre investigar o producir entregables, arriesgando la validez de sus decisiones. Se les presiona, porque de ahí sale lo que se construye. Hoy la IA hace esos entregables en minutos y el problema se movió. Ahora es más fácil lanzar algo sin saber si vale la pena.
 
 La investigación con usuarios se defendía en el discurso y era lo primero que se recortaba. Parecía cara, porque investigar toma tiempo y todo el mundo quiere lanzar rápido.
 
@@ -49,7 +49,7 @@ En Platzi Business sostuvimos el ritmo poco más de un año. La adquisición de 
 | [Marty Cagan](https://www.linkedin.com/in/cagan/) | El dual-track del [Marco de Desarrollo](#/desarrollo) |
 | [Teresa Torres](https://www.linkedin.com/in/teresatorres/) | El [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) y el descubrimiento continuo |
 | [37signals](https://37signals.com/06) | Shape Up, una de las referencias del [Marco de Desarrollo](#/desarrollo) |
-| [Dr. Nick Fine](https://www.linkedin.com/in/drnickfine/) | El diseño como práctica científica, base de todo el [sistema](#/inicio) |
+| [Dr. Nick Fine](https://www.linkedin.com/in/drnickfine/) | El diseño como práctica científica, base de todo el [sistema](#/sistema) |
 | [Adrián Solca](https://www.linkedin.com/in/adriansolca/) | El vocabulario de investigación del [Motor de Evidencia](#/evidencia) y el paso de datos a hallazgos e insights |
 | [Cristian Morales Achiardi](https://www.linkedin.com/in/cristian-morales-achiardi/) | El [sistema de diseño agéntico](#/disciplinas/diseno/agentic-design-system) del playbook de Diseño |
 | [Fernando Trasviña](https://www.linkedin.com/in/azendal/) | X-Workflow, el método del [playbook de Ingeniería](#/disciplinas/ingenieria), que nació en Freshout |

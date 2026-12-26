@@ -382,6 +382,43 @@ def celula():
     dib(840, True, "celula-fractal"); dib(350, False, "celula-fractal-vertical")
 
 
+# ------------------------------------------- 9 · Las dos líneas, para la portada
+def lineas():
+    """Un mapa de metro: Investigar y Lanzar corren juntas y se conectan. Las líneas salen del
+    dibujo por los dos lados; las clases .k-* de styles.css les ponen color y grosor."""
+    def dib(nombre, caja, trazos, nombres, est):
+        o = [f'<path d="{d}" class="{c}" pathLength="1"/>' for d, c in trazos]
+        for x, y, txt in nombres: o.append(f'<text x="{x}" y="{y}" class="style-heading-xs g-t">{txt}</text>')
+        for x, y, c, txt, tx, ty, a in est:
+            o.append(f'<circle cx="{x}" cy="{y}" r="8" class="{c}"/>')
+            o.append(f'<text x="{tx}" y="{ty}" class="style-caption {"g-m" if c == "k-sx" else "g-t"}" text-anchor="{a}">{txt}</text>')
+        with open(os.path.join(RAIZ, "graficos", nombre + ".svg"), "w", encoding="utf8") as f:
+            f.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{caja}">\n' + "\n".join(o) + "\n</svg>\n")
+    A, B = 96, 216                                               # altura de cada línea
+    arriba = lambda x, c, t: (x, A, c, t, x, A - 24, "middle")
+    abajo = lambda x, c, t: (x, B, c, t, x, B + 38, "middle")
+    dib("dos-lineas", "0 0 1200 270",
+        [(f"M-900 {A}H630", "k-i"), (f"M638 {A}H710", "k-x"), (f"M710 {A - 13}V{A + 13}", "k-x"),
+         (f"M630 {A}C710 {A} 710 {B} 790 {B}", "k-i"), (f"M-900 {B}H2100", "k-l"),
+         (f"M1112 {B}C1176 {B} 1176 {A} 1240 {A}H2100", "k-i")],
+        [(0, A - 24, "Investigar"), (0, B + 40, "Lanzar")],
+        [arriba(184, "k-si", "Entrevistas"), arriba(312, "k-si", "Prototipo"), arriba(472, "k-si", "Prueba con usuarios"), arriba(630, "k-si", "Veredicto"),
+         abajo(790, "k-s", "Kick-off"), abajo(900, "k-s", "Sprint"), abajo(1000, "k-s", "Release"), abajo(1112, "k-s", "Impact Report")])
+    o = os.path.join(RAIZ, "graficos", "dos-lineas.svg"); s = open(o, encoding="utf8").read()
+    s = s.replace("</svg>", f'<text x="728" y="{A + 6}" class="style-caption g-m">Se queda fuera</text>\n</svg>'); open(o, "w", encoding="utf8").write(s)
+    I, L = 12, 200                                               # en el teléfono bajan en lugar de avanzar
+    der = lambda x, y, c, t: (x, y, c, t, x + 22, y + 6, "start")
+    dib("dos-lineas-vertical", "0 0 350 560",
+        [(f"M{I} 44V214", "k-i"), (f"M{I} 222V272", "k-x"), (f"M{I - 11} 272H{I + 11}", "k-x"),
+         (f"M{I} 214C{I} 270 {L} 240 {L} 306", "k-i"), (f"M{L} 44V900", "k-l"),
+         (f"M{L} 462C{L} 520 {I} 490 {I} 548V900", "k-i")],
+        [(0, 22, "Investigar"), (L - 10, 22, "Lanzar")],
+        [der(I, 76, "k-si", "Entrevistas"), der(I, 122, "k-si", "Prototipo"), der(I, 168, "k-si", "Prueba con usuarios"), der(I, 214, "k-si", "Veredicto"),
+         der(L, 306, "k-s", "Kick-off"), der(L, 358, "k-s", "Sprint"), der(L, 410, "k-s", "Release"), der(L, 462, "k-s", "Impact Report")])
+    o = os.path.join(RAIZ, "graficos", "dos-lineas-vertical.svg"); s = open(o, encoding="utf8").read()
+    s = s.replace("</svg>", f'<text x="{I + 22}" y="292" class="style-caption g-m">Se queda fuera</text>\n</svg>'); open(o, "w", encoding="utf8").write(s)
+
+
 if __name__ == "__main__":
-    for f in (cascada, cadencia, anatomia, solicitud, pasos, matriz, ejemplo, celula): f()
+    for f in (lineas, cascada, cadencia, anatomia, solicitud, pasos, matriz, ejemplo, celula): f()
     print(sorted(os.listdir(os.path.join(RAIZ, "graficos"))))

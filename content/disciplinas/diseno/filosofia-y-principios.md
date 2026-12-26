@@ -58,6 +58,8 @@ Construye para aprender. Observa antes de opinar. Cada hipótesis es una pregunt
 
 El equipo es chico, el producto es complejo y el mercado no espera. Un diseñador con IA produce con más calidad y puede *codificar* sus decisiones en un sistema que las ejecuta bien aunque él no esté en la sala. Esa es la idea del [Agentic Design System](#/disciplinas/diseno/agentic-design-system). Antes, lo primero que se cortaba para producir y lanzar era la validación. Ahora, el tiempo que se ahorra al producir se puede invertir en validar.
 
+Producir más ya no distingue a nadie. Distingue el criterio para escoger entre lo que la IA propone y explicar por qué.
+
 Aplica para todos, los que están y los que lleguen. Si a alguien no le acomoda esta dirección, se trabaja de frente en su PDP.
 
 ## 1.4 · Calidad de la decisión y calidad del resultado

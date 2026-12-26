@@ -9,6 +9,7 @@ Cómo se escribe y se edita una página del wiki. Sirve para una persona y para 
 3. **Los ejemplos son del tianguis** (administrador, marchante, mesa directiva). No uses clientes ni empresas reales.
 4. **Nada confidencial.** El repositorio es público: ni nombres de clientes, ni de sus personas, ni sus números.
 5. **Un archivo por página**, en `content/`, con la misma ruta que su `id` en `assets/manifest.js`.
+6. **El valor está en el juicio.** Producir con IA ya es rápido y barato, así que describe cómo decidir qué merece hacerse. No prometas velocidad.
 
 Si transcribes un documento que ya existe, respeta su texto. Pulirlo es otro paso y se hace aparte.
 
@@ -20,7 +21,7 @@ Si transcribes un documento que ya existe, respeta su texto. Pulirlo es otro pas
 | Desarrollo | Marco de Desarrollo | La tripa |
 | Disciplinas | Playbooks de Disciplina | El corazón |
 
-El marco se llama «De Cabeza, Tripa y Corazón», completo y con esas mayúsculas. «Producto» no es parte del nombre: es un complemento que puede ir antes, más chico o en otro tono, y algún día cambiarse por otra área. La relación con las tres piezas se cuenta en la portada y en Acerca, y en ningún otro lado.
+El marco se llama «De Cabeza, Tripa y Corazón», completo y con esas mayúsculas. «Producto» no es parte del nombre: es un complemento que puede ir antes, más chico o en otro tono, y algún día cambiarse por otra área. La relación con las tres piezas se cuenta en la portada, en El sistema y en Acerca, y en ningún otro lado.
 
 ## Cómo suena
 

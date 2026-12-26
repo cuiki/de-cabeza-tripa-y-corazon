@@ -3,7 +3,9 @@
    Cada nodo: { id, title, section, navLabel?, overline?, children? }
    - id        → ruta hash (#/<id>) y archivo en content/<id>.md
    - section   → a qué parte pertenece (evidencia|desarrollo|disciplinas|plantillas|home)
-   - overline  → encabezado del menú que se dibuja antes del nodo
+   - portada   → true: no lleva menú lateral y su texto vive en content/<id>.html
+   - menu      → parte del menú de arriba a la que pertenece ("marco" | "recursos").
+                 El menú lateral muestra solo las páginas de esa parte
    - estado    → "probado" | "revision" | "inactivo" (textos en app.js). Los hijos
                  lo heredan; con estado: null la página no lleva marca. "hijos"
                  fija el estado de las páginas de adentro sin marcar al padre.
@@ -14,7 +16,15 @@
    =========================================================================== */
 window.WIKI = {
   title: "De Cabeza, Tripa y Corazón",
+  complemento: "Producto",            // va junto al nombre, en chico. Vacío: no se muestra
   home: "inicio",
+  // Menú de arriba, en orden. "menu" abre una parte; sin él, es una página suelta
+  menu: [
+    { title: "Inicio",   va: "inicio" },
+    { title: "El marco", va: "sistema",    menu: "marco" },
+    { title: "Recursos", va: "plantillas", menu: "recursos" },
+    { title: "Acerca",   va: "acerca" },
+  ],
   // Por dónde escribirle al autor. Un canal vacío no se muestra.
   contacto: {
     correo: "hola@cuiki.com",
@@ -22,18 +32,14 @@ window.WIKI = {
     github: "https://github.com/cuiki/de-cabeza-tripa-y-corazon/issues/new",
   },
   tree: [
-    {
-      id: "inicio",
-      title: "El sistema",
-      section: "home",
-      navLabel: "El sistema",
-      overline: "Marco",
-    },
+    { id: "inicio", title: "Inicio", section: "home", portada: true },
+    { id: "sistema", title: "El sistema", section: "home", menu: "marco" },
     {
       id: "evidencia",
       title: "Motor de Evidencia",
       section: "evidencia",
       navLabel: "Evidencia",
+      menu: "marco",
       estado: "probado",
       children: [
         { id: "evidencia/fundamentos",                       title: "1 · Fundamentos",                          section: "evidencia" },
@@ -57,6 +63,7 @@ window.WIKI = {
       title: "Marco de Desarrollo",
       section: "desarrollo",
       navLabel: "Desarrollo",
+      menu: "marco",
       estado: "probado",
       children: [
         { id: "desarrollo/el-mindset-dual-track-agile",                 title: "1 · El Mindset: Dual-Track Agile",                     section: "desarrollo" },
@@ -80,6 +87,7 @@ window.WIKI = {
       title: "Playbooks de Disciplina",
       section: "disciplinas",
       navLabel: "Disciplinas",
+      menu: "marco",
       children: [
         { id: "disciplinas/diseno", estado: "probado", title: "Playbook: Diseño de Producto", navLabel: "Diseño de Producto", section: "disciplinas", children: [
           { id: "disciplinas/diseno/filosofia-y-principios",                title: "1 · Filosofía y principios",                  section: "disciplinas" },
@@ -105,7 +113,7 @@ window.WIKI = {
       section: "plantillas",
       navLabel: "Plantillas",
       hijos: "probado",
-      overline: "Recursos",
+      menu: "recursos",
       children: [
         { id: "plantillas/initiative-spec",          title: "Initiative Spec",                    section: "plantillas" },
         { id: "plantillas/opportunity-solution-tree",title: "Opportunity Solution Tree",            section: "plantillas" },
@@ -138,6 +146,7 @@ window.WIKI = {
       title: "Guías de proceso",
       section: "plantillas",
       navLabel: "Guías de proceso",
+      menu: "recursos",
       hijos: "probado",
       children: [
         { id: "guias/design-review",        title: "Cómo llevar un Design Review",          section: "plantillas" },
@@ -158,6 +167,7 @@ window.WIKI = {
       title: "Craft / especialidad",
       section: "plantillas",
       navLabel: "Craft / especialidad",
+      menu: "recursos",
       hijos: "probado",
       children: [
         { id: "craft/catalogo-metodos",     title: "Catálogo de métodos de research", va: ["evidencia/metodos-disponibles", "4.2"],  section: "plantillas" },
@@ -166,6 +176,6 @@ window.WIKI = {
         { id: "craft/biblioteca-recursos", estado: null,  title: "Biblioteca de recursos",           section: "plantillas" },
       ],
     },
-    { id: "acerca", title: "Acerca de este marco", navLabel: "Acerca", section: "home", overline: "El proyecto" },
+    { id: "acerca", title: "Acerca de este marco", navLabel: "Acerca", section: "home" },
   ],
 };

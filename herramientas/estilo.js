@@ -17,11 +17,11 @@ const REGLAS = [
   ["emoji", /\p{Extended_Pictographic}/u],
   ["relleno", /\b(crucial|fundamentalmente|robust[oa]s?|holístic[oa]s?|potenci(ar|a)|empoder\w+|sinergia|es importante (notar|mencionar|destacar)|cabe (destacar|mencionar)|en definitiva|en resumen|a fin de cuentas|la verdad es que|el verdadero|la verdadera)\b/i],
 ];
-const archivos = (d) => fs.statSync(d).isFile() ? [d] : fs.readdirSync(d).flatMap((n) => archivos(path.join(d, n))).filter((f) => f.endsWith(".md"));
+const archivos = (d) => fs.statSync(d).isFile() ? [d] : fs.readdirSync(d).flatMap((n) => archivos(path.join(d, n))).filter((f) => /\.(md|html)$/.test(f));
 let total = 0;
 for (const f of archivos(process.argv[2] || RAIZ)) {
   fs.readFileSync(f, "utf8").split("\n").forEach((l, i) => {
-    const t = l.replace(/\]\([^)]*\)/g, "]");
+    const t = l.replace(/\]\([^)]*\)/g, "]").replace(/<[^>]+>/g, " ");
     for (const [n, r] of REGLAS) { const m = t.match(r); if (m) { total++; console.log(`${path.relative(RAIZ, f)}:${i + 1}  [${n}]  …${t.slice(Math.max(0, m.index - 90), m.index + 130).trim()}…`); } }
   });
 }

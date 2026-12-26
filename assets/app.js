@@ -12,12 +12,14 @@
   const FLAT = [];      // páginas reales, en orden, para prev/next
   const BY_ID = {};     // id -> nodo (incluye atajos)
   const PARENT = {};    // id -> id del padre
+  const MENU = {};      // id -> parte del menú de arriba ("marco", "recursos" o nada)
 
   (function walk(nodes, parentId, inherited) {
     nodes.forEach((n) => {
       BY_ID[n.id] = n;
       if (parentId) PARENT[n.id] = parentId;
-      if (!n.va) FLAT.push(n);               // un atajo no es una página
+      MENU[n.id] = n.menu || MENU[parentId];
+      if (!n.va && MENU[n.id]) FLAT.push(n);   // ni los atajos ni las páginas sueltas van en el orden de lectura
       if (n.estado === undefined && !n.va && !n.hijos) n.estado = inherited;
       if (n.children) walk(n.children, n.id, n.hijos || n.estado);
     });
@@ -65,15 +67,25 @@
      botón de la flecha abre o cierra. */
   const NODES = {};      // id -> { row, link, open(bool) }
   function buildSidebar() {
-    const nav = $("#nav");
-    let list;
-    W.tree.forEach((node) => {
-      if (node.overline || !list) {
-        if (node.overline) nav.appendChild(el("p", "nav-section-label style-label-m", esc(node.overline)));
-        list = nav.appendChild(el("ul"));
-      }
-      list.appendChild(navNode(node));
+    const nav = $("#nav"), top = $("#topnav");
+    W.menu.forEach((m) => {
+      const link = top.appendChild(el("a", "style-body-m", esc(m.title)));
+      link.href = "#/" + m.va;
+      link.dataset.menu = m.menu || m.va;
+      const group = nav.appendChild(el("div", "nav-group"));       // en el teléfono se ven todas las partes; en grande, solo la actual
+      group.dataset.menu = m.menu || m.va;
+      if (m.menu) group.appendChild(el("p", "nav-section-label style-label-m", esc(m.title)));
+      const list = group.appendChild(el("ul"));
+      W.tree.filter((n) => m.menu ? n.menu === m.menu : n.id === m.va).forEach((n) => list.appendChild(navNode(n)));
     });
+    $("#complement").textContent = W.complemento || "";
+  }
+  function markMenu(id) {
+    const on = MENU[id] || id, app = $("#app");
+    document.querySelectorAll("#topnav a").forEach((a) => a.dataset.menu === on ? a.setAttribute("aria-current", id === a.hash.slice(2) ? "page" : "true") : a.removeAttribute("aria-current"));
+    document.querySelectorAll(".nav-group").forEach((g) => g.classList.toggle("on", g.dataset.menu === on));
+    app.classList.toggle("solo", !MENU[id]);                        // sin menú lateral
+    app.classList.toggle("landing", !!(BY_ID[id] && BY_ID[id].portada));
   }
 
   function navNode(node) {
@@ -128,8 +140,9 @@
     c.innerHTML = "";
     const chain = ancestors(id);
 
-    // siempre empezar en el inicio
-    if (chain[0] !== HOME) chain.unshift(HOME);
+    // empieza en la parte del menú de arriba
+    const top = W.menu.find((m) => m.menu && m.menu === MENU[id]);
+    if (top) c.appendChild(el("span", "step", (top.va === id ? esc(top.title) : '<a href="#/' + top.va + '">' + esc(top.title) + "</a>") + '<span class="sep" aria-hidden="true">/</span>'));
 
     chain.forEach((cid, i) => {
       const node = BY_ID[cid];
@@ -200,8 +213,8 @@
       next = next.nextElementSibling;
       if (next?.matches("hr")) next = next.nextElementSibling;
     }
-    // la frase de entrada solo va en la portada
-    if (id === HOME && next?.matches("p")) {
+    // la frase de entrada solo va en El sistema
+    if (id === "sistema" && next?.matches("p")) {
       next.classList.replace("style-body-m", "style-body-l");
       next.classList.add("lead");
     }
@@ -250,7 +263,7 @@
       const src = img.getAttribute("src");
       try {
         const both = await Promise.all([getGraphic(src), getGraphic(src.replace(".svg", "-vertical.svg"))]);
-        const fig = el("figure", "grafico");
+        const fig = el("figure", "grafico " + (img.dataset.clase || ""));
         fig.setAttribute("role", "img");
         fig.setAttribute("aria-label", img.alt);
         fig.innerHTML = both.join("");
@@ -358,6 +371,7 @@
     main.setAttribute("aria-busy", "true");
 
     const finish = (content, body, drawn) => {
+      markMenu(node ? id : HOME === id ? id : "");
       $(".crumbbar .split")?.remove();
       buildCrumbs(id);
       document.title = (node ? (id === HOME ? "" : node.title + " · ") : "Página no encontrada · ") + W.title;
@@ -378,11 +392,11 @@
       return box;
     };
 
-    if (!node) return message("Página no encontrada", "No hay nada en <code>#/" + esc(id) + '</code>. Búscala arriba o empieza por <a href="#/' + HOME + '">El sistema</a>.');
+    if (!node) return message("Página no encontrada", "No hay nada en <code>#/" + esc(id) + '</code>. Búscala arriba o empieza por <a href="#/sistema">El sistema</a>.');
 
     let md, status = 0;
     try {
-      const res = await fetch("content/" + id + ".md", { cache: "no-cache" });
+      const res = await fetch("content/" + id + (node.portada ? ".html" : ".md"), { cache: "no-cache" });
       status = res.status;
       if (res.ok) md = await res.text();
     } catch (e) { /* sin conexión */ }
@@ -394,19 +408,99 @@
       return main.querySelector(".retry").addEventListener("click", () => render(id));
     }
 
+    if (node.portada) {
+      const land = el("div", "land", md);
+      await placeGraphics(land);
+      if (reqId !== currentReq) return;
+      finish([land]);
+      return wireLanding(land);
+    }
+
     const body = el("div", "md", renderMarkdown(md));
     await placeGraphics(body);
     if (reqId !== currentReq) return;
     const page = el("div", "page");
     page.appendChild(body);
     body.querySelectorAll("[data-contacto]").forEach((n) => { n.outerHTML = contact("De Cabeza, Tripa y Corazón"); });
-    page.insertAdjacentHTML("beforeend", buildPageNav(id) + footer(node));
+    page.insertAdjacentHTML("beforeend", (MENU[id] ? buildPageNav(id) : "") + footer(node));
     if (id.startsWith("plantillas/")) wrapTemplate(body);
     applyType(body, id);
     placeTools(body, node, md);
     main.replaceChildren(page);                            // los diagramas se miden ya dentro del documento
     finish([page], body, postProcess(body));
     if (!body.querySelector(".split")) $(".crumbbar").appendChild(splitButton(node, md));
+  }
+
+  /* ---- Portada: botones que bajan a una sección, plantillas que se ven y se copian, y espacios de muestra ---- */
+  const PREVIEW = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) || !!window.VISTA_PREVIA;
+  function wireLanding(land) {
+    land.querySelectorAll("[data-muestra]").forEach((s) => { if (!PREVIEW && /Testimonio pendiente/.test(s.textContent)) s.remove(); });
+    land.querySelectorAll('a[href^="http"]').forEach((a) => { a.target = "_blank"; a.rel = "noopener noreferrer"; });
+    land.querySelectorAll("[data-ir]").forEach((b) => b.addEventListener("click", () => {
+      const to = land.querySelector("#" + b.dataset.ir), h = to.querySelector("h2");
+      h.tabIndex = -1;
+      h.focus({ preventScroll: true });
+      to.scrollIntoView({ behavior: calm.matches ? "auto" : "smooth" });
+    }));
+
+    const map = land.querySelector(".pistas");
+    if (map) { map.classList.add("trazando"); setTimeout(() => map.classList.remove("trazando"), 1500); }
+
+    const tabs = [...land.querySelectorAll("[role=tab]")], panel = land.querySelector("[role=tabpanel]");
+    const cache = {};
+    const load = (id) => cache[id] ||= fetch("content/" + id + ".md").then((r) => r.ok ? r.text() : Promise.reject(r.status)).catch((e) => { delete cache[id]; throw e; });
+    const choose = async (tab, move) => {
+      const id = tab.dataset.plantilla, node = BY_ID[id];
+      tabs.forEach((x) => { x.setAttribute("aria-selected", x === tab); x.tabIndex = x === tab ? 0 : -1; });
+      panel.setAttribute("aria-labelledby", tab.id);
+      if (move) tab.focus();
+      let md;
+      try { md = await load(id); } catch (e) { panel.innerHTML = '<p class="style-body-m">No se pudo cargar la plantilla. <a href="#/' + id + '">Abre su página</a>.</p>'; return; }
+      if (tab.getAttribute("aria-selected") !== "true") return;      // ya se escogió otra
+      const tpl = templateOf(md);
+      const view = el("div", "md l-view", renderMarkdown(tpl.text));
+      const title = view.querySelector("h1");
+      if (title) title.replaceWith(el("p", null, title.innerHTML));  // la página ya tiene su título principal
+      const first = view.firstElementChild;
+      applyType(view, id);
+      first.className = "style-heading-m l-view-title";
+      postProcess(view);
+      view.inert = true;                                             // es una muestra: se lee completa en su página
+      const bar = el("div", "l-sheet-bar");
+      bar.append(splitButton(node, md, tpl), el("a", "style-body-m-semibold", "Abrir la plantilla"));
+      bar.lastElementChild.href = "#/" + id;
+      panel.replaceChildren(bar, view);
+    };
+    tabs.forEach((tab, i) => {
+      tab.id = "tab-" + i;
+      tab.setAttribute("aria-controls", panel.id);
+      tab.addEventListener("click", () => choose(tab));
+      tab.addEventListener("keydown", (e) => {
+        const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+        if (step) { e.preventDefault(); choose(tabs[(i + step + tabs.length) % tabs.length], true); }
+      });
+    });
+    return choose(tabs[0]);
+  }
+
+  /* ---- Pie del sitio, igual en todas las páginas ---- */
+  function buildFooter() {
+    const { correo, linkedin, github } = W.contacto;
+    const col = (title, links) => '<div><h2 class="style-label-m">' + title + '</h2><ul class="style-body-m">' + links.filter((l) => l[1]).map(([text, href, head]) =>
+      '<li><a href="' + esc(href) + '"' + (/^http/.test(href) ? ' target="_blank" rel="noopener noreferrer"' : "") + (head ? ' data-encabezado="' + head + '"' : "") + ">" + text + "</a></li>").join("") + "</ul></div>";
+    $("#sitefoot").innerHTML = '<div class="l-wrap"><nav class="cols" aria-label="Pie de página">' +
+      col("El marco", [["El sistema", "#/sistema"], ["Evidencia", "#/evidencia"], ["Desarrollo", "#/desarrollo"], ["Disciplinas", "#/disciplinas"]]) +
+      col("Recursos", [["Plantillas", "#/plantillas"], ["Guías de proceso", "#/guias"], ["Craft", "#/craft"]]) +
+      col("El proyecto", [["Acerca", "#/acerca"], ["Licencia", "#/acerca", "Licencia"], ["Contribuir", "#/acerca", "Escríbeme"]]) +
+      col("Escríbeme", [[correo, correo && "mailto:" + correo], ["LinkedIn", linkedin], ["GitHub", github]]) +
+      '</nav><p class="style-body-m">De Cabeza, Tripa y Corazón, por <a href="#/acerca">Darío Muñoz</a>. Úsalo y adáptalo <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">dando crédito</a>.</p></div>';
+    $("#sitefoot").addEventListener("click", (e) => {
+      const a = e.target.closest("a[href^='#/']");
+      if (!a) return;
+      const id = a.hash.slice(2);
+      if (a.dataset.encabezado) pending = { id, text: a.dataset.encabezado };
+      if (routeOf() === id) { e.preventDefault(); if (!goToHeading($("#content .md"))) window.scrollTo(0, 0); }
+    });
   }
 
   /* ---- Bajo el título: estado de la página y salidas de la plantilla.
@@ -563,9 +657,8 @@
   }
   function footer(node) {
     const mail = "mailto:" + W.contacto.correo + "?subject=" + encodeURIComponent("Cómo nos fue con: " + node.title);
-    return '<footer class="foot style-body-s">' +
-      (node.id === "acerca" ? "" : '<p>¿Tu equipo ya probó esto? <a href="' + esc(mail) + '">Cuéntame cómo les fue</a>.</p>') +      // ahí ya está el contacto completo
-      '<p>Por <a href="#/acerca">Darío Muñoz</a>. Úsalo y adáptalo dando crédito: <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC&nbsp;BY&nbsp;4.0</a>.</p></footer>';
+    return node.id === "acerca" ? "" :       // ahí ya está el contacto completo
+      '<p class="foot style-body-s">¿Tu equipo ya probó esto? <a href="' + esc(mail) + '">Cuéntame cómo les fue</a>.</p>';
   }
 
   function placeholder(title, body) {
@@ -788,7 +881,7 @@
     open = open && small.matches;
     if (open === was) return;
     app.classList.toggle("nav-open", open);
-    $(".main").inert = open;                               // con el menú abierto, el teclado no se va a la página
+    $(".main").inert = $("#sitefoot").inert = open;                               // con el menú abierto, el teclado no se va a la página
     b.setAttribute("aria-expanded", String(open));
     b.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
     b.firstElementChild.dataset.state = open ? "b" : "a";
@@ -847,11 +940,13 @@
     history.scrollRestoration = "manual";
     document.querySelectorAll("[data-swap]").forEach((b) => { b.innerHTML = iconSwap(...b.dataset.swap.split(" ")); });
     buildSidebar();
+    buildFooter();
     wireSearch();
     wireResize();
     wireChrome();
     wireTheme();
     window.addEventListener("hashchange", () => render(routeOf()));
+    markMenu(routeOf());                                    // la forma de la página, antes de pedir el contenido
     render(routeOf(), true);
     requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add("ready")));   // la carga inicial no se anima
   }

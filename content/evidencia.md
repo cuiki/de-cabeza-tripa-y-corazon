@@ -6,7 +6,7 @@ Todo equipo de producto ya trabaja con alguna idea de sus usuarios. Aquí se pon
 
 ## Qué es
 
-Existe para que el equipo construya sobre lo que sabe. Muchos productos con buen diseño y buen código fracasan porque construyeron lo incorrecto, casi siempre por malos insumos en el momento equivocado. El research le da al equipo evidencia para decidir, y la opinión más fuerte de la sala pierde peso.
+Existe para que el equipo construya sobre lo que sabe. Muchos productos con buen diseño y buen código fracasan porque construyeron lo incorrecto, casi siempre por malos insumos en el momento equivocado. Con IA, construir lo incorrecto también es más rápido. Por eso importa más saber antes qué vale la pena. El research le da al equipo evidencia para decidir, y la opinión más fuerte de la sala pierde peso.
 
 Pide dos posturas:
 

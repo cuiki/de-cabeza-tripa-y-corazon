@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>De Cabeza, Tripa y Corazón</title>
-  <meta name="description" content="Un marco para construir producto con visión y con evidencia, para una persona sola o un equipo completo. Con plantillas, guías y ejemplos." />
+  <meta name="description" content="Un marco gratuito para decidir qué se lanza, qué se investiga antes y qué se queda fuera. Para una persona sola o un equipo completo, con plantillas y guías." />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#f8f4ee" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#262423" media="(prefers-color-scheme: dark)" />
@@ -30,6 +30,8 @@
     <header class="topbar">
       <button class="iconbtn menu-toggle" id="menuToggle" data-swap="ph-list ph-x" aria-label="Abrir menú" aria-expanded="false" aria-controls="sidebar"></button>
       <a class="brand style-title-m" href="#/inicio"><span aria-hidden="true">🌮</span> De Cabeza, Tripa y Corazón</a>
+      <span class="complement style-title-m" id="complement"></span>
+      <nav class="topnav" id="topnav" aria-label="Principal"></nav>
       <label class="search">
         <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
         <input class="style-body-m" id="search" type="search" placeholder="Busca en el wiki" aria-label="Busca en el wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" />
@@ -56,6 +58,8 @@
     </main>
 
     <aside class="toc" id="toc" aria-label="En esta página"></aside>
+
+    <footer class="sitefoot" id="sitefoot"></footer>
   </div>
 
   <!-- Markdown a HTML: marked 15.0.12, servido desde el sitio -->

@@ -1,8 +1,12 @@
-# De Cabeza, Tripa y Corazón
+# El sistema
 
 *Un marco para construir producto con visión y con evidencia, para una persona sola o para un equipo completo.*
 
 Está pensado para cualquiera que haga producto: Producto, Diseño, Ingeniería, Growth y Data, Soporte o Liderazgo.
+
+## Por qué ahora
+
+Producir ya es rápido y barato: en una tarde tienes varios prototipos. Lo que escasea es el juicio para decidir qué merece construirse, qué hay que investigar antes y qué se queda fuera. El marco sirve para eso. Puede que en algunas cosas vayas más rápido, y la meta es decidir mejor.
 
 ## Por qué se llama así
 
@@ -127,6 +131,8 @@ Ya leíste esta página. Sigue en este orden:
 | Soporte | 1. [Evidencia](#/evidencia), porque eres la voz del cliente<br>2. [Playbook de Soporte](#/disciplinas/soporte)<br>3. [Desarrollo](#/desarrollo), para clasificar lo que entra |
 
 ## Cómo adoptarlo
+
+Si es la primera vez, empieza con un proyecto y un equipo con quien trabajes de cerca y que puedas gestionar. Llevarlo de golpe a un equipo grande pide mucha más capacidad de decisión y de organización. Empieza chico y ve escalando.
 
 Ve por capas, en este orden:
 

@@ -49,6 +49,7 @@ El motor busca **suficiente información para decidir, sin falso sentido de segu
 
 - Cuando hay prisa (sprints de dos semanas, decisiones que no esperan), el research evaluativo gana casi siempre. Hago un prototipo, lo pongo en manos del usuario y mido. Es más rápido y más barato que un discovery profundo, y en la mayoría de las iniciativas alcanza para validar.
 - El research generativo se guarda para apuestas grandes con mucha incertidumbre: nuevos features, nuevos abordajes al producto, mercados adyacentes. Para optimizar o mejorar algo no hace falta.
+- Un prototipo ya cuesta poco. Antes de hacerlo, escribe qué quieres aprender con él.
 - Antes de preguntar cuánto research hacer, pregunta cuál alimenta esta decisión.
 
 Por este principio la investigación se asigna por iniciativa, y el motor es una capa del sistema que cruza todos los departamentos.

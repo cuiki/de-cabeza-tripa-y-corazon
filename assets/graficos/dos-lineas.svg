@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270">
+<path d="M-900 96H630" class="k-i" pathLength="1"/>
+<path d="M638 96H710" class="k-x" pathLength="1"/>
+<path d="M710 83V109" class="k-x" pathLength="1"/>
+<path d="M630 96C710 96 710 216 790 216" class="k-i" pathLength="1"/>
+<path d="M-900 216H2100" class="k-l" pathLength="1"/>
+<path d="M1112 216C1176 216 1176 96 1240 96H2100" class="k-i" pathLength="1"/>
+<text x="0" y="72" class="style-heading-xs g-t">Investigar</text>
+<text x="0" y="256" class="style-heading-xs g-t">Lanzar</text>
+<circle cx="184" cy="96" r="8" class="k-si"/>
+<text x="184" y="72" class="style-caption g-t" text-anchor="middle">Entrevistas</text>
+<circle cx="312" cy="96" r="8" class="k-si"/>
+<text x="312" y="72" class="style-caption g-t" text-anchor="middle">Prototipo</text>
+<circle cx="472" cy="96" r="8" class="k-si"/>
+<text x="472" y="72" class="style-caption g-t" text-anchor="middle">Prueba con usuarios</text>
+<circle cx="630" cy="96" r="8" class="k-si"/>
+<text x="630" y="72" class="style-caption g-t" text-anchor="middle">Veredicto</text>
+<circle cx="790" cy="216" r="8" class="k-s"/>
+<text x="790" y="254" class="style-caption g-t" text-anchor="middle">Kick-off</text>
+<circle cx="900" cy="216" r="8" class="k-s"/>
+<text x="900" y="254" class="style-caption g-t" text-anchor="middle">Sprint</text>
+<circle cx="1000" cy="216" r="8" class="k-s"/>
+<text x="1000" y="254" class="style-caption g-t" text-anchor="middle">Release</text>
+<circle cx="1112" cy="216" r="8" class="k-s"/>
+<text x="1112" y="254" class="style-caption g-t" text-anchor="middle">Impact Report</text>
+<text x="728" y="102" class="style-caption g-m">Se queda fuera</text>
+</svg>
