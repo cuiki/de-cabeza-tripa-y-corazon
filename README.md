@@ -1,4 +1,4 @@
-# Producto de Cabeza, Tripa y Corazón
+# De Cabeza, Tripa y Corazón
 
 Un marco para construir producto con visión y con evidencia, publicado como wiki: <https://cuiki.github.io/de-cabeza-tripa-y-corazon/>
 

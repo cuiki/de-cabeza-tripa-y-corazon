@@ -1,4 +1,4 @@
-# Producto de Cabeza, Tripa y Corazón
+# De Cabeza, Tripa y Corazón
 
 *Un marco para construir producto con visión y con evidencia, para una persona sola o para un equipo completo.*
 

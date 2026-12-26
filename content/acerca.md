@@ -60,7 +60,7 @@ Hay más lecturas y autores en [Recursos y referencias](#/evidencia/recursos-y-r
 
 El contenido se comparte con licencia [Creative Commons Atribución 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes usarlo, adaptarlo y compartirlo, también en trabajo pagado, si das crédito y dices qué cambiaste. Con esto basta:
 
-> Basado en «Cabeza, Tripa y Corazón», de Darío Muñoz (CC BY 4.0).
+> Basado en «De Cabeza, Tripa y Corazón», de Darío Muñoz (CC BY 4.0).
 
 La licencia no cubre X-Workflow, que es de Fernando Trasviña, ni las obras que cito, que son de sus autores.
 

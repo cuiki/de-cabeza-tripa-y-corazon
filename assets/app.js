@@ -399,7 +399,7 @@
     if (reqId !== currentReq) return;
     const page = el("div", "page");
     page.appendChild(body);
-    body.querySelectorAll("[data-contacto]").forEach((n) => { n.outerHTML = contact("Sobre Cabeza, Tripa y Corazón"); });
+    body.querySelectorAll("[data-contacto]").forEach((n) => { n.outerHTML = contact("De Cabeza, Tripa y Corazón"); });
     page.insertAdjacentHTML("beforeend", buildPageNav(id) + footer(node));
     if (id.startsWith("plantillas/")) wrapTemplate(body);
     applyType(body, id);

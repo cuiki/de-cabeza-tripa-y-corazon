@@ -13,7 +13,7 @@
    Para AÑADIR una página nueva: agrega el nodo aquí y crea su .md en content/.
    =========================================================================== */
 window.WIKI = {
-  title: "Producto de Cabeza, Tripa y Corazón",
+  title: "De Cabeza, Tripa y Corazón",
   home: "inicio",
   // Por dónde escribirle al autor. Un canal vacío no se muestra.
   contacto: {

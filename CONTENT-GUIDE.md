@@ -20,7 +20,7 @@ Si transcribes un documento que ya existe, respeta su texto. Pulirlo es otro pas
 | Desarrollo | Marco de Desarrollo | La tripa |
 | Disciplinas | Playbooks de Disciplina | El corazón |
 
-Cabeza, Tripa y Corazón es el nombre del marco. La relación con las tres piezas se cuenta en la portada y en Acerca, y en ningún otro lado.
+El marco se llama «De Cabeza, Tripa y Corazón», completo y con esas mayúsculas. «Producto» no es parte del nombre: es un complemento que puede ir antes, más chico o en otro tono, y algún día cambiarse por otra área. La relación con las tres piezas se cuenta en la portada y en Acerca, y en ningún otro lado.
 
 ## Cómo suena
 
