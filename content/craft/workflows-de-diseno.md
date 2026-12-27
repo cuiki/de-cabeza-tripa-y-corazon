@@ -1,6 +1,6 @@
 # Workflows de diseño con IA
 
-Así trabajan personas que diseñan o hacen producto con IA. Cada una lleva su fecha, porque estas formas de trabajar cambian en semanas. Toma lo que te sirva. Las herramientas están en [Stack de herramientas](#/disciplinas/diseno/stack-de-herramientas).
+Así trabajan personas que diseñan o hacen producto con IA, desde quien lo hace por su cuenta hasta quien está en un equipo grande. Cada una lleva su fecha, porque estas formas de trabajar cambian en semanas. Toma lo que te sirva. Las herramientas están en [Stack de herramientas](#/disciplinas/diseno/stack-de-herramientas).
 
 ## Darío Muñoz · Diseñador de producto
 
@@ -14,6 +14,111 @@ Figma sigue en mi proceso, con un papel bastante más chico que antes. También 
 
 **Herramientas:** Claude, Figma, Claude Code y Dessn.
 
+## James McDonald · Diseñador visual independiente
+
+*Octubre de 2026. Lo contó en [Dive Club](https://www.youtube.com/watch?v=IStiszvY5h8), en inglés.*
+
+Siempre le entregó sus diseños a ingeniería. Este es el primer sitio de un cliente que también construye él, y lo hace con Claude.
+
+1. **Se fabrica herramientas chicas.** Con una dibuja variaciones de las formas en L del logo, y un botón las cambia al azar. Con otra hace caras de puntos. Lo que le gusta se lo lleva a Figma.
+2. **Diseña en Figma, directo en alta fidelidad.** Ahí compara caminos, porque le es más fácil verlos.
+3. **Le pasa un artboard a Claude** con el MCP de Figma y le describe cómo se tiene que mover. De ahí lo ajusta platicando. Antes dibujaba un storyboard para explicarle la animación a alguien más.
+4. **Le pregunta a Claude qué le falta.** En su app para ver cámaras salieron casos raros, como una que funciona con batería o una sin conexión. Esos los diseñó en Figma.
+5. **Guarda lo que descarta.** Una animación que quitó de una sección le sirvió en otra, unas dos semanas después.
+
+**Herramientas:** Claude, Figma y su MCP, Midjourney para imágenes y Cosmos para referencias.
+
+## Teisanu Tudor · La única persona de UX en su empresa
+
+*Noviembre de 2026. Lo escribió en [UX Collective](https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e), en inglés.*
+
+Está en una empresa de e-commerce para negocios. Cuenta qué le ha funcionado y qué no.
+
+- **Prototipa casi a diario con Claude Code.** Empieza con un boceto en papel, acomoda las pantallas en Figma y el recorrido en FigJam. El prototipo sale en un archivo HTML, y lo publica en un espacio privado hecho con Figma Make.
+- **Con eso hace pruebas de usabilidad.** El prototipo funciona de principio a fin, así que la gente lo recorre a su modo. Antes de una sesión le cambia el contenido, por ejemplo de ropa a electrónica.
+- **Volvió a analizar las entrevistas a mano.** Gemini le resumía las sesiones, y dos semanas después se acordaba de muy poco. Ahora saca las citas y los temas por su cuenta, y usa la IA para revisar el texto.
+- **Hizo una skill que da feedback de UX.** Revisa una pantalla contra los lineamientos del equipo. La están probando producto y front-end, y aclara que no reemplaza la investigación con usuarios.
+- **Para buscar un estilo visual nuevo, la IA no le sirvió.** Probó Claude Design y Google Stitch, y se alejaron mucho de lo que pidió.
+
+**Herramientas:** Claude Code, Figma, FigJam, Figma Make, Gemini, Google Meet y Atlassian Rovo.
+
+## Katerina Bulkina · Diseñadora de producto en UITOP
+
+*Diciembre de 2026. Lo escribió en [su newsletter](https://katerinabulkina.substack.com/p/half-a-year-of-designing-in-claude), en inglés.*
+
+Desde hace medio año arma las pantallas en código. En Figma se quedaron el sistema de diseño y su documentación.
+
+1. **Primero resuelve la lógica.** Define qué opción se apaga, qué criterios no se pueden combinar y qué aviso aparece. Lo que deja abierto, el modelo lo inventa.
+2. **Claude Code construye la pantalla.** En un proyecto igualaron la librería de Figma con los componentes del código, y conectaron Figma a Claude Code con su MCP.
+3. **Unos agentes la revisan.** En un prototipo usó tres, uno por cada rol del producto, y encontraron cerca de 45 problemas. El principal fue que cada dato aparecía de dos a cuatro veces. También había números que nadie había contado.
+4. **Lo que tiene que repetir se vuelve skill.** Claude la lee antes de armar una pantalla.
+5. **Las decisiones son de ella.** Qué hace el producto y qué se queda fuera de una pantalla son preguntas que ya no le deja al modelo.
+
+**Herramientas:** Claude Code, Figma y su MCP, shadcn, y FeelReal, un revisor gratuito que hizo su equipo.
+
+## Belén Beneyto · Líder de diseño de producto en Shakers
+
+*Noviembre de 2026. Lo contó en una plática que está en el [blog de Shakers](https://blog.shakersworks.com/de-figma-a-codigo-diseno-con-ia), en español.*
+
+En el verano pasaron a todo el equipo de Figma al código de un jalón, y salió mal. Perdieron el lugar donde todos comentaban, nadie veía los avances y acabaron con más reuniones. Después de corregirlo, trabajan así:
+
+1. **En el canvas discuten solo las pantallas clave.** En un registro son cuatro. Los casos raros, los errores, los textos y la accesibilidad los resuelven en código, con IA.
+2. **El prototipo sale de una rama del código real** con datos de prueba, y toda la empresa lo puede abrir.
+3. **Trae un selector con todos los casos.** Quien revisa brinca al que quiere ver sin recorrer el flujo completo.
+4. **El criterio de diseño está escrito para los agentes,** en un archivo `design.md`. Si alguien de otra área pide «una etiqueta», su agente sabe qué componente usar.
+5. **Diseño sube su prototipo y el equipo técnico lo revisa** antes de construir. Ya en producción, siguen las métricas con Claude conectado a Looker y Amplitude.
+
+Antes de producir algo, ella usa una skill que la llena de preguntas para aclarar qué quiere lograr. También cuenta que diseño ahora tarda más, porque le toca una parte más grande del trabajo.
+
+**Herramientas:** Claude, Figma y Code Connect, Looker y Amplitude.
+
+## Alex Cornell · Director de Diseño en Meta
+
+*Diciembre de 2026. Lo contó en [Dive Club](https://www.youtube.com/watch?v=2SXW5PuvoiU), en inglés.*
+
+Muse, el agente de Meta, empezó con un prototipo suyo que nadie le había pedido. Aunque no es ingeniero, armó la app en dos o tres semanas, con Cursor y Xcode, y la presentó funcionando al consejo directivo.
+
+1. **Le da vueltas en la cabeza y lo pone una vez en Figma.** Casi no itera ahí.
+2. **Prototipa en Xcode, con agentes.** Antes hacía uno en Figma y otro en Origami, y ya dejó los dos. Como es código nativo, sabe que lo que diseñó se puede construir.
+3. **Comprueba primero y afina después.** Quería que cada persona acomodara su barra de pestañas. Una sesión corta de prototipo le mostró que era posible, y entonces cuidó los detalles.
+4. **Usa su propia versión de la app.** Es código que no pondría en producción, y ahí puede probar una idea completa.
+5. **Enseña distinto según quién lo ve.** Al consejo le contó la historia de una persona. El detalle del sistema se lo mandó a diseño y a ingeniería.
+6. **Prueba con usuarios el primer uso,** porque ahí nadie tiene que imaginarse que ya conoce la app.
+
+**Herramientas:** Figma, Xcode, agentes de código y Cursor, que ahora se llama Grok Build.
+
+## Derek Briggs · Principal designer en Shopify
+
+*Noviembre de 2026. Lo contó en [Dive Club](https://www.youtube.com/watch?v=r4IW73e6tE4), en inglés.*
+
+Entra unos meses a un proyecto, lo mejora y deja las reglas para que siga bien sin él.
+
+- **Mide lo que lanza, con un agente.** Le dice qué quiere vigilar y el agente lo revisa a diario. En la mañana lee qué pasó y si urge cambiar algo. Casi siempre decide esperar.
+- **Reparte el trabajo entre agentes.** Usa más Codex para analizar datos y más Claude para escribir código. Le dejan listos los cambios y él los revisa.
+- **Convierte sus pláticas en reglas.** Al terminar una larga, pide un resumen con las preguntas que cambiaron el resultado. Otro agente lo pasa a un perfil de cómo trabaja, para no tener que repetirlas.
+- **Anota lo que le corrige al código** en el archivo de instrucciones del agente. También lo va podando, porque los modelos nuevos necesitan menos indicaciones.
+- **Comparte esas reglas como skills,** para que a diseño y a ingeniería les salga bien aunque él no esté.
+- **Recomienda volver al artboard.** Dice que un agente repite lo que ya existe, y que lo nuevo todavía sale de ajustar con las manos.
+
+**Herramientas:** Codex, Claude Code y archivos Markdown con sus reglas.
+
+## Noah Levin · VP de Diseño en Figma
+
+*Diciembre de 2026. Lo contó en [Dive Club](https://www.youtube.com/watch?v=qXQ1WzNxicE), en inglés.*
+
+Son cerca de 70 personas en diseño, y así hacen Figma:
+
+1. **Parten de una copia ligera del producto.** Cada noche varios agentes la comparan con la versión real y la ponen al día. En la mañana la arrastran al canvas y trabajan encima.
+2. **Una pregunta decide dónde prototipar:** ¿la idea necesita datos reales o el código completo? Si los necesita, un agente en Slack les arma una versión con su propia dirección web. Si no, basta con la copia, que es lo más común.
+3. **Primero hacen el prototipo y luego escogen dónde platicarlo.** Puede ser en FigJam, en una presentación o en un spec. Casi no se detienen en wireframes.
+4. **A la crítica llevan prototipos que todos pueden usar.** Una diseñadora pone arriba qué tan avanzada va la idea y qué feedback necesita. Una skill junta los comentarios en tres grupos: hacer, probar y considerar.
+5. **Combinan prompts con ajustes a mano.** Calcula que escribir prompts es cerca del 40% del trabajo. También sacan un estado del prototipo como capas y lo mueven ellos.
+6. **El archivo de entrega lleva todo.** Arriba va el prototipo, abajo cada estado, y un spec donde también escriben producto e ingeniería. Los agentes de quien programa lo leen con el MCP.
+
+Dice que lo que ahora tarda es decidir qué hacer, porque prototipa mucha más gente.
+
+**Herramientas:** Figma con code layers y Specs, FigJam, Figma Slides, Slack, GitHub y Zoom.
+
 ## Ezra Mechaber · PM de growth en Figma
 
 *Noviembre de 2026. Lo contó en [How I AI](https://www.lennysnewsletter.com/p/how-i-ai-grok-vs-dot-vs-muse-vs-duet), en inglés.*
@@ -23,30 +128,6 @@ Figma sigue en mi proceso, con un papel bastante más chico que antes. También 
 - **Una persona revisa antes de lanzar.** Tres agentes encuentran dónde se cae la gente, proponen textos nuevos y dejan listo el cambio. Alguien lo revisa una vez y de ahí sale el experimento.
 
 **Herramientas:** Codex, Claude Code y FigJam.
-
-## Alex Cornell · Diseñador en Muse, de Meta
-
-*Diciembre de 2026. Lo contó en [Dive Club](https://www.youtube.com/watch?v=2SXW5PuvoiU), en inglés.*
-
-Te sirve si estás diseñando un producto de IA desde cero. Abre su canvas de Figma y recorre el prototipo con el que empezó Muse.
-
-**Herramientas:** Figma.
-
-## Noah Levin · VP de Diseño en Figma
-
-*Diciembre de 2026. Lo contó en [Dive Club](https://www.youtube.com/watch?v=qXQ1WzNxicE), en inglés.*
-
-Te sirve si tu equipo ya tiene más prototipos de los que alcanza a revisar. Enseña los archivos que llevan a crítica y cómo avisan qué tan en serio va cada idea.
-
-**Herramientas:** Figma y FigJam.
-
-## James McDonald · Diseñador visual
-
-*Octubre de 2026. Lo contó en [Dive Club](https://www.youtube.com/watch?v=IStiszvY5h8), en inglés.*
-
-Te sirve si haces sitios con mucha personalidad visual. Explica qué resuelve en Figma, qué le deja a Claude y cómo se fabrica sus propias herramientas chicas.
-
-**Herramientas:** Figma y Claude.
 
 ## Con números
 

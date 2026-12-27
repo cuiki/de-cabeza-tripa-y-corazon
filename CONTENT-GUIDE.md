@@ -111,7 +111,9 @@ Una tabla de tres columnas con la marca `<!-- herramientas -->` arriba se ve com
 
 ## Workflows de diseño
 
-En `content/craft/workflows-de-diseno.md` cada entrada lleva el nombre de la persona, qué hace, el mes y el año, y un enlace a donde ella lo contó. Resume con tus palabras lo que dice la fuente. Si la fuente no dice algo, no lo supongas.
+En `content/craft/workflows-de-diseno.md` cada entrada lleva el nombre de la persona, qué hace, el mes y el año, un enlace a donde ella lo contó, los pasos que sigue y todas las herramientas que nombra. Van de quien trabaja por su cuenta a quien está en un equipo grande.
+
+Lee la fuente completa antes de escribir: el artículo o la transcripción. La descripción de un episodio no alcanza, y sin pasos la entrada no entra. Resume con tus palabras. Si la fuente no dice algo, no lo supongas.
 
 ## Estado de una página
 
