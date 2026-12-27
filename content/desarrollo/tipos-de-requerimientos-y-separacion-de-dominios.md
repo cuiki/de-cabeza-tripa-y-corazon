@@ -59,12 +59,13 @@ Los demás roles sí aportan, pero su aporte es **input**. La decisión es del d
 - Cuando EM descubre que un requerimiento de producto es técnicamente inviable o desproporcionadamente costoso, **informa** al PM. El PM decide si ajusta el requerimiento o lo mantiene.
 - Cuando el PM tiene una idea de cómo debería verse la UI, **informa** a PD. PD decide cómo se diseña.
 - Cuando el PM tiene una idea de cómo implementar técnicamente algo, **informa** a EM. EM decide cómo se construye.
+- Cuando un agente encuentra algo que cae fuera del dominio de la persona para la que trabaja, **informa** igual que ella: lo deja escrito y el tema sube a quien decide. Mientras tanto sigue con lo demás.
 
 Con la información corriendo en las dos direcciones y la autoridad clara, un equipo pequeño avanza rápido sin sacrificar la calidad de cada disciplina.
 
 ## 6.6 · Scope creep
 
-El scope creep puede venir de cualquiera: PD que agrega polish no acordado, EM que mete refactors, el cliente que pide cambios durante D3, el PM que suma ideas a media iniciativa.
+El scope creep puede venir de cualquiera: PD que agrega polish no acordado, EM que mete refactors, el cliente que pide cambios durante D3, el PM que suma ideas a media iniciativa. También de un agente servicial que, ya que andaba por ahí, agregó algo que nadie pidió.
 
 **Solo el PM tiene autoridad para frenarlo o aceptarlo.** Es el guardián del alcance, aunque los requerimientos vengan de todos. Cuando alguien propone agregar algo:
 
@@ -99,3 +100,4 @@ Estos síntomas dicen que no se está respetando la separación de dominios. Se 
 4. **EM toma decisiones de producto.** "Decidimos no implementar X porque era complejo" sin que el PM haya aceptado la decisión. EM informa la complejidad; el PM decide si se mantiene o se ajusta.
 5. **Un rol salta directamente a otro sin pasar por el PM.** PD pidiéndole a EM cambios no acordados, o EM avanzando con cambios de UX que no consultó con PD. Es la red flag de brincarse el proceso.
 6. **Las "ideas" de un rol fuera de su dominio se tratan como decisiones.** Si el PM opina sobre UX, es input para PD. Si PD opina sobre alcance, es input para el PM.
+7. **Dos agentes se ponen de acuerdo entre ellos.** El de Diseño y el de Ingeniería resuelven un choque de alcance sin que PM se entere. El acuerdo puede ser bueno y aun así le falta el voto.

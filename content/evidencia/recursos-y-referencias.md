@@ -61,7 +61,15 @@
 - Wes Bush · *Product-Led Growth* · [ProductLed](https://productled.com/book)
 - Intercom · [RICE Scoring Method](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/)
 
-## 13.8 · Libros y autores referenciados
+## 13.8 · Personas y agentes
+
+- Eduard Kuric, Peter Demcak y Matus Krajcovic · [What Would GPT Click](https://arxiv.org/abs/2605.18302) (preprint, 2026). Qué tanto se parecen los clics de un modelo a los de la gente.
+- Judy Hanwen Shen y Alex Tamkin · [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245) (preprint, 2026). Qué se aprende y qué no cuando la IA hace el trabajo.
+- DORA · [State of AI-assisted Software Development](https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf) (2025).
+- Teresa Torres y Petra Wille · [Delivery Isn't Free](https://www.producttalk.org/delivery-isnt-free-all-things-product-podcast-with-teresa-torres-petra-wille) (podcast, 2026).
+- Adrián Solca · [Arquitectura de Contexto](https://doi.org/10.5281/zenodo.23547546) (preprint, 2026). De ahí salen las etiquetas de §6.7 y la base de [Fiel](https://github.com/cuiki/fiel).
+
+## 13.9 · Libros y autores referenciados
 
 Si vas a leer poco, empieza por estos.
 
@@ -74,10 +82,10 @@ Si vas a leer poco, empieza por estos.
 - **Donna Spencer** · *Card Sorting: Designing Usable Categories* (Rosenfeld).
 - **Jeff Sauro** · *Quantifying the User Experience* (Morgan Kaufmann).
 
-## 13.9 · Sobre el origen del vocabulario
+## 13.10 · Sobre el origen del vocabulario
 
 Este documento adopta vocabulario y marcos del **Cuaderno de Trabajo: Fundamentos de Investigación de Adrián Solca**. Solca es Arquitecto de Información, Especialista en UX y Estratega Digital con trayectoria desde 2010.
 
-## 13.10 · Mantenimiento de esta sección
+## 13.11 · Mantenimiento de esta sección
 
 Si encuentras un recurso que deba estar aquí, un link roto o algo que ya caducó, avísame por los canales de [Acerca](#/acerca) y dime con qué lo cambiarías.

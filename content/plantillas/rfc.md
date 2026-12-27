@@ -2,7 +2,7 @@
 
 *Plantilla de Ingeniería · fase D2*
 
-El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Traduce los requerimientos de producto y de diseño a una solución que se puede construir. Lo escribe EM, vive en la sub-página D2 del [Initiative Spec](#/plantillas/initiative-spec) y se aprueba en el Kick-off.
+El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Traduce los requerimientos de producto y de diseño a una solución que se puede construir. Lo escribe EM, va en la sub-página D2 del [Initiative Spec](#/plantillas/initiative-spec) y se aprueba en el Kick-off. Un agente puede preparar el borrador y también probar si la idea funciona antes de proponerla.
 
 > **Regla:** el RFC no redefine el alcance. Si aparece una capacidad que no está en el [PRD](#/plantillas/prd), EM informa y PM decide.
 
@@ -11,6 +11,7 @@ El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Tra
 | Campo | Valor |
 | --- | --- |
 | Responsable (EM) | [Nombre] |
+| Preparó el borrador | [Persona o agente] |
 | Estado | [Borrador / En revisión / Aprobado en Kick-off] |
 | Basado en | [PRD] · [Design Spec] |
 
@@ -71,11 +72,19 @@ El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Tra
 
 **Rollback:** [cómo se revierte, quién lo hace y en cuánto tiempo.]
 
+**Lo que no se puede deshacer:** [migraciones, borrados, mensajes enviados, cobros. Si hay algo aquí, el release es de Datos Críticos.]
+
 ## 9 · Estimación de esfuerzo
 
-| Pieza | Desarrollo | QA | Total |
+_En días de personas. Lo que trabaja un agente no se cuenta; revisarlo, sí._
+
+| Pieza | Decidir y construir | Revisar y probar | Total |
 | --- | --- | --- | --- |
 | [Pieza] | [Días] | [Días] | [Días] |
+
+**Sostenerlo después:** [horas de personas al mes en mantenimiento y soporte.]
+
+**Qué puede construir un agente solo:** [piezas que se pueden deshacer, con la prueba contra la que se revisan.]
 
 ## 10 · Pendientes
 

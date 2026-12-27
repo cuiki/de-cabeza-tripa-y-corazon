@@ -18,15 +18,17 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets")
 
 def fuente(archivo, peso, px):
     f = TTFont(os.path.join(RAIZ, "fonts", archivo))
-    f = instancer.instantiateVariableFont(f, {"wght": peso}); f.flavor = None
+    if "fvar" in f: f = instancer.instantiateVariableFont(f, {"wght": peso})
+    f.flavor = None
     b = io.BytesIO(); f.save(b)
     return ImageFont.truetype(io.BytesIO(b.getvalue()), px * 10)
 
-HANKEN, BITTER = "hanken-grotesk-latin-wght-normal.woff2", "bitter-latin-wght-normal.woff2"
+# Las letras con las que se mide si un texto cabe. Si cambian en Tipo, se cambian aquí y se vuelve a generar
+CUERPO, TITULO = "aleo-latin-wght-normal.woff2", "bungee-latin-400-normal.woff2"
 # estilo de Tipo: (fuente, tamaño, espaciado en em, interlínea del gráfico)
-EST = {"caption": (fuente(HANKEN, 500, 13.33), 13.33, .007, 18),
-       "overline": (fuente(HANKEN, 500, 13.33), 13.33, .067, 18),
-       "heading-xs": (fuente(BITTER, 600, 19.2), 19.2, -.002, 25)}
+EST = {"caption": (fuente(CUERPO, 500, 13.33), 13.33, .008, 18),
+       "overline": (fuente(CUERPO, 500, 13.33), 13.33, .065, 18),
+       "heading-xs": (fuente(TITULO, 400, 19.2), 19.2, -.012, 25)}
 
 def ancho(s, e="caption"):
     f, px, ls, _ = EST[e]
@@ -59,6 +61,11 @@ class Lienzo:
             s.o.append(f'<text x="{x:g}" y="{y + i * lh:g}" class="style-{e} {c}" text-anchor="{a}">{escape(l)}</text>')
         y += (len(ls) - 1) * lh; s.baja(y + 6)
         return y
+
+    def par(s, x, y, tit, txt, e="caption", hueco=14):
+        """Un título y, a su derecha, un texto chico. Devuelve dónde termina."""
+        s.t(x, y, tit, "heading-xs"); x += ancho(tit, "heading-xs") + hueco
+        s.t(x, y - (e == "overline"), txt, e, "g-m"); return x + ancho(txt, e)
 
     def nodo(s, x, y, w, h, tipo, tit, sub=None):
         """tipo: n neutro · p papel, sobre una franja · d Discovery · v Delivery · x descartado"""
@@ -105,39 +112,37 @@ class Lienzo:
 # ------------------------------------------------------------ 1 · La gran cascada
 def cascada():
     g = Lienzo(840)
-    g.t(0, 18, "Visión", "heading-xs"); g.t(68, 18, "Liderazgo", c="g-m")
-    g.t(40, 56, "Objetivos de la compañía", "heading-xs"); g.t(272, 56, "Liderazgo · cada trimestre", c="g-m")
-    g.t(80, 94, "Outcome del trimestre", "heading-xs"); g.t(292, 94, "PM, PD y EM, con Data & Analytics", c="g-m")
+    g.par(0, 18, "Visión", "Liderazgo"); g.par(40, 56, "Objetivos de la compañía", "Liderazgo · cada trimestre")
+    fin = g.par(80, 94, "Outcome del trimestre", "PM, PD y EM, con Data & Analytics") + 12
     g.linea([(12, 28), (12, 50), (32, 50)]); g.linea([(52, 66), (52, 88), (72, 88)])
-    g.caja(132, 150, 520, 124, "g-ld", 12); g.caja(132, 372, 520, 124, "g-lv", 12)
-    X = [142, 271, 400, 529]
-    g.t(144, 178, "Discovery", "heading-xs"); g.t(271, 177, "D2 · Design", "overline", "g-m")
-    g.t(144, 400, "Delivery", "heading-xs"); g.t(271, 399, "D3 · Develop", "overline", "g-m")
-    for x, (a, b) in zip(X, [("Discovery board", "por validar"), ("Design Brief", "apuestas"), ("Research", "evidencia"), ("Design Spec", "y RFC")]): g.nodo(x, 200, 116, 54, "d", a, b)
-    for x, (a, b) in zip(X, [("Delivery board", "por construir"), ("Product Jam", "alineación"), ("Delivery Planning", "plan"), ("Dev Cycle", "construcción")]): g.nodo(x, 422, 116, 54, "v", a, b)
+    g.caja(132, 150, 547, 124, "g-ld", 12); g.caja(132, 372, 547, 124, "g-lv", 12)
+    W = 122; X = [142, 277, 412, 547]; E = X[0] + W / 2; S = X[3] + W / 2     # por dónde entran y salen las flechas
+    g.par(X[1], 178, "Discovery", "D2 · Design", "overline"); g.par(X[1], 400, "Delivery", "D3 · Develop", "overline")
+    for x, (a, b) in zip(X, [("Discovery board", "por validar"), ("Design Brief", "apuestas"), ("Research", "evidencia"), ("Design Spec", "y RFC")]): g.nodo(x, 200, W, 54, "d", a, b)
+    for x, (a, b) in zip(X, [("Delivery board", "por construir"), ("Delivery Planning", "plan"), ("Product Jam", "primera versión"), ("Dev Cycle", "construcción")]): g.nodo(x, 422, W, 54, "v", a, b)
     for y in (227, 449):
-        for x in X[:3]: g.linea([(x + 116, y), (x + 127, y)])
+        for x in X[:3]: g.linea([(x + W, y), (x + W + 11, y)])
     # D1 y sus dos salidas
     g.linea([(92, 104), (92, 124), (50, 124), (50, 246)])
-    g.t(51, 266, "D1 · Discover", "overline", "g-m", "middle"); g.nodo(0, 280, 100, 54, "n", "Opportunity Mapping")
+    g.t(0, 266, "D1 · Discover", "overline", "g-m"); g.nodo(0, 280, 100, 54, "n", "Opportunity Mapping")
     g.linea([(100, 307), (118, 307), (118, 227), (139, 227)]); g.t(128, 303, "Alta incertidumbre")
     g.linea([(50, 334), (50, 419)]); g.t(60, 352, "Baja incertidumbre")
     g.nodo(0, 422, 100, 54, "n", "Design Spec", "y RFC"); g.t(50, 496, "D2 ligero", "overline", "g-m", "middle")
     g.linea([(100, 449), (139, 449)])
     # Discovery entrega a Delivery
-    g.linea([(587, 254), (587, 323), (246, 323), (246, 419)], dash=True); g.sobre(420, 323, "Kick-off · solución validada")
+    g.linea([(S, 254), (S, 323), (E, 323), (E, 419)], dash=True); g.sobre(420, 323, "Kick-off · solución validada")
     # D4, D5 y lo que regresa
-    g.linea([(645, 449), (693, 449)])
-    g.nodo(696, 422, 120, 54, "n", "Release", "a producción"); g.t(756, 496, "D4 · Deploy", "overline", "g-m", "middle")
+    g.linea([(X[3] + W, 449), (693, 449)])
+    g.nodo(696, 422, 120, 54, "n", "Release", "por pasos"); g.t(756, 496, "D4 · Deploy", "overline", "g-m", "middle")
     g.linea([(756, 422), (756, 257)])
     g.nodo(696, 200, 120, 54, "n", "Medir y aprender", "Impact Report"); g.t(756, 188, "D5 · Deliver", "overline", "g-m", "middle")
-    g.linea([(776, 170), (776, 88), (512, 88)], dash=True); g.sobre(646, 88, "Valida la estrategia")
-    g.linea([(736, 170), (736, 126), (246, 126), (246, 197)], dash=True); g.sobre(460, 126, "Nuevos hallazgos")
-    g.linea([(816, 227), (830, 227), (830, 526), (246, 526), (246, 479)], dash=True); g.sobre(460, 526, "Mejora continua")
+    g.linea([(776, 170), (776, 88), (fin, 88)], dash=True); g.sobre((776 + fin) / 2, 88, "Valida la estrategia")
+    g.linea([(736, 170), (736, 126), (E, 126), (E, 197)], dash=True); g.sobre(460, 126, "Nuevos hallazgos")
+    g.linea([(816, 227), (830, 227), (830, 526), (E, 526), (E, 479)], dash=True); g.sobre(460, 526, "Mejora continua")
     g.baja(538); g.guarda("cascada")
 
     g = Lienzo(350)
-    g.t(0, 18, "Visión", "heading-xs"); g.t(68, 18, "Liderazgo", c="g-m")
+    g.par(0, 18, "Visión", "Liderazgo")
     g.t(36, 56, "Objetivos de la compañía", "heading-xs"); g.t(36, 75, "Liderazgo · cada trimestre", c="g-m")
     g.t(72, 114, "Outcome del trimestre", "heading-xs"); g.t(72, 133, "PM, PD y EM, con Data & Analytics", c="g-m")
     g.linea([(12, 28), (12, 50), (30, 50)]); g.linea([(48, 84), (48, 108), (66, 108)])
@@ -154,13 +159,13 @@ def cascada():
     g.nodo(195, 570, 144, 50, "n", "Design Spec y RFC", "D2 ligero")
     g.linea([(83, 640), (83, 680), (175, 680), (175, 707)]); g.linea([(267, 620), (267, 680), (175, 680)], punta=False)
     g.sobre(175, 662, "Kick-off")
-    g.caja(0, 710, 350, 188, "g-lv", 12); g.t(12, 737, "Delivery", "heading-xs"); g.t(98, 736, "D3 · Develop", "overline", "g-m")
-    D = [("Delivery board", "por construir"), ("Product Jam", "alineación"), ("Delivery Planning", "plan"), ("Dev Cycle", "construcción")]
+    g.caja(0, 710, 350, 188, "g-lv", 12); g.par(12, 737, "Delivery", "D3 · Develop", "overline", 12)
+    D = [("Delivery board", "por construir"), ("Delivery Planning", "plan"), ("Product Jam", "primera versión"), ("Dev Cycle", "construcción")]
     P = [(12, 752), (187, 752), (12, 832), (187, 832)]
     for (x, y), (a, b) in zip(P, D): g.nodo(x, y, 151, 54, "v", a, b)
     g.linea([(163, 779), (184, 779)]); g.linea([(262, 806), (262, 819), (88, 819), (88, 829)], r=5); g.linea([(163, 859), (184, 859)])
     g.linea([(175, 898), (175, 915)])
-    g.nodo(95, 918, 160, 50, "n", "Release a producción", "D4 · Deploy"); g.linea([(175, 968), (175, 985)])
+    g.nodo(95, 918, 160, 50, "n", "Release por pasos", "D4 · Deploy"); g.linea([(175, 968), (175, 985)])
     g.nodo(95, 988, 160, 50, "n", "Medir y aprender", "D5 · Deliver"); g.linea([(175, 1038), (175, 1055)])
     g.t(175, 1075, "Lo aprendido regresa", a="middle", c="g-t")
     for i, (a, b) in enumerate([("Al Outcome", "valida la estrategia"), ("A Discovery", "nuevos hallazgos"), ("A Delivery", "mejora continua")]):
@@ -291,23 +296,59 @@ def pasos():
 
 
 # ------------------------------------------------------------ 6 · Matriz de incertidumbre
-def matriz():
-    def dib(W, H, izq, nombre):
-        g = Lienzo(W); x0 = 34; y1 = H; m = 12; w2 = W - x0 - 16 - izq - m; hh = (H - 16 - m) / 2
-        g.linea([(22, y1 + 12), (22, 2)]); g.linea([(22, y1 + 12), (W - 2, y1 + 12)])
-        g.caja(x0, 12, izq, H - 12, "g-x", 12)
-        X = x0 + izq + m
-        g.caja(X, 12, w2, hh, "g-d", 12); g.caja(X, 12 + hh + m, w2, H - 12 - hh - m, "g-v", 12)
-        def cel(x, y, w, h, a, b, c1, c2):
-            ls = partir(b, w - 32); alto = 25 + len(ls) * 18; yy = y + (h - alto) / 2 + 18
-            for l in partir(a, w - 20, "heading-xs"): pass
-            g.t(x + w / 2, yy, a, "heading-xs", c1, "middle"); g.t(x + w / 2, yy + 25, b, c=c2, a="middle", w=w - 32)
-        cel(x0, 12, izq, H - 12, "No entra", "No mueve el Outcome o no hay evidencia.", "g-m", "g-m")
-        cel(X, 12, w2, hh, "Discovery", "Primero se descubre: Brief, research y Design Spec.", "g-t", "g-m")
-        cel(X, 12 + hh + m, w2, H - 12 - hh - m, "Delivery", "Directo a construir, con un D2 ligero: RFC y Design Spec.", "g-tv", "g-mv")
-        g.o.append(f'<text transform="translate(14 {H / 2 + 6:g}) rotate(-90)" class="style-caption g-t" text-anchor="middle">Incertidumbre</text>')
-        g.t(x0 + (W - x0) / 2, y1 + 36, "Impacto en el Outcome del trimestre", a="middle"); g.guarda(nombre)
-    dib(840, 300, 240, "matriz-de-incertidumbre"); dib(350, 330, 124, "matriz-de-incertidumbre-vertical")
+def rutas():
+    """Qué tanto sabemos contra qué pasa si nos equivocamos: cuatro rutas en dos carriles."""
+    D = [("Lanzar para aprender", "Versión chica, grupo chico, umbral y fecha de cierre."), ("Discovery completo", "Brief, research y Design Spec antes de construir.")]
+    V = [("Directo", "Se hace, se anota y se audita una muestra."), ("D2 ligero", "RFC y Design Spec aprobados en el Kick-off.")]
+    def cel(g, x, y, w, h, tipo, a, b):
+        g.caja(x, y, w, h, "g-" + tipo, 12)
+        c1, c2 = {"v": ("g-tv", "g-mv"), "x": ("g-m", "g-m")}.get(tipo, ("g-t", "g-m"))
+        la, lb = partir(a, w - 24, "heading-xs"), partir(b, w - 28); alto = len(la) * 25 + 4 + len(lb) * 18; yy = y + (h - alto) / 2 + 19
+        assert alto <= h - 16, (a, alto, h)
+        g.t(x + w / 2, yy, "\n".join(la), "heading-xs", c1, "middle")
+        g.t(x + w / 2, yy + len(la) * 25 + 2, "\n".join(lb), c=c2, a="middle")
+    def ejes(g, x0, y0, y1, x1, alto):
+        g.linea([(x0 - 12, y1), (x0 - 12, y0)]); g.linea([(x0 - 12, y1), (x1, y1)])
+        g.o.append(f'<text transform="translate({x0 - 20:g} {(y0 + y1) / 2:g}) rotate(-90)" class="style-caption g-t" text-anchor="middle">Incertidumbre</text>')
+    # horizontal
+    g = Lienzo(840); x0, izq, m, h, top = 34, 190, 12, 134, 30; w = (840 - x0 - izq - 2 * m - 8) / 2; y1 = top + 2 * h + m + 12
+    ejes(g, x0, 2, y1, 838, h)
+    cel(g, x0, top, izq, 2 * h + m, "x", "No entra", "No mueve el Outcome o no hay evidencia.")
+    for i, (tit, d, v) in enumerate(zip(("Fácil de arreglar", "Cuesta caro"), D, V)):
+        x = x0 + izq + m + i * (w + m); g.t(x + w / 2, 18, tit, "overline", "g-m", "middle")
+        cel(g, x, top, w, h, "d", *d); cel(g, x, top + h + m, w, h, "v", *v)
+    g.t(x0 + izq + m + w + m / 2, y1 + 24, "Qué pasa si nos equivocamos", a="middle"); g.guarda("rutas")
+    # vertical
+    g = Lienzo(350); x0, m, h, top = 34, 8, 170, 30; w = (350 - x0 - m - 6) / 2; y1 = top + 2 * h + m + 10
+    ejes(g, x0, 2, y1, 348, h)
+    for i, (tit, d, v) in enumerate(zip(("Se arregla", "Cuesta caro"), D, V)):
+        x = x0 + i * (w + m); g.t(x + w / 2, 18, tit, "overline", "g-m", "middle")
+        cel(g, x, top, w, h, "d", *d); cel(g, x, top + h + m, w, h, "v", *v)
+    g.t(x0 + w + m / 2, y1 + 24, "Qué pasa si nos equivocamos", a="middle")
+    cel(g, 0, y1 + 48, 350, 84, "x", "No entra", "No mueve el Outcome o no hay evidencia."); g.guarda("rutas-vertical")
+
+
+# ------------------------------------------- 7b · El marco, Fiel y Ephemeris
+def pinza():
+    P = [("De Cabeza, Tripa y Corazón", "Cómo se decide y quién vota."), ("Fiel", "Qué se decidió, quién y por qué."), ("Ephemeris", "Qué pasó, junto a lo que se había planeado.")]
+    F = ["el plan y el voto", "el contexto para todos"]
+    def cel(g, x, y, w, h, a, b):
+        g.caja(x, y, w, h, "g-n", 12); la, lb = partir(a, w - 28, "heading-xs"), partir(b, w - 32); alto = len(la) * 25 + 4 + len(lb) * 18; yy = y + (h - alto) / 2 + 19
+        g.t(x + w / 2, yy, "\n".join(la), "heading-xs", "g-t", "middle"); g.t(x + w / 2, yy + len(la) * 25 + 2, "\n".join(lb), c="g-m", a="middle")
+    g = Lienzo(840); w, h, s = 220, 124, 90
+    for i, (a, b) in enumerate(P): cel(g, i * (w + s), 0, w, h, a, b)
+    for i, f in enumerate(F):
+        x = w + i * (w + s); g.linea([(x + 6, h / 2), (x + s - 6, h / 2)]); ls = partir(f, s - 14)
+        g.t(x + s / 2, h / 2 - 10 - (len(ls) - 1) * 18, "\n".join(ls), c="g-t", a="middle")
+    c = lambda i: i * (w + s) + w / 2
+    g.linea([(c(2), h + 8), (c(2), h + 52), (c(0), h + 52), (c(0), h + 10)], dash=True); g.sobre(c(1), h + 52, "la deriva regresa como evidencia"); g.baja(h + 66); g.guarda("tres-piezas")
+    g = Lienzo(350); w, h, s = 268, 104, 56
+    for i, (a, b) in enumerate(P): cel(g, 82, i * (h + s), w, h, a, b)
+    for i, f in enumerate(F):
+        y = h + i * (h + s); g.linea([(82 + 20, y + 6), (82 + 20, y + s - 6)]); ls = partir(f, w - 44)
+        g.t(82 + 34, y + s / 2 + 5 - (len(ls) - 1) * 9, "\n".join(ls))
+    y = 2 * (h + s) + h / 2; g.linea([(76, y), (46, y), (46, h / 2), (74, h / 2)], dash=True)
+    g.o.append(f'<text transform="translate(34 {(y + h / 2) / 2:g}) rotate(-90)" class="style-caption g-t" text-anchor="middle">la deriva regresa como evidencia</text>'); g.guarda("tres-piezas-vertical")
 
 
 # ------------------------------------------------------------ 7 · Ejemplo del árbol
@@ -420,5 +461,5 @@ def lineas():
 
 
 if __name__ == "__main__":
-    for f in (lineas, cascada, cadencia, anatomia, solicitud, pasos, matriz, ejemplo, celula): f()
+    for f in (lineas, cascada, cadencia, anatomia, solicitud, pasos, rutas, pinza, ejemplo, celula): f()
     print(sorted(os.listdir(os.path.join(RAIZ, "graficos"))))

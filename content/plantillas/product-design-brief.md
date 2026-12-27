@@ -11,6 +11,7 @@ Abre la fase D2. Aquí Diseño dice cómo va a abordar el problema del [PRD](#/p
 | Campo | Valor |
 | --- | --- |
 | Autor | [PD · Nombre] |
+| Preparó el borrador | [Persona o agente] |
 | Revisión metodológica | [Consultor de método · Nombre] |
 | Sign-off | PM (R/A) |
 | Fecha | [Mes Año] |
@@ -93,9 +94,9 @@ _Es más específica que la hipótesis de valor del PRD. Se conecta con las apue
 
 [Qué sabemos ya: hallazgos de D1, tickets de Customer Success, entrevistas previas. Sin esto, las apuestas son adivinanzas.]
 
-- [Insight 1] · [fuente]
-- [Insight 2] · [fuente]
-- [Insight 3] · [fuente]
+- [Insight 1] · [fuente] · [confirmado / respaldado / direccional]
+- [Insight 2] · [fuente] · [...]
+- [Insight 3] · [fuente] · [...]
 
 ### 10 · Restricciones de diseño
 
@@ -133,3 +134,4 @@ _Es más específica que la hipótesis de valor del PRD. Se conecta con las apue
 - **Sin wireframes, mockups ni entidades de datos.** Todo eso va en el Spec.
 - **Apuestas escritas como hipótesis verificables.** Con la forma "creemos que X porque Y. Lo sabremos si Z". Si no, el research no las puede probar.
 - **En orden.** El Brief firmado dispara el [Plan de Investigación](#/plantillas/plan-de-investigacion), y el [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) dispara el Spec.
+- **Las apuestas las escoge PD.** Un agente te puede proponer veinte en un minuto. El trabajo está en quedarse con las cinco que, si salen mal, cambian la decisión.

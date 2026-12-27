@@ -24,12 +24,14 @@ El PM puede llevarlo aunque no sea diseñador de oficio:
 - Defiende el espacio del diseño donde el diseñador no puede estar.
 - Decide promociones, ajustes de nivel y, si llega el caso, salidas.
 - Aprueba el presupuesto de tools y el headcount.
+- Acuerda con cada diseñador qué puede hacer un agente solo en su trabajo, y revisa ese acuerdo cada trimestre.
 - Mantiene el playbook vivo y actualizado.
 
 ### Qué no hace
 
 - Revisar cada pixel de cada pantalla. Eso le quita ownership al diseñador.
 - Tomar decisiones de craft visual por el diseñador.
+- Auditar a los agentes del diseñador. Eso le toca a él, y es parte de su oficio.
 - Meterse en conversaciones entre diseñador y dev, a menos que escalen.
 - "Salvar" al diseñador del feedback difícil de los stakeholders. Lo respalda y lo prepara, pero el diseñador da la cara.
 - Micro-manage. Si el diseñador necesita supervisión hora a hora, hay un problema más de fondo y hay que hablarlo directo.
@@ -72,6 +74,8 @@ El PM puede llevarlo aunque no sea diseñador de oficio:
 ### Feedback como ritual
 
 Pocas cosas cambian tanto la cultura de un equipo de diseño como la forma de dar y recibir feedback. La meta es que sea ligero, frecuente y útil, sobre todo en equipos pequeños, donde el diseñador se puede quedar aislado.
+
+El feedback a una persona lo da una persona. Un agente te puede ayudar a ordenar los ejemplos antes de sentarte a platicar.
 
 1. **Ligero.** Mejor 5 conversaciones de 10 minutos que una pesada de 60. Con más frecuencia, ninguna se vuelve un drama.
 2. **Específico.** "Este botón se siente fuera de jerarquía" sirve. "Esta pantalla no me late" no sirve.

@@ -19,6 +19,12 @@ Producto mantiene al equipo construyendo lo correcto.
 
 **A [Desarrollo](#/desarrollo), la estructura de la mesa.** Convoca la célula, cuida el alcance, decide y sostiene la jerarquía NSM → Outcome → Oportunidad que ordena el trabajo.
 
+## Con agentes en la mesa
+
+El alcance y la prioridad llevan el voto de PM, y con agentes se piden más seguido: en una mañana pueden llegar cinco borradores listos para aprobarse. Cuida dos cosas. Que tus votos en espera quepan en el límite que se pusieron, porque si se te juntan todo el equipo se detiene contigo. Y que sigas oyendo clientes: con tantos resúmenes a la mano es fácil pasar un trimestre completo sin hablar con uno.
+
+Las reglas están en [Personas y agentes](#/personas-y-agentes).
+
 ## Lo que falta escribir
 
 | Sección | Qué iría ahí |

@@ -46,10 +46,9 @@
 <path d="M175 484L175 488Q175 492 179 492L287.833 492Q294.333 492 294.333 498.5L294.333 505" class="g-l"/>
 <path d="M289.833 500L294.333 505L298.833 500" class="g-l"/>
 <rect x="0" y="508" width="111.333" height="104" rx="8" class="g-n"/>
-<text x="55.6667" y="537.5" class="style-caption g-t" text-anchor="middle">No entiende su</text>
-<text x="55.6667" y="555.5" class="style-caption g-t" text-anchor="middle">reporte de</text>
-<text x="55.6667" y="573.5" class="style-caption g-t" text-anchor="middle">cobro</text>
-<text x="55.6667" y="591.5" class="style-caption g-m" text-anchor="middle">problema</text>
+<text x="55.6667" y="546.5" class="style-caption g-t" text-anchor="middle">No entiende su</text>
+<text x="55.6667" y="564.5" class="style-caption g-t" text-anchor="middle">reporte de cobro</text>
+<text x="55.6667" y="582.5" class="style-caption g-m" text-anchor="middle">problema</text>
 <path d="M55.6667 612L55.6667 631" class="g-l"/>
 <path d="M51.1667 626L55.6667 631L60.1667 626" class="g-l"/>
 <text x="55.6667" y="650" class="style-caption g-t" text-anchor="middle">Soluciones</text>

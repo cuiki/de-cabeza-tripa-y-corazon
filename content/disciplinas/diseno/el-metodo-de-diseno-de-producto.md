@@ -11,8 +11,8 @@ La [RACI](#/desarrollo/matriz-de-responsabilidades-raci-por-fase) del Marco de D
 | Fase | Qué hace PD | RACI |
 | --- | --- | --- |
 | D1 · Discover | Aporta evidencia directa e insights de usuarios, y se los entrega a Data & Analytics antes del Opportunity Mapping. No decide qué se construye. | R |
-| D2 · Design | Escribe el [Product Design Brief](#/plantillas/product-design-brief) al abrir la fase: define cómo abordar el problema, declara las apuestas de diseño y dispara el research. Conduce el research que las valida. Cuando el Reporte de Hallazgos cierra, escribe el [Product Design Spec](#/plantillas/product-design-spec) junto con EM, que escribe el RFC. Colabora con PM en el Kick-off y el Product Jam. | R |
-| D3 · Develop | Participa en los dos Design Reviews obligatorios. Si al cierre no se respetó el diseño, el feature no entra a Deploy. | C |
+| D2 · Design | Escribe el [Product Design Brief](#/plantillas/product-design-brief) al abrir la fase: define cómo abordar el problema, declara las apuestas de diseño y dispara el research. Conduce el research que las valida. Cuando el Reporte de Hallazgos cierra, escribe el [Product Design Spec](#/plantillas/product-design-spec) junto con EM, que escribe el RFC. Colabora con PM en el Kick-off. | R |
+| D3 · Develop | Conduce los dos Design Reviews obligatorios: el primero en el Product Jam, con la primera versión que funciona, y el segundo al cierre. Si ahí no se respetó el diseño, el feature no entra a Deploy. Decide lo que el diseño no tenía previsto. | R |
 | D4 · Deploy | Verifica que la implementación final respete el estándar de diseño antes del release. Completa la sección 3 (Design Review) del Release Checklist. | R |
 | D5 · Deliver | Analiza con datos y entrevistas si la solución necesita iteraciones. Aporta la lectura cualitativa al Impact Report. | R |
 
@@ -20,9 +20,9 @@ En D2 hay tres R, cada uno en lo suyo. PD es autor único del Brief y del Design
 
 ### Los controles que le tocan a PD
 
-- **D1→D2:** *"No se diseña nada sin evidencia."* Sin PRD aprobado no tiene caso escribir el Product Design Brief.
-- **D2→D3:** Kick-off y Product Jam. El Brief firmado dispara el research, el Reporte de Hallazgos publicado dispara el Spec, y el Spec y el RFC se aprueban en el Kick-off. Los cuatro tienen que estar publicados en la sub-página D2 antes del Kick-off. Con baja incertidumbre aplica el [D2 ligero](#/desarrollo/la-bifurcacion-discovery-vs-delivery): solo RFC y Spec.
-- **D3→D4:** Design Review doble. PD cuida la calidad de la implementación.
+- **D1→D2:** *"No se compromete una solución sin evidencia."* Sin PRD aprobado no tiene caso firmar el Product Design Brief. Prototipar para entender el problema sí se puede.
+- **D2→D3:** Kick-off. Los borradores se pueden escribir al mismo tiempo y las firmas van en orden: el Brief firmado dispara el research, el Reporte de Hallazgos publicado dispara el Spec, y el Spec y el RFC se aprueban en el Kick-off. Los cuatro tienen que estar publicados en la sub-página D2 antes del Kick-off. Con baja incertidumbre aplica el [D2 ligero](#/desarrollo/la-bifurcacion-discovery-vs-delivery): solo RFC y Spec.
+- **D3→D4:** Design Review doble. Entre uno y otro, un agente compara cada cambio contra las reglas escritas. PD cuida lo que esas reglas no alcanzan a ver.
 - **D4→D5:** está "Done" cuando los datos confirman el JTBD. PD lo declara cuando la evidencia valida la hipótesis. Entregar el diseño todavía no cuenta.
 
 ## El artefacto central: el Brief y el Design Spec
@@ -47,10 +47,10 @@ El research que PD conduce produce cuatro documentos, y todos pertenecen al [Mot
 
 | Documento | Para qué sirve | Cuándo se usa |
 | --- | --- | --- |
-| [Plan de Investigación](#/plantillas/plan-de-investigacion) | Documento padre: objetivo, metodología, reclutamiento, logística y criterios de éxito. | Se redacta en Cooldown. Sin Plan firmado no hay estudio. |
+| [Plan de Investigación](#/plantillas/plan-de-investigacion) | Documento padre: objetivo, metodología, reclutamiento, logística y criterios de éxito. | Se redacta cuando aparece la duda. Sin Plan firmado no hay estudio. |
 | [Research Brief](#/plantillas/research-brief) | Anexo del Plan para cada sesión: guion, escenarios scripted, prompts y plantilla de notas. | Antes de cada test del Plan. |
 | [Estrategia de Análisis](#/plantillas/estrategia-de-analisis) | Cómo se procesa el dato en 4 pasos: revisar, codificar, encontrar temáticas, insights. | En cuanto se cierra la ejecución. |
-| [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) | Veredicto por apuesta (PASA / AMBIGUO / NO PASA) y global (Verde / Ámbar / Rojo). | Se anexa a D2 antes del Kick-off, o a D3 antes del Product Jam. |
+| [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) | Veredicto por apuesta (PASA / AMBIGUO / NO PASA) y global (Verde / Ámbar / Rojo). | Se anexa a D2 antes del Kick-off, o a D3 antes del Checkpoint 2. |
 
 Si PD facilitó las sesiones de algo que también diseñó, el [análisis a ciegas](#/guias/analisis-ciegas) es obligatorio.
 
@@ -83,7 +83,8 @@ El Marco de Desarrollo marca el ritmo (3 ciclos mensuales por trimestre, cada un
 - **1:1 PD ↔ PM (45 min, cada 3 semanas).** La mitad es sobre el trabajo del Sprint, con prioridades y blockers. La otra mitad, sobre el crecimiento de PD contra las [rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas).
 - **Design Journal (30 min semanales, PD solo).** Un espacio bloqueado en el calendario para documentar decisiones, registrar aprendizajes y preparar la semana. Sin él, las decisiones se evaporan y no queda material para las evaluaciones trimestrales.
 - **Coaching externo (60 min, quincenal), si lo hay.** Se trabaja el progreso contra las rúbricas, se identifican gaps y se acuerdan los siguientes pasos. Si no hay coach, puede ser mentoría con un diseñador de la red, o nada.
-- **Design Reviews de D3 (checkpoints 1 y 2).** Son gates del Marco de Desarrollo. Aparecen aquí para recordar que PD ya presenta su trabajo dos veces por Sprint ante todo el equipo.
+- **Auditoría de agentes (30 min semanales), si trabajas con ellos.** PD abre la muestra de lo que sus agentes hicieron solos y la revisa con la [guía](#/guias/auditar-a-un-agente). Lo que corrige por segunda vez se vuelve regla del design system.
+- **Design Reviews de D3 (checkpoints 1 y 2).** Son parte de los controles del Marco de Desarrollo. Aparecen aquí para recordar que PD ya presenta su trabajo dos veces por Sprint ante todo el equipo.
 
 **Durante el Cooldown (1 semana)**
 
@@ -98,7 +99,7 @@ El [Marco de Desarrollo](#/desarrollo/la-cadencia-sprint-cooldown) ya le asigna 
 - **Evaluación contra rúbricas (60 min).** El progreso de PD contra las rúbricas de su nivel target. De aquí sale el PDP del siguiente trimestre.
 - **Review de [métricas](#/disciplinas/diseno/metricas) de la función (45 min).** PD, PM y el coach externo, si lo hay.
 
-En total, los rituales le toman a PD entre 4 y 5 horas por semana, contando el standup y el 1:1. Es entre el 10 y el 12% del tiempo. Con menos de 10%, PD se desconecta. Con más de 20%, deja de producir. Vale la pena monitorearlo.
+En total, los rituales le toman a PD entre 4 y 5 horas por semana, contando el standup y el 1:1, más la media hora de auditoría si trabaja con agentes. Es entre el 10 y el 12% del tiempo. Con menos de 10%, PD se desconecta. Con más de 20%, deja de producir. Vale la pena monitorearlo.
 
 ### Definition of Done del diseño
 
@@ -114,7 +115,8 @@ Un diseño está listo para handoff cuando:
 - [ ] Considera responsive (mobile, tablet, desktop) según el contexto del producto.
 - [ ] Tiene validada la accesibilidad mínima (contraste, navegación por teclado, jerarquía semántica).
 - [ ] Tiene un prototipo navegable que los devs pueden tocar.
-- [ ] Pasó el Kick-off (D2→D3) y el Product Jam (gate D3).
+- [ ] Tiene escritas las reglas para la revisión continua (sección 15 del Spec).
+- [ ] Pasó el Kick-off (D2→D3).
 
 Si falta uno, todavía no está listo. En un D2 ligero no aplican el Brief ni el Reporte. Esta lista protege la calidad y a los devs que van a implementar.
 
@@ -124,7 +126,7 @@ Es lo que se acumula: inconsistencias visuales, patrones que se contradicen, fri
 
 **Cómo se gestiona.** PD mantiene un backlog en la herramienta de gestión, con tickets etiquetados `design-debt`. Cualquiera puede abrir uno. Lleva descripción concreta, dónde aparece (pantalla o flujo), impacto (alto, medio o bajo) y esfuerzo estimado.
 
-**Cuándo se atiende.** Cada mes, en el Design Debt Review del Cooldown. PD prioriza de 3 a 5 ítems; más que eso no cabe. Si la deuda de alto impacto crece durante varios Cooldowns, PD la levanta como [red flag 5](#/desarrollo/red-flags) en la Retrospectiva de Proceso. Al cierre del trimestre presenta una página con cuántos tickets se pagaron, cuántos se acumularon y la tendencia.
+**Cuándo se atiende.** La chica, en el momento, si cabe en los límites que PD dejó escritos en [La mesa](#/plantillas/la-mesa); la puede pagar un agente solo. El resto, cada mes, en el Design Debt Review del Cooldown. PD prioriza de 3 a 5 ítems; más que eso no cabe. Si la deuda de alto impacto crece durante varios Cooldowns, PD la levanta como [red flag 5](#/desarrollo/red-flags) en la Retrospectiva de Proceso. Al cierre del trimestre presenta una página con cuántos tickets se pagaron, cuántos se acumularon y la tendencia.
 
 **Quién decide.** Si el esfuerzo es bajo o medio, PD decide y ejecuta. Si es alto o toca otras áreas (Eng, copy, branding), va al Opportunity Mapping con su evidencia de impacto, como cualquier iniciativa.
 
@@ -159,14 +161,14 @@ Cuando el equipo madura, PD puede diseñar Planes para otros equipos y enseñarl
 | Fase | Research que PD facilita o conduce | Documento que produce |
 | --- | --- | --- |
 | D1 · Discover | Evidencia cualitativa (entrevistas, análisis de tickets, observaciones directas), consolidada antes del Opportunity Mapping. | Hallazgos en D1 (PRD). |
-| D2 · Design | Concept test del prototipo, si la iniciativa lo requiere. | Reporte de Hallazgos anexo a D2 antes del Kick-off. |
-| D3 · Develop | Prueba de usabilidad async cuando aplique, antes del Product Jam. | Reporte de Hallazgos en D3. |
+| D2 · Design | Concept test del prototipo, o una versión chica con un grupo chico, según la [ruta](#/desarrollo/la-bifurcacion-discovery-vs-delivery). | Reporte de Hallazgos anexo a D2 antes del Kick-off. |
+| D3 · Develop | Prueba de usabilidad async cuando aplique, con la primera versión que funcione y antes del Checkpoint 2. | Reporte de Hallazgos en D3. |
 | D4 · Deploy | Validación con beta users, si la iniciativa lo requiere. | Notas de validación en el Release Checklist. |
 | D5 · Deliver | Lectura cualitativa del uso real. | Sección cualitativa del Impact Report. |
 
 No todas las iniciativas piden research formal en cada fase. Aplica el principio del Motor de Evidencia: *"justo la investigación necesaria"*.
 
-**Cuándo se hace.** En el Cooldown, PD redacta Planes, revisa hallazgos acumulados y consolida insights con Data & Analytics. En el Sprint ejecuta los estudios. Un Plan redactado a mitad de Sprint casi siempre es research solution-first ([anti-patrón §9.1](#/evidencia/anti-patrones-y-red-flags)).
+**Cuándo se hace.** El Plan se escribe cuando aparece la duda y se firma antes de reclutar. En el Sprint PD ejecuta los estudios, y en el Cooldown revisa hallazgos acumulados y consolida insights con Data & Analytics. Si el Plan describe la solución antes que la pregunta, es research solution-first ([anti-patrón §9.1](#/evidencia/anti-patrones-y-red-flags)) y se devuelve.
 
 **Cuando PD facilita algo que él diseñó** hay sesgo de confirmación. Tres medidas obligatorias lo mitigan ([§5.3](#/evidencia/ejecucion)):
 
@@ -184,9 +186,11 @@ No todas las iniciativas piden research formal en cada fase. Aplica el principio
 
 ### Red Flags y Protocolo de Urgencias
 
-De las 15 [Red Flags](#/desarrollo/red-flags) del Marco de Desarrollo, dos le tocan directo a Diseño:
+De las 21 [Red Flags](#/desarrollo/red-flags) del Marco de Desarrollo, cuatro le tocan directo a Diseño:
 
 - **Red Flag 5:** *"La deuda técnica y de diseño están siempre fuera de scope."* El Design Debt Review mensual le da a la deuda de diseño su propia ventana, para que no compita con los features.
-- **Red Flag 12:** *"Alguien va directo a otra área a solicitar cambios sin pasar por el proceso."* PD manda esas solicitudes al Opportunity Mapping: *"Está interesante, llévala al próximo OST."* No se acepta trabajo de diseño fuera de un Initiative Spec.
+- **Red Flag 12:** *"Alguien va directo a otra área a solicitar cambios sin pasar por el proceso."* PD manda esas solicitudes al Opportunity Mapping: *"Está interesante, llévala al próximo OST."* No se acepta trabajo de diseño fuera de un Initiative Spec, salvo lo que cabe en la ruta Directo.
+- **Red Flag 18:** *"Nadie del equipo ha oído a un usuario en lo que va del trimestre."* PD facilita el research, así que le toca notarlo primero y agendar la siguiente sesión.
+- **Red Flag 21:** *"La misma corrección se le ha hecho a un agente tres veces."* Si es de diseño, la regla que falta la escribe PD.
 
 El [Protocolo de Urgencias](#/desarrollo/protocolo-de-urgencias) tiene criterios estrictos. Cuando aplica, PD puede brincarse partes de la Definition of Done (por ejemplo, el concept test) si el resto del equipo está de acuerdo. En el siguiente Cooldown hay post-mortem obligatorio, para ver si la urgencia era real o si falló un proceso interno.

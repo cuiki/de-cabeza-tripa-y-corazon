@@ -565,6 +565,14 @@ body.resizing { cursor: col-resize; user-select: none; }
 .l-lanes li h3 { margin-bottom: 4px; }
 .l-note { max-width: 44rem; margin-top: 40px !important; padding: 20px 24px; border-radius: 14px; background: var(--sunk); }
 
+.l-aside { margin-top: 20px !important; color: var(--muted); }
+.l-ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 48px; }
+.l-ways li { display: grid; gap: 12px; align-content: start; padding-top: 24px; border-top: 1px solid var(--line); }
+.l-skills li { display: grid; grid-template-columns: 3fr 9fr; gap: 4px 24px; align-items: baseline; padding-block: 20px; border-top: 1px solid var(--line); }
+.l-skills li:first-child { padding-top: 6px; border: 0; }
+.l-lead { margin: 16px 0 32px !important; }
+.l-soon { display: block; width: fit-content; margin-top: 12px; padding: 2px 12px; border-radius: 99px; background: var(--sunk); color: var(--muted); }
+
 .l-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .l-steps li { --c: var(--solid); position: relative; padding: 52px 24px 0 0; }
 .l-steps li:nth-child(-n+2) { --c: var(--accent); }
@@ -639,6 +647,8 @@ body.resizing { cursor: col-resize; user-select: none; }
   .l-hero { padding: 40px 0 48px; }
   .grafico.pistas { margin-top: 48px; }
   .l-lanes .lane { max-width: 300px; }
+  .l-ways, .l-skills li { grid-template-columns: minmax(0, 1fr); }
+  .l-ways { gap: 32px; }
   .l-steps { grid-template-columns: minmax(0, 1fr); }
   .l-steps li { padding: 0 0 32px 44px; }
   .l-steps li::before { top: 4px; bottom: -4px; left: 7px; right: auto; width: 8px; height: auto; border-radius: 0 !important; }

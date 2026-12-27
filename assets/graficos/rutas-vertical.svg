@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 352 522">
+<path d="M22 388L22 2" class="g-l"/>
+<path d="M17.5 7L22 2L26.5 7" class="g-l"/>
+<path d="M22 388L348 388" class="g-l"/>
+<path d="M343 383.5L348 388L343 392.5" class="g-l"/>
+<text transform="translate(14 195) rotate(-90)" class="style-caption g-t" text-anchor="middle">Incertidumbre</text>
+<text x="109.5" y="18" class="style-overline g-m" text-anchor="middle">Se arregla</text>
+<rect x="34" y="30" width="151" height="170" rx="12" class="g-d"/>
+<text x="109.5" y="58.5" class="style-heading-xs g-t" text-anchor="middle">Lanzar</text>
+<text x="109.5" y="83.5" class="style-heading-xs g-t" text-anchor="middle">para</text>
+<text x="109.5" y="108.5" class="style-heading-xs g-t" text-anchor="middle">aprender</text>
+<text x="109.5" y="135.5" class="style-caption g-m" text-anchor="middle">Versión chica,</text>
+<text x="109.5" y="153.5" class="style-caption g-m" text-anchor="middle">grupo chico,</text>
+<text x="109.5" y="171.5" class="style-caption g-m" text-anchor="middle">umbral y fecha de</text>
+<text x="109.5" y="189.5" class="style-caption g-m" text-anchor="middle">cierre.</text>
+<rect x="34" y="208" width="151" height="170" rx="12" class="g-v"/>
+<text x="109.5" y="270.5" class="style-heading-xs g-tv" text-anchor="middle">Directo</text>
+<text x="109.5" y="297.5" class="style-caption g-mv" text-anchor="middle">Se hace, se anota y</text>
+<text x="109.5" y="315.5" class="style-caption g-mv" text-anchor="middle">se audita una</text>
+<text x="109.5" y="333.5" class="style-caption g-mv" text-anchor="middle">muestra.</text>
+<text x="268.5" y="18" class="style-overline g-m" text-anchor="middle">Cuesta caro</text>
+<rect x="193" y="30" width="151" height="170" rx="12" class="g-d"/>
+<text x="268.5" y="80" class="style-heading-xs g-t" text-anchor="middle">Discovery</text>
+<text x="268.5" y="105" class="style-heading-xs g-t" text-anchor="middle">completo</text>
+<text x="268.5" y="132" class="style-caption g-m" text-anchor="middle">Brief, research y</text>
+<text x="268.5" y="150" class="style-caption g-m" text-anchor="middle">Design Spec antes</text>
+<text x="268.5" y="168" class="style-caption g-m" text-anchor="middle">de construir.</text>
+<rect x="193" y="208" width="151" height="170" rx="12" class="g-v"/>
+<text x="268.5" y="270.5" class="style-heading-xs g-tv" text-anchor="middle">D2 ligero</text>
+<text x="268.5" y="297.5" class="style-caption g-mv" text-anchor="middle">RFC y Design Spec</text>
+<text x="268.5" y="315.5" class="style-caption g-mv" text-anchor="middle">aprobados en el</text>
+<text x="268.5" y="333.5" class="style-caption g-mv" text-anchor="middle">Kick-off.</text>
+<text x="189" y="412" class="style-caption g-t" text-anchor="middle">Qué pasa si nos equivocamos</text>
+<rect x="0" y="436" width="350" height="84" rx="12" class="g-x"/>
+<text x="175" y="473.5" class="style-heading-xs g-m" text-anchor="middle">No entra</text>
+<text x="175" y="500.5" class="style-caption g-m" text-anchor="middle">No mueve el Outcome o no hay evidencia.</text>
+</svg>

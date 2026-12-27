@@ -84,6 +84,19 @@ Cada equipo pone una habilidad:
 
 Product Design facilita el motor y es dueño del proceso de investigación. Las demás áreas aportan evidencia, y el facilitador la organiza y la convierte en insights.
 
+## Qué hace un agente aquí
+
+Un agente puede leer todos los tickets del trimestre en lo que tú abres el primero. Eso cambia cuánta evidencia alcanzas a revisar. Lo que cuenta como evidencia sigue igual.
+
+| Etapa | El agente ayuda a | Le toca a una persona |
+| --- | --- | --- |
+| Planear | Escribir el borrador del Plan, buscar qué estudio ya contestó algo parecido, señalar una apuesta sin umbral | Escoger la decisión que se quiere tomar y firmar el Plan |
+| Ejecutar | Agendar, transcribir, tomar notas con permiso del participante | Hablar con la gente y observar |
+| Analizar | Ordenar, etiquetar, contar, buscar lo que contradice la hipótesis | Interpretar, y revisar que cada conclusión llegue a su dato |
+| Comunicar | Armar el borrador del Reporte | Presentarlo, discutirlo y decidir |
+
+Una regla no tiene excepciones: **lo que genera una IA no cuenta como fuente.** Está explicada en [Fundamentos](#/evidencia/fundamentos), §1.7.
+
 ## Contenido
 
 El Motor de Evidencia tiene catorce secciones, cada una en su página:

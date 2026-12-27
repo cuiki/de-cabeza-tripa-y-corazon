@@ -88,6 +88,26 @@ Una solicitud de usuario o de cualquier área que todavía no tiene evidencia su
 
 > **Señal de alerta:** Cuando alguien lleva una solicitud directamente a Product Design o Engineering sin pasar por este proceso de clasificación, es la [red flag 12](#/desarrollo/red-flags).
 
+## Voto
+
+La decisión que toma una persona con su nombre. En la matriz RACI es la A. Un voto completo dice en qué se apoya, a qué compromete y a quién afecta. Se explica en [Personas y agentes](#/personas-y-agentes).
+
+## Agente
+
+Una IA que recibe un objetivo, hace varios pasos por su cuenta y entrega un resultado. Trabaja para una persona del equipo, que responde por lo que hace. Puede trabajar **solo**, **con voto** o ayudando en algo que le toca a una persona.
+
+## Ruta
+
+El camino que toma una iniciativa según lo que sabemos y lo que cuesta equivocarse. Son cuatro: Directo y D2 ligero (carril Delivery), Lanzar para aprender y Discovery completo (carril Discovery). Están en [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
+
+## Deriva
+
+La diferencia entre lo planeado y lo que pasó. Se registra en el [Cierre de ciclo](#/plantillas/cierre-de-ciclo) para entenderla. Una deriva con una buena razón es aprendizaje, y una que nadie decidió es una alerta.
+
+## Retirar
+
+Quitar del producto algo que ya no se usa, no resuelve el problema o cuesta más de lo que da. Es uno de los tres resultados posibles del voto de cierre: sigue, se ajusta o se retira.
+
 ## Scope Creep
 
 Es la expansión sin control de los requisitos de una iniciativa que ya empezó, sin ajustar presupuesto, tiempo ni recursos. Pasa cuando se agregan tareas o características sin aprobación, y termina en retrasos, sobrecostos y un equipo cansado.

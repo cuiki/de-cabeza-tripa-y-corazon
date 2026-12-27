@@ -2,18 +2,23 @@
 
 *Plantilla de Producto · fase D1*
 
-El PRD (Product Requirements Document) define **el problema y qué debe lograr la solución**. Es la sub-página D1 del [Initiative Spec](#/plantillas/initiative-spec). Sin PRD aprobado no se diseña nada.
+El PRD (Product Requirements Document) define **el problema y qué debe lograr la solución**. Es la sub-página D1 del [Initiative Spec](#/plantillas/initiative-spec). Sin PRD aprobado no se compromete ningún diseño.
 
 | | |
 | --- | --- |
 | Quién lo aprueba | PM, que también es su autor principal |
-| Quién aporta | Data & Analytics ayuda a redactarlo · PD y Customer Success llevan evidencia · EM informa límites técnicos |
+| Quién aporta | Data & Analytics ayuda a redactarlo · PD y Customer Success llevan evidencia · EM informa límites técnicos · un agente puede preparar el borrador |
 | Cuándo se escribe | Al aprobarse la iniciativa en el [Opportunity Mapping](#/plantillas/opportunity-solution-tree) |
 | Qué dispara | El [Product Design Brief](#/plantillas/product-design-brief), o el [RFC](#/plantillas/rfc) y el [Design Spec](#/plantillas/product-design-spec) si la incertidumbre es baja |
 
-> **Regla:** el PRD describe el problema, y la solución se queda fuera. Si menciona componentes de UI, pantallas o tecnologías, está invadiendo el dominio de PD o de EM.
+> **Regla:** el PRD describe el problema, y la solución se queda fuera. Si menciona componentes de UI, pantallas o tecnologías, está invadiendo el dominio de PD o de EM. Revísalo con más cuidado si lo escribió un agente, que suele llegar a la solución en el segundo párrafo.
 
 <!-- plantilla -->
+
+| Campo | Valor |
+| --- | --- |
+| Preparó el borrador | [Persona o agente] |
+| Aprueba (PM) | [Nombre] · [AAAA-MM-DD] |
 
 ## 1 · Contexto
 
@@ -27,9 +32,13 @@ _El trabajo que el usuario intenta resolver, en el formato de Alan Klement._
 
 ## 3 · Evidencia
 
-| Fuente | Tipo | Dato concreto | Fecha |
-| --- | --- | --- | --- |
-| [De dónde sale] | [Cuantitativa / Cualitativa] | [El dato, sin conclusiones] | [AAAA-MM-DD] |
+_Cada fuente es una persona, un registro o una medición. Lo que genera una IA no va en esta tabla. Las etiquetas de firmeza están en [Análisis](#/evidencia/analisis), §6.7._
+
+| Fuente | Tipo | Dato concreto | Fecha | Firmeza |
+| --- | --- | --- | --- | --- |
+| [De dónde sale, con link] | [Cuantitativa / Cualitativa] | [El dato, sin conclusiones] | [AAAA-MM-DD] | [Confirmado / Respaldado / Direccional / Supuesto] |
+
+**A quién oímos:** [quién del equipo habló con alguien que vive este problema, y cuándo.]
 
 **Lo que estos datos no prueban:** [límites de la evidencia: muestra, método, lo que todavía es suposición.]
 
@@ -98,14 +107,15 @@ _Lo que no debe empeorar mientras mejora lo demás._
 ## 10 · Definition of Ready · gate D1 → D2
 
 - [ ] Hipótesis causal redactada y anclada al Outcome del trimestre
-- [ ] Evidencia confirmada con al menos dos fuentes independientes
+- [ ] Evidencia confirmada con al menos dos fuentes independientes, y ninguna es la respuesta de una IA
+- [ ] Quien aprueba ya oyó a alguien que vive el problema
 - [ ] JTBD escrito
 - [ ] Requerimientos de producto y alcance definidos
 - [ ] Supuestos críticos identificados, con su forma de validarlos
 - [ ] Criterios de éxito con línea base, meta y evento de analytics
 - [ ] Contramétrica y enfoque de medición definidos
 - [ ] RICE Score calculado en la página raíz del Initiative Spec
-- [ ] PM define el carril y aprueba el paso a D2
+- [ ] PM define el carril y la ruta, y aprueba el paso a D2
 
 ---
 

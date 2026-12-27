@@ -25,6 +25,12 @@ flowchart LR
     class H acento;
 ```
 
+## Con agentes en la mesa
+
+Un agente puede dar la primera respuesta y clasificar todos los tickets. Con eso Soporte tiene tiempo para las conversaciones que enseñan algo, siempre que no se quede leyendo solo el resumen. Cada semana, alguien de esta disciplina lee completas algunas conversaciones que atendió el agente, contesta en persona a quien ya se cansó de repetirlo y lleva a la mesa lo que el conteo no dice.
+
+Las reglas están en [Personas y agentes](#/personas-y-agentes).
+
 ## Lo que falta escribir
 
 | Sección | Qué iría ahí |

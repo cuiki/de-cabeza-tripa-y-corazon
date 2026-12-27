@@ -12,7 +12,8 @@ Define cómo se van a procesar los datos del estudio. Se escribe apenas termina 
 | --- | --- |
 | Estudio | [Nombre] |
 | Owner análisis | [Nombre] |
-| Observador / análisis a ciegas | [Nombre] |
+| Observador / análisis a ciegas | [Nombre, o agente con las condiciones de 4.3] |
+| Qué hace un agente | [Nada / Ordenar y etiquetar / Segundo codificador / Borrador del reporte] |
 | Sesiones a analizar | [N] |
 | Ventana de análisis | [Fecha inicio a fecha fin · típicamente 2 días] |
 | Output esperado | [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) anexado al [Initiative Spec](#/desarrollo/el-initiative-spec) D[#] |
@@ -79,6 +80,8 @@ Cada observación lleva cinco campos: Tipo, Apuesta, Valencia, Descriptor y Time
 > **Por qué se hace:** si el facilitador también diseñó la solución, tiene sesgo de confirmación. El observador no lo tiene.
 >
 > **Si no hay observador:** haz una auto-revisión a las 24 horas. Codifica todo sin ver las notas que tomaste en la sesión y luego compara.
+>
+> **Si el segundo codificador es un agente:** dale las transcripciones y las definiciones de los códigos. No le digas quién diseñó la solución, qué esperan encontrar ni cómo etiquetaste tú. Pídele que marque lo que no cabe en ningún código. El porqué está en [Análisis](#/evidencia/analisis), §6.4.
 
 #### 4.4 Output del Paso 2
 
@@ -117,6 +120,7 @@ Al terminar el Paso 3 deberías tener una lista de [12 a 25] hallazgos triangula
 
 #### 5.5 Output del Paso 3
 
+- Cada hallazgo con su firmeza: confirmado, respaldado o direccional.
 - Lista de hallazgos formulados, con N específico y triangulación.
 - Hoja de "Análisis por Apuesta" con conteos cuantitativos.
 

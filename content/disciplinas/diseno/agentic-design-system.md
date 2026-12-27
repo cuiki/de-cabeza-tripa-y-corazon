@@ -53,6 +53,8 @@ Morales ordena la madurez en tres pasos, que llama ARC. Cada uno necesita el ant
 | Reportar (*Report*) | Analiza patrones, encuentra deuda y dice qué se está desviando | Validado en su proyecto |
 | Componer (*Compose*) | Detecta la desviación y la corrige | Futuro |
 
+En los términos del marco, auditar y reportar los puede hacer un agente [solo](#/personas-y-agentes): se deshacen, nadie de afuera los ve y hay reglas escritas. Corregir también, cuando el arreglo es chico y cabe en los límites que PD dejó en [La mesa](#/plantillas/la-mesa). Cambiar la regla lleva el voto de PD.
+
 ### Dos preguntas distintas al revisar
 
 - **¿Existe?** Revisa que el valor usado esté en el sistema. Un color escrito a mano no pasa.
@@ -77,7 +79,7 @@ Sin ese ciclo, el sistema repite el mismo error con mucha consistencia.
 
 **Con [Evidencia](#/evidencia).** Una regla de diseño es una hipótesis sobre lo que le funciona a la gente. Anota de dónde salió: un estudio, una prueba o el criterio de alguien. Cuando la evidencia cambia, la regla también.
 
-**Con [Desarrollo](#/desarrollo).** Construir el sistema es una iniciativa y compite por capacidad como cualquier otra: pasa por el [Opportunity Mapping](#/plantillas/opportunity-solution-tree), tiene su [Initiative Spec](#/plantillas/initiative-spec) y cierra con su [Impact Report](#/plantillas/impact-report). Lo que sigue (componentes nuevos, ajustes, retiros) se atiende en los Cooldowns, junto al [Design Debt Review](#/guias/design-debt-review).
+**Con [Desarrollo](#/desarrollo).** Construir el sistema es una iniciativa y compite por capacidad como cualquier otra: pasa por el [Opportunity Mapping](#/plantillas/opportunity-solution-tree), tiene su [Initiative Spec](#/plantillas/initiative-spec) y cierra con su [Impact Report](#/plantillas/impact-report). Lo que sigue (componentes nuevos, ajustes, retiros) se atiende en los Cooldowns, junto al [Design Debt Review](#/guias/design-debt-review). Las desviaciones chicas se corrigen cuando aparecen.
 
 **Con [Disciplinas](#/disciplinas).** Vive en la costura entre Diseño e Ingeniería. Diseño decide las reglas, e Ingeniería decide dónde viven y cómo se revisan en cada cambio.
 

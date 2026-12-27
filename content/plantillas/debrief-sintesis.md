@@ -61,7 +61,7 @@ _Cuando terminen todas las sesiones, júntate con quien tomó notas y trabajen l
 
 ### Top 5 insights
 
-_Algo que se repitió en al menos 2 a 3 sesiones. Las anécdotas sueltas no cuentan._
+_Algo que se repitió en al menos 3 sesiones. Lo que salió en una o dos se anota aparte, como observación aislada._
 
 1. ej. Los administradores **no distinguen claramente entre "Espacios comunes" y "Zonas"**; usan los términos indistintamente. Riesgo: la futura unificación con el módulo de Actividades se va a romper conceptualmente si no resolvemos el etiquetado primero.
 2. ej. El personal de mantenimiento **no abre apps en su celular durante el día**; usa WhatsApp. Cualquier flujo nuevo que dependa de que el personal entre a la app arranca en contra.
@@ -96,7 +96,8 @@ _Hallazgos que no se resuelven con un cambio cosmético y deberían ser una Oppo
 
 ## Anexo · Tips para hacer una buena síntesis
 
-- **Cuenta cuántas veces se repitió un hallazgo.** Si es 1 sesión, es anécdota. 2 a 3, es señal. 4+ con perfiles distintos, ya es un insight.
+- **Cuenta cuántas veces se repitió.** En 1 sesión es anécdota y en 2 es una señal que hay que seguir. Con 3 o más ya es un hallazgo, y se vuelve insight cuando le agregas la interpretación y qué implica.
+- **Escribe primero tus impresiones y después lee las del agente.** Si tienes una IA tomando notas, su resumen llega antes de que cierres la videollamada. Lo que se te quedó a ti se pierde si lo lees primero.
 - **Separa lo que la persona dijo de lo que tú interpretas.** Cita textual ↔ tu lectura.
 - **No mezcles las ganas de validar tu hipótesis con el dato.** Si la sesión la contradijo, escríbelo igual.
 - **Cierra con acciones.** El stakeholder lee dos cosas: los insights y los próximos pasos. No lo hagas buscar el "¿y entonces qué?".

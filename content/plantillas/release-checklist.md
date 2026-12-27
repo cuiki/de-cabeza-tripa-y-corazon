@@ -6,6 +6,10 @@
 
 Es la lista de lo que tiene que estar hecho antes de un release a producción. Qué es el feature ya está explicado en el [Initiative Spec](#/desarrollo/el-initiative-spec).
 
+Un agente puede correr las revisiones, juntar la evidencia y dejar listos los borradores de las guías. Las confirmaciones las da una persona.
+
+**Lo que va por la ruta [Directo](#/desarrollo/la-bifurcacion-discovery-vs-delivery) no usa esta lista.** Le basta su línea en la bitácora y su muestra de auditoría.
+
 ## Cómo se clasifica el release
 
 Cada release se define por dos dimensiones independientes, que Data & Analytics y PM acuerdan durante el Kick-off de D4. Ambas deben quedar registradas en el Initiative Spec desde ese momento.
@@ -27,11 +31,24 @@ Define qué validaciones técnicas adicionales aplican. No tiene que ver con los
 | Clasificación | Cuándo aplica |
 | --- | --- |
 | Estándar | La mayoría de releases. Solo aplica la sección técnica base |
-| Datos Críticos | El release toca pagos, cobro de cuotas, facturación o cualquier dato financiero del administrador |
+| Datos Críticos | El release toca pagos, cobro de cuotas, facturación o cualquier dato financiero del administrador, datos personales o algo legal. También si no se puede deshacer |
 
 > **Ejemplo de combinación:** Un bugfix que corrige un error en el cálculo de recargos por cuota vencida es **Silent Release + Datos Críticos**: no lleva materiales de comunicación, pero sí validaciones adicionales de integridad de datos.
 
 > **Quién decide:** Data & Analytics y PM definen ambas dimensiones durante el Kick-off de D4. La decisión se registra en el campo "Tipo de release" del Initiative Spec. Sin este campo completado, el release no puede avanzar.
+
+## Cómo se abre
+
+Todo release se abre por pasos: primero al equipo, luego a un grupo chico y al final a todos. Entre un paso y otro se espera a que haya algo que ver.
+
+| | Estándar | Datos Críticos |
+| --- | --- | --- |
+| **Paso 1 · Al equipo, en staging** | Lo abre EM o un agente | Lo abre EM |
+| **Paso 2 · A un grupo chico que aceptó probar** | Lo abre EM, o un agente si se puede deshacer hoy | Lo aprueban PM y EM |
+| **Qué se espera antes del paso 3** | Que el grupo haya completado la tarea y no haya errores graves | Lo mismo, más un ciclo de cobro completo con los números revisados |
+| **Paso 3 · A todos** | Lo aprueba PM. En Silent Release basta EM | Lo aprueba PM, con las confirmaciones de EM y Data & Analytics |
+
+Cuánta gente es un grupo chico está en [La mesa](#/plantillas/la-mesa).
 
 <!-- plantilla -->
 
@@ -44,6 +61,9 @@ Estos campos se completan al inicio de D4 y no cambian:
 - **Nivel de Lanzamiento:** Full Launch / Soft Launch / Silent Release
 - **Clasificación de Riesgo:** Estándar / Datos Críticos
 - **Responsable del release:**
+- **Quién lo sostiene después:**
+- **Fecha para decidir si sigue, se ajusta o se retira:**
+- **Grupo chico del paso 2:** _(quiénes son, cuántos, y que ya saben que están probando)_
 - **Fecha de deploy a staging:** _(registrada en la herramienta de gestión por EM al hacer el deploy)_
 - **URL de staging:** _(la registra EM en la herramienta de gestión; ahí Customer Success, Data & Analytics y PD prueban el feature)_
 - **Fecha límite de materiales Customer Success / Data & Analytics / PD:**
@@ -62,7 +82,7 @@ Estos campos se completan al inicio de D4 y no cambian:
 - [ ] QA de datos completado: los datos calculados son correctos, además de verse bien
 - [ ] Eventos de analytics instrumentados según lo definido en el PRD
 - [ ] Data & Analytics validó los eventos de analytics en staging
-- [ ] Plan de rollback definido y documentado en la herramienta de gestión
+- [ ] Plan de rollback documentado en la herramienta de gestión, y alguien ya lo probó en staging
 - [ ] Sin degradación de performance en módulos existentes
 
 ## Sección 2 · Datos Críticos _(solo si la Clasificación de Riesgo es "Datos Críticos")_
@@ -74,12 +94,14 @@ Estos campos se completan al inicio de D4 y no cambian:
 - [ ] Confirmación de que los cálculos son correctos, además de "verse bien"
 - [ ] ADR redactado si hubo cambios en el modelo de datos
 - [ ] Customer Success probó casos de uso críticos con datos reales en staging (usando la URL registrada en la herramienta de gestión)
+- [ ] Ningún agente puede mover dinero, borrar datos ni avisarles a los usuarios sin una persona
 
 ## Sección 3 · Design Review _(siempre aplica)_
 
 **Responsable: PD**
 
-- [ ] Checkpoint 1 completado (mitad del Sprint): desviaciones detectadas y corregidas
+- [ ] Checkpoint 1 completado (en el Product Jam): desviaciones detectadas y corregidas
+- [ ] Lista de la revisión continua sin pendientes, o con los pendientes aceptados como deuda
 - [ ] Checkpoint 2 completado (cierre de D3): implementación final aprobada contra el diseño aprobado
 
 ## Sección 4 · Materiales Customer Success _(aplica en Full Launch y Soft Launch)_
@@ -123,13 +145,13 @@ _Una página para quien va a probar el feature en staging sin haber estado en el
 
 ## Cadena de Aprobación
 
-La aprobación del release requiere tres confirmaciones documentadas en la herramienta de gestión, **en este orden**. Sin la confirmación anterior, la siguiente no puede ocurrir.
+Abrir a todos requiere tres confirmaciones documentadas en la herramienta de gestión. **Las dos primeras se pueden dar al mismo tiempo. La de PM va al final**, con las otras dos enfrente. En un Silent Release de riesgo Estándar basta la primera.
 
 ### 1 · EM confirma los checkboxes técnicos
 
 EM confirma en la herramienta de gestión que todos los ítems de la Sección Técnica Base están completados, y los de Datos Críticos si aplica. La confirmación debe incluir evidencia: capturas de staging, resultado de tests, registro del plan de rollback.
 
-> Sin evidencia adjunta, la confirmación no es válida.
+> Sin evidencia adjunta, la confirmación no es válida. Un agente la puede juntar. EM la abre y la firma.
 
 ### 2 · Data & Analytics confirma los materiales
 
@@ -158,11 +180,20 @@ Solo después de recibir las confirmaciones documentadas de EM y Data & Analytic
 | Hito | Timing sugerido |
 | --- | --- |
 | Definición de Nivel de Lanzamiento y Clasificación de Riesgo | Kick-off de D4, antes de producir materiales |
-| Deploy a staging + URL registrada en la herramienta de gestión por EM | Al menos 3 semanas antes del release a producción |
-| Checkpoint 1 [Design Review](#/guias/design-review) (PD) | Semana 2 del Sprint (mitad) |
+| Checkpoint 1 [Design Review](#/guias/design-review) (PD) | En el Product Jam, a más tardar a la mitad del Sprint |
 | Checkpoint 2 Design Review (PD) | Semana 3 del Sprint (antes de entrar a D4) |
-| Fecha límite de materiales Customer Success / Data & Analytics / PD | Al menos 5 días hábiles antes del release a producción |
-| Confirmación de EM con evidencia | Al menos 3 días hábiles antes del release |
-| Confirmación de Data & Analytics con evidencia | Al menos 2 días hábiles antes del release |
-| Aprobación de PM | Al menos 1 día hábil antes del release |
-| Release a producción | Fecha fija; no se mueve sin aprobación de PM |
+| Deploy a staging + URL registrada en la herramienta de gestión por EM | En cuanto pasa el Checkpoint 2 |
+| Confirmaciones de EM y de Data & Analytics, con evidencia | Al mismo tiempo, cuando el paso 2 terminó bien |
+| Aprobación de PM | Al menos 1 día hábil antes de abrir a todos |
+| Release a todos | Fecha fija; no se mueve sin aprobación de PM |
+
+Cuánto tiempo pasa entre staging y abrir a todos depende de a quién le llega. Son puntos de partida:
+
+| Tipo de release | Desde staging hasta abrir a todos | Materiales listos |
+| --- | --- | --- |
+| Silent Release · Estándar | El mismo día, si la sección técnica está completa | No aplica |
+| Soft Launch · Estándar | 3 días hábiles, con el grupo chico usándolo | 1 día hábil antes |
+| Full Launch · Estándar | 2 semanas: una con el grupo chico y otra para que la gente se entere | 5 días hábiles antes |
+| Cualquiera con Datos Críticos | Lo que toque arriba, más un ciclo de cobro completo en el grupo chico | 5 días hábiles antes |
+
+Si Customer Success necesita más para prepararse, manda lo que diga Customer Success. Que un agente ya tenga escrita la guía no quiere decir que el equipo de soporte ya la sepa explicar.

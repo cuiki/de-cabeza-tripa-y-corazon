@@ -6,17 +6,19 @@
 
 Es el documento que cierra el ciclo de una iniciativa. Lanzar no es terminar: en el [Marco de Desarrollo](#/desarrollo), una iniciativa está "Done" cuando podemos responder con datos si resolvió el problema que la originó y si el Outcome del trimestre se movió hacia donde esperábamos.
 
-Va en la sub-página D5 del [Initiative Spec](#/desarrollo/el-initiative-spec) de cada iniciativa.
+Va en la sub-página D5 del [Initiative Spec](#/desarrollo/el-initiative-spec) de cada iniciativa y termina con un voto: lo que lanzamos **sigue, se ajusta o se retira**.
 
 ## ¿Quién lo produce?
 
 | Rol | Responsabilidad |
 | --- | --- |
 | Data & Analytics | Coordina el proceso, extrae métricas cuantitativas y produce el documento |
-| PM | Evalúa si el impacto justifica la inversión y decide si la iniciativa requiere iteración |
+| PM | Evalúa si el impacto justifica la inversión y vota si la solución sigue, se ajusta o se retira |
 | PD | Apoya el análisis si hay datos de experiencia o usabilidad que interpretar |
 | EM | Apoya si hay datos técnicos o de performance relevantes |
 | Customer Success | Aporta feedback cualitativo y satisfacción del administrador |
+
+Un agente puede traer los números, llenar las tablas y escribir el borrador. El análisis de la sección 5 lo revisa Data & Analytics, siguiendo tres conclusiones hasta su dato.
 
 ## ¿Cuándo se hace?
 
@@ -41,6 +43,7 @@ El enfoque de medición **se define en el Opportunity Mapping (D1)** para cada i
 - Fecha del reporte:
 - Responsable (Data & Analytics):
 - Enfoque de medición: Continuo / Periódico
+- Preparó el borrador: [persona o agente]
 
 ### Resumen
 
@@ -98,7 +101,8 @@ _Insights de Customer Success: qué dicen los administradores sobre el feature e
 ### 7 · Conclusiones y recomendaciones
 
 - **¿Se cumplió la hipótesis?** Sí / Parcialmente / No
-- **¿Requiere iteración?** Sí / No. Si sí, ¿de qué tipo y cuándo?
+- **¿Qué recomienda este reporte?** Que siga / que se ajuste (en qué y cuándo) / que se retire
+- **¿Qué cuesta sostenerlo?** Horas de personas al mes en soporte, arreglos y mantenimiento
 - **¿Genera nuevas oportunidades en el OST?** Si el análisis revela un problema no anticipado o una oportunidad nueva, se agrega como nodo en el [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) del trimestre. PM decide si entra al siguiente Opportunity Mapping.
 - **Aprendizaje clave para futuros PRDs:**
 - **¿Aplica [Post Mortem](#/plantillas/post-mortem)?** Sí / No. Aplica si una iniciativa de impacto no movió la métrica de éxito del PRD.
@@ -109,6 +113,18 @@ _Aquí no se habla del feature. Se habla de cómo trabajamos para lanzarlo._
 
 - **Qué funcionó y conviene repetir:**
 - **Qué no funcionó y qué cambiaríamos:**
+- **En qué se equivocó un agente, y qué regla salió de ahí:**
+
+### 9 · Voto de cierre
+
+| Campo | Valor |
+| --- | --- |
+| Decisión | [Sigue / Se ajusta / Se retira] |
+| Se apoya en | [Los datos de arriba que más pesaron] |
+| Compromete a | [Qué se hace, quién lo sostiene y qué se deja de hacer] |
+| Afecta a | [Quién lo va a notar y cómo se le avisa] |
+| Votó (PM) | [Nombre] · [AAAA-MM-DD] |
+| Siguiente revisión | [AAAA-MM-DD, o «No aplica» si se retira] |
 
 <!-- /plantilla -->
 
@@ -119,7 +135,7 @@ Para que un Impact Report se considere completo:
 - **Basado en datos:** cada conclusión tiene una métrica que la respalda.
 - **Anclado en el PRD:** la sección 1 (Criterios comprometidos) se llenó antes de ver los datos, y el criterio de éxito no se ajusta después.
 - **Honesto:** si la hipótesis no se cumplió, se dice con la misma claridad que si se hubiera cumplido.
-- **Accionable:** cada conclusión lleva a una recomendación concreta: iterar, escalar o cerrar.
+- **Accionable:** cada conclusión lleva a una recomendación concreta: que siga, que se ajuste o que se retire.
 - **Compartido:** se distribuye como se explica más abajo.
 
 ## ¿Qué hacer si los eventos de analytics no están instrumentados?
@@ -144,7 +160,7 @@ _"Lanzamos [nombre del feature] el [fecha]. [Se cumplió / No se cumplió / Se c
 
 ### Análisis completo · (PM + PD)
 
-Si el resultado fue negativo o si hay decisiones de iteración que requieren alineación, PM convoca una reunión de revisión. Si el resultado fue positivo y no hay decisiones pendientes, la entrega es asincrónica.
+Si el resultado fue negativo, si se va a retirar algo o si hay ajustes que requieren alineación, PM convoca una reunión de revisión. Si el resultado fue positivo y no hay decisiones pendientes, la entrega es asincrónica.
 
 ### Cierre del loop · Opportunity Mapping
 
@@ -215,5 +231,19 @@ Customer Success reporta que los tickets sobre "cómo identificar a los marchant
 ### 7 · Conclusiones y recomendaciones
 
 - **¿Se cumplió la hipótesis?** Parcialmente. La adopción quedó cerca del objetivo, los tickets bajaron aunque es pronto para confirmarlo, y el tiempo en el reporte sí se redujo.
-- **¿Requiere iteración?** Sí. Agregar la exportación a Excel de la lista de adeudos, que ya están pidiendo.
+- **¿Qué recomienda este reporte?** Que se ajuste: agregar la exportación a Excel de la lista de adeudos, que ya están pidiendo.
+- **¿Qué cuesta sostenerlo?** Cerca de 2 horas al mes, casi todas en responder dudas de soporte.
 - **¿Genera nuevas oportunidades en el OST?** Sí. "El administrador necesita presentar el estado de cobro a su asamblea de forma profesional" se agrega como sub-oportunidad en el árbol del Q3.
+
+---
+
+### 9 · Voto de cierre
+
+| Campo | Valor |
+| --- | --- |
+| Decisión | Se ajusta |
+| Se apoya en | 38% de adopción en 7 días y menos tickets del tema. Es direccional: falta medir a 30 días |
+| Compromete a | Agregar la exportación en el siguiente Sprint. La sostiene Ingeniería. Se pospone el filtro por pasillo |
+| Afecta a | Administradores que ya usan la vista. Customer Success les avisa |
+| Votó (PM) | Laura · 2026-04-24 |
+| Siguiente revisión | 2026-05-22 |

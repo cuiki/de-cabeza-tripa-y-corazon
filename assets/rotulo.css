@@ -173,6 +173,23 @@
 .l-end h2 { max-width: 12em; font-size: clamp(2.25rem, 6.4vw, 6rem); }
 .landing .sitefoot .l-wrap::before { display: none; } .landing .sitefoot { padding-top: 64px; }
 
+/* ---------------- Secciones de la versión con agentes ------------------- */
+.land .l-head { max-width: 52rem; }
+.e-hero .l-aside { margin-top: 28px !important; text-align: center !important; }
+.pared .voto { display: block; margin-top: 16px; padding-top: 14px; border-top: 2px solid #1a0101; }
+.l-pains li { border-top-color: var(--line); }
+/* tres fichas con la sombra tallada de los botones */
+.l-ways { gap: 32px 40px; }
+.l-ways li { padding: 28px 28px 32px; border: 0; background: var(--surface); box-shadow: 0 0 0 2px var(--head), -8px 8px 0 2px var(--head); }
+.lane { --accent: var(--azul); }
+.l-skills li { display: block; padding: 0; border: 0; }
+.l-skills .fila { display: grid; grid-template-columns: auto minmax(24px, 1fr) auto; gap: 4px 24px; align-items: baseline; padding: 16px 0 4px; }
+.l-skills .fila .style-label-m { color: var(--head); }
+.l-band.pinza { background: var(--ambar-c); }
+.pinza .l-names > div { border-top: 2px solid var(--head); }
+.l-soon { border-radius: 0; background: var(--head); color: var(--bg); }
+.l-team { border-top: 2px solid var(--head); }
+
 @media (max-width: 899px) {
   .topbar { gap: 8px; } .brand { font-size: .875rem; }
   .land .e-hero { padding: 72px 0 80px; }
@@ -188,4 +205,6 @@
   .platillos li { grid-template-columns: minmax(0, 1fr); gap: 6px; } .platillos .puntos { display: none; } .platillos li p { order: 2; } .platillos a { order: 3; justify-self: start; } .platillos h3 { font-size: 9vw; }
   .l-roles a { grid-template-columns: auto minmax(16px, 1fr) auto; }
   .md .cartel { padding: 36px 20px 32px; }
+  .l-ways { gap: 28px; }
+  .l-skills .fila { grid-template-columns: auto minmax(16px, 1fr) auto; }
 }

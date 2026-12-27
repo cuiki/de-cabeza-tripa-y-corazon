@@ -49,6 +49,20 @@ Cada disciplina lleva su método a las dos mesas compartidas:
 | [Growth y Data](#/disciplinas/growth-data) | Datos cuantitativos, triangulación | Medición, experimentos, Impact Report |
 | [Producto](#/disciplinas/producto) | Prioridad estratégica de qué investigar | Convoca la mesa, cuida el alcance, decide |
 
+## Qué cambia cuando hay agentes
+
+Un agente hace partes del trabajo de cualquier disciplina. El oficio se nota en lo que cada una decide soltar y en lo que se queda cuidando:
+
+| Disciplina | Lo que puede soltar | Lo que le toca cuidar |
+| --- | --- | --- |
+| Diseño | Variantes, estados, documentación, revisar contra reglas | Que la solución se entienda y valga la pena. Escribir las reglas. Estar con los usuarios |
+| Ingeniería | Escribir y probar código, documentar, actualizar dependencias | La arquitectura, la seguridad, y que todo se pueda sostener y deshacer |
+| Customer Success | Primera respuesta, clasificar tickets, borradores de guías | La conversación con quien está enojado o perdido, y llevar su voz a la mesa |
+| Growth y Data | Consultas, tableros, borradores de reportes | Que la pregunta esté bien hecha y que el número signifique lo que dicen que significa |
+| Producto | Juntar insumos, borradores de PRD, seguimiento | Escoger el problema, cuidar el alcance, votar y dar la cara |
+
+Las reglas comunes están en [Personas y agentes](#/personas-y-agentes). Qué suelta tu equipo en concreto lo escriben en [La mesa](#/plantillas/la-mesa).
+
 ## Dónde están las plantillas y las guías
 
 El método de cada disciplina (cómo se diseña, cómo se ejecuta X-Workflow) está en su playbook. Los moldes que se llenan, como el Product Design Brief, el Spec de Ingeniería o el Design Review Deck, y las guías de proceso están en [Plantillas, Guías y Craft](#/plantillas), y los playbooks los enlazan. Así cada cosa se escribe una sola vez.

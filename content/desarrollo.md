@@ -2,6 +2,8 @@
 
 Es la mesa donde se juntan todas las disciplinas para construir producto. El [Motor de Evidencia](#/evidencia) dice qué vale la pena construir, cada [playbook](#/disciplinas) trae su oficio y aquí las decisiones se vuelven producto, sprint tras sprint.
 
+En esa mesa también trabajan agentes. Quién hace qué está en [Personas y agentes](#/personas-y-agentes), y conviene leerlo antes que las secciones de abajo.
+
 ## Qué es
 
 Es el sistema con el que se gestiona el ciclo de vida del producto. Parte de Product-Led Growth (PLG) y busca que el equipo crezca hacia su meta de forma sostenible: quitando sesgos, dejando rastro de lo técnico y validando las hipótesis de negocio.
@@ -43,9 +45,11 @@ Los cambios a este proceso los aprueba el PM.
 
 | Plantilla | Cuándo se usa | Qué trae |
 | --- | --- | --- |
+| [La mesa](#/plantillas/la-mesa) | Antes de empezar | Quién está, quién vota cada tema y qué puede hacer un agente solo |
 | [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) | D1 · Discover | Los 4 niveles del árbol, cómo se construye paso a paso, el RICE Score y un ejemplo |
 | [Release Checklist](#/plantillas/release-checklist) | D4 · Deploy | Dimensiones de lanzamiento y de riesgo, secciones por área, cadena de aprobación y calendario |
 | [Impact Report](#/plantillas/impact-report) | D5 · Deliver | Estructura, estándar de calidad, cómo se comparte y un ejemplo. Cierra el ciclo hacia el Opportunity Mapping |
+| [Cierre de ciclo](#/plantillas/cierre-de-ciclo) | Cada Cooldown | Lo planeado junto a lo que pasó, los votos, las auditorías y qué se retira |
 
 Las demás están en [Plantillas, Guías y Craft](#/plantillas).
 

@@ -2,7 +2,7 @@
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
-Toda iniciativa entra por el Opportunity Mapping. La excepción son las urgencias, que se atienden de inmediato.
+Toda iniciativa entra por el Opportunity Mapping. Las urgencias son la excepción y se atienden de inmediato. Los ajustes chicos que caben en la [ruta Directo](#/desarrollo/la-bifurcacion-discovery-vs-delivery) tampoco pasan por ahí, porque no llegan a ser una iniciativa.
 
 ## ¿Qué califica como urgencia?
 
@@ -25,5 +25,15 @@ Es urgencia si cumple al menos uno de estos criterios:
 2. **PM autoriza** la excepción. Es el único que puede declarar una urgencia; si no está disponible, autoriza Liderazgo. Nadie más.
 3. **EM ejecuta** la solución con el nivel mínimo de documentación posible (al menos un registro del problema y la solución en la herramienta de gestión)
 4. **[Post-mortem breve](#/plantillas/post-mortem)** (30 min) una vez resuelta la urgencia, para documentar la causa raíz y que no se repita
+
+## Qué puede hacer un agente en una urgencia
+
+Un agente que vigila el sistema suele enterarse antes que nadie. Puede hacer tres cosas sin esperar:
+
+- **Avisar** a EM y a PM, con lo que ve y desde cuándo.
+- **Regresar a la versión anterior**, si ese regreso está escrito en [La mesa](#/plantillas/la-mesa) como algo que hace solo.
+- **Juntar la evidencia** para el Post-mortem mientras el equipo resuelve.
+
+Declarar la urgencia, tocar datos y avisarle a los usuarios le toca a una persona.
 
 > **Regla:** si el problema no pone en riesgo la operación, los datos o la seguridad, entra al proceso normal en el siguiente Opportunity Mapping.

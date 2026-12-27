@@ -19,6 +19,7 @@
 - **Sesión de 60 minutos** para presentarle el playbook a todo el equipo (PM, PD, Data & Analytics, EM, Customer Success): principios, rúbricas, expectativas y relación con el Marco de Desarrollo.
 - **Baseline de PD contra las rúbricas** de su nivel target: self-assessment, revisión del PM y calibración con el coach.
 - **PDP del trimestre** con 2 a 3 focos concretos.
+- Si PD trabaja con agentes, el equipo **llena [La mesa](#/plantillas/la-mesa)** y escoge una sola tarea de diseño para que un agente la haga solo.
 - **Setup de las tools** del escenario aprobado (Figma Pro, Maze, Claude, Cursor, etc.).
 - **Arrancan los rituales internos** (1:1 PD ↔ PM, Design Journal, coaching quincenal), junto a las ceremonias que ya existen (standup, Design Reviews en D3, Kick-off, Product Jam).
 - Si el design system entró al OST, PD y EM **arrancan su Initiative Spec** (D1 → D2).
@@ -27,6 +28,7 @@
 
 - Primera **Retrospectiva de Proceso** con el playbook en marcha. PD lleva qué funcionó y qué estorbó.
 - Primer **[Design Debt Review](#/guias/design-debt-review)**.
+- Primera **[auditoría](#/guias/auditar-a-un-agente)** de lo que hizo el agente. Todo, sin muestra: apenas se están conociendo.
 - **Evaluación cualitativa temprana** de PD contra las rúbricas (verde, amarillo o rojo en cada dimensión).
 
 ### Ciclo 2 · Ritmo

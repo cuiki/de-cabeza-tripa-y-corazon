@@ -31,8 +31,9 @@
 <text x="284" y="332" class="style-caption g-m" text-anchor="start">Alta incertidumbre, a Discovery. Baja, a Delivery.</text>
 <text x="654" y="152" class="style-caption g-t" text-anchor="start">El árbol del trimestre</text>
 <text x="654" y="184" class="style-caption g-t" text-anchor="start">La lista de iniciativas</text>
-<text x="654" y="216" class="style-caption g-t" text-anchor="start">Un resumen de las apuestas</text>
-<text x="654" y="234" class="style-caption g-m" text-anchor="start">para todo el equipo</text>
+<text x="654" y="216" class="style-caption g-t" text-anchor="start">Un resumen de las</text>
+<text x="654" y="234" class="style-caption g-t" text-anchor="start">apuestas</text>
+<text x="654" y="252" class="style-caption g-m" text-anchor="start">para todo el equipo</text>
 <path d="M204 175L233 175" class="g-l"/>
 <path d="M228 170.5L233 175L228 179.5" class="g-l"/>
 <path d="M604 175L633 175" class="g-l"/>
