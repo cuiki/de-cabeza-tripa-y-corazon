@@ -17,7 +17,7 @@ Lo mínimo para que una función de Diseño de Producto opere bien y pueda crece
 1. [Filosofía y principios](#/disciplinas/diseno/filosofia-y-principios). Qué es Product Design y por qué dominar herramientas de IA es parte del nivel.
 2. [El método de Diseño de Producto](#/disciplinas/diseno/el-metodo-de-diseno-de-producto). Una operación ligera, alineada a la cadencia Sprint + Cooldown, con rituales internos que complementan los del Marco de Desarrollo y una auditoría semanal si trabajas con agentes.
 3. [Agentic Design System](#/disciplinas/diseno/agentic-design-system). Cómo escribir las decisiones de diseño para que una IA las lea, las revise y ayude a cuidarlas, uses la librería que uses.
-4. [Stack de herramientas](#/disciplinas/diseno/stack-de-herramientas). Qué trabajos tiene que resolver, cómo entra y cómo sale una herramienta, y tres escenarios de costo (mínimo, recomendado, completo). Los nombres llevan fecha, porque cambian casi cada semana.
+4. [Stack de herramientas](#/disciplinas/diseno/stack-de-herramientas). Qué trabajos tiene que resolver, qué herramientas sirven hoy para cada uno, cómo entra y cómo sale una, y tres escenarios de costo (mínimo, recomendado, completo).
 5. [Escalera de carrera y rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas). Cuatro niveles IC (Designer I → Designer II → Senior → Lead), con rúbricas en 6 dimensiones de competencia, incluida AI Fluency & Systems Thinking, y qué conviene aprender sin agente.
 6. [Cultura y liderazgo](#/disciplinas/diseno/cultura-y-liderazgo). Cómo se da feedback, cómo se desarrolla a la gente y cuándo se contrata.
 7. [Métricas](#/disciplinas/diseno/metricas). Cómo contribuye Diseño al Outcome del trimestre y cómo se mide la salud de la función.

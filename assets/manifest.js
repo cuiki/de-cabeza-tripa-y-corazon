@@ -177,6 +177,7 @@ window.WIKI = {
       children: [
         { id: "craft/catalogo-metodos",     title: "Catálogo de métodos de research", va: ["evidencia/metodos-disponibles", "4.2"],  section: "plantillas" },
         { id: "craft/tecnicas-analisis",    title: "Técnicas de análisis", va: ["evidencia/analisis", "6.5"],             section: "plantillas" },
+        { id: "craft/workflows-de-diseno", estado: null,  title: "Workflows de diseño con IA",       section: "plantillas" },
         { id: "craft/ui-motion-microcopy", estado: "inactivo",  title: "Craft de UI, motion y microcopy", section: "plantillas" },
         { id: "craft/biblioteca-recursos", estado: null,  title: "Biblioteca de recursos",           section: "plantillas" },
       ],

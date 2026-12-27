@@ -414,6 +414,26 @@ body.resizing { cursor: col-resize; user-select: none; }
 .md td.short { white-space: nowrap; }
 @media (min-width: 900px) { .md .record td:first-child { width: 13rem; } }   /* fichas «Campo | Valor»: la misma primera columna en todas */
 
+/* Fichas de herramientas: la tabla que va después de <!-- herramientas --> */
+.md > .fichas { max-width: none; margin: 28px 0 32px; }
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; }
+.filtros button { min-height: 40px; padding: 0 12px; border: 0; border-radius: var(--radius); background: none; box-shadow: inset 0 0 0 1px var(--line); color: var(--head); cursor: pointer; transition: background-color var(--duration-quick) ease-out; }
+.filtros button:hover { background: var(--sunk); }
+.filtros button[aria-pressed="true"] { background: var(--solid); color: var(--on-solid); }
+.md .fichas .cuenta { margin: 16px 0 12px; color: var(--muted); }
+.md .fichas ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 16px; padding: 0; list-style: none; }
+.md .fichas li { position: relative; display: flex; flex-direction: column; margin: 0; padding: 16px 18px 18px; border-radius: var(--radius); box-shadow: inset 0 0 0 1px var(--line); }
+.md .fichas li[hidden] { display: none; }
+.md .fichas li > * { margin: 0; }
+.md .fichas h3 a { color: inherit; text-decoration: none; }
+.md .fichas h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }   /* toda la ficha lleva al sitio */
+.md .fichas li:hover h3 a { text-decoration: underline; text-underline-offset: 4px; }
+.md .fichas li:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.md .fichas h3 a:focus-visible { outline: none; }
+.md .fichas h3 + p { margin: 6px 0 16px; }
+.md .fichas .usos { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+.usos span { padding: 2px 8px; border-radius: 99px; background: var(--sunk); color: var(--head); }
+
 /* Diagramas Mermaid. En el Markdown se usan las clases «acento» y «firme»,
    sin colores: así siguen al tema claro u oscuro. */
 .mermaid { margin: 32px 0; overflow-x: auto; color: var(--text); }

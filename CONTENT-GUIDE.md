@@ -94,6 +94,25 @@ Esa misma zona se ve dentro de una hoja blanca. Lo que explica la plantilla (par
 
 Lo que se llena va entre corchetes: `[Nombre · rol]`. Las instrucciones para quien llena van en cursiva o entre corchetes, cortas.
 
+## Tarjetas de herramientas
+
+Una tabla de tres columnas con la marca `<!-- herramientas -->` arriba se ve como tarjetas que se filtran por la última columna:
+
+```markdown
+<!-- herramientas -->
+
+| Herramienta | Qué hace | Sirve para |
+| --- | --- | --- |
+| [Nombre](https://su-sitio.com) | Qué hace, en una o dos frases | Explorar · Refinar |
+```
+
+- Los usos van separados con « · » y se llaman igual que los trabajos de §4.1 en [Stack de herramientas](content/disciplinas/diseno/stack-de-herramientas.md). Cada nombre distinto crea un filtro.
+- Una herramienta entra con su sitio oficial y algo reciente que muestre que gente de diseño o de producto la usa. La página dice cuándo se revisó la lista.
+
+## Workflows de diseño
+
+En `content/craft/workflows-de-diseno.md` cada entrada lleva el nombre de la persona, qué hace, el mes y el año, y un enlace a donde ella lo contó. Resume con tus palabras lo que dice la fuente. Si la fuente no dice algo, no lo supongas.
+
 ## Estado de una página
 
 Va en `estado`, en `assets/manifest.js`. Las páginas de adentro lo heredan.

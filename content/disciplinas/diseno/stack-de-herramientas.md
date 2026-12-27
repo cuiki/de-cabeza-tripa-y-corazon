@@ -2,7 +2,7 @@
 
 *Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
 
-Con la IA, las herramientas cambian casi cada semana. Una lista de marcas se vence antes de que el equipo termine de aprendérsela. Por eso esta sección empieza por el trabajo que tu stack tiene que resolver, y los nombres van al final, con su fecha.
+Con la IA, las herramientas cambian casi cada semana. Una lista de marcas se vence antes de que el equipo termine de aprendérsela. Por eso aquí va primero el trabajo que tu stack tiene que resolver, y luego qué herramientas sirven hoy para cada uno.
 
 ## 4.1 · Lo que tu stack tiene que resolver
 
@@ -17,15 +17,36 @@ Cambia de herramienta las veces que quieras. Solo revisa que ninguno de estos tr
 | **Probar con usuarios.** Saber si le sirve a alguien | Ves a la gente usarlo, y cada hallazgo llega hasta su dato |
 | **Recordar.** Encontrar qué se decidió y por qué | Una persona o un agente da con la decisión sin preguntarle a nadie |
 
-## 4.2 · Cómo trabajo yo
+## 4.2 · Herramientas para cada trabajo
 
-Esta es mi forma personal, y la foto es de diciembre de 2026. Toma lo que te sirva.
+Escoge un trabajo y entra a conocerlas. Muchas sirven para más de uno. La lista se revisó en diciembre de 2026: antes de adoptar una, confirma que siga como dice aquí.
 
-1. **Empiezo en código.** Hago prototipos en artefactos de Claude y los voy moviendo hasta que la idea llega a un punto suficiente.
-2. **En el camino refino algunas pantallas clave en Figma.** Es un ir y venir. Si el producto es nuevo, de esas pantallas le ayudo al agente a sacar las reglas de un sistema de diseño. Si ya está lanzado, uso el sistema que tiene.
-3. **Escribo los specs** y me los llevo a Claude Code, que lo construye en forma.
+<!-- herramientas -->
 
-Figma sigue en mi proceso, con un papel bastante más chico que antes. También estoy probando [Dessn](https://www.dessn.com/), que pinta en un canvas el sitio directo de su repositorio. Todavía no sé cómo va a cambiar mi forma de trabajar.
+| Herramienta | Qué hace | Sirve para |
+| --- | --- | --- |
+| [Figma](https://www.figma.com) | El canvas para diseñar y prototipar en equipo. Con Figma Make armas prototipos con IA | Explorar · Refinar · Escribir las reglas |
+| [Dessn](https://www.dessn.com) | Un canvas que corre el código real de tu producto. Cambias algo ahí y tu agente recibe el código | Explorar · Refinar · Construir |
+| [Paper](https://paper.design) | Un canvas hecho de HTML y CSS. Tu agente lee y edita lo mismo que tú ves | Explorar · Refinar |
+| [Claude Design](https://support.claude.com/en/articles/14604416-get-started-with-claude-design) | Pantallas, prototipos y sistemas de diseño dentro de Claude, y también desde Claude Code | Explorar · Refinar · Escribir las reglas |
+| [Inflight](https://inflight.co) | Pones varios prototipos lado a lado, y tu equipo los usa y los comenta. Está en beta, con lista de espera | Explorar · Refinar |
+| [Claude](https://claude.ai) | Para pensar una idea, hacer prototipos que funcionan y escribir specs | Explorar · Escribir las reglas |
+| [ChatGPT](https://chatgpt.com) | Para pensar una idea, investigar y hacer imágenes | Explorar |
+| [Gemini](https://gemini.google.com) | Un segundo motor para comparar respuestas y hacer imágenes | Explorar |
+| [Lovable](https://lovable.dev) | Describes una app y te la entrega funcionando. Se conecta con GitHub | Explorar · Construir |
+| [Claude Code](https://claude.com/product/claude-code) | Un agente que lee, escribe y prueba código en tu repositorio | Explorar · Construir |
+| [Codex](https://openai.com/codex/) | El agente de código de OpenAI. También abre el navegador para revisar lo que hizo | Explorar · Construir |
+| [Cursor](https://cursor.com) | Un editor de código con agentes adentro | Explorar · Construir |
+| [Storybook](https://storybook.js.org) | Enseña cada componente funcionando. Tu agente también lo consulta, con su servidor MCP | Escribir las reglas · Construir |
+| [Maze](https://maze.co) | Pruebas de prototipos con usuarios y encuestas, sin que tengas que estar presente | Probar con usuarios |
+| [Useberry](https://www.useberry.com) | Pruebas de prototipos, card sorting, tree testing y encuestas | Probar con usuarios |
+| [Granola](https://www.granola.ai) | Toma notas de reuniones y entrevistas sin meter un bot a la llamada | Probar con usuarios · Recordar |
+| [Gemini Notebook](https://notebooklm.google.com) | Le subes tus fuentes y contesta con base en ellas. Antes se llamaba NotebookLM | Probar con usuarios · Recordar |
+| [Wispr Flow](https://wisprflow.ai) | Dictas en cualquier aplicación, y también toma notas de tus reuniones | Escribir las reglas · Recordar |
+| [GitHub](https://github.com) | Guarda el código, las reglas y el porqué de cada cambio | Escribir las reglas · Construir · Recordar |
+| [Fiel](https://github.com/cuiki/fiel) | Guarda las decisiones y el contexto del proyecto para que tus agentes los lean. Lo hago yo | Escribir las reglas · Recordar |
+
+[Mira workflows de otras personas](#/craft/workflows-de-diseno) para esto.
 
 ## 4.3 · Cómo entra y cómo sale una herramienta
 
@@ -61,16 +82,3 @@ Dos decisiones mueven casi toda la cuenta:
 - **Las licencias para inspeccionar diseños.** Hacen falta si Ingeniería todavía construye viendo pantallas. Si recibe prototipos en código y specs, te las ahorras.
 
 La IA y la herramienta de diseño se pagan por persona, así que suben con cada contratación. La de research suele incluir varias licencias y aguanta hasta la primera. Ver y revisar los componentes casi siempre sale gratis.
-
-## 4.5 · Nombres, a diciembre de 2026
-
-Salen de lo que este playbook ha usado y de lo que uso hoy. Antes de escoger una, revisa si sigue siendo buena opción.
-
-| Trabajo | Herramientas |
-| --- | --- |
-| Explorar | Artefactos de Claude. Gemini como segundo motor. Figma Weave para imágenes |
-| Refinar | Figma. Dessn, en prueba. Una herramienta de animación cuando haga falta |
-| Escribir las reglas | El repositorio, con Storybook y GitHub Actions para ver y revisar los componentes |
-| Construir | Claude Code. Cursor para navegar el código |
-| Probar con usuarios | Maze y Userberry. Inflight para la crítica interna |
-| Recordar | [Fiel](https://github.com/cuiki/fiel) para las decisiones. Granola y NotebookLM para transcribir y sintetizar |

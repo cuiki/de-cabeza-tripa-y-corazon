@@ -239,6 +239,46 @@
     });
   }
 
+  /* ---- Fichas de herramientas: la tabla que va después de <!-- herramientas --> se ve como
+     tarjetas y se filtra por la última columna, que lleva sus valores separados con « · » ---- */
+  function placeCards(body) {
+    [...body.childNodes].filter((n) => n.nodeType === 8 && n.data.trim() === "herramientas").forEach((mark) => {
+      const table = mark.nextElementSibling;
+      if (!table || !table.matches("table") || table.rows[0].cells.length !== 3) return;
+      const box = el("div", "fichas");
+      const bar = box.appendChild(el("div", "filtros"));
+      const count = box.appendChild(el("p", "cuenta style-body-s"));
+      const list = box.appendChild(el("ul"));
+      bar.setAttribute("role", "group");
+      bar.setAttribute("aria-label", table.rows[0].cells[2].textContent);
+      count.setAttribute("role", "status");
+      const part = (cell, tag, cls) => carry(cell, el(tag, cls, cell.innerHTML));
+      const jobs = [];
+      const items = [...table.tBodies[0].rows].map((row) => {
+        const [name, what, uses] = row.cells, tags = uses.textContent.split(" · ").map((x) => x.trim()).filter(Boolean);
+        tags.forEach((x) => jobs.includes(x) || jobs.push(x));
+        const li = list.appendChild(el("li"));
+        li.append(part(name, "h3", "style-heading-xs"), part(what, "p"), carry(uses, el("p", "usos style-body-s", tags.map((x) => "<span>" + esc(x) + "</span>").join(" "))));
+        return { li, tags };
+      });
+      const choose = (job) => {
+        items.forEach(({ li, tags }) => { li.hidden = !!job && !tags.includes(job); });
+        [...bar.children].forEach((b) => b.setAttribute("aria-pressed", b.dataset.uso === job));
+        const n = items.filter(({ li }) => !li.hidden).length;
+        count.textContent = n + (n === 1 ? " herramienta" : " herramientas") + (job ? " para " + job.toLowerCase() : "");
+      };
+      ["", ...jobs].forEach((job) => {
+        const b = bar.appendChild(el("button", "style-body-s-semibold", esc(job || "Todas")));
+        b.type = "button";
+        b.dataset.uso = job;
+        b.addEventListener("click", () => choose(job));
+      });
+      choose("");
+      table.replaceWith(box);
+    });
+  }
+  const carry = (from, to) => { Object.assign(to.dataset, from.dataset); return to; };   // lo que venga anotado en la celda pasa a la ficha
+
   function postProcess(container) {
     // casillas: se anuncian con el texto de su línea
     container.querySelectorAll("li > input[type=checkbox]").forEach((c) => c.setAttribute("aria-label", c.parentElement.textContent.trim().slice(0, 120)));
@@ -439,6 +479,7 @@
     body.querySelectorAll("[data-contacto]").forEach((n) => { n.outerHTML = contact("De Cabeza, Tripa y Corazón"); });
     page.insertAdjacentHTML("beforeend", (MENU[id] ? buildPageNav(id) : "") + footer(node));
     if (id.startsWith("plantillas/")) wrapTemplate(body);
+    placeCards(body);
     applyType(body, id);
     cartel(body, id);
     placeTools(body, node, md);

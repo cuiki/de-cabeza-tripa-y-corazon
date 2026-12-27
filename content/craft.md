@@ -6,6 +6,7 @@ El craft es el oficio fino de cada disciplina: buena UI, motion, microcopy, téc
 | --- | --- | --- |
 | [Catálogo de métodos de research](#/craft/catalogo-metodos) | Research | Cuándo aplica cada método, qué da y qué no |
 | [Técnicas de análisis](#/craft/tecnicas-analisis) | Research | Seis técnicas, con sus pasos y ejemplos |
+| [Workflows de diseño con IA](#/craft/workflows-de-diseno) | Diseño | Cómo trabajan otras personas, con qué herramientas y desde cuándo |
 | [Biblioteca de recursos](#/craft/biblioteca-recursos) | Todas | Lecturas, autores y comunidades |
 | [Craft de UI, motion y microcopy](#/craft/ui-motion-microcopy) | Diseño | Está por escribirse |
 
