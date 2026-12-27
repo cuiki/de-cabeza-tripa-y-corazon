@@ -94,7 +94,7 @@ window.WIKI = {
           { id: "disciplinas/diseno/filosofia-y-principios",                title: "1 · Filosofía y principios",                  section: "disciplinas" },
           { id: "disciplinas/diseno/el-metodo-de-diseno-de-producto",       title: "2 · El método de Diseño de Producto",         section: "disciplinas" },
           { id: "disciplinas/diseno/agentic-design-system", estado: null,                 title: "3 · Agentic Design System", section: "disciplinas" },
-          { id: "disciplinas/diseno/stack-de-herramientas", estado: "probado",                 title: "4 · Stack de herramientas",                   section: "disciplinas" },
+          { id: "disciplinas/diseno/stack-de-herramientas", estado: "validar",                 title: "4 · Stack de herramientas",                   section: "disciplinas" },
           { id: "disciplinas/diseno/escalera-de-carrera-y-rubricas",        title: "5 · Escalera de carrera y rúbricas",          section: "disciplinas" },
           { id: "disciplinas/diseno/cultura-y-liderazgo",                   title: "6 · Cultura y liderazgo",                     section: "disciplinas" },
           { id: "disciplinas/diseno/metricas",                              title: "7 · Métricas",                                section: "disciplinas" },

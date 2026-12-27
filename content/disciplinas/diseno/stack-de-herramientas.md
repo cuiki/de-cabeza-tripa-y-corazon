@@ -2,86 +2,75 @@
 
 *Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
 
-## 4.1 · Filosofía de tooling
+Con la IA, las herramientas cambian casi cada semana. Una lista de marcas se vence antes de que el equipo termine de aprendérsela. Por eso esta sección empieza por el trabajo que tu stack tiene que resolver, y los nombres van al final, con su fecha.
 
-Cualquier herramienta que entre al stack cumple tres reglas:
+## 4.1 · Lo que tu stack tiene que resolver
 
-1. **Mínimo viable.** Entra solo si resuelve un problema concreto que las actuales no pueden resolver. Aprender una tool nueva y mantenerla cuesta tiempo.
-2. **AI-first.** Entre dos opciones que hacen lo mismo, gana la que tiene mejor IA o se integra mejor con el flujo de IA.
-3. **Sin duplicados.** Si una tool nueva se encima en más de 50% con otra que ya está, una de las dos sale.
+Cambia de herramienta las veces que quieras. Solo revisa que ninguno de estos trabajos se quede sin resolver:
 
-## 4.2 · Stack por categoría
+| Trabajo | Cómo sabes que está resuelto |
+| --- | --- |
+| **Explorar.** Ver hacia dónde puede ir una idea | Abres varias versiones en una tarde y te cuesta poco tirarlas |
+| **Refinar.** Afinar a mano lo que se ve y se siente | Ajustas lo que no alcanzas a explicarle a un agente con palabras |
+| **Escribir las reglas.** Que todo se vea y se comporte igual | Un agente las lee y las cumple sin que se las repitas |
+| **Construir.** Llevarlo a producción | El agente trabaja con el Design Spec y las reglas, y deja registro |
+| **Probar con usuarios.** Saber si le sirve a alguien | Ves a la gente usarlo, y cada hallazgo llega hasta su dato |
+| **Recordar.** Encontrar qué se decidió y por qué | Una persona o un agente da con la decisión sin preguntarle a nadie |
 
-### Modelos de IA
+## 4.2 · Cómo trabajo yo
 
-- **Claude Pro / Claude Max.** El motor principal de razonamiento. **Pro** para uso diario del equipo de Diseño; **Max** para quien lidere la construcción del Agentic DS (volumen de skills y context loading lo requiere).
-- **Gemini Pro.** Gratis con cuenta Google Workspace. Motor complementario.
-- **NotebookLM.** Gratis con Google Workspace. Para sintetizar grandes volúmenes de transcripciones, reportes previos, conversaciones con clientes.
-- **Granola AI (opcional).** Captura y transcripción de entrevistas con usuarios, stakeholders y reuniones internas. Así puedes escuchar sin tomar notas.
+Esta es mi forma personal, y la foto es de diciembre de 2026. Toma lo que te sirva.
 
-### Research de usuarios
+1. **Empiezo en código.** Hago prototipos en artefactos de Claude y los voy moviendo hasta que la idea llega a un punto suficiente.
+2. **En el camino refino algunas pantallas clave en Figma.** Es un ir y venir. Si el producto es nuevo, de esas pantallas le ayudo al agente a sacar las reglas de un sistema de diseño. Si ya está lanzado, uso el sistema que tiene.
+3. **Escribo los specs** y me los llevo a Claude Code, que lo construye en forma.
 
-- **Maze.** Herramienta principal de research evaluativo: tests de usabilidad async, surveys, card sorting.
-- **Inflight.** Design critique interno asíncrono (en beta y gratis durante 2026).
-- **Userberry (opcional).** Tests cualitativos async con grabación de pantalla y video del usuario. Sirve para ver lo que la gente hace sin tener que moderar.
+Figma sigue en mi proceso, con un papel bastante más chico que antes. También estoy probando [Dessn](https://www.dessn.com/), que pinta en un canvas el sitio directo de su repositorio. Todavía no sé cómo va a cambiar mi forma de trabajar.
 
-### Sistemas de diseño, UI, prototipado y desarrollo asistido por IA
+## 4.3 · Cómo entra y cómo sale una herramienta
 
-- **Figma Professional.** Pantallas, especificaciones y handoff.
-- **Figma Dev Seats.** Para que el equipo de ingeniería inspeccione diseños correctamente.
-- **Cursor Pro.** IDE asistido por IA. PD lo usa para mantener la metadata del Sistema de Diseño, navegar el codebase con asistencia, prototipar en código cuando el método lo amerite.
-- **Figma Weave (opcional).** Generación visual asistida con IA: imágenes para marketing, exploraciones de dirección de arte, mockups con contenido realista. No es para el día a día. El plan Professional acumula los credits que no uses.
-- **Storybook + GitHub Actions.** Gratis. Para visualización de componentes y CI/CD del DS.
-- **Herramienta de animación (free tier).** Animaciones ligeras. Upgrade a plan de pago cuando: varios editores activos, volumen alto de animaciones críticas en producción, o necesidad de features avanzadas.
+Cuatro reglas:
 
-### Lo que no entra al stack
+1. **Resuelve algo que hoy no puedes.** Aprender una herramienta nueva y mantenerla cuesta tiempo.
+2. **Se lleva con tus agentes.** Entre dos opciones que hacen lo mismo, gana la que un agente puede leer y usar.
+3. **Sin duplicados.** Si se encima en más de 50% con otra que ya está, una de las dos sale.
+4. **Te puedes ir.** Lo que haces adentro sale en un formato que otra herramienta abre, como código o Markdown.
 
-- **Adobe Creative Cloud.** Para casos puntuales de ilustración o branding alcanza con Affinity.
-- **Múltiples herramientas de project management.** Linear, Jira, Asana, etc. al mismo tiempo. El equipo consolida en una sola herramienta de gestión, alineada con el Marco de Desarrollo.
+Probar y adoptar se manejan distinto:
 
-## 4.3 · Cómo dimensionar el costo del stack
+- **Probar** no pide permiso, siempre que no le des datos de usuarios ni acceso a producción.
+- **Adoptar** una con costo recurrente pide escribir cuatro cosas: qué problema resuelve, cuál de las actuales sale, cuánto cuesta al mes y cuándo termina la prueba. La prueba dura 60 días, y al final se queda o se va.
+- **Quién decide:** el equipo de Diseño propone, PM aprueba el costo y el negocio lo financia.
+- **Cada trimestre** se revisa el stack con su uso real. Lo que nadie usó, o se usó a menos de 30% de su capacidad, es candidato a salir.
 
-Los precios cambian y dependen de la región, la moneda y el número de seats, así que aquí no hay una cotización. Cotiza cada categoría en tu moneda y arma tres escenarios según tu presupuesto y tu madurez.
+Dos cosas conviene dejarlas fuera desde el principio. Una es Adobe Creative Cloud para casos puntuales de ilustración o de marca, porque Affinity alcanza. La otra es tener varias herramientas de gestión de proyectos al mismo tiempo: el equipo usa una sola, alineada con el [Marco de Desarrollo](#/desarrollo).
 
-### Categorías de gasto
+## 4.4 · Cuánto cuesta
 
-| Categoría | Qué cubre | Nota de costo |
-| --- | --- | --- |
-| Diseño y handoff | Herramienta de diseño (full seats para diseño + dev seats para ingeniería) | Crece por seat con cada hire |
-| Modelos de IA | Motor de razonamiento principal (plan estándar para el equipo; plan de mayor capacidad para quien construye el Agentic DS) | Sin el plan de mayor capacidad, construir el Agentic DS choca con los rate limits |
-| IDE asistido por IA | Para mantener metadata del sistema y prototipar en código | Crece por seat |
-| Research | Herramienta de tests async y, opcionalmente, herramienta de tests cualitativos con grabación | La opción async básica suele incluir varios seats |
-| Captura / síntesis | Transcripción de entrevistas y síntesis de grandes volúmenes de texto | Hay opciones gratuitas razonables |
-| Componentes y CI | Visualización de componentes + CI/CD del DS | Típicamente gratis en el rango relevante |
-
-### Tres escenarios
+Los precios cambian y dependen de la región, la moneda y cuánta gente la usa, así que aquí no hay una cotización. Cotiza el día que vayas a decidir y arma tres escenarios:
 
 | Escenario | Qué incluye | Para quién |
 | --- | --- | --- |
-| Mínimo viable | Diseño (seats de diseño), modelo de IA en plan estándar, IDE asistido, research async básico, captura/síntesis en tier gratuito, componentes/CI gratis | Para validar el modelo antes de comprometer presupuesto |
-| Recomendado | Lo del mínimo + dev seats de la herramienta de diseño + upgrade del modelo de IA al plan de mayor capacidad para quien construye el Agentic DS | Mejor balance impacto/costo |
-| Completo | Lo del recomendado + research cualitativo con grabación + captura/síntesis de pago | Cuando se quiere cubrir todos los casos |
+| Mínimo viable | IA en plan estándar, herramienta de diseño para quien refina, tests async básicos y lo demás en su plan gratuito | Para probar esta forma de trabajar antes de comprometer presupuesto |
+| Recomendado | Lo del mínimo y un plan de IA de mayor capacidad para quien más trabaja con agentes | Mejor balance entre costo e impacto |
+| Completo | Lo del recomendado, research cualitativo con grabación, y captura y síntesis de pago | Cuando quieres cubrir todos los casos |
 
-### Por qué conviene el Recomendado
+Dos decisiones mueven casi toda la cuenta:
 
-Del Mínimo al Recomendado hay dos diferencias:
+- **La capacidad del plan de IA.** Quien construye el [sistema de diseño agéntico](#/disciplinas/diseno/agentic-design-system) choca a cada rato con los límites del plan estándar, y en la práctica no lo termina.
+- **Las licencias para inspeccionar diseños.** Hacen falta si Ingeniería todavía construye viendo pantallas. Si recibe prototipos en código y specs, te las ahorras.
 
-1. **Dev seats de la herramienta de diseño.** Sin ellos, ingeniería no puede inspeccionar bien los diseños y se rompe el handoff. Un día perdido de un dev cuesta más que el dev seat de todo un año.
-2. **Plan de IA de mayor capacidad.** Sin él, construir el Agentic DS choca con los rate limits a cada rato, y en la práctica no se construye.
+La IA y la herramienta de diseño se pagan por persona, así que suben con cada contratación. La de research suele incluir varias licencias y aguanta hasta la primera. Ver y revisar los componentes casi siempre sale gratis.
 
-### Cómo escala
+## 4.5 · Nombres, a diciembre de 2026
 
-Diseño, IDE e IA se pagan por seat, así que suben con cada hire. La herramienta de research suele incluir varios seats y aguanta hasta el primer hire. Componentes y CI no cambian.
+Salen de lo que este playbook ha usado y de lo que uso hoy. Antes de escoger una, revisa si sigue siendo buena opción.
 
-Las herramientas concretas de cada categoría las elige y las cotiza cada equipo.
-
-## 4.4 · Política de adopción y reemplazo de herramientas
-
-Para no acumular SaaS:
-
-- **Aprobación de nueva tool:** cualquier herramienta nueva con costo recurrente requiere documentar (1) qué problema resuelve, (2) qué tool actual queda obsoleta, (3) costo total mensual, (4) periodo de prueba.
-- **Periodo de prueba:** 60 días. Al final, se queda o se va.
-- **Review trimestral del stack:** al cierre se listan las tools con su uso real. Las que no se usaron, o se usaron a <30% de su capacidad, son candidatas a salir.
-- **Quién decide:** el equipo de Diseño propone, el PM aprueba el costo, el negocio lo financia.
-
----
+| Trabajo | Herramientas |
+| --- | --- |
+| Explorar | Artefactos de Claude. Gemini como segundo motor. Figma Weave para imágenes |
+| Refinar | Figma. Dessn, en prueba. Una herramienta de animación cuando haga falta |
+| Escribir las reglas | El repositorio, con Storybook y GitHub Actions para ver y revisar los componentes |
+| Construir | Claude Code. Cursor para navegar el código |
+| Probar con usuarios | Maze y Userberry. Inflight para la crítica interna |
+| Recordar | [Fiel](https://github.com/cuiki/fiel) para las decisiones. Granola y NotebookLM para transcribir y sintetizar |
