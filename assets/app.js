@@ -268,10 +268,10 @@
         count.textContent = n + (n === 1 ? " herramienta" : " herramientas") + (job ? " para " + job.toLowerCase() : "");
       };
       ["", ...jobs].forEach((job) => {
-        const b = bar.appendChild(el("button", "style-body-s-semibold", esc(job || "Todas")));
+        const b = bar.appendChild(el("button", "style-body-s-semibold", esc(job || "Todas") + " <span>" + (job ? items.filter(({ tags }) => tags.includes(job)).length : items.length) + "</span>"));
         b.type = "button";
         b.dataset.uso = job;
-        b.addEventListener("click", () => choose(job));
+        b.addEventListener("click", () => { box.classList.add("filtrado"); choose(job); });
       });
       choose("");
       table.replaceWith(box);
@@ -387,7 +387,7 @@
       b.addEventListener("click", () => {
         h.tabIndex = -1;
         h.focus({ preventScroll: true });
-        h.scrollIntoView({ behavior: calm.matches ? "auto" : "smooth" });
+        h.scrollIntoView();
       });
       return { h, b };
     });
@@ -497,11 +497,10 @@
       const to = land.querySelector("#" + b.dataset.ir), h = to.querySelector("h2");
       h.tabIndex = -1;
       h.focus({ preventScroll: true });
-      to.scrollIntoView({ behavior: calm.matches ? "auto" : "smooth" });
+      to.scrollIntoView();
     }));
 
-    const map = land.querySelector(".pistas");
-    if (map) { map.classList.add("trazando"); setTimeout(() => map.classList.remove("trazando"), 1500); }
+    reveal(land);
 
     const tabs = [...land.querySelectorAll("[role=tab]")], panel = land.querySelector("[role=tabpanel]");
     const cache = {};
@@ -538,6 +537,25 @@
       });
     });
     return choose(tabs[0]);
+  }
+
+  /* ---- Entrada de la portada: se ve una vez por visita. Solo se esconde lo que queda más abajo
+     de la pantalla, y aparece al llegar. Al volver, o con menos movimiento, todo está puesto. ---- */
+  let shown = false;
+  function reveal(land) {
+    if (shown || calm.matches || !window.IntersectionObserver) return;
+    shown = true;
+    land.classList.add("entra");
+    setTimeout(() => land.classList.remove("entra"), 2000);
+    const parts = [...land.querySelectorAll("section:not(.e-hero) :is(.pared, .l-ways > li, .lane, .platillos > li, .l-sheet)")].filter((n) => n.getBoundingClientRect().top > innerHeight);
+    const show = (n) => { n.classList.remove("por-ver"); eye.unobserve(n); setTimeout(() => n.classList.remove("ver"), 1500); };
+    const eye = new IntersectionObserver((list) => list.forEach((x) => { if (x.isIntersecting || x.boundingClientRect.top < 0) show(x.target); }), { rootMargin: "0px 0px -10% 0px" });
+    parts.forEach((n) => {
+      if (n.matches("li, .pared")) n.style.setProperty("--i", innerWidth < 900 || n.matches(".platillos > li") ? 0 : [...n.parentElement.children].indexOf(n));
+      n.classList.add("ver", "por-ver");
+      eye.observe(n);
+    });
+    land.addEventListener("focusin", (e) => { const n = e.target.closest(".por-ver"); if (n) show(n); });
   }
 
   /* ---- Pie del sitio, igual en todas las páginas ---- */
