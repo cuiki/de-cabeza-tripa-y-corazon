@@ -41,7 +41,7 @@ Escoge un trabajo y entra a conocerlas. Muchas sirven para más de uno. La lista
 | [Maze](https://maze.co) | Pruebas de prototipos con usuarios y encuestas, sin que tengas que estar presente | Probar con usuarios |
 | [Useberry](https://www.useberry.com) | Pruebas de prototipos, card sorting, tree testing y encuestas | Probar con usuarios |
 | [Granola](https://www.granola.ai) | Toma notas de reuniones y entrevistas sin meter un bot a la llamada | Probar con usuarios · Recordar |
-| [Gemini Notebook](https://notebooklm.google.com) | Le subes tus fuentes y contesta con base en ellas. Antes se llamaba NotebookLM | Probar con usuarios · Recordar |
+| [Gemini Notebook](https://notebook.google.com) | Le subes tus fuentes y contesta con base en ellas. Antes se llamaba NotebookLM | Probar con usuarios · Recordar |
 | [Wispr Flow](https://wisprflow.ai) | Dictas en cualquier aplicación, y también toma notas de tus reuniones | Escribir las reglas · Recordar |
 | [GitHub](https://github.com) | Guarda el código, las reglas y el porqué de cada cambio | Escribir las reglas · Construir · Recordar |
 | [Fiel](https://github.com/cuiki/fiel) | Guarda las decisiones y el contexto del proyecto para que tus agentes los lean. Lo hago yo | Escribir las reglas · Recordar |
