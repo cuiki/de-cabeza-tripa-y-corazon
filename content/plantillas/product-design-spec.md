@@ -2,7 +2,7 @@
 
 *Plantilla de Diseño · fase D2*
 
-Cierra la fase D2 y es lo que recibe Ingeniería. Se escribe después del [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos), solo con las apuestas que pasaron. Lo escribe PD; EM aporta el [RFC](#/plantillas/rfc).
+Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se escribe después del [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos), solo con las apuestas que pasaron. Lo escribe PD; EM aporta el [RFC](#/plantillas/rfc).
 
 <!-- plantilla -->
 
@@ -11,6 +11,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería. Se escribe después del [Repor
 | Campo | Valor |
 | --- | --- |
 | Autor (diseño) | [PD · Nombre] |
+| Preparó el borrador | [Persona o agente] |
 | Autor (técnico, RFC) | [EM · Nombre] |
 | Sign-off | PM (R/A) · Data & Analytics (R) · EM (R) |
 | Fecha | [Mes Año] |
@@ -161,7 +162,19 @@ Cierra la fase D2 y es lo que recibe Ingeniería. Se escribe después del [Repor
 
 [Endpoints, modelo de datos, dependencias, riesgos de implementación. Esta sección la escribe EM.]
 
-### 15 · Definition of Done de este Spec
+### 15 · Reglas para la revisión continua
+
+[Lo que un agente va a comparar contra cada cambio mientras se construye. Escribe solo lo que se puede contestar con sí o no. Lo demás se ve en los Design Reviews.]
+
+| Regla | Qué es correcto | Qué cuenta como excepción |
+| --- | --- | --- |
+| [Botón principal] | [Uno por pantalla] | [En el cobro del día se repite al final] |
+| [Texto de error] | [Dice qué pasó y qué hacer] | [Ninguna] |
+| [...] | [...] | [...] |
+
+**Lo que ninguna regla alcanza a revisar y PD quiere ver en persona:** [lista]
+
+### 16 · Definition of Done de este Spec
 
 [Se marca al cierre, antes del Kick-off.]
 
@@ -175,6 +188,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería. Se escribe después del [Repor
 - [ ] Componentes y tokens listados (DS o deuda documentada)
 - [ ] Copy final escrito
 - [ ] Métricas de instrumentación definidas y conectadas al PRD
+- [ ] Reglas para la revisión continua escritas
 - [ ] RFC (sección técnica) escrito por EM
 - [ ] Sign-off: PM (R/A) · Data & Analytics (R) · EM (R)
 

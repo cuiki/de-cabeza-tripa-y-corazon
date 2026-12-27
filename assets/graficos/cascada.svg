@@ -31,11 +31,11 @@
 <text x="200" y="444.5" class="style-caption g-tv" text-anchor="middle">Delivery board</text>
 <text x="200" y="462.5" class="style-caption g-mv" text-anchor="middle">por construir</text>
 <rect x="271" y="422" width="116" height="54" rx="8" class="g-v"/>
-<text x="329" y="444.5" class="style-caption g-tv" text-anchor="middle">Product Jam</text>
-<text x="329" y="462.5" class="style-caption g-mv" text-anchor="middle">alineación</text>
+<text x="329" y="444.5" class="style-caption g-tv" text-anchor="middle">Delivery Planning</text>
+<text x="329" y="462.5" class="style-caption g-mv" text-anchor="middle">plan</text>
 <rect x="400" y="422" width="116" height="54" rx="8" class="g-v"/>
-<text x="458" y="444.5" class="style-caption g-tv" text-anchor="middle">Delivery Planning</text>
-<text x="458" y="462.5" class="style-caption g-mv" text-anchor="middle">plan</text>
+<text x="458" y="444.5" class="style-caption g-tv" text-anchor="middle">Product Jam</text>
+<text x="458" y="462.5" class="style-caption g-mv" text-anchor="middle">primera versión</text>
 <rect x="529" y="422" width="116" height="54" rx="8" class="g-v"/>
 <text x="587" y="444.5" class="style-caption g-tv" text-anchor="middle">Dev Cycle</text>
 <text x="587" y="462.5" class="style-caption g-mv" text-anchor="middle">construcción</text>
@@ -77,7 +77,7 @@
 <path d="M688 444.5L693 449L688 453.5" class="g-l"/>
 <rect x="696" y="422" width="120" height="54" rx="8" class="g-n"/>
 <text x="756" y="444.5" class="style-caption g-t" text-anchor="middle">Release</text>
-<text x="756" y="462.5" class="style-caption g-m" text-anchor="middle">a producción</text>
+<text x="756" y="462.5" class="style-caption g-m" text-anchor="middle">por pasos</text>
 <text x="756" y="496" class="style-overline g-m" text-anchor="middle">D4 · Deploy</text>
 <path d="M756 422L756 257" class="g-l"/>
 <path d="M751.5 262L756 257L760.5 262" class="g-l"/>

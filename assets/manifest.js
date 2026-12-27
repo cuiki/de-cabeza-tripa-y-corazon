@@ -6,7 +6,7 @@
    - portada   → true: no lleva menú lateral y su texto vive en content/<id>.html
    - menu      → parte del menú de arriba a la que pertenece ("marco" | "recursos").
                  El menú lateral muestra solo las páginas de esa parte
-   - estado    → "probado" | "revision" | "inactivo" (textos en app.js). Los hijos
+   - estado    → "probado" | "validar" | "nuevo" | "revision" | "inactivo" (textos en app.js). Los hijos
                  lo heredan; con estado: null la página no lleva marca. "hijos"
                  fija el estado de las páginas de adentro sin marcar al padre.
    - va        → [id, encabezado]: el recurso vive en una sección de otra página
@@ -34,24 +34,25 @@ window.WIKI = {
   tree: [
     { id: "inicio", title: "Inicio", section: "home", portada: true },
     { id: "sistema", title: "El sistema", section: "home", menu: "marco" },
+    { id: "personas-y-agentes", title: "Personas y agentes", section: "home", menu: "marco", estado: "nuevo" },
     {
       id: "evidencia",
       title: "Motor de Evidencia",
       section: "evidencia",
       navLabel: "Evidencia",
       menu: "marco",
-      estado: "probado",
+      estado: "validar",
       children: [
         { id: "evidencia/fundamentos",                       title: "1 · Fundamentos",                          section: "evidencia" },
-        { id: "evidencia/tipos-de-research",                 title: "2 · Tipos de research",                    section: "evidencia" },
+        { id: "evidencia/tipos-de-research", estado: "probado",                 title: "2 · Tipos de research",                    section: "evidencia" },
         { id: "evidencia/anatomia-del-plan-de-investigacion", title: "3 · Anatomía del Plan de Investigación",  section: "evidencia" },
-        { id: "evidencia/metodos-disponibles",               title: "4 · Métodos disponibles",                  section: "evidencia" },
+        { id: "evidencia/metodos-disponibles", estado: "probado",               title: "4 · Métodos disponibles",                  section: "evidencia" },
         { id: "evidencia/ejecucion",                         title: "5 · Ejecución",                            section: "evidencia" },
         { id: "evidencia/analisis",                          title: "6 · Análisis",                             section: "evidencia" },
         { id: "evidencia/comunicacion",                      title: "7 · Comunicación",                         section: "evidencia" },
         { id: "evidencia/estandares-de-calidad",             title: "8 · Estándares de calidad",                section: "evidencia" },
         { id: "evidencia/anti-patrones-y-red-flags",         title: "9 · Anti-patrones y red flags",            section: "evidencia" },
-        { id: "evidencia/stack-de-herramientas",             title: "10 · Stack de herramientas",               section: "evidencia" },
+        { id: "evidencia/stack-de-herramientas", estado: "probado",             title: "10 · Stack de herramientas",               section: "evidencia" },
         { id: "evidencia/conexion-con-el-marco-de-desarrollo", title: "11 · Conexión con el Marco de Desarrollo", section: "evidencia" },
         { id: "evidencia/plantillas",                        title: "12 · Plantillas",                          section: "evidencia" },
         { id: "evidencia/recursos-y-referencias", estado: null,            title: "13 · Recursos y referencias",              section: "evidencia" },
@@ -64,10 +65,10 @@ window.WIKI = {
       section: "desarrollo",
       navLabel: "Desarrollo",
       menu: "marco",
-      estado: "probado",
+      estado: "validar",
       children: [
         { id: "desarrollo/el-mindset-dual-track-agile",                 title: "1 · El Mindset: Dual-Track Agile",                     section: "desarrollo" },
-        { id: "desarrollo/la-jerarquia-de-metricas",                    title: "1.1 · La jerarquía de métricas", section: "desarrollo" },
+        { id: "desarrollo/la-jerarquia-de-metricas", estado: "probado",                    title: "1.1 · La jerarquía de métricas", section: "desarrollo" },
         { id: "desarrollo/la-cadencia-sprint-cooldown",                 title: "2 · La Cadencia: Sprint + Cooldown",                  section: "desarrollo" },
         { id: "desarrollo/el-ciclo-de-las-5ds",                         title: "3 · El Ciclo de las 5Ds",                            section: "desarrollo" },
         { id: "desarrollo/la-bifurcacion-discovery-vs-delivery",        title: "4 · La Bifurcación: Discovery vs. Delivery",         section: "desarrollo" },
@@ -89,11 +90,11 @@ window.WIKI = {
       navLabel: "Disciplinas",
       menu: "marco",
       children: [
-        { id: "disciplinas/diseno", estado: "probado", title: "Playbook: Diseño de Producto", navLabel: "Diseño de Producto", section: "disciplinas", children: [
+        { id: "disciplinas/diseno", estado: "validar", title: "Playbook: Diseño de Producto", navLabel: "Diseño de Producto", section: "disciplinas", children: [
           { id: "disciplinas/diseno/filosofia-y-principios",                title: "1 · Filosofía y principios",                  section: "disciplinas" },
           { id: "disciplinas/diseno/el-metodo-de-diseno-de-producto",       title: "2 · El método de Diseño de Producto",         section: "disciplinas" },
           { id: "disciplinas/diseno/agentic-design-system", estado: null,                 title: "3 · Agentic Design System", section: "disciplinas" },
-          { id: "disciplinas/diseno/stack-de-herramientas",                 title: "4 · Stack de herramientas",                   section: "disciplinas" },
+          { id: "disciplinas/diseno/stack-de-herramientas", estado: "probado",                 title: "4 · Stack de herramientas",                   section: "disciplinas" },
           { id: "disciplinas/diseno/escalera-de-carrera-y-rubricas",        title: "5 · Escalera de carrera y rúbricas",          section: "disciplinas" },
           { id: "disciplinas/diseno/cultura-y-liderazgo",                   title: "6 · Cultura y liderazgo",                     section: "disciplinas" },
           { id: "disciplinas/diseno/metricas",                              title: "7 · Métricas",                                section: "disciplinas" },
@@ -107,6 +108,7 @@ window.WIKI = {
         { id: "disciplinas/soporte", estado: "inactivo", title: "Playbook: Customer Success", navLabel: "Customer Success", section: "disciplinas" },
       ],
     },
+    { id: "agentes", title: "Llévate el marco a tus agentes", navLabel: "Para tus agentes", section: "plantillas", menu: "recursos", estado: "nuevo" },
     {
       id: "plantillas",
       title: "Plantillas",
@@ -115,26 +117,28 @@ window.WIKI = {
       hijos: "probado",
       menu: "recursos",
       children: [
-        { id: "plantillas/initiative-spec",          title: "Initiative Spec",                    section: "plantillas" },
-        { id: "plantillas/opportunity-solution-tree",title: "Opportunity Solution Tree",            section: "plantillas" },
-        { id: "plantillas/prd",                      title: "PRD",                                section: "plantillas" },
-        { id: "plantillas/product-design-brief",     title: "Product Design Brief",                 section: "plantillas" },
-        { id: "plantillas/plan-de-investigacion",    title: "Plan de Investigación",                section: "plantillas" },
+        { id: "plantillas/la-mesa", estado: "nuevo",         title: "La mesa",                            section: "plantillas" },
+        { id: "plantillas/initiative-spec", estado: "validar",          title: "Initiative Spec",                    section: "plantillas" },
+        { id: "plantillas/opportunity-solution-tree", estado: "validar",title: "Opportunity Solution Tree",            section: "plantillas" },
+        { id: "plantillas/prd", estado: "validar",                      title: "PRD",                                section: "plantillas" },
+        { id: "plantillas/product-design-brief", estado: "validar",     title: "Product Design Brief",                 section: "plantillas" },
+        { id: "plantillas/plan-de-investigacion", estado: "validar",    title: "Plan de Investigación",                section: "plantillas" },
         { id: "plantillas/research-brief",           title: "Research Brief",                       section: "plantillas" },
         { id: "plantillas/notas-de-sesion",          title: "Notas de Sesión",                      section: "plantillas" },
-        { id: "plantillas/debrief-sintesis",         title: "Debrief y Síntesis Rápida",            section: "plantillas" },
-        { id: "plantillas/estrategia-de-analisis",   title: "Estrategia de Análisis",               section: "plantillas" },
-        { id: "plantillas/reporte-de-hallazgos",     title: "Reporte de Hallazgos",                 section: "plantillas" },
-        { id: "plantillas/product-design-spec",      title: "Product Design Spec",                  section: "plantillas" },
-        { id: "plantillas/rfc",                      title: "RFC",                                section: "plantillas" },
+        { id: "plantillas/debrief-sintesis", estado: "validar",         title: "Debrief y Síntesis Rápida",            section: "plantillas" },
+        { id: "plantillas/estrategia-de-analisis", estado: "validar",   title: "Estrategia de Análisis",               section: "plantillas" },
+        { id: "plantillas/reporte-de-hallazgos", estado: "validar",     title: "Reporte de Hallazgos",                 section: "plantillas" },
+        { id: "plantillas/product-design-spec", estado: "validar",      title: "Product Design Spec",                  section: "plantillas" },
+        { id: "plantillas/rfc", estado: "validar",                      title: "RFC",                                section: "plantillas" },
         { id: "plantillas/spec-ingenieria", estado: "revision",          title: "Spec de Ingeniería",                   section: "plantillas" },
-        { id: "plantillas/adr",                      title: "ADR",                                section: "plantillas" },
+        { id: "plantillas/adr", estado: "validar",                      title: "ADR",                                section: "plantillas" },
         { id: "plantillas/pull-request", estado: "revision",             title: "Pull Request",                         section: "plantillas" },
         { id: "plantillas/diario-de-trabajo", estado: "revision",        title: "Diario de Trabajo",                    section: "plantillas" },
         { id: "plantillas/design-review-deck",       title: "Design Review Deck",                   section: "plantillas" },
-        { id: "plantillas/release-checklist",        title: "Release Checklist",                    section: "plantillas" },
-        { id: "plantillas/impact-report",            title: "Impact Report",                        section: "plantillas" },
+        { id: "plantillas/release-checklist", estado: "validar",        title: "Release Checklist",                    section: "plantillas" },
+        { id: "plantillas/impact-report", estado: "validar",            title: "Impact Report",                        section: "plantillas" },
         { id: "plantillas/post-mortem", estado: null,              title: "Post Mortem",                        section: "plantillas" },
+        { id: "plantillas/cierre-de-ciclo", estado: "nuevo", title: "Cierre de ciclo",                    section: "plantillas" },
         { id: "plantillas/probing-questions",        title: "Probing Questions",                    section: "plantillas" },
         { id: "plantillas/guia-de-discusion",        title: "Guía de Discusión para Entrevista",    section: "plantillas" },
         { id: "plantillas/script-usabilidad",        title: "Script para Prueba de Usabilidad",     section: "plantillas" },
@@ -149,8 +153,9 @@ window.WIKI = {
       menu: "recursos",
       hijos: "probado",
       children: [
-        { id: "guias/design-review",        title: "Cómo llevar un Design Review",          section: "plantillas" },
-        { id: "guias/design-debt-review",   title: "Cómo llevar un Design Debt Review",     section: "plantillas" },
+        { id: "guias/auditar-a-un-agente", estado: "nuevo", title: "Cómo auditar el trabajo de un agente", section: "plantillas" },
+        { id: "guias/design-review", estado: "validar",        title: "Cómo llevar un Design Review",          section: "plantillas" },
+        { id: "guias/design-debt-review", estado: "validar",   title: "Cómo llevar un Design Debt Review",     section: "plantillas" },
         { id: "guias/design-critique",      title: "Cómo llevar un Design Critique informal", section: "plantillas" },
         { id: "guias/ost-paso-a-paso",      title: "Construir el OST paso a paso", va: ["plantillas/opportunity-solution-tree", "Cómo se construye el árbol"],          section: "plantillas" },
         { id: "guias/rice",                 title: "Priorizar con RICE", va: ["plantillas/opportunity-solution-tree", "¿Cómo se usa el RICE"],                    section: "plantillas" },

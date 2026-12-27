@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 352 426">
+<rect x="82" y="0" width="268" height="104" rx="12" class="g-n"/>
+<text x="216" y="35" class="style-heading-xs g-t" text-anchor="middle">De Cabeza, Tripa y</text>
+<text x="216" y="60" class="style-heading-xs g-t" text-anchor="middle">Corazón</text>
+<text x="216" y="87" class="style-caption g-m" text-anchor="middle">Cómo se decide y quién vota.</text>
+<rect x="82" y="160" width="268" height="104" rx="12" class="g-n"/>
+<text x="216" y="207.5" class="style-heading-xs g-t" text-anchor="middle">Fiel</text>
+<text x="216" y="234.5" class="style-caption g-m" text-anchor="middle">Qué se decidió, quién y por qué.</text>
+<rect x="82" y="320" width="268" height="104" rx="12" class="g-n"/>
+<text x="216" y="358.5" class="style-heading-xs g-t" text-anchor="middle">Ephemeris</text>
+<text x="216" y="385.5" class="style-caption g-m" text-anchor="middle">Qué pasó, junto a lo que se había</text>
+<text x="216" y="403.5" class="style-caption g-m" text-anchor="middle">planeado.</text>
+<path d="M102 110L102 154" class="g-l"/>
+<path d="M97.5 149L102 154L106.5 149" class="g-l"/>
+<text x="116" y="137" class="style-caption g-t" text-anchor="start">el plan y el voto</text>
+<path d="M102 270L102 314" class="g-l"/>
+<path d="M97.5 309L102 314L106.5 309" class="g-l"/>
+<text x="116" y="297" class="style-caption g-t" text-anchor="start">el contexto, a cada persona y agente</text>
+<path d="M76 372L56 372Q46 372 46 362L46 62Q46 52 56 52L74 52" class="g-l g-b"/>
+<path d="M69 47.5L74 52L69 56.5" class="g-l"/>
+<text transform="translate(34 212) rotate(-90)" class="style-caption g-t" text-anchor="middle">la deriva regresa como evidencia</text>
+</svg>

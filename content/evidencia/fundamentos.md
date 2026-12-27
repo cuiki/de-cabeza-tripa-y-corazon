@@ -50,6 +50,7 @@ El motor busca **suficiente información para decidir, sin falso sentido de segu
 - Cuando hay prisa (sprints de dos semanas, decisiones que no esperan), el research evaluativo gana casi siempre. Hago un prototipo, lo pongo en manos del usuario y mido. Es más rápido y más barato que un discovery profundo, y en la mayoría de las iniciativas alcanza para validar.
 - El research generativo se guarda para apuestas grandes con mucha incertidumbre: nuevos features, nuevos abordajes al producto, mercados adyacentes. Para optimizar o mejorar algo no hace falta.
 - Un prototipo ya cuesta poco. Antes de hacerlo, escribe qué quieres aprender con él.
+- Si un error es fácil de arreglar, abrirle una versión chica a un grupo chico también es research. Es la ruta [Lanzar para aprender](#/desarrollo/la-bifurcacion-discovery-vs-delivery), y lleva umbral y fecha de cierre como cualquier estudio.
 - Antes de preguntar cuánto research hacer, pregunta cuál alimenta esta decisión.
 
 Por este principio la investigación se asigna por iniciativa, y el motor es una capa del sistema que cruza todos los departamentos.
@@ -58,4 +59,19 @@ Por este principio la investigación se asigna por iniciativa, y el motor es una
 
 - **No agrega un proceso encima del [Marco de Desarrollo](#/desarrollo).** Hace explícito lo que el Marco de Desarrollo ya da por hecho.
 - **No es propiedad de una sola área.** Product Design lo facilita: conduce los estudios cualitativos, organiza la información y convierte los datos en insights. Las demás áreas aportan evidencia.
-- **No decide.** El research le pone a cada apuesta un veredicto (PASA / AMBIGUO / NO PASA) y al conjunto un color (Verde / Ámbar / Rojo). La decisión Build / Pivot / No build la toma el equipo cuando se le presenta el reporte.
+- **No decide.** El research le pone a cada apuesta un veredicto (PASA / AMBIGUO / NO PASA) y al conjunto un color (Verde / Ámbar / Rojo). La decisión Build / Pivot / No build la discute el equipo cuando se le presenta el reporte, y la firma PM.
+
+## 1.7 · Lo que genera una IA no es evidencia
+
+Un agente te ayuda a encontrar evidencia, a ordenarla y a cruzarla. Cuando le preguntas qué opina tu usuario, te contesta con lo que ya traía de otros lados. Tu usuario no estuvo ahí.
+
+| Sí se vale | No cuenta como fuente |
+| --- | --- |
+| Transcribir y etiquetar lo que dijo la gente | Preguntarle a la IA qué diría un administrador |
+| Encontrar tickets parecidos y contarlos | Una encuesta contestada por usuarios inventados |
+| Buscar qué hallazgo contradice a otro | Un reporte de mercado sin fuentes que puedas abrir |
+| Señalar qué apuesta se quedó sin datos | Dos respuestas del mismo modelo que coinciden |
+
+**Los usuarios sintéticos** (una IA que actúa como tu usuario) sirven para ensayar un guion o encontrar preguntas mal hechas antes de la primera sesión. Nunca entran a la regla del N≥3. En un estudio de 2026 con 12 pruebas de primer clic y 3,431 personas, los clics del modelo fueron significativamente distintos a los de la gente en 53% de las tareas ([Kuric, Demcak y Krajcovic](https://arxiv.org/abs/2605.18302), preprint).
+
+**Las entrevistas que conduce una IA** se reportan como lo que son: una encuesta con preguntas abiertas. Dan volumen, y no sustituyen las sesiones en las que alguien del equipo estuvo escuchando.

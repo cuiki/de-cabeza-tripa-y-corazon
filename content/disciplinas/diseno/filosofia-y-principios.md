@@ -60,6 +60,14 @@ El equipo es chico, el producto es complejo y el mercado no espera. Un diseñado
 
 Producir más ya no distingue a nadie. Distingue el criterio para escoger entre lo que la IA propone y explicar por qué.
 
+Con agentes, el día de un diseñador se mueve hacia tres trabajos:
+
+- **Dirigir.** Decir qué se busca, con qué límites y qué se considera bien hecho, antes de que alguien o algo empiece a producir.
+- **Auditar.** Abrir una muestra, seguir una conclusión hasta su dato y notar lo que ninguna regla atrapa.
+- **Escribir reglas.** Convertir lo que corriges seguido en algo que se revise solo.
+
+Los tres se apoyan en saber hacer el trabajo. Por eso la [escalera de carrera](#/disciplinas/diseno/escalera-de-carrera-y-rubricas) dice también qué conviene hacer sin agente mientras lo aprendes.
+
 Aplica para todos, los que están y los que lleguen. Si a alguien no le acomoda esta dirección, se trabaja de frente en su PDP.
 
 ## 1.4 · Calidad de la decisión y calidad del resultado
@@ -80,11 +88,11 @@ El Marco de Desarrollo ya tiene [controles entre fases](#/desarrollo/mecanismos-
 
 ### Ningún diseño parte sin un PRD aprobado
 
-Es el control D1→D2: "No se diseña nada sin evidencia". Si el problema no está documentado en el D1 del Initiative Spec y aprobado por el PM, PD no abre Figma. Lo que sigue es escribir el PRD.
+Es el control D1→D2. Un diseño no se compromete si el problema no está documentado en el D1 del Initiative Spec y aprobado por el PM. Prototipar para entender el problema sí se vale, diciendo que es un prototipo. Si alguien ya lo quiere construir y no hay PRD, lo que sigue es escribir el PRD.
 
-### Ningún handoff a desarrollo sin pasar el Kick-off y el Product Jam
+### Nada se construye para producción sin pasar el Kick-off
 
-Es el control D2→D3. El Kick-off requiere los cuatro artefactos de D2 publicados (Product Design Brief, Reporte de Hallazgos, RFC y Product Design Spec); en un [D2 ligero](#/desarrollo/la-bifurcacion-discovery-vs-delivery), solo los dos últimos. En el Product Jam (gate D3), PD le presenta los diseños finales a ingeniería. Sin esos dos gates, no se construye.
+Es el control D2→D3. El Kick-off requiere los cuatro artefactos de D2 publicados (Product Design Brief, Reporte de Hallazgos, RFC y Product Design Spec); en un [D2 ligero](#/desarrollo/la-bifurcacion-discovery-vs-delivery), solo los dos últimos. Ya en D3, el Product Jam es la primera vez que el equipo usa lo que se construyó, y PD lo conduce.
 
 ### Evidencia antes que opinión
 
@@ -96,6 +104,6 @@ Este es propio de la disciplina. Nada se queda hardcodeado como excepción perma
 
 ### Product Design responde por lo que sale a producción
 
-El trabajo no termina en Figma. En D3, PD está en los dos Design Reviews (mitad y cierre de Sprint), y en D4 es R de verificar que la implementación final respete el estándar de diseño. Si lo que salió no es lo que se diseñó, PD lo rastrea, entiende por qué y lo arregla.
+El trabajo no termina en Figma. En D3, PD conduce los dos Design Reviews (en el Product Jam y al cierre), y en D4 es R de verificar que la implementación final respete el estándar de diseño. Si lo que salió no es lo que se diseñó, PD lo rastrea, entiende por qué y lo arregla. Responde igual por lo que hicieron sus agentes.
 
 Los cinco no se votan. Quien no los acepte, no es match con esta función de diseño.

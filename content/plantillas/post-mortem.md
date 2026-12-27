@@ -2,7 +2,7 @@
 
 *Plantilla de todo el equipo · fase D5*
 
-El Post Mortem busca la causa raíz de algo que salió mal, para que no se repita. Aquí no se buscan culpables. Lo lidera EM, aporta todo el equipo y vive en la sub-página D5 del [Initiative Spec](#/plantillas/initiative-spec).
+El Post Mortem busca la causa raíz de algo que salió mal, para que no se repita. Aquí no se buscan culpables. Lo lidera EM, aporta todo el equipo y va en la sub-página D5 del [Initiative Spec](#/plantillas/initiative-spec).
 
 ## ¿Aplica?
 
@@ -12,6 +12,7 @@ Es obligatorio si se cumple al menos uno:
 - [ ] Incidente financiero: cobros duplicados, cálculos incorrectos o errores en transacciones
 - [ ] Caída del sistema de más de 10 minutos
 - [ ] Iniciativa de impacto que no movió la métrica de éxito definida en el [PRD](#/plantillas/prd)
+- [ ] Un agente hizo algo que llevaba voto y no lo pidió
 - [ ] Se ejecutó una urgencia: basta la versión breve
 
 Si ninguno se cumple, se marca «No aplica» en el Initiative Spec.
@@ -21,7 +22,7 @@ Si ninguno se cumple, se marca «No aplica» en el Initiative Spec.
 ## Antes de empezar
 
 - Se habla de procesos y sistemas, no de personas.
-- La cronología se arma con registros (logs, mensajes, tickets). La memoria engaña.
+- La cronología se arma con registros (logs, mensajes, tickets). La memoria engaña. Un agente la puede armar; las personas que estuvieron ahí la corrigen.
 - Si la causa todavía no se conoce, se escribe así. Una causa inventada es peor que una pendiente.
 
 <!-- plantilla -->
@@ -60,6 +61,18 @@ Si ninguno se cumple, se marca «No aplica» en el Initiative Spec.
 - **Qué la hizo más probable o más grave:** [...]
 - **Evidencia que la sostiene:** [...]
 
+### Si participó un agente
+
+_Si la respuesta es «el agente se equivocó», falta otro «¿por qué?». Busca qué le hacía falta._
+
+| Pregunta | Respuesta |
+| --- | --- |
+| ¿Había una regla escrita para esto? | [Sí, y dónde / No] |
+| ¿La podía leer? | [...] |
+| ¿Tenía permiso para hacer algo que llevaba voto? | [...] |
+| ¿Quedó registro de lo que decidió sin preguntar? | [...] |
+| ¿La muestra de auditoría lo habría encontrado? | [...] |
+
 ### Si la iniciativa no movió la métrica
 
 _Usa los datos del [Impact Report](#/plantillas/impact-report) y ubica dónde se rompió la cadena._
@@ -90,5 +103,5 @@ _Cada acción entra al backlog con su responsable. Un Post Mortem sin acciones a
 
 - [ ] Todo el equipo leyó el documento y pudo corregirlo
 - [ ] Las acciones están en el backlog, con responsable y fecha
-- [ ] Lo aprendido llegó a donde sirve: árbol de oportunidades, [Red Flags](#/desarrollo/red-flags), plantillas o monitoreo
+- [ ] Lo aprendido llegó a donde sirve: árbol de oportunidades, [Red Flags](#/desarrollo/red-flags), plantillas, monitoreo o las reglas de [La mesa](#/plantillas/la-mesa)
 - [ ] Se agendó la fecha para revisar que las acciones se cumplieron

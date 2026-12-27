@@ -19,3 +19,12 @@ El marco se puede usar mal. Si ves alguno de estos síntomas, algo del proceso n
 13. Se confunde un bug con una nueva iniciativa o mejora de alcance
 14. Un área o individuo asume que todas sus solicitudes tienen prioridad automática
 15. Las iniciativas se desarrollan porque "el cliente dijo". Una solicitud del cliente puede señalar una Oportunidad válida. El equipo de Producto valida si esa Oportunidad conecta con el Outcome del trimestre antes de incluirla en el árbol. Que un cliente presione no prueba que haya impacto estratégico.
+
+## Las que aparecen cuando hay agentes
+
+16. Se aprueba sin leer, porque hay más votos en espera de los que alguien alcanza a revisar
+17. La fuente de una conclusión es la respuesta de una IA
+18. Nadie del equipo ha oído a un usuario en lo que va del trimestre, y las decisiones salen de resúmenes
+19. Un agente cambió el alcance y el equipo se enteró al ver el resultado
+20. Se lanza más de lo que se retira, ciclo tras ciclo, y nadie sabe decir quién usa qué
+21. La misma corrección se le ha hecho a un agente tres veces y todavía no es una regla escrita

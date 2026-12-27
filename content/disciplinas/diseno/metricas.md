@@ -22,6 +22,8 @@ Son propias de Diseño y casi todas cualitativas. Preferimos una señal que haya
 - **Cobertura del Design System.** % de pantallas con componentes del DS. Target sugerido: ≥85%.
 - **Reducción de retrabajos.** Diseños rehechos post Product Jam por algo detectable antes.
 - **Drift detectado por el DS.** Violaciones a contratos del DS por ciclo.
+- **Correcciones que se volvieron regla.** Cuántas de las que se repitieron en el ciclo ya se revisan solas.
+- **Resultado de las auditorías.** De lo que los agentes hicieron solos, cuánto pasó y cuánto no. Sirve para decidir qué más se les puede soltar.
 
 ### Del individuo (rúbricas):
 
@@ -40,6 +42,7 @@ Son propias de Diseño y casi todas cualitativas. Preferimos una señal que haya
 | 2 | Velocidad sostenida | Por ciclo | Retrospectiva de Proceso (Marco de Desarrollo) |
 | 2 | Calidad percibida | Trimestral | Review al cierre del trimestre |
 | 2 | Cobertura DS y Drift | Mensual | Design Debt Review |
+| 2 | Auditorías y reglas nuevas | Por ciclo | [Cierre de ciclo](#/plantillas/cierre-de-ciclo) |
 | 2 | Retrabajos post Product Jam | Por ciclo | Retrospectiva de Proceso |
 | 2 | Delta rúbricas | Trimestral | Evaluación formal PD ↔ PM |
 | 2 | Peer Review | Trimestral | 1:1 PD ↔ PM |
@@ -48,7 +51,8 @@ Son propias de Diseño y casi todas cualitativas. Preferimos una señal que haya
 
 ## 7.4 · Lo que no medimos y por qué
 
-- **Número de pantallas entregadas.** Premia el volumen y castiga la calidad.
+- **Número de pantallas entregadas.** Premia el volumen y castiga la calidad. Con agentes, además, cualquiera lo infla en una tarde.
+- **Horas ahorradas con IA.** Nadie las puede comprobar, y ponen a la gente a contar volumen otra vez.
 - **Número de tickets cerrados.** Premia el trabajo de bajo valor.
 - **Adherencia 1:1 al PRD original.** Castiga al PD que descubre en el camino que el PRD estaba incompleto.
 - **NPS interno como score numérico promediado.** Las preguntas de satisfacción sí se hacen, pero se leen una por una, como narrativa.

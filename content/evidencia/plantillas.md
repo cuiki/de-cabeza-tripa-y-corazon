@@ -32,7 +32,7 @@ Plan de Investigación  ←  Documento padre por iniciativa
 | Campo | Detalle |
 | --- | --- |
 | Qué es | Documento padre por iniciativa. Cubre objetivo, metodología, reclutamiento, logística, criterios de éxito, riesgos. |
-| Cuándo se usa | En Planeación · al inicio de cada iniciativa de Discovery, antes de reclutar. Se redacta en Cooldown; se ejecuta en Sprint siguiente. |
+| Cuándo se usa | En Planeación · al inicio de cada iniciativa de Discovery, antes de reclutar. Se redacta cuando aparece la duda y se firma antes de buscar participantes. |
 | Fase | D1 (research generativo) · D2 (concept tests) · D3 (usabilidad async). Vive en la sub-página correspondiente del Initiative Spec. |
 | Quién la usa | Owner: PD (redacta y conduce). Sign-off: PM + PD. Observador: Data & Analytics. Recruiter: Customer Success. |
 | Cómo se relaciona | Es el padre. Adentro vive el Research Brief (uno o varios), la Estrategia de Análisis, y referencia al Reporte de Hallazgos como output. |
@@ -74,9 +74,9 @@ Plan de Investigación  ←  Documento padre por iniciativa
 | --- | --- |
 | Qué es | Output final del estudio. Resumen ejecutivo con veredicto (Verde / Ámbar / Rojo), contexto, validez, hallazgos por apuesta con insights (Hallazgo · Interpretación · Implicación), recomendación. |
 | Cuándo se usa | En Comunicación · al cierre del análisis. Se presenta en vivo al equipo en una sesión de 30 min, sin mandarlo por Slack. |
-| Fase | Se anexa a la sub-página del Initiative Spec según fase: D2 (concept test, antes del Kick-off), D3 (usabilidad post-UI, antes del Product Jam), D5 (post-release, en el Impact Report). |
+| Fase | Se anexa a la sub-página del Initiative Spec según fase: D2 (concept test, antes del Kick-off), D3 (usabilidad post-UI, antes del Checkpoint 2), D5 (post-release, en el Impact Report). |
 | Quién la usa | Owner: PD (redacta y presenta). Audiencia: equipo completo (decide en sesión). |
-| Cómo se relaciona | Output final. Cierra el estudio. La decisión Build / Pivot / No build la toma el equipo en la presentación en vivo, con el reporte como input. |
+| Cómo se relaciona | Output final. Cierra el estudio. La decisión Build / Pivot / No build se discute con el equipo en la presentación en vivo y la firma PM, con el reporte como input. |
 
 **Resumen de las plantillas operativas**
 

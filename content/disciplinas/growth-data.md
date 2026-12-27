@@ -27,6 +27,12 @@ flowchart LR
     class O,I acento;
 ```
 
+## Con agentes en la mesa
+
+Sacar un número ya casi no cuesta, y por eso hay más números equivocados dando vueltas. A esta disciplina le toca que cada uno diga de dónde salió, qué cuenta y qué deja fuera. También revisa los borradores de Impact Report que arma un agente, siguiendo tres conclusiones hasta la consulta que las produjo.
+
+Las reglas están en [Personas y agentes](#/personas-y-agentes).
+
 ## Lo que falta escribir
 
 | Sección | Qué iría ahí |

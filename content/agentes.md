@@ -1,0 +1,80 @@
+# Llévate el marco a tus agentes
+
+Todo este wiki también está empacado para que lo lean tus agentes. Son cuatro **skills**: carpetas con instrucciones que un agente abre cuando las necesita. Traen las mismas reglas y plantillas que lees aquí, así que tú y él trabajan con lo mismo.
+
+## Las cuatro skills
+
+| Skill | Para qué | Prueba con |
+| --- | --- | --- |
+| **mesa** | Quién decide cada tema, qué puede hacer un agente solo y cómo te pide un voto | *"Arma la mesa de mi equipo"* |
+| **cabeza** | Qué vale la pena construir y con qué evidencia | *"Un cliente pidió exportar a Excel. ¿Vale la pena?"* |
+| **tripa** | Llevar una iniciativa hasta el final, del Kick-off al cierre | *"¿Qué le falta a esto para poder lanzarse?"* |
+| **corazon** | Auditar lo que hizo un agente, escribir reglas y crecer con las rúbricas | *"Audita este reporte antes de que lo firme"* |
+
+Empieza por **mesa**. Las otras tres funcionan sin ella y trabajan mejor cuando ya existe.
+
+## Cómo se instalan
+
+### En Claude, en la web o en la computadora
+
+1. [Descarga el ZIP](https://github.com/cuiki/de-cabeza-tripa-y-corazon/raw/main/dist/cabeza-tripa-corazon.zip) y no lo descomprimas.
+2. En Claude, abre **Plugins** en el menú de la izquierda. Según tu cuenta, puede estar dentro de **Explore** o llamarse **Customize**.
+3. Pulsa **Add** y escoge **Upload plugin**.
+4. Escoge el archivo que descargaste. Quedan instaladas las cuatro.
+5. En un chat nuevo escribe `/` y busca `mesa`, o pídeselo con tus palabras.
+
+Si la cuenta es de tu empresa, puede que esa opción la tenga que activar quien la administra.
+
+### En Claude Code
+
+```
+/plugin marketplace add cuiki/de-cabeza-tripa-y-corazon
+/plugin install cabeza-tripa-corazon@de-cabeza-tripa-y-corazon
+```
+
+### En Codex, Cursor y otros agentes
+
+Con [skills.sh](https://skills.sh). Te pregunta cuáles quieres y en qué agentes:
+
+```
+npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g
+```
+
+### Sin instalar nada
+
+Pega esto en las instrucciones de tu agente, sea cual sea. Es lo mínimo para que respete la mesa:
+
+```
+Trabajamos con el marco De Cabeza, Tripa y Corazón.
+
+1. El voto es de una persona con nombre. Tú preparas, construyes y revisas.
+2. Haz algo sin preguntarme solo si se puede deshacer hoy, un error
+   afectaría a poca gente y hay una regla escrita para revisarlo. Las tres.
+3. El dinero, los datos personales y lo legal siempre llevan mi voto.
+4. Para pedirme un voto dime en qué se apoya, a qué compromete, a quién
+   afecta y qué recomiendas. Júntalos en un solo mensaje.
+5. Lo que tú generas no cuenta como evidencia. Cada conclusión lleva el
+   link a su fuente.
+6. Al terminar, anota qué hiciste, qué decidiste sin preguntar, qué dejaste
+   fuera y cómo se deshace.
+```
+
+Las [plantillas](#/plantillas) también se copian con un botón, y cada página tiene la salida para abrirla en Claude o en ChatGPT.
+
+## Lo que una skill no hace
+
+**No le pone candado al agente.** Le explica cómo trabajar, y se lo puede saltar. Si de verdad no quieres que mueva dinero, borre datos o le escriba a tus usuarios, quítale el permiso en la herramienta donde trabaja.
+
+**No sustituye la auditoría.** Un agente con buenas instrucciones también se equivoca. Revisa todo al principio y luego una muestra, con la [guía](#/guias/auditar-a-un-agente).
+
+**No aprueba nada.** Si un día un agente te dice que algo ya quedó aprobado, pregúntale quién lo votó.
+
+Son archivos de texto. Ábrelos antes de instalarlos, estos y los de cualquiera.
+
+## Si usas Fiel
+
+[Fiel](https://github.com/cuiki/fiel) guarda las decisiones y el contexto de un proyecto para que los lea cualquier sesión. Si ya lo tienes, estas skills lo reconocen: los votos se anotan en su registro de decisiones y no se abre otra bitácora. Cómo se acompañan está en [El sistema](#/sistema).
+
+## Qué tan probado está
+
+Es la versión 0.1. El contenido está completo y le falta lo más importante, que un equipo lo use y cuente qué pasó. Si lo instalas, [escríbeme](#/acerca) qué te sirvió, qué te estorbó y en qué momento lo desinstalaste.

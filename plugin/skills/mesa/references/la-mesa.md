@@ -1,0 +1,107 @@
+<!-- Copia de content/plantillas/la-mesa.md. Se genera con herramientas/skills.js: los cambios van en el wiki. -->
+
+# La mesa
+
+*Plantilla de todo el equipo · se llena una vez y se revisa cada trimestre*
+
+Dice quién está en el equipo, quién vota cada tema y hasta dónde llega un agente sin preguntar. Es lo primero que lee un agente antes de ponerse a trabajar, y lo primero que lee una persona que se acaba de sumar.
+
+| | |
+| --- | --- |
+| Quién la llena | PM con PD y EM. Si trabajas en solitario, tú |
+| Cuándo | Antes de darle trabajo a un agente. Se revisa al abrir el trimestre y cuando alguien entra o sale |
+| Dónde se guarda | Donde tus agentes la puedan leer: la carpeta del proyecto, el repositorio o sus instrucciones |
+
+> **Regla:** en la columna «Vota» va el nombre de una persona, una sola por tema. Un puesto vacante o "el equipo" no sirven.
+
+Por qué funciona así está en [Personas y agentes](reglas.md).
+
+## La mesa de [nombre del producto o equipo]
+
+- **Última revisión:** [AAAA-MM-DD]
+- **Outcome del trimestre:** [de línea base a meta, con fecha]
+- **Dónde está lo decidido:** [link a la bitácora o a los Initiative Specs]
+
+### 1 · Quién se sienta
+
+| Persona o agente | Qué sombreros trae | Para quién trabaja |
+| --- | --- | --- |
+| [Nombre] | [Producto / Diseño / Ingeniería / Data / Soporte] | No aplica |
+| [Agente de…] | [Qué hace] | [Nombre de la persona que responde por él] |
+
+### 2 · Quién vota qué
+
+| Tema | Vota | Consulta antes a |
+| --- | --- | --- |
+| Outcome, prioridad y alcance | [Nombre] | [Nombre] |
+| Experiencia y diseño | [Nombre] | [Nombre] |
+| Arquitectura, datos y seguridad | [Nombre] | [Nombre] |
+| Lanzar a todos | [Nombre] | [Nombre] |
+| Si algo sigue, se ajusta o se retira | [Nombre] | [Nombre] |
+| Lo que se le dice al usuario | [Nombre] | [Nombre] |
+
+**Si dos temas chocan:** decide [Nombre].
+
+**Si quien vota no está:** [quién lo cubre, o «se espera»].
+
+### 3 · Qué puede hacer un agente solo
+
+_Se puede deshacer hoy, un error afecta a poca gente y hay regla escrita. Las tres._
+
+- **"Poca gente" aquí quiere decir:** [número de cuentas o personas]
+- **"Deshacer hoy" quiere decir:** [cómo se regresa y quién lo sabe hacer]
+
+| Tarea | Contra qué regla se revisa | Muestra que se audita |
+| --- | --- | --- |
+| [Clasificar tickets] | [Link a las categorías] | [Todos / 1 de cada 5 / 1 de cada 10] |
+| [Corregir textos] | [Link a la guía de tono] | [ ] |
+| [Tarea] | [Regla] | [ ] |
+
+### 4 · Qué lleva voto siempre
+
+- [ ] Dinero: cobros, precios, reembolsos, facturas
+- [ ] Datos personales: pedirlos, moverlos, borrarlos
+- [ ] Legal: contratos, avisos, permisos
+- [ ] Mensajes a más de [número] personas
+- [ ] Borrar algo que no se puede recuperar
+- [ ] [Lo que tu producto necesite sumar]
+
+### 5 · Límites
+
+- **Votos en espera, por persona:** [5]
+- **Trabajos abiertos al mismo tiempo:** [número]
+- **Cada quien oye a un usuario:** [una vez por trimestre o más]
+
+### 6 · Dónde queda el registro
+
+- **Lo que hizo cada agente:** [dónde]
+- **Los votos, con sus tres renglones:** [dónde]
+- **Las auditorías:** [dónde]
+- **Quién escribe los registros compartidos:** [una sola persona o agente]
+
+### 7 · Reglas que ya aprendimos
+
+_Cada vez que corrijas lo mismo por segunda vez, escríbelo aquí._
+
+| Regla | De dónde salió | ¿Se revisa sola? |
+| --- | --- | --- |
+| [Qué es correcto y qué no] | [Fecha y caso] | [Sí, con… / No] |
+
+## Ejemplo · un equipo de tres
+
+_Es un ejemplo inventado._
+
+Laura lleva producto y soporte, Memo diseña y Nadia programa. Hacen una app para cobrar las cuotas de los puestos en tianguis.
+
+| Tema | Vota | Consulta antes a |
+| --- | --- | --- |
+| Outcome, prioridad y alcance | Laura | Memo y Nadia |
+| Experiencia y diseño | Memo | Laura |
+| Arquitectura, datos y seguridad | Nadia | Laura |
+| Lanzar a todos | Laura | Nadia |
+| Si algo sigue, se ajusta o se retira | Laura | Memo y Nadia |
+
+- **"Poca gente" aquí quiere decir:** hasta 10 tianguis que aceptaron probar cosas nuevas.
+- **"Deshacer hoy" quiere decir:** apagar el interruptor de la función. Nadia y Memo saben hacerlo.
+- **Lo que un agente ya hace solo:** clasificar tickets, corregir textos contra la guía de tono y arreglar errores que tienen una prueba automática.
+- **Regla que ya aprendieron:** el total de un recibo se escribe con centavos aunque sean cero. La corrigieron dos veces en febrero y ahora una prueba lo revisa.

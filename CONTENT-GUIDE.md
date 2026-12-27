@@ -10,6 +10,7 @@ Cómo se escribe y se edita una página del wiki. Sirve para una persona y para 
 4. **Nada confidencial.** El repositorio es público: ni nombres de clientes, ni de sus personas, ni sus números.
 5. **Un archivo por página**, en `content/`, con la misma ruta que su `id` en `assets/manifest.js`.
 6. **El valor está en el juicio.** Producir con IA ya es rápido y barato, así que describe cómo decidir qué merece hacerse. No prometas velocidad.
+7. **El voto es de una persona.** Si una página dice que algo se decide, se aprueba o se firma, dice quién. Un agente prepara, construye y revisa. Las reglas están en `content/personas-y-agentes.md`, y ninguna página las contradice.
 
 Si transcribes un documento que ya existe, respeta su texto. Pulirlo es otro paso y se hace aparte.
 
@@ -21,7 +22,18 @@ Si transcribes un documento que ya existe, respeta su texto. Pulirlo es otro pas
 | Desarrollo | Marco de Desarrollo | La tripa |
 | Disciplinas | Playbooks de Disciplina | El corazón |
 
-El marco se llama «De Cabeza, Tripa y Corazón», completo y con esas mayúsculas. «Producto» no es parte del nombre: es un complemento que puede ir antes, más chico o en otro tono, y algún día cambiarse por otra área. La relación con las tres piezas se cuenta en la portada, en El sistema y en Acerca, y en ningún otro lado.
+El marco se llama «De Cabeza, Tripa y Corazón», completo y con esas mayúsculas. «Producto» no es parte del nombre: es un complemento que puede ir antes, más chico o en otro tono, y algún día cambiarse por otra área. La relación con las tres piezas se cuenta en la portada, en El sistema y en Acerca, y en ningún otro lado. Las skills (`mesa`, `cabeza`, `tripa`, `corazon`) son la excepción: así se llaman.
+
+## Palabras que se usan siempre igual
+
+| Se dice | Quiere decir |
+| --- | --- |
+| Voto | Una decisión que alguien toma con su nombre. En la matriz RACI es la A |
+| Solo · con voto · tuyo | Las tres formas en que trabaja un agente |
+| Ruta | Directo, D2 ligero, Lanzar para aprender o Discovery completo |
+| Muestra | Los trabajos que se auditan de lo que un agente hizo solo |
+| Deriva | La diferencia entre lo planeado y lo que pasó |
+| Sigue, se ajusta o se retira | Los tres resultados del voto de cierre |
 
 ## Cómo suena
 
@@ -89,11 +101,13 @@ Va en `estado`, en `assets/manifest.js`. Las páginas de adentro lo heredan.
 | Valor | Cuándo | Qué se ve |
 | --- | --- | --- |
 | `"probado"` | Un equipo real ya trabajó con eso | "Probado" en la página |
+| `"validar"` | La base se usó con equipos reales y se le agregó algo que todavía no | "Por validar", y qué falta |
+| `"nuevo"` | Nadie lo ha usado todavía | "Por validar" |
 | `"revision"` | Está escrito y falta que lo revise su autor | "En revisión" en el menú y en la página |
 | `"inactivo"` | Falta quien lo complete | "Por completar" y una invitación a escribir |
 | `null` | No aplica, como un glosario | Nada |
 
-Marca como probado solo lo que de verdad se usó con un equipo.
+Marca como probado solo lo que de verdad se usó con un equipo. Si a una página probada le cambias una regla, pásala a `"validar"`.
 
 ## Gráficos y diagramas
 
@@ -108,4 +122,5 @@ Marca como probado solo lo que de verdad se usó con un equipo.
 2. Abre la página en claro, en oscuro y en celular.
 3. Si es una plantilla, cópiala y pégala en un documento.
 4. `node herramientas/estilo.js` marca contrastes, rayas, emojis y relleno. Son candidatos: revisa uno por uno.
-5. Busca nombres de clientes.
+5. Si cambiaste algo que usan las skills, corre `node herramientas/skills.js`.
+6. Busca nombres de clientes.

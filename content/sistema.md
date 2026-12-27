@@ -1,12 +1,16 @@
 # El sistema
 
-*Un marco para construir producto con visión y con evidencia, para una persona sola o para un equipo completo.*
+*Un marco para construir producto con visión y con evidencia, para una persona sola o para un equipo completo, con agentes en la misma mesa.*
 
 Está pensado para cualquiera que haga producto: Producto, Diseño, Ingeniería, Growth y Data, Soporte o Liderazgo.
 
 ## Por qué ahora
 
-Producir ya es rápido y barato: en una tarde tienes varios prototipos. Lo que escasea es el juicio para decidir qué merece construirse, qué hay que investigar antes y qué se queda fuera. El marco sirve para eso. Puede que en algunas cosas vayas más rápido, y la meta es decidir mejor.
+Producir ya es rápido y barato: en una tarde tienes varios prototipos. Lo que escasea es el juicio para decidir qué merece construirse, qué hay que investigar antes y qué se queda fuera.
+
+Además, buena parte de ese trabajo ya no lo haces tú. Un agente puede estar ordenando entrevistas mientras otro escribe código y un tercero prepara el lanzamiento. Trabajan bien con lo que les das, y si les das una mala decisión, también la ejecutan bien.
+
+El marco sirve para las dos cosas: decidir con juicio, y que personas y agentes trabajen con las mismas reglas. Puede que en algunas cosas vayas más rápido, y la meta es decidir mejor.
 
 ## Por qué se llama así
 
@@ -17,6 +21,16 @@ En México la cabeza y la tripa se comen en taco. A un buen producto le hacen fa
 - **Corazón es el oficio y la empatía.** Cada disciplina cuida su trabajo, sus principios y a su gente, y atiende a quien usa el producto sin perder de vista el negocio. Sus piezas son los [Playbooks de Disciplina](#/disciplinas).
 
 Cuando falta uno, se nota. Sin cabeza construyes con mucha pasión algo que nadie necesita. Sin corazón validas con mucho rigor algo que a nadie le importa. Sin tripa tienes clarísimo el qué y nunca terminas el cómo: todo se queda en la presentación.
+
+### Un voto lleva las tres
+
+Cada decisión importante, que aquí se llama **voto**, se escribe en tres renglones:
+
+| | El renglón | Quién lo escribe |
+| --- | --- | --- |
+| Cabeza | **En qué se apoya:** la evidencia y qué tan firme es | Lo puede preparar un agente |
+| Tripa | **A qué compromete:** qué se empuja, qué se deja de hacer y cómo se regresa | Una persona |
+| Corazón | **A quién afecta:** quién lo va a notar y quién de ustedes habló con ellos | Una persona |
 
 De aquí en adelante las tres piezas van con su nombre de trabajo: Evidencia, Desarrollo y Disciplinas.
 
@@ -41,6 +55,14 @@ El [Motor de Evidencia](#/evidencia) responde por qué los usuarios hacen lo que
 En el [Marco de Desarrollo](#/desarrollo) las disciplinas trabajan en células multidisciplinarias y siguen el ciclo de una iniciativa ya comprometida: las 5Ds (Discover, Design, Develop, Deploy, Deliver), la cadencia de Sprint y Cooldown, la RACI por fase y la jerarquía NSM → Outcome → Oportunidad.
 
 Cada disciplina trae su propia metodología y el Marco de Desarrollo define dónde y cuándo se juntan. Diseño trae la función y la forma. Ingeniería trae su método de ejecución, X-Workflow. Soporte trae la voz continua del cliente, y Growth y Data, la medición. Producto convoca la mesa y cuida el alcance.
+
+### Personas y agentes: quién se sienta y quién vota
+
+Los agentes tienen lugar en las dos mesas. Traen datos, preparan opciones, construyen y revisan. El voto es de una persona con nombre, porque es quien responde por lo que pase después.
+
+Para todo lo demás hay tres formas de trabajar. Si algo se puede deshacer, un error afectaría a poca gente y hay una regla escrita, el agente lo hace **solo** y se audita una muestra. Lo que compromete va **con voto**. Y hay cosas que son **tuyas**, como platicar con un usuario o cuidar a tu gente.
+
+Está completo, con sus doce reglas y el reparto por fase, en [Personas y agentes](#/personas-y-agentes). Es la página que conviene leer después de esta.
 
 ### Dónde termina una y empieza la otra
 
@@ -101,7 +123,7 @@ El remedio es construir sobre lo que sabemos: investigar, diseñar, probar y vol
 
 ## Cómo crece: la célula fractal
 
-El marco describe **una célula**: un equipo multidisciplinario que usa las tres piezas para mover un Outcome. Una persona en solitario es una célula de una silla. Un equipo formado es una célula con todas las sillas ocupadas.
+El marco describe **una célula**: un equipo multidisciplinario que usa las tres piezas para mover un Outcome. Una persona en solitario es una célula de una silla. Un equipo formado es una célula con todas las sillas ocupadas. Los agentes no agregan sillas: con diez trabajando, quien está en solitario sigue teniendo una sola persona para decidir, y por eso cuida cuántos votos se le juntan.
 
 Cuando una célula ya no alcanza para todos los Outcomes de la organización, se crea otra con el mismo método y su propio Outcome, y la primera se queda de su tamaño. Por eso le digo fractal: tiene la misma forma con una célula que con muchas.
 
@@ -112,15 +134,38 @@ Con varias células aparecen dos capas de coordinación:
 
 ![Arriba, lo que comparten todas las células: el Motor de Evidencia y la estrategia. Abajo, una fila por célula, cada una con Producto, Diseño e Ingeniería y su propio Outcome. Los gremios de cada disciplina cruzan todas las células de arriba abajo.](assets/graficos/celula-fractal.svg)
 
+## Con qué cierra la pinza: Fiel y Ephemeris
+
+Un marco escrito dice cómo decidir. Hay dos cosas que no puede hacer solo: acordarse de lo que ya se decidió y ver qué pasó en realidad. Para eso estoy construyendo otras dos piezas.
+
+- **[Fiel](https://github.com/cuiki/fiel) es la memoria.** Guarda cada decisión con quién la tomó, en qué se apoya y hasta cuándo vale, para que la lea cualquier persona o agente que llegue al proyecto. Ya se puede usar.
+- **Ephemeris es el espejo.** Pone lo planeado junto a lo que pasó y mide qué tanto se separaron. A esa diferencia le digo **deriva**. Está en construcción.
+
+![El ciclo de las tres piezas. De Cabeza, Tripa y Corazón dice cómo se decide y quién vota. El plan y el voto pasan a Fiel, que guarda qué se decidió, quién y por qué, y lleva ese contexto a cada persona y agente. Ephemeris muestra qué pasó junto a lo que se había planeado, y la deriva regresa al marco como evidencia.](assets/graficos/tres-piezas.svg)
+
+Las tres se pasan lo mismo de mano en mano: el plan, la decisión y la deriva.
+
+| | El marco dice | Fiel guarda | Ephemeris muestra |
+| --- | --- | --- | --- |
+| **El plan** | Que se escribe antes: el Outcome, las apuestas y su umbral | Cuál es la versión vigente y quién la aprobó | El plan del ciclo junto a lo que va pasando |
+| **La decisión** | Quién vota y qué lleva un voto completo | El voto con su porqué, para cada sesión y cada agente | En qué momento cambió el rumbo |
+| **La deriva** | Cuándo se revisa y quién decide qué hacer con ella | Lo que enseñó, para no repetirlo | Qué tanto se separó lo hecho de lo planeado |
+
+La deriva es información. Un plan que cambió porque llegó evidencia nueva cambió bien, y nadie sale calificado por eso. Regresa como evidencia al siguiente Opportunity Mapping y el ciclo vuelve a empezar.
+
+El marco se puede usar sin las otras dos. Mientras Ephemeris está listo, la plantilla de [Cierre de ciclo](#/plantillas/cierre-de-ciclo) hace esa comparación a mano.
+
 ## La barra: plantillas, guías y craft
 
 En la taquería la salsa, la cebolla y el cilantro están en la barra y cada quien se sirve. Aquí también. Las [plantillas](#/plantillas) (el Brief, el Plan de Investigación, el Release Checklist), las [guías](#/guias) (cómo llevar un Design Review, cómo elegir un método) y el [craft](#/craft) de cada disciplina están en un solo lugar, y los marcos y playbooks los enlazan. Si una plantilla cambia, cambia para todos.
 
 Puedes buscar por fase de las 5Ds, si estás a media iniciativa y necesitas algo, o por disciplina, si quieres afilar tu oficio.
 
+Tus agentes también se sirven de ahí. En [Llévate el marco a tus agentes](#/agentes) están las cuatro skills que traen las reglas y las plantillas.
+
 ## Por dónde empezar según tu rol
 
-Ya leíste esta página. Sigue en este orden:
+Ya leíste esta página. Si trabajas con agentes, lee primero [Personas y agentes](#/personas-y-agentes) y llena [La mesa](#/plantillas/la-mesa). Después sigue en este orden:
 
 | Si eres de | Lee |
 | --- | --- |
@@ -137,10 +182,11 @@ Si es la primera vez, empieza con un proyecto y un equipo con quien trabajes de 
 Ve por capas, en este orden:
 
 1. **Pónganse de acuerdo en el método científico.** Antes de cualquier proceso, el equipo acepta que se decide con evidencia e hipótesis. Sin ese acuerdo, lo demás es burocracia.
-2. **Echa a andar el [Marco de Desarrollo](#/desarrollo).** Las 5Ds, la jerarquía NSM → Outcome → Oportunidad y la cadencia. De ahí se cuelga todo lo demás.
-3. **Formaliza el [Motor de Evidencia](#/evidencia).** Empieza ligero, con research evaluativo, y guarda lo pesado para las apuestas grandes.
-4. **Levanta los [playbooks](#/disciplinas), uno por uno.** Empieza por las disciplinas con método más maduro (Diseño, Ingeniería) y deja que las demás crezcan desde su filosofía.
-5. **Activa disciplinas conforme creces.** En un equipo chico, pocas personas cargan varios playbooks. Cuando el volumen lo justifique, cada disciplina se vuelve una función propia.
+2. **Digan quién vota qué.** Llenen [La mesa](#/plantillas/la-mesa). En un equipo chico sale en una sentada, y sin ella los agentes van a adivinar.
+3. **Echa a andar el [Marco de Desarrollo](#/desarrollo).** Las 5Ds, la jerarquía NSM → Outcome → Oportunidad y la cadencia. De ahí se cuelga todo lo demás.
+4. **Formaliza el [Motor de Evidencia](#/evidencia).** Empieza ligero, con research evaluativo, y guarda lo pesado para las apuestas grandes.
+5. **Levanta los [playbooks](#/disciplinas), uno por uno.** Empieza por las disciplinas con método más maduro (Diseño, Ingeniería) y deja que las demás crezcan desde su filosofía.
+6. **Activa disciplinas conforme creces.** En un equipo chico, pocas personas cargan varios playbooks. Cuando el volumen lo justifique, cada disciplina se vuelve una función propia.
 
 > **Regla de oro:** no montes lo que todavía no necesitas. Antes de sumar un ritual, un documento o una herramienta, pregunta: *"¿esto se justifica con el tamaño de equipo que tengo hoy?"*
 
@@ -148,6 +194,15 @@ Ve por capas, en este orden:
 
 **¿Tengo que adoptar todo para que funcione?**
 De golpe, no. Con el método científico y el Marco de Desarrollo puedes empezar. La evidencia y los playbooks refuerzan cosas que el Marco de Desarrollo da por hechas, así que el marco rinde más cuando usas los tres.
+
+**¿Y si no trabajo con agentes?**
+Funciona igual. Las reglas de quién vota y qué se puede hacer sin preguntar también sirven entre personas, sobre todo cuando alguien nuevo llega al equipo.
+
+**¿Esto quiere decir que un agente sustituye a alguien?**
+El marco reparte trabajo, y las decisiones se quedan con las personas. Si en un equipo falta quien responda por el diseño, un agente que diseña no llena ese hueco.
+
+**¿Qué tan probada está esta versión?**
+La base se usó con equipos reales, y la historia está en [Acerca](#/acerca). El reparto entre personas y agentes es nuevo y todavía no tiene resultados. Cada página lo dice arriba.
 
 **¿Evidencia no es parte de Desarrollo?**
 Se tocan, pero son dos prácticas. Desarrollo lleva el ciclo de una iniciativa; Evidencia cuida lo que sabemos y la decisión de qué entra. El discovery se hace en Desarrollo con el método de Evidencia.

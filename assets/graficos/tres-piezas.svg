@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 842 192">
+<rect x="0" y="0" width="196" height="124" rx="12" class="g-n"/>
+<text x="98" y="36" class="style-heading-xs g-t" text-anchor="middle">De Cabeza, Tripa y</text>
+<text x="98" y="61" class="style-heading-xs g-t" text-anchor="middle">Corazón</text>
+<text x="98" y="88" class="style-caption g-m" text-anchor="middle">Cómo se decide y quién</text>
+<text x="98" y="106" class="style-caption g-m" text-anchor="middle">vota.</text>
+<rect x="322" y="0" width="196" height="124" rx="12" class="g-n"/>
+<text x="420" y="48.5" class="style-heading-xs g-t" text-anchor="middle">Fiel</text>
+<text x="420" y="75.5" class="style-caption g-m" text-anchor="middle">Qué se decidió, quién y</text>
+<text x="420" y="93.5" class="style-caption g-m" text-anchor="middle">por qué.</text>
+<rect x="644" y="0" width="196" height="124" rx="12" class="g-n"/>
+<text x="742" y="48.5" class="style-heading-xs g-t" text-anchor="middle">Ephemeris</text>
+<text x="742" y="75.5" class="style-caption g-m" text-anchor="middle">Qué pasó, junto a lo que</text>
+<text x="742" y="93.5" class="style-caption g-m" text-anchor="middle">se había planeado.</text>
+<path d="M202 62L316 62" class="g-l"/>
+<path d="M311 57.5L316 62L311 66.5" class="g-l"/>
+<text x="259" y="52" class="style-caption g-t" text-anchor="middle">el plan y el voto</text>
+<path d="M524 62L638 62" class="g-l"/>
+<path d="M633 57.5L638 62L633 66.5" class="g-l"/>
+<text x="581" y="16" class="style-caption g-t" text-anchor="middle">el contexto, a</text>
+<text x="581" y="34" class="style-caption g-t" text-anchor="middle">cada persona y</text>
+<text x="581" y="52" class="style-caption g-t" text-anchor="middle">agente</text>
+<path d="M742 132L742 166Q742 176 732 176L108 176Q98 176 98 166L98 134" class="g-l g-b"/>
+<path d="M93.5 139L98 134L102.5 139" class="g-l"/>
+<rect x="311.732" y="166" width="216.536" height="20" class="g-bg"/>
+<text x="420" y="180.5" class="style-caption g-t" text-anchor="middle">la deriva regresa como evidencia</text>
+</svg>

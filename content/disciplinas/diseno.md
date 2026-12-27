@@ -15,10 +15,10 @@ En el sistema, Diseño hace tres cosas:
 Lo mínimo para que una función de Diseño de Producto opere bien y pueda crecer, sin montarle demasiada estructura a un equipo chico (por ejemplo, un diseñador con un puñado de devs):
 
 1. [Filosofía y principios](#/disciplinas/diseno/filosofia-y-principios). Qué es Product Design y por qué dominar herramientas de IA es parte del nivel.
-2. [El método de Diseño de Producto](#/disciplinas/diseno/el-metodo-de-diseno-de-producto). Una operación ligera, alineada a la cadencia Sprint + Cooldown, con rituales internos que complementan los del Marco de Desarrollo.
+2. [El método de Diseño de Producto](#/disciplinas/diseno/el-metodo-de-diseno-de-producto). Una operación ligera, alineada a la cadencia Sprint + Cooldown, con rituales internos que complementan los del Marco de Desarrollo y una auditoría semanal si trabajas con agentes.
 3. [Agentic Design System](#/disciplinas/diseno/agentic-design-system). Cómo escribir las decisiones de diseño para que una IA las lea, las revise y ayude a cuidarlas, uses la librería que uses.
 4. [Stack de herramientas](#/disciplinas/diseno/stack-de-herramientas). Por categoría y en tres escenarios (mínimo, recomendado, completo), para dimensionarlo según tu contexto y tu presupuesto.
-5. [Escalera de carrera y rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas). Cuatro niveles IC (Designer I → Designer II → Senior → Lead), con rúbricas en 6 dimensiones de competencia, incluida AI Fluency & Systems Thinking.
+5. [Escalera de carrera y rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas). Cuatro niveles IC (Designer I → Designer II → Senior → Lead), con rúbricas en 6 dimensiones de competencia, incluida AI Fluency & Systems Thinking, y qué conviene aprender sin agente.
 6. [Cultura y liderazgo](#/disciplinas/diseno/cultura-y-liderazgo). Cómo se da feedback, cómo se desarrolla a la gente y cuándo se contrata.
 7. [Métricas](#/disciplinas/diseno/metricas). Cómo contribuye Diseño al Outcome del trimestre y cómo se mide la salud de la función.
 8. [Roadmap de implementación](#/disciplinas/diseno/roadmap-de-implementacion-del-playbook). El primer trimestre (90 días) y los disparadores para hacer crecer el equipo.

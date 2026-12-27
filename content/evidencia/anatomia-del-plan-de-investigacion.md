@@ -13,6 +13,8 @@ Si una de estas no se puede contestar, el plan no está listo para ejecutarse:
 3. **¿Cómo lo extraemos?** El método (o combinación de métodos) que produce la información.
 4. **¿Para qué va a servir saberlo?** La decisión específica que el estudio desbloquea.
 
+Un agente te puede tener el borrador del Plan el mismo día en que aparece la duda. Las cuatro respuestas las revisa una persona, sobre todo la última.
+
 En la cuarta se atora casi todo el mundo. *"Para entender mejor a los usuarios"* es un deseo. La respuesta que sirve nombra una decisión: *"para decidir si el módulo de Comunicados entra al backlog del Q3 o se descarta"*.
 
 **La fórmula del objetivo.** Un objetivo bien redactado tiene cuatro componentes:
@@ -71,7 +73,7 @@ Sin estos detalles, la prueba se cae el mero día:
 - **Herramientas:** stack confirmado y probado antes del primer participante (ver §10).
 - **Roles:** quién facilita, quién toma notas, quién observa, quién analiza. En sesión moderada, mínimo dos personas: facilitador + observador silente.
 - **Incentivos:** monto, forma de entrega, condiciones.
-- **Consentimiento:** documento que el participante firma antes de la sesión, autorizando grabación y uso interno de los datos.
+- **Consentimiento:** documento que el participante firma antes de la sesión, autorizando grabación y uso interno de los datos. Si una IA va a transcribir o a analizar la sesión, se dice ahí mismo cuál herramienta y para qué.
 - **Plan B:** qué hacer si un participante cancela, si la herramienta falla, si surge una pregunta fuera del scope.
 
 El detalle de cada sesión (guion, escenarios scripted, prompts) va en el [Research Brief](#/plantillas/research-brief), que es un anexo del Plan.

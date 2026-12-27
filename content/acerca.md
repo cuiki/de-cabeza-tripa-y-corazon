@@ -42,6 +42,8 @@ En Platzi Business sostuvimos el ritmo poco más de un año. La adquisición de 
 
 **Esta versión.** Busca que se pueda poner en práctica: plantillas que se copian, guías paso a paso y ejemplos completos.
 
+También suma lo que faltaba. El marco se escribió para personas, y hoy mucho del trabajo lo hace un agente. Por eso ahora dice [quién hace qué](#/personas-y-agentes), y se puede [instalar](#/agentes) para que tus agentes trabajen con las mismas reglas que tú. Esa parte es nueva. Ningún equipo la ha corrido completa, y lo que vaya aprendiendo lo voy a ir contando aquí.
+
 ## Con quién estoy en deuda
 
 | De quién | Qué tomé |
@@ -50,7 +52,7 @@ En Platzi Business sostuvimos el ritmo poco más de un año. La adquisición de 
 | [Teresa Torres](https://www.linkedin.com/in/teresatorres/) | El [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) y el descubrimiento continuo |
 | [37signals](https://37signals.com/06) | Shape Up, una de las referencias del [Marco de Desarrollo](#/desarrollo) |
 | [Dr. Nick Fine](https://www.linkedin.com/in/drnickfine/) | El diseño como práctica científica, base de todo el [sistema](#/sistema) |
-| [Adrián Solca](https://www.linkedin.com/in/adriansolca/) | El vocabulario de investigación del [Motor de Evidencia](#/evidencia) y el paso de datos a hallazgos e insights |
+| [Adrián Solca](https://www.linkedin.com/in/adriansolca/) | El vocabulario de investigación del [Motor de Evidencia](#/evidencia), el paso de datos a hallazgos e insights, y las etiquetas que dicen [qué tan firme es un dato](#/evidencia/analisis) |
 | [Cristian Morales Achiardi](https://www.linkedin.com/in/cristian-morales-achiardi/) | El [sistema de diseño agéntico](#/disciplinas/diseno/agentic-design-system) del playbook de Diseño |
 | [Fernando Trasviña](https://www.linkedin.com/in/azendal/) | X-Workflow, el método del [playbook de Ingeniería](#/disciplinas/ingenieria), que nació en Freshout |
 

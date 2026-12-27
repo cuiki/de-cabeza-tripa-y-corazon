@@ -1,0 +1,13 @@
+{
+  "name": "de-cabeza-tripa-y-corazon",
+  "description": "De Cabeza, Tripa y Corazón: un marco para construir producto con personas y agentes, en español.",
+  "owner": { "name": "Darío Muñoz (Cuiki)", "url": "https://github.com/cuiki" },
+  "plugins": [
+    {
+      "name": "cabeza-tripa-corazon",
+      "source": "./plugin",
+      "description": "Cuatro skills en español: mesa (quién decide y qué puede hacer un agente solo), cabeza (qué vale la pena construir), tripa (llevar una iniciativa hasta el final) y corazon (auditar, escribir reglas y crecer).",
+      "category": "productivity"
+    }
+  ]
+}

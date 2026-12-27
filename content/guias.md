@@ -4,6 +4,7 @@ Una guía explica paso a paso cómo llevar una sesión, un review o un cálculo.
 
 | Guía | Fase | Disciplina |
 | --- | --- | --- |
+| [Cómo auditar el trabajo de un agente](#/guias/auditar-a-un-agente) | Transversal | Todo el equipo |
 | [Construir el OST paso a paso](#/guias/ost-paso-a-paso) | D1 | Producto y equipo |
 | [Priorizar con RICE](#/guias/rice) | D1 | Producto |
 | [Cómo llevar un Design Review](#/guias/design-review) | D3 y D4 | Diseño |

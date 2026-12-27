@@ -13,6 +13,8 @@ La plantilla para planear este trabajo es la [Estrategia de Análisis](#/plantil
 | 3. Encontrar temáticas | Identificar patrones que aparecen en N≥3 sesiones independientes. Triangular con otras fuentes (Customer Success, analytics). | Día 2, mañana. |
 | 4. Insights y veredicto | Aplicar la fórmula Hallazgo · Interpretación · Implicación. Veredicto preliminar por apuesta. | Día 2, tarde. |
 
+Un agente puede adelantar los pasos 1 a 3. Antes de ver su análisis, lee tú al menos dos transcripciones completas. Si lees primero el resumen, vas a encontrar en las sesiones lo que el resumen ya te dijo.
+
 ## 6.2 · La pirámide Datos → Hallazgos → Insights
 
 ```mermaid
@@ -25,6 +27,8 @@ flowchart TD
 - **Insights:** interpretación de los hallazgos en el contexto del problema. Con esto se decide. *"La estrategia de presets como aceleradores de set-up funciona. Implicación: invertir en cobertura del catálogo tiene retorno claro."*
 
 **La regla del salto:** cada insight se tiene que poder reconstruir hacia abajo, hasta los datos crudos que lo sostienen. Si no se puede, es una opinión.
+
+La regla vale igual para lo que escribe un agente, y ahí hace más falta: redacta con la misma seguridad cuando acierta y cuando inventa. Pídele que cada hallazgo lleve el código del participante y el minuto, y abre tres al azar.
 
 ## 6.3 · Anatomía de un insight bien formado
 
@@ -48,6 +52,14 @@ Procedimiento:
 4. **Diferencias** → observación ambigua. Se reporta como tal o se descarta del veredicto.
 
 Es la mejor defensa contra el sesgo de confirmación cuando el investigador también diseñó la solución.
+
+**Si el segundo codificador es un agente**, cuida tres cosas. Si falta una, su coincidencia no prueba nada:
+
+- No le digas quién diseñó la solución ni qué resultado esperan.
+- Dale las definiciones de los códigos y las transcripciones. Tus etiquetas, no.
+- Que marque también lo que no cabe en ningún código.
+
+Si coinciden, revisa además una parte tú: los dos pueden estar equivocados igual. Con una apuesta grande, que el segundo codificador sea una persona.
 
 ## 6.5 · Técnicas de análisis disponibles
 
@@ -152,3 +164,19 @@ Dos equipos pueden leer el mismo hallazgo y sacar insights distintos según su c
 | --- | --- |
 | 4 de 6 administradores expresan preocupación de que su personal de plaza no pueda escanear un QR. | El handoff vía QR asume un nivel de digitalización del personal que no existe en la mayoría de los tianguis. Implicación: el QR no puede ser la ruta principal y hay que diseñar otra. |
 | 3 de 6 administradores de tianguis pequeños mencionan que el audit trail "sería raro" para su personal de confianza. | La narrativa del audit trail como protección legal no resuena en tianguis pequeños. Implicación: el copy debe contextualizar el audit trail según el tamaño del tianguis. |
+
+## 6.7 · Qué tan firme es lo que sabemos
+
+Cada dato que entra a un PRD, a un reporte o a un voto lleva una de estas cinco etiquetas. Así, quien decide sabe sobre qué está parado, y un agente no trata igual una medición que una corazonada.
+
+| Etiqueta | Qué quiere decir | Para qué alcanza |
+| --- | --- | --- |
+| Confirmado | Se revisó en la fuente original, o lo confirmó quien puede hacerlo | Comprometerse |
+| Respaldado | Dos fuentes independientes o más apuntan a lo mismo, sin verificación directa | Comprometerse con algo que se puede deshacer |
+| Direccional | Una señal útil y todavía chica | Decidir qué investigar |
+| Supuesto | Lo damos por cierto y nadie lo ha revisado | Avanzar con la duda escrita |
+| Simulado | Se inventó a propósito: datos de un prototipo, respuestas de un usuario sintético | Ensayar. Nunca se presenta como real |
+
+Cuando no hay dato, también se dice cuál de estas es: no se midió, no se sabe, no aplica o es cero. Son cuatro cosas distintas y un espacio en blanco las confunde.
+
+*Los nombres de las etiquetas vienen de Adrián Solca, [Arquitectura de Contexto](https://doi.org/10.5281/zenodo.23547546) (2026). Las definiciones están adaptadas al trabajo de producto.*

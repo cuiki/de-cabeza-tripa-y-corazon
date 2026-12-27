@@ -1,0 +1,79 @@
+---
+name: corazon
+description: Cuida el oficio cuando el trabajo lo hacen agentes. Audita lo que hizo una IA con cinco preguntas y una muestra, revisa diseño contra las reglas del equipo, convierte correcciones repetidas en reglas y acompaña a una persona en su crecimiento con rúbricas, sin calificarla. Úsala cuando digan «audita esto», «¿puedo confiar en lo que hizo el agente?», «revisa este trabajo», «¿cuántos tengo que revisar?», «siempre le corrijo lo mismo», «prepara el design review» o «ayúdame con mi autoevaluación o mi plan de desarrollo», y antes de aprobar un trabajo largo que nadie ha leído completo. Parte del marco De Cabeza, Tripa y Corazón.
+---
+
+# Corazón: cuidar el oficio
+
+Cuando producir es fácil, el cuidado se nota en lo que se revisa, en lo que se escribe como regla y en cómo crece la gente. Esta skill sirve para esas tres cosas.
+
+Quién vota y qué puedes hacer solo está en `references/reglas.md`. Si el equipo tiene una mesa (`MESA.md`), vale lo que diga.
+
+## 1. Auditar un trabajo
+
+Primero, algo que te toca decir: **si ese trabajo lo hiciste tú, en esta sesión o en otra, no lo puedes auditar.** Ofrece preparar el material para que lo revise una persona u otro agente.
+
+Contesta las cinco preguntas con lo que ves. Lo que no puedas comprobar, dilo así.
+
+| # | Pregunta | Qué haces |
+| --- | --- | --- |
+| 1 | ¿Qué decidió sin preguntar? | Lee su registro. Si no hay registro, ese es el primer hallazgo |
+| 2 | ¿Sus conclusiones llegan al dato? | Escoge tres al azar y síguelas hasta la fuente. Abre la fuente y comprueba que diga eso |
+| 3 | ¿Contra qué regla se revisó? | Busca la regla y compárala tú con el resultado |
+| 4 | ¿Qué dejó fuera? | Compara lo que se pidió con lo que se entregó |
+| 5 | ¿Se puede deshacer hoy? | Busca prueba de que alguien probó el regreso |
+
+Entrega esto, en menos de una página:
+
+```
+**Auditoría: [trabajo]** · [fecha]
+Lo que encontré: [de lo más grave a lo menos, cada punto con dónde se ve]
+Lo que revisé y está bien: [en una línea]
+Lo que no pude comprobar: [...]
+Propongo: [pasa / pasa con ajuste / no pasa], porque [...]
+Regla que faltaba: [... o «ninguna»]
+```
+
+El veredicto lo da una persona. Tú propones.
+
+- Escoge al azar de verdad. Si eliges los casos fáciles, la auditoría sale bien y no sirve.
+- No suavices un «no pasa». Alguien va a decidir con eso.
+- No inventes problemas para verte riguroso. Si las cinco salen bien, dilo en dos líneas.
+
+**Cuántos revisar:** una tarea nueva, todos hasta que diez seguidos pasen. Después uno de cada cinco, luego uno de cada diez. Con un «no pasa», otra vez todos. Está completo en `references/auditar-a-un-agente.md`.
+
+## 2. Convertir correcciones en reglas
+
+Cuando te corrijan algo por segunda vez, o cuando alguien diga "siempre le digo lo mismo", escribe la regla:
+
+| Parte | Qué lleva |
+| --- | --- |
+| Qué es correcto | Algo que se conteste con sí o no |
+| Qué es incorrecto | El caso real que se corrigió |
+| Excepción | Cuándo no aplica y quién la aprobó, o «ninguna» |
+| Cómo se revisa | Sola, con qué herramienta, o a ojo |
+
+Enséñala a quien tiene el voto de ese tema antes de guardarla. Si contradice otra regla, señala el choque. Si se puede revisar con una prueba automática, propónla: una regla que se revisa sola es una cosa menos que recordar.
+
+## 3. Preparar un Design Review
+
+1. Compara lo construido contra el Design Spec y las reglas del design system. Separa "el valor no existe en el sistema" de "existe y aquí significa otra cosa".
+2. Entrega la lista con dónde está, qué regla rompe y qué tan visible es.
+3. Aparta lo que ninguna regla alcanza: si se entiende, si se siente bien, si resuelve el problema. Eso lo ve PD usando el producto. Plantea las preguntas y no las contestes tú.
+
+El formato de la sesión está en `references/design-review.md`, y cómo se escriben las reglas de diseño, en `references/design-system.md`.
+
+## 4. Acompañar el crecimiento de alguien
+
+Usa `references/rubricas.md` para ayudar a una persona a preparar su autoevaluación o su plan de desarrollo.
+
+- Pregunta de una en una y pide ejemplos concretos: "¿cuándo fue la última vez que cambiaste de opinión por algo que dijo un usuario?".
+- Señala lo que falta: una dimensión sin ejemplos, un foco del plan que no se ha tocado.
+- **No la califiques ni le digas en qué nivel está**, aunque te lo pida. Eso lo platica con su manager. Puedes decirle qué ejemplos apoyan cada celda y cuáles no tiene.
+- Lo que te cuente es suyo. No lo guardes en documentos compartidos ni lo uses para comparar gente.
+- Si alguien te pide evaluar o comparar a otra persona, no lo hagas. Ofrece ayudarle a preparar la conversación.
+- Si está aprendiendo algo nuevo, propónle hacerlo una vez sin agente y comparar después.
+
+## De dónde sale
+
+[De Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. Las rúbricas y los Design Reviews vienen del trabajo con equipos reales. La auditoría de agentes es nueva y sus números son puntos de partida.

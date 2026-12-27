@@ -2,7 +2,7 @@
 
 *Plantilla de Research (práctica del [Motor de Evidencia](#/evidencia)) · fases D2, D3 y D5*
 
-Cierra el estudio con un veredicto por apuesta y una recomendación. Lo escribe PD y lo presenta en vivo, en una sesión de 30 minutos donde decide el equipo.
+Cierra el estudio con un veredicto por apuesta y una recomendación. Lo escribe PD y lo presenta en vivo, en una sesión de 30 minutos donde el equipo discute y PM firma la decisión. Si el borrador lo preparó un agente, lo presenta de todos modos una persona que pueda defenderlo sin leerlo.
 
 <!-- plantilla -->
 
@@ -14,6 +14,7 @@ Cierra el estudio con un veredicto por apuesta y una recomendación. Lo escribe 
 | Iniciativa | [Nombre] |
 | Fase del [Marco de Desarrollo](#/desarrollo) | D[#] |
 | Owner del reporte | [Nombre] |
+| Preparó el análisis | [Persona o agente · quién lo revisó] |
 | Fecha de cierre | [Fecha] |
 | Audiencia | [Equipo · roles] |
 | Anexa a | [Initiative Spec](#/desarrollo/el-initiative-spec) D[#] · [Sub-página] |
@@ -109,6 +110,7 @@ Si hubo desviaciones significativas del Plan original, mencionarlas aquí.]
 Responde tres preguntas y sé específico con los límites. El lector confía más en un estudio cuyos límites conoce que en uno que parece esconder algo.
 
 - **¿La muestra es representativa?** Comparar la composición real contra las cuotas planeadas en el Brief. Si hubo desbalances (ej. menos prospects de los planeados), declararlo.
+- **¿Qué tan firme es cada hallazgo principal?** Confirmado, respaldado o direccional. Las definiciones están en [Análisis](#/evidencia/analisis), §6.7.
 - **¿Los hallazgos están triangulados?** Para cada hallazgo principal, qué fuente alternativa lo confirma (Customer Success, analytics, demos previas). Si un hallazgo solo viene de las sesiones, marcarlo como _"no triangulado, confianza media"_.
 - **¿Hubo factores que comprometen los datos?** Sesiones acortadas, problemas técnicos, sesgos del facilitador identificados durante el análisis.
 
@@ -188,7 +190,15 @@ Aparecieron durante el análisis y no corresponden a ninguna apuesta. Se reporta
 - **Tamaño:** [muestra estimada]
 - **Pregunta principal:** [qué validamos en Fase 2 que no se validó aquí]
 
-#### 7.4 Hallazgos para futuras iniciativas
+#### 7.4 La decisión
+
+_Se llena al terminar la sesión de presentación._
+
+- **Decisión:** [Build / Pivot / No build]
+- **Firmó (PM):** [Nombre] · [AAAA-MM-DD]
+- **Lo que se discutió y pesó:** [una o dos líneas, con las objeciones que quedaron]
+
+#### 7.5 Hallazgos para futuras iniciativas
 
 [Hallazgos que no se atienden en esta iniciativa y pueden servirle a otra.]
 

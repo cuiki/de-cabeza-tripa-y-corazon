@@ -15,7 +15,7 @@ Cada estudio produce dos documentos al cierre:
 
 | Sección | Qué contiene |
 | --- | --- |
-| 1. Contexto del estudio | Pregunta de investigación, apuestas evaluadas, método, calendario, participantes. |
+| 1. Contexto del estudio | Pregunta de investigación, apuestas evaluadas, método, calendario, participantes, y quién preparó el análisis: persona o agente. |
 | 2. Validez del estudio | Limitaciones de muestra, sesgos identificados, qué tan generalizable es la información. |
 | 3. Hallazgos por apuesta | Cada apuesta con su veredicto explícito y la evidencia que lo sostiene. |
 | 4. Insights | Hallazgo · Interpretación · Implicación para los hallazgos centrales. |
@@ -54,8 +54,10 @@ Estructura sugerida (~30 min):
 | Validez | 3 min | Limitaciones del estudio. Qué se puede y no se puede afirmar. |
 | Hallazgos por apuesta | 12 min | Veredicto + evidencia + cita representativa por cada apuesta. |
 | Insights y recomendación | 7 min | Los 3 a 5 insights centrales. Recomendación global. |
-| Discusión y decisión | 5 min | El equipo decide. El facilitador modera. |
+| Discusión y decisión | 5 min | El equipo discute y PM firma la decisión. El facilitador modera. |
 
 ## 7.5 · Quién decide
 
-El reporte recomienda y el equipo decide. La decisión Build / Pivot / No build se toma en la sesión de presentación. Si la toma el investigador por su cuenta, el research ya no se distingue de su opinión.
+El reporte recomienda. La decisión Build / Pivot / No build se discute con el equipo en la sesión de presentación y la firma PM, con su nombre. Si la toma el investigador por su cuenta, el research ya no se distingue de su opinión.
+
+Un reporte que preparó un agente se presenta igual, y lo presenta una persona. Si nadie del equipo lo puede defender sin leerlo, todavía no está listo.

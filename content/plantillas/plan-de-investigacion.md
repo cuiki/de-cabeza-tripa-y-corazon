@@ -2,7 +2,11 @@
 
 *Plantilla de Research (práctica del [Motor de Evidencia](#/evidencia)) · fases D1 a D3*
 
-El Plan dice qué se va a investigar, con qué apuestas, con qué método y con qué umbrales de decisión, **antes** de ejecutar nada. Va acompañado de el [Research Brief](#/plantillas/research-brief), la [Estrategia de Análisis](#/plantillas/estrategia-de-analisis) y el [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos).
+El Plan dice qué se va a investigar, con qué apuestas, con qué método y con qué umbrales de decisión, **antes** de ejecutar nada. Va acompañado del [Research Brief](#/plantillas/research-brief), la [Estrategia de Análisis](#/plantillas/estrategia-de-analisis) y el [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos).
+
+Se escribe cuando aparece la duda y se firma antes de reclutar. Un agente puede preparar el borrador. La sección 2.3, qué decisión bloquea, la escribe una persona.
+
+> **Versión corta.** Para la ruta [Lanzar para aprender](#/desarrollo/la-bifurcacion-discovery-vs-delivery) bastan 2.3, 3.1, 4, 6.1, 6.2 y 8.1, más la fecha en que se apaga y cómo se regresa.
 
 <!-- plantilla -->
 
@@ -12,6 +16,7 @@ El Plan dice qué se va a investigar, con qué apuestas, con qué método y con 
 | --- | --- |
 | Iniciativa | [Nombre · descripción de una línea] |
 | Owner | [Nombre · rol] |
+| Preparó el borrador | [Persona o agente] |
 | Sign-off requerido | [Nombres · roles] |
 | Audiencia del reporte | [Nombres / equipos] |
 | Fase del Marco de Desarrollo | [D1 · Discover / D2 · Discovery Sprint / D3 · …] |
@@ -107,6 +112,7 @@ Más detalle en [el lenguaje de las hipótesis](#/evidencia/anatomia-del-plan-de
 - [ ] Observación contextual (ir a un tianguis, ver al personal hacer el recorrido de cobro)
 - [ ] Pruebas de usabilidad (sobre prototipo o producto vivo)
 - [ ] Encuesta post-sesión (validación cuantitativa de hallazgos)
+- [ ] Versión chica abierta a un grupo chico (se apaga el [fecha])
 
 #### 5.2 Métodos complementarios (si aplica)
 
@@ -202,7 +208,7 @@ Para elegir, ver la [matriz](#/guias/matriz-metodo) y el [catálogo de métodos]
 
 #### 8.4 Consentimiento
 
-[Documento de consentimiento que el participante firma antes de la sesión. Link a la plantilla.]
+[Documento de consentimiento que el participante firma antes de la sesión. Link a la plantilla. Si una IA transcribe o analiza, dice cuál y para qué.]
 
 ### 9 · Análisis y entregables
 
@@ -218,6 +224,7 @@ Para elegir, ver la [matriz](#/guias/matriz-metodo) y el [catálogo de métodos]
 | Sign-off se atrasa más de [N] días | Alto | [Media/Alta/Baja] | [Acción concreta] |
 | Reclutamiento queda en N < [umbral] | Alto | [...] | [Acción concreta] |
 | Sesgo del facilitador (si es autor del prototipo) | Medio | Alta | Observador silente en ≥[N] de [N] sesiones. [Análisis a ciegas](#/guias/analisis-ciegas) en D[#]. Revisión cruzada con [par]. |
+| El análisis lo hace un agente y nadie lo comprueba | Alto | [...] | Seguir tres hallazgos al azar hasta la cita original. Leer completas al menos dos transcripciones. |
 | Prototipo falla técnicamente en sesión | Medio | Baja | Probar prototipo en piloto. URL de respaldo. Pivot a preguntas verbales si falla. |
 
 ### 11 · Embudo de validación (si aplica)

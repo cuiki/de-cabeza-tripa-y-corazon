@@ -49,7 +49,7 @@ Las rúbricas evalúan cada nivel en estas seis dimensiones. Una persona puede s
 
 **Dimensión 4 · Collaboration & Influence.** Cómo se trabaja con el resto del equipo: dar y recibir feedback, manejar desacuerdos, construir relaciones, comunicar trade-offs, manejar stakeholders sin pasarse de los límites del rol. Subcategorías: *cross-functional collaboration*, *communication*, *influence without authority*, *feedback culture*.
 
-**Dimensión 5 · AI Fluency & Systems Thinking.** Es lo que distingue a este playbook. Incluye usar con fluidez herramientas de IA para diseño, codificar decisiones como reglas, contribuir al Agentic Design System y pensar en sistemas. Subcategorías: *AI tooling fluency*, *systems thinking*, *design system contribution*, *encoding decisions*.
+**Dimensión 5 · AI Fluency & Systems Thinking.** Es lo que distingue a este playbook. Incluye usar con fluidez herramientas de IA para diseño, dirigir y auditar agentes, codificar decisiones como reglas, contribuir al Agentic Design System y pensar en sistemas. Subcategorías: *AI tooling fluency*, *systems thinking*, *design system contribution*, *encoding decisions*.
 
 **Dimensión 6 · Drive & Self-Awareness.** Cómo el diseñador opera consigo mismo: ownership, capacidad de aprender, manejo de la incertidumbre, conocimiento de sus fortalezas y debilidades, disposición a recibir feedback difícil. Se evalúan comportamientos observables, no la personalidad. Subcategorías: *ownership*, *learning velocity*, *self-awareness*, *resilience*.
 
@@ -78,19 +78,19 @@ Cada celda describe lo que se espera *observar* en un diseñador de ese nivel. S
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
-| PD I | Aplica correctamente patrones básicos de UX (jerarquía visual, navegación, formularios, feedback al usuario). Usa los componentes del Design System tal cual existen. Produce wireframes y mockups limpios, con o sin IA. Sus prototipos son estáticos o de click-through básico. Reconoce cuando algo "no se ve bien" pero no siempre puede articular por qué. |
-| PD II | Domina los patrones comunes de UX para web/mobile. Sabe cuándo divergir del Design System y lo justifica con razonamiento sólido. Sus prototipos son navegables y permiten test de usabilidad. Su craft visual es consistentemente sólido: tipografía, color, espaciado, microinteracciones. Sus diseños incluyen estados (loading, empty, error) sin necesidad de que se le pidan. |
-| Senior PD | Es el referente de craft del equipo. Diseña interacciones complejas (multi-step, condicionales, async) con elegancia. Contribuye componentes nuevos al Design System con metadata completa. Sus prototipos son funcionales con datos reales. Identifica deuda visual que nadie más ve y la prioriza. Su trabajo eleva el estándar del equipo. |
-| Lead PD | Define la dirección visual y de interacción del producto completo. Innova en patrones que nadie más en la categoría ha resuelto. Es citado por otros como referencia de craft. Su trabajo tiene "huella" reconocible. Construye prototipos con código cuando hace falta. Forma a otros diseñadores en craft a través de critique y mentoría directa. |
+| PD I | Aplica correctamente patrones básicos de UX (jerarquía visual, navegación, formularios, feedback al usuario). Usa los componentes del Design System tal cual existen. Produce wireframes y mockups limpios, con o sin IA. Sus prototipos son estáticos o de click-through básico. Reconoce cuando algo "no se ve bien" pero no siempre puede articular por qué. Antes de delegar un tipo de pieza, ya la hizo al menos una vez a mano. |
+| PD II | Domina los patrones comunes de UX para web/mobile. Sabe cuándo divergir del Design System y lo justifica con razonamiento sólido. Sus prototipos son navegables y permiten test de usabilidad. Su craft visual es consistentemente sólido: tipografía, color, espaciado, microinteracciones. Sus diseños incluyen estados (loading, empty, error) sin necesidad de que se le pidan. Revisa lo que produce un agente y encuentra lo que la regla no marca: que se ve correcto y nadie lo va a entender. |
+| Senior PD | Es el referente de craft del equipo. Diseña interacciones complejas (multi-step, condicionales, async) con elegancia. Contribuye componentes nuevos al Design System con metadata completa. Sus prototipos son funcionales con datos reales. Identifica deuda visual que nadie más ve y la prioriza. Escribe las reglas contra las que se revisa el trabajo de personas y agentes. Su trabajo eleva el estándar del equipo. |
+| Lead PD | Define la dirección visual y de interacción del producto completo. Innova en patrones que nadie más en la categoría ha resuelto. Es citado por otros como referencia de craft. Su trabajo tiene "huella" reconocible. Construye prototipos con código cuando hace falta. Forma a otros diseñadores en craft a través de critique y mentoría directa. Cuida que el producto siga teniendo carácter cuando casi todo se puede generar. |
 
 ### Dimensión 3 · Research & Evidence
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
-| PD I | Asiste a sesiones de research que otros conducen. Toma notas útiles. Lee reportes de research previos y los aplica a su trabajo. Pregunta por evidencia cuando va a tomar una decisión importante. Reconoce cuando una decisión se está tomando por opinión. |
-| PD II | Conduce entrevistas de usuarios y tests de usabilidad bajo guía mínima. Sabe diseñar un test de Maze que produce señal útil. Sintetiza hallazgos en 3 a 5 insights accionables. Distingue entre "el usuario dijo X" y "el usuario necesita Y". Detecta su propio sesgo de confirmación cuando alguien se lo señala. |
-| Senior PD | Diseña estudios completos: define la pregunta, escoge el método, recluta participantes, conduce, sintetiza. Usa al menos tres métodos distintos con criterio (cuándo entrevista, cuándo test no moderado, cuándo análisis de comportamiento en producto). Detecta sesgos en su propia investigación antes de presentarla. Sus reportes de research cambian decisiones del equipo de forma trazable. |
-| Lead PD | Define la estrategia de research del producto: qué se investiga, cuándo, cómo y quién participa. Construye el músculo de research del equipo, incluyendo el de personas no-diseñadoras (Data & Analytics, Customer Success). Identifica cuando la organización está tomando decisiones sin evidencia y la confronta constructivamente. Conecta hallazgos de research con decisiones de negocio que mueven métricas. |
+| PD I | Asiste a sesiones de research que otros conducen. Toma notas útiles. Lee reportes de research previos y los aplica a su trabajo. Pregunta por evidencia cuando va a tomar una decisión importante. Reconoce cuando una decisión se está tomando por opinión, y distingue una fuente de algo que contestó una IA. |
+| PD II | Conduce entrevistas de usuarios y tests de usabilidad bajo guía mínima. Sabe diseñar un test de Maze que produce señal útil. Sintetiza hallazgos en 3 a 5 insights accionables. Distingue entre "el usuario dijo X" y "el usuario necesita Y". Detecta su propio sesgo de confirmación cuando alguien se lo señala. Usa agentes para ordenar y etiquetar, y sigue al menos tres hallazgos hasta la cita original antes de presentarlos. |
+| Senior PD | Diseña estudios completos: define la pregunta, escoge el método, recluta participantes, conduce, sintetiza. Usa al menos tres métodos distintos con criterio (cuándo entrevista, cuándo test no moderado, cuándo análisis de comportamiento en producto). Detecta sesgos en su propia investigación antes de presentarla. Sabe usar un agente como segundo codificador sin contarle qué espera encontrar. Sus reportes de research cambian decisiones del equipo de forma trazable. |
+| Lead PD | Define la estrategia de research del producto: qué se investiga, cuándo, cómo y quién participa. Construye el músculo de research del equipo, incluyendo el de personas no-diseñadoras (Data & Analytics, Customer Success). Identifica cuando la organización está tomando decisiones sin evidencia y la confronta constructivamente. Conecta hallazgos de research con decisiones de negocio que mueven métricas. Define qué tan firme tiene que ser la evidencia para cada tipo de decisión. |
 
 Qué método usar, cómo mitigar el sesgo y cómo analizar a ciegas está en el Motor de Evidencia: [métodos](#/evidencia/metodos-disponibles), [mitigación de sesgo](#/evidencia/ejecucion) y [análisis a ciegas](#/guias/analisis-ciegas).
 
@@ -107,10 +107,10 @@ Qué método usar, cómo mitigar el sesgo y cómo analizar a ciegas está en el 
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
-| PD I | Usa al menos una herramienta de IA en su workflow diario (Claude, ChatGPT, Cursor, Figma Make). Sabe escribir prompts básicos que producen resultados útiles. Entiende la diferencia entre "preguntarle a una IA" y "darle contexto a una IA". Consume el Design System como usuario, no lo cuestiona. |
-| PD II | Tiene un workflow con IA integrado: usa IA para investigación previa, exploración de ideas, generación de variantes, redacción de copy, síntesis de notas. Sabe identificar cuándo IA es la herramienta correcta y cuándo no. Construye prototipos con asistencia de IA (Figma Make, Lovable, v0) cuando acelera el aprendizaje. Contribuye al Design System reportando drift y proponiendo componentes nuevos. |
-| Senior PD | Codifica decisiones de diseño en sistemas, además de archivos. Usa Cursor o equivalente para navegar y modificar codebase con asistencia de IA. Entiende cómo funciona el Agentic Design System y puede mantener la metadata de componentes. Identifica oportunidades de automatización en el workflow del equipo. Piensa en sistemas: ve patrones donde otros ven instancias aisladas. |
-| Lead PD | Define la estrategia de IA del equipo de diseño: qué herramientas, cómo se evalúan, cómo se integran al workflow. Es el dueño técnico del Agentic Design System: la metadata, las skills, los auditors, los reportes. Construye infraestructura que otros consumen. Su pensamiento sistémico cruza el límite entre DesignOps y DevOps de forma fluida. Está al día con la frontera de la disciplina. |
+| PD I | Usa al menos una herramienta de IA en su workflow diario (Claude, ChatGPT, Cursor, Figma Make). Sabe escribir prompts básicos que producen resultados útiles. Entiende la diferencia entre "preguntarle a una IA" y "darle contexto a una IA". Consume el Design System como usuario, no lo cuestiona. Revisa lo que le entrega un agente antes de compartirlo y puede explicar cada decisión como suya. |
+| PD II | Tiene un workflow con IA integrado: usa IA para investigación previa, exploración de ideas, generación de variantes, redacción de copy, síntesis de notas. Sabe identificar cuándo IA es la herramienta correcta y cuándo no. Construye prototipos con asistencia de IA (Figma Make, Lovable, v0) cuando acelera el aprendizaje. Le da a un agente tareas completas, con su límite y su regla, y audita una muestra. Contribuye al Design System reportando drift y proponiendo componentes nuevos. |
+| Senior PD | Codifica decisiones de diseño en sistemas, además de archivos. Usa Cursor o equivalente para navegar y modificar codebase con asistencia de IA. Entiende cómo funciona el Agentic Design System y puede mantener la metadata de componentes. Dirige a varios agentes a la vez sin que se le acumulen los votos en espera. Lo que corrige dos veces lo vuelve regla. Identifica oportunidades de automatización en el workflow del equipo. Piensa en sistemas: ve patrones donde otros ven instancias aisladas. |
+| Lead PD | Define la estrategia de IA del equipo de diseño: qué herramientas, cómo se evalúan, cómo se integran al workflow. Es el dueño técnico del Agentic Design System: la metadata, las skills, los auditors, los reportes. Construye infraestructura que otros consumen. Decide, con PM y EM, qué puede hacer un agente solo en diseño y cuándo esa lista crece o se encoge. Su pensamiento sistémico cruza el límite entre DesignOps y DevOps de forma fluida. Está al día con la frontera de la disciplina. |
 
 ### Dimensión 6 · Drive & Self-Awareness
 
@@ -231,7 +231,7 @@ Adaptado de los interview panels documentados en la biblioteca de Open Design Do
 - *Si lo volvieras a hacer, ¿qué cambiarías?*
 - *¿Qué hizo el equipo que no fueras tú?*
 
-**Etapa 3 · Design Challenge (opcional) (90 min, asíncrono o en vivo, con líder de diseño).** **Objetivo:** ver al candidato pensar en tiempo real con un problema parecido al que va a enfrentar en el equipo. **Formato:** un problema acotado relacionado con gestión de tianguis o un dominio análogo (que no sea el producto del equipo, para no terminar pidiendo una solución gratis). El candidato presenta su proceso, su razonamiento y un esbozo de solución. Se evalúa el cómo: qué preguntas hizo, qué asunciones declaró, cómo manejó la ambigüedad.
+**Etapa 3 · Design Challenge (opcional) (90 min, asíncrono o en vivo, con líder de diseño).** **Objetivo:** ver al candidato pensar en tiempo real con un problema parecido al que va a enfrentar en el equipo. **Formato:** un problema acotado relacionado con gestión de tianguis o un dominio análogo (que no sea el producto del equipo, para no terminar pidiendo una solución gratis). El candidato presenta su proceso, su razonamiento y un esbozo de solución. Se evalúa el cómo: qué preguntas hizo, qué asunciones declaró, cómo manejó la ambigüedad. Puede usar IA. Si la usa, se le pide que enseñe qué descartó de lo que le propuso y por qué.
 
 **Etapa 4 · Values & Collaboration (45 min, con PM + 1 dev + 1 persona de growth).** **Objetivo:** validar fit con los [principios y los no-negociables](#/disciplinas/diseno/filosofia-y-principios), y ver cómo se comporta en un grupo cross-funcional. **Preguntas tipo:**
 
@@ -265,4 +265,32 @@ Después de la etapa 4, panel debrief de 30 min para integrar los scorecards. Se
 - **Whiteboarding hostil.** El ejercicio es para trabajar juntos, no para poner a nadie en aprietos.
 - **Más de 4 etapas.** Si después de 4 horas no tenemos suficiente señal, lo que está mal diseñado es el proceso.
 
----
+## 5.9 · Crecer cuando un agente puede hacer la tarea
+
+Quien empieza aprendía haciendo el trabajo sencillo: las variantes, los estados vacíos, las notas de una sesión. Hoy ese trabajo lo hace un agente en minutos, y lo que se aprendía haciéndolo se pierde con él.
+
+Hay una señal de que importa cómo se usa. En un experimento con desarrolladores que aprendían una herramienta nueva, quienes le delegaron todo el código a la IA entendieron menos de lo que estaban usando. Otros que también la usaron, pero metiéndose en el problema, sí aprendieron ([Shen y Tamkin, 2026](https://arxiv.org/abs/2601.20245), preprint).
+
+### Primero a mano, luego con agente
+
+Cada vez que alguien aprende a hacer algo nuevo:
+
+1. Lo hace una vez sin agente, aunque quede feo.
+2. Se lo pide a un agente y compara: qué hizo mejor, qué hizo peor y por qué.
+3. Escribe la regla con la que lo revisaría.
+4. A partir de ahí lo delega y audita una muestra.
+
+| Nivel | Lo que conviene hacer sin agente |
+| --- | --- |
+| PD I | Una pantalla completa con todos sus estados. Una entrevista transcrita y etiquetada a mano. Una crítica por escrito del trabajo de alguien más. |
+| PD II | Un estudio completo, de la pregunta al reporte. Una negociación de alcance con Ingeniería. |
+| Senior PD | La definición de un problema que nadie ha escrito. Las primeras reglas del design system de su módulo. |
+| Lead PD | Las conversaciones difíciles: con liderazgo, con un cliente, con alguien de su equipo. |
+
+### Un agente que acompaña tu crecimiento
+
+Con estas rúbricas a la mano, un agente te puede ayudar a preparar tu self-assessment. Te pide ejemplos concretos, te hace notar que llevas dos meses sin tocar una dimensión y te recuerda el foco que escogiste en tu PDP. Tiene tres límites:
+
+- **Pregunta y junta ejemplos.** En qué nivel estás lo platican tú y tu manager.
+- **Es tuyo.** Tenlo en un espacio que solo veas tú, y comparte lo que quieras compartir.
+- **No sirve para vigilar.** Nadie lo usa para medir a la gente ni para comparar a una persona con otra.

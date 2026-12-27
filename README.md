@@ -1,6 +1,24 @@
 # De Cabeza, Tripa y Corazón
 
-Un marco para decidir qué se lanza, qué se investiga antes y qué se queda fuera, y sacarlo adelante. Está publicado como wiki: <https://cuiki.github.io/de-cabeza-tripa-y-corazon/>
+Un marco para que personas y agentes construyan producto en la misma mesa: qué se lanza, qué se investiga antes, qué se queda fuera y quién lo decide. Está publicado como wiki: <https://cuiki.github.io/de-cabeza-tripa-y-corazon/>
+
+## Llévalo a tus agentes
+
+Son cuatro skills con las mismas reglas y plantillas del wiki: `mesa`, `cabeza`, `tripa` y `corazon`. Qué hace cada una está en [Para tus agentes](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/agentes).
+
+- **Claude (web y escritorio):** descarga [cabeza-tripa-corazon.zip](https://github.com/cuiki/de-cabeza-tripa-y-corazon/raw/main/dist/cabeza-tripa-corazon.zip) y súbelo en Plugins › Add › Upload plugin.
+- **Claude Code:**
+
+  ```
+  /plugin marketplace add cuiki/de-cabeza-tripa-y-corazon
+  /plugin install cabeza-tripa-corazon@de-cabeza-tripa-y-corazon
+  ```
+
+- **Codex, Cursor y otros:** `npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g`
+
+El marco hace equipo con [Fiel](https://github.com/cuiki/fiel), que guarda las decisiones y el contexto de cada proyecto.
+
+## El sitio
 
 Este repositorio es el sitio. El contenido está en Markdown y el navegador lo convierte en páginas. No hay que compilar nada ni instalar dependencias.
 
@@ -31,7 +49,13 @@ assets/
   iconos.css, fonts/    íconos y fuentes, con sus licencias
   graficos/             los gráficos del marco, en SVG
 content/                una página por archivo .md; la portada es inicio.html
+plugin/                 el plugin con las cuatro skills
+  skills/*/SKILL.md     se escriben a mano
+  skills/*/references/  se generan desde content/; no se editan aquí
+.claude-plugin/         lo que lee Claude Code para encontrar el plugin
+dist/                   los ZIP para subir a Claude
 herramientas/
+  skills.js             arma las referencias de las skills y los ZIP
   graficos.py           genera los gráficos
   iconos.py             genera la fuente de íconos
   enlaces.js            revisa enlaces y archivos
@@ -43,6 +67,7 @@ Mermaid es lo único que viene de fuera (jsDelivr) y solo se carga en las págin
 ## Cambiar algo
 
 - **Un texto:** edita su `.md` en `content/`. La forma de escribir está en [CONTENT-GUIDE.md](CONTENT-GUIDE.md).
+- **Una regla o una plantilla que usan las skills:** cámbiala en `content/` y corre `node herramientas/skills.js`. Sube la versión en `plugin/.claude-plugin/plugin.json`.
 - **La portada:** edita `content/inicio.html`. El texto va entre las etiquetas. Los testimonios que digan «Testimonio pendiente» solo se ven en tu computadora.
 - **El menú de arriba y la palabra junto al nombre:** `menu` y `complemento`, en `assets/manifest.js`.
 - **Una página nueva:** agrega su nodo en `assets/manifest.js` y crea `content/<id>.md`. El menú y la navegación se actualizan solos.
@@ -55,6 +80,7 @@ Antes de guardar, revisa los enlaces y los textos:
 ```bash
 node herramientas/enlaces.js
 node herramientas/estilo.js
+node herramientas/skills.js --revisa
 ```
 
 ## Licencia

@@ -32,6 +32,8 @@ Antes de declarar hallazgos, revisa:
 - **Triangulación documentada.** ¿Cada hallazgo principal tiene al menos una fuente alternativa que lo confirme (Customer Success, analytics, demos previas)?
 - **Regla del salto respetada.** ¿Cada insight se puede reconstruir hacia abajo hasta el dato crudo? Si no se puede, es una opinión.
 - **Hallazgos contradictorios incluidos.** ¿El análisis incluye hallazgos que contradicen las hipótesis iniciales, o solo los que las confirman?
+- **Fuentes de verdad.** ¿Cada fuente es una persona, un registro o una medición? Lo que genera una IA no cuenta (§1.7).
+- **Muestra abierta.** Si un agente hizo el análisis, ¿alguien siguió tres hallazgos al azar hasta la cita original?
 
 ## 8.4 · Estándares de comunicación
 
@@ -39,6 +41,7 @@ Antes de publicar el reporte y presentarlo:
 
 - **Veredicto explícito.** ¿Cada apuesta tiene su veredicto (PASA / AMBIGUO / NO PASA) y el estudio tiene un veredicto global (Verde / Ámbar / Rojo)?
 - **Validez documentada.** ¿El reporte dice las limitaciones del estudio (sesgos, muestra, factores que comprometen los datos)?
+- **Firmeza declarada.** ¿Cada hallazgo principal dice si está confirmado, respaldado o es direccional? (§6.7)
 - **Insights con la fórmula completa.** ¿Cada insight tiene Hallazgo · Interpretación · Implicación? Si le falta una, todavía no es un insight.
 - **Revisión cruzada.** Si el facilitador también diseñó la solución, ¿un par revisó el reporte antes de la presentación?
 - **Presentación en vivo agendada.** ¿Hay sesión de 30 min programada con el equipo? Slack no cuenta.
@@ -101,3 +104,4 @@ Antes de cada estudio, verificar:
 - [ ] ¿Hay un observador adicional tomando notas independientes?
 - [ ] ¿La interpretación se hace con al menos dos personas? (Análisis a ciegas en paralelo, luego comparación.)
 - [ ] ¿Los hallazgos se cruzaron con al menos una fuente alternativa antes de reportarse?
+- [ ] ¿Alguna "fuente" es la respuesta de una IA? Si la hay, se quita del conteo.

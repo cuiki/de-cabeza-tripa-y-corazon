@@ -4,8 +4,14 @@
 
 ## Cuándo
 
-- **Checkpoint 1 (Mid-Sprint):** a mitad del Sprint de D3. Es **correctivo**: las desviaciones se detectan a tiempo para arreglarlas.
+- **Checkpoint 1 (Product Jam):** en cuanto hay una versión que se puede usar, y a más tardar a mitad del Sprint de D3. Es **correctivo**: las desviaciones se detectan a tiempo para arreglarlas.
 - **Checkpoint 2 (Cierre D3):** al final del Sprint de D3. Es un **gate formal**: si no se respetó el diseño, el feature no entra a Deploy.
+
+## Qué se revisa antes de la sesión
+
+Durante todo el Sprint, un agente compara cada cambio contra las reglas escritas: la sección 15 del [Design Spec](#/plantillas/product-design-spec) y las del [design system](#/disciplinas/diseno/agentic-design-system). Deja una lista con lo que se desvió, dónde y contra qué regla.
+
+PD llega con esa lista vista y con cada punto ya marcado: se corrige, se acepta como deuda o se discute. En la sesión se habla de lo que ninguna regla alcanza: si se entiende, si se siente bien, si resuelve el problema.
 
 ## Quién
 
@@ -22,8 +28,8 @@
 | Bloque | Tiempo | Actividad |
 | --- | --- | --- |
 | Apertura | 5 min | PD recuerda el problema, las hipótesis, el Design Spec aprobado en Kick-off. |
-| Demo | 15 min | PD muestra la implementación actual contra el Design Spec. |
-| Hallazgos de PD | 10 min | PD nombra las desviaciones que detectó, sin culpar a Eng. |
+| Uso | 15 min | En el Checkpoint 1, cada quien intenta la tarea principal con la versión que ya funciona. En el Checkpoint 2, PD muestra la implementación actual contra el Design Spec. |
+| Hallazgos de PD | 10 min | PD nombra lo que vio y los puntos de la lista que hay que discutir, sin culpar a Eng. |
 | Discusión | 20 min | EM explica por qué hubo desviaciones (técnicas, de scope, de tiempo). Decisiones acordadas: aceptar / corregir / parquear. |
 | Cierre | 10 min | Lista de acciones con owner y deadline. |
 
@@ -47,4 +53,6 @@
 
 - **Quedarse callados cuando no cabe todo.** Si Ingeniería no alcanza a implementar todo, se decide en voz alta qué se corta.
 - **Design Review como reunión de quejas.** Se va a decidir. Las quejas sueltas se quedan fuera.
+- **Dejarle el review al agente.** Encuentra el color equivocado y no nota que nadie entendió la pantalla.
+- **Repasar la lista punto por punto en la junta.** Lo que ya se decidió antes no se vuelve a leer en voz alta.
 - **Saltarse el checkpoint 1.** Corregir a tiempo evita el pleito del checkpoint 2. Si te lo brincas, es casi seguro que el gate falle.

@@ -178,15 +178,21 @@ Cada participante prepara su insumo antes de la sesión:
 
 | Rol | Qué prepara |
 | --- | --- |
-| PM | Outcome propuesto del trimestre, estado de la North Star Metric, OKRs, contexto de mercado relevante |
+| PM | Outcome propuesto del trimestre, estado de la North Star Metric, OKRs, contexto de mercado relevante y la lista de lo que llegó a su fecha de revisión |
 | Data & Analytics | Datos de funnel y retención, métricas de activación de features del trimestre anterior |
 | Customer Success | Top 5 de fricciones de clientes con evidencia (casos, volumen, cuentas afectadas), preparado junto con Data & Analytics |
 | PD | Problemas de experiencia detectados en uso real, deuda de diseño pendiente con impacto en usuarios |
-| EM | Capacidad de ingeniería disponible en el trimestre, deuda técnica crítica, limitaciones técnicas conocidas |
+| EM | Capacidad de ingeniería disponible en el trimestre, cuánto de ella se va en sostener lo que ya existe, deuda técnica crítica, limitaciones técnicas conocidas |
+
+Un agente puede juntar casi todo esto: agrupar los tickets del trimestre, traer los datos y señalar dónde se contradicen. Cada quien revisa lo suyo antes de llevarlo, porque en la sesión lo va a defender con su nombre.
 
 ## Cómo se construye el árbol · paso a paso
 
 ![Antes, PM define el Outcome con Liderazgo y cada rol prepara sus oportunidades con evidencia. En la sesión, PM presenta el Outcome, el equipo mapea oportunidades, PM las prioriza, el equipo propone soluciones y PM define la bifurcación. Salen el árbol, la lista de iniciativas y un resumen para todo el equipo.](assets/graficos/pasos-de-la-sesion.svg)
+
+### Antes de sumar, qué se retira
+
+La sesión empieza con lo que ya está en producción y llegó a su fecha de revisión. PM dice qué sigue, qué se ajusta y qué se retira. Lo que se retira libera capacidad para lo que viene.
 
 ### Paso 1: PM presenta el Outcome
 
@@ -196,7 +202,7 @@ PM presenta el Outcome del trimestre ya formulado. El equipo puede preguntar lo 
 
 Cada participante comparte las fricciones y necesidades de usuario que trae preparadas. Se ponen en el árbol sin filtrar; ya habrá tiempo de cerrar. Si un problema es demasiado amplio, aquí se parte en sub-oportunidades.
 
-**Criterio de entrada para una oportunidad:** debe tener al menos una fuente de evidencia que la respalde (ticket de soporte, dato de analytics, entrevista con usuario, observación documentada). Las intuiciones sin evidencia van al backlog de exploración, no al árbol del trimestre.
+**Criterio de entrada para una oportunidad:** debe tener al menos una fuente de evidencia que la respalde (ticket de soporte, dato de analytics, entrevista con usuario, observación documentada). La respuesta de una IA no es una de ellas. Las intuiciones sin evidencia van al backlog de exploración, no al árbol del trimestre.
 
 ### Paso 3: PM prioriza las oportunidades
 
@@ -208,14 +214,16 @@ Por cada oportunidad priorizada, el equipo propone mínimo 2 soluciones candidat
 
 ### Paso 5: PM define la bifurcación
 
-Por cada solución candidata, PM define el carril de entrada según el nivel de incertidumbre:
+Por cada solución candidata, PM define el carril y la ruta con dos preguntas: qué tanto sabemos y qué pasa si nos equivocamos.
 
-![Lo que no mueve el Outcome o no tiene evidencia no entra. Lo que sí entra va a Discovery si la incertidumbre es alta y a Delivery, con un D2 ligero, si es baja.](assets/graficos/matriz-de-incertidumbre.svg)
+![Una matriz de dos ejes: qué tanto sabemos y cuánto cuesta equivocarse. Con alta incertidumbre, si es fácil de arreglar se lanza para aprender, y si cuesta caro va a Discovery completo. Con baja incertidumbre, si es fácil de arreglar va directo, y si cuesta caro lleva un D2 ligero. Lo que no mueve el Outcome o no tiene evidencia no entra.](assets/graficos/rutas.svg)
 
-| Nivel de incertidumbre | Carril | Criterio |
-| --- | --- | --- |
-| Alta: no sabemos bien si la solución resolverá la oportunidad | Discovery Track | Necesita experimentos antes de construir |
-| Baja: hay evidencia suficiente de que la solución funciona | Delivery Track | Puede entrar directo al backlog de construcción, con un [D2 ligero](#/desarrollo/la-bifurcacion-discovery-vs-delivery) |
+| Nivel de incertidumbre | Carril | Si es fácil de arreglar | Si equivocarse cuesta caro |
+| --- | --- | --- | --- |
+| Alta: no sabemos bien si la solución resolverá la oportunidad | Discovery Track | Lanzar para aprender: una versión chica, un grupo chico, umbral y fecha de cierre | Discovery completo: experimentos antes de construir para producción |
+| Baja: hay evidencia suficiente de que la solución funciona | Delivery Track | Directo: no espera a esta sesión | D2 ligero: RFC y Design Spec aprobados en el Kick-off |
+
+Cada ruta se explica en [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
 
 Esta decisión se registra en el [Initiative Spec](#/desarrollo/el-initiative-spec) de cada iniciativa y se puede cambiar. Si durante Delivery aparece incertidumbre importante, la iniciativa puede volver a Discovery.
 
@@ -243,6 +251,7 @@ Depende de la fase en la que vayan:
 | D1 o D2 (aún en Discovery) | Se re-evalúa en el Opportunity Mapping del nuevo trimestre. Puede continuar, pausarse o descartarse según el nuevo Outcome. No continúa automáticamente. |
 | D3 o D4 (ya en Delivery) | Continúa automáticamente en el nuevo Sprint. Tiene PRD, RFC, y Design Spec aprobados, así que no hace falta re-evaluarla. |
 | D5 (midiendo) | Continúa el proceso de medición. No se interrumpe por el cambio de trimestre. |
+| Un experimento abierto (Lanzar para aprender) | Se cierra en la fecha que se escribió al abrirlo. No se renueva solo. |
 
 > **Regla general:** Solo las iniciativas en Discovery se re-evalúan en el Opportunity Mapping. Las que ya están en Delivery siguen su curso.
 
@@ -257,7 +266,9 @@ Sirve cuando varias iniciativas compiten por el mismo carril. El árbol dice qu�
 | Reach | ¿A cuántas cuentas activas impacta directamente? | 1 a 10 (1 = menos de 50 cuentas y 10 = más de 1,000 cuentas) |
 | Impact | ¿Qué tanto mueve la North Star Metric? | 1 a 10 (1 = mejora interna sin impacto en NSM y 10 = genera o retiene cuentas directamente) |
 | Confidence | ¿Qué tan seguros estamos de esa estimación? | 0.5 = corazonada sin evidencia y 1.0 = algunos datos o feedback y 2.0 = experimento o datos cuantitativos |
-| Effort | ¿Cuántos Sprints requiere? | 1 = medio Sprint<br>2 = 1 Sprint<br>3 = 2 Sprints<br>4 = 3 Sprints<br>5 = 4+ Sprints |
+| Effort | ¿Cuánto tiempo de tu gente pide, desde la primera decisión hasta sostenerlo un trimestre? | 1 = hasta un día<br>2 = una semana<br>3 = dos semanas<br>4 = un mes<br>5 = más de un mes |
+
+**Effort cuenta horas de personas.** Con agentes, construir puede tomar una tarde, y la iniciativa todavía pide decidir, revisar, explicarle a la gente, dar soporte y arreglar lo que falle. Eso es lo que se te acaba. Las horas que trabaja un agente no entran en la cuenta.
 
 **Ejemplo aplicado:**
 
@@ -267,7 +278,7 @@ Sirve cuando varias iniciativas compiten por el mismo carril. El árbol dice qu�
 | Cambio de paleta de colores del dashboard | 10 | 1 | 0.5 | 2 | 2.5 | Ninguna: no entra al plan |
 | Notificación automática de adeudos vencidos | 7 | 5 | 1.0 | 2 | 17.5 | Media: puede apoyar la adopción del módulo de cobranza |
 
-Aquí la vista de morosos va primero: impacta a muchas cuentas, cuesta poco y se conecta directamente con el Outcome.
+Aquí la vista de morosos va primero: impacta a muchas cuentas, le pide poco tiempo al equipo y se conecta directamente con el Outcome.
 
 > **Regla:** el RICE Score ayuda, pero no decide. PM lo lee con el contexto estratégico del trimestre y toma la decisión final. Una iniciativa con Impact = 1 debería cuestionarse antes de incluirse en el plan.
 

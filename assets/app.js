@@ -57,6 +57,8 @@
      En el menú solo se señala lo que no está listo; lo probado se dice en su página. */
   const STATES = {
     probado: { label: "Probado", note: "Un equipo real ya trabajó con esto." },
+    validar: { label: "Por validar", note: "La base se usó con equipos reales. Lo que trata de agentes es nuevo y todavía no tiene resultados." },
+    nuevo: { label: "Por validar", note: "Es nuevo. Todavía no hay un equipo que lo haya usado." },
     revision: { label: "En revisión", note: "Viene de X-Workflow y puede cambiar: falta que lo revise su autor.", off: true },
     inactivo: { label: "Por completar", off: true },
   };
@@ -489,8 +491,8 @@
     const col = (title, links) => '<div><h2 class="style-label-m">' + title + '</h2><ul class="style-body-m">' + links.filter((l) => l[1]).map(([text, href, head]) =>
       '<li><a href="' + esc(href) + '"' + (/^http/.test(href) ? ' target="_blank" rel="noopener noreferrer"' : "") + (head ? ' data-encabezado="' + head + '"' : "") + ">" + text + "</a></li>").join("") + "</ul></div>";
     $("#sitefoot").innerHTML = '<div class="l-wrap"><nav class="cols" aria-label="Pie de página">' +
-      col("El marco", [["El sistema", "#/sistema"], ["Evidencia", "#/evidencia"], ["Desarrollo", "#/desarrollo"], ["Disciplinas", "#/disciplinas"]]) +
-      col("Recursos", [["Plantillas", "#/plantillas"], ["Guías de proceso", "#/guias"], ["Craft", "#/craft"]]) +
+      col("El marco", [["El sistema", "#/sistema"], ["Personas y agentes", "#/personas-y-agentes"], ["Evidencia", "#/evidencia"], ["Desarrollo", "#/desarrollo"], ["Disciplinas", "#/disciplinas"]]) +
+      col("Recursos", [["Para tus agentes", "#/agentes"], ["Plantillas", "#/plantillas"], ["Guías de proceso", "#/guias"], ["Craft", "#/craft"]]) +
       col("El proyecto", [["Acerca", "#/acerca"], ["Licencia", "#/acerca", "Licencia"], ["Contribuir", "#/acerca", "Escríbeme"]]) +
       col("Escríbeme", [[correo, correo && "mailto:" + correo], ["LinkedIn", linkedin], ["GitHub", github]]) +
       '</nav><p class="style-body-m">De Cabeza, Tripa y Corazón, por <a href="#/acerca">Darío Muñoz</a>. Úsalo y adáptalo <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">dando crédito</a>.</p></div>';

@@ -2,7 +2,7 @@
 
 *Plantilla de todo el equipo · fases D1 a D5*
 
-El Initiative Spec es **un solo documento por iniciativa**. Nace cuando la iniciativa se aprueba en el Opportunity Mapping y se llena por partes: cada sub-página se activa cuando arranca su fase. Por qué funciona así está en [El Initiative Spec](#/desarrollo/el-initiative-spec).
+El Initiative Spec es **un solo documento por iniciativa**. Nace cuando la iniciativa se aprueba en el Opportunity Mapping y se llena por partes. Un agente puede adelantar borradores; cada sub-página vale cuando la firma quien tiene el voto. Por qué funciona así está en [El Initiative Spec](#/desarrollo/el-initiative-spec).
 
 Esta plantilla trae la página raíz y los registros que no tienen documento propio. Lo demás tiene su propia plantilla y aquí solo se enlaza.
 
@@ -16,6 +16,8 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 | D5 · Deliver | [Impact Report](#/plantillas/impact-report) y [Post Mortem](#/plantillas/post-mortem) si aplica | Data & Analytics y PM | Gate D4 → D5 |
 
 > **Regla:** una sub-página que no aplica se marca «No aplica» y se dice por qué. Si solo se deja vacía o no aparece, se confunde con un olvido.
+
+> **Lo que va por la ruta Directo no lleva Initiative Spec.** Le basta una línea en la bitácora del equipo. Las rutas están en [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
 
 <!-- plantilla -->
 
@@ -34,10 +36,13 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 | Responsable de diseño (PD) | [Nombre] |
 | Responsable de medición (Data & Analytics) | [Nombre] |
 | Iniciativa anterior | [Link o «Ninguna»] |
-| Carril | [Discovery · alta incertidumbre / Delivery · baja incertidumbre] |
+| Carril | [Discovery · Lanzar para aprender / Discovery · Completo / Delivery · D2 ligero] |
+| Por qué ese carril | [Qué tanto sabemos · qué pasa si nos equivocamos] |
 | Fecha de inicio | [AAAA-MM-DD] |
 | Fecha estimada de release | [AAAA-MM-DD o por etapas] |
 | Tipo de release | [Se define en el Kick-off de D4: nivel de lanzamiento + clasificación de riesgo] |
+| Responsable después del release | [Nombre de quien lo sostiene] |
+| Fecha para decidir si sigue, se ajusta o se retira | [AAAA-MM-DD, desde el Kick-off de D4] |
 
 ### 2 · Anclaje estratégico
 
@@ -60,13 +65,24 @@ _Las escalas de cada variable están en el [Opportunity Solution Tree](#/plantil
 
 _Registro cronológico, lo más reciente arriba. Aquí van las decisiones, los cambios de alcance aprobados y los hechos que después expliquen un resultado._
 
-- **[AAAA-MM-DD] · [Qué pasó o qué se decidió].** [Por qué y quién lo aprobó.]
+- **[AAAA-MM-DD] · [Qué se decidió].** Se apoya en: [evidencia y qué tan firme es]. Compromete a: [qué se hace, qué se deja de hacer, cómo se regresa]. Afecta a: [quién lo va a notar y quién habló con ellos]. **Votó:** [Nombre]. Preparó: [persona o agente].
+- **[AAAA-MM-DD] · [Qué pasó].** [Un hecho que sirva para entender un resultado después.]
 
 ### 5 · Estado actual y próximos pasos
 
 - **Fase:** [D1 / D2 / D3 / D4 / D5]
 - **Estado:** [qué está listo y qué falta]
 - **Siguiente paso:** [acción, responsable y fecha]
+- **Votos en espera:** [qué, quién vota y desde cuándo, o «Ninguno»]
+
+### 6 · Para el agente que llega hoy
+
+_Lo que necesita saber alguien que no estuvo en ninguna junta._
+
+- **Puede hacer solo:** [tareas, con la regla contra la que se revisan]
+- **Lleva voto:** [qué, y de quién]
+- **Ya se descartó:** [qué, y por qué]
+- **Deja registro en:** [dónde anota qué hizo, qué decidió sin preguntar y qué dejó fuera]
 
 ## D1 · Discover
 
@@ -78,22 +94,27 @@ El contenido es el [PRD](#/plantillas/prd), que incluye el gate D1 → D2.
 
 **Objetivo:** definir la solución técnica y la de diseño, y fundirlas en un solo plan aprobado en el Kick-off.
 
+_Los borradores se pueden escribir al mismo tiempo. Las firmas van en orden: Brief, Reporte de Hallazgos, y después RFC y Design Spec._
+
 ### 1 · Documentos de la fase
 
-| Documento | Alta incertidumbre · Discovery | Baja incertidumbre · D2 ligero |
-| --- | --- | --- |
-| [Product Design Brief](#/plantillas/product-design-brief) | Obligatorio | No aplica |
-| [Plan de Investigación](#/plantillas/plan-de-investigacion) | Obligatorio | No aplica |
-| [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) | Obligatorio | No aplica |
-| [RFC](#/plantillas/rfc) | Obligatorio | Obligatorio |
-| [Product Design Spec](#/plantillas/product-design-spec) | Obligatorio | Obligatorio |
+| Documento | Discovery completo | Lanzar para aprender | D2 ligero |
+| --- | --- | --- | --- |
+| [Product Design Brief](#/plantillas/product-design-brief) | Obligatorio | No aplica | No aplica |
+| [Plan de Investigación](#/plantillas/plan-de-investigacion) | Obligatorio | Corto: grupo, umbral y fecha de cierre | No aplica |
+| [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) | Obligatorio | Corto: veredicto y decisión | No aplica |
+| [RFC](#/plantillas/rfc) | Obligatorio | Solo qué se toca y cómo se regresa | Obligatorio |
+| [Product Design Spec](#/plantillas/product-design-spec) | Obligatorio | No aplica hasta que pase | Obligatorio |
 
 > Si durante el D2 ligero aparece incertidumbre significativa, la iniciativa vuelve a Discovery.
 
 ### 2 · Revisión cruzada asíncrona (EM ↔ PD)
 
+_Un agente puede hacer la primera pasada y llenar las observaciones. EM y PD las contestan._
+
 | Quién revisa | Observación | Respuesta o cambio | Estado |
 | --- | --- | --- | --- |
+| Cruce entre RFC y Design Spec | [Qué promete uno que el otro no contempla] | [ ] | [Abierta / Resuelta] |
 | EM revisa el Design Spec | [¿Es viable técnicamente?] | [ ] | [Abierta / Resuelta] |
 | PD revisa el RFC | [¿Respeta los estándares de usabilidad?] | [ ] | [Abierta / Resuelta] |
 
@@ -115,11 +136,12 @@ _Imaginen que la iniciativa ya salió y fracasó. ¿Qué la hizo fallar?_
 ### 5 · Definition of Ready · gate D2 → D3
 
 - [ ] PRD, RFC y Design Spec aprobados en el Kick-off
-- [ ] En carril Discovery: Brief firmado y Reporte de Hallazgos publicado
+- [ ] En Discovery completo: Brief firmado y Reporte de Hallazgos publicado
 - [ ] Revisión cruzada EM ↔ PD documentada y resuelta
 - [ ] Pre-mortem completado y mitigaciones acordadas
 - [ ] Eventos de analytics listados y validados contra el PRD
 - [ ] Plan de rollback esbozado
+- [ ] Escrito qué puede hacer un agente solo y qué lleva voto (sección 6 de la página raíz)
 
 ## D3 · Develop
 
@@ -131,6 +153,8 @@ _Imaginen que la iniciativa ya salió y fracasó. ¿Qué la hizo fallar?_
 
 - **Fecha:** [AAAA-MM-DD]
 - **Asistentes:** [nombres y roles]
+- **Versión que se usó:** [link]
+- **Dónde se atoró la gente:** [lista]
 - **Plan de release confirmado:** [fecha objetivo]
 - **Ajustes de alcance detectados:** [lista o «Ninguno»]
 
@@ -147,7 +171,7 @@ _Cada cambio de alcance se documenta aquí **antes** de ejecutarse. Solo PM lo a
 | --- | --- | --- | --- | --- | --- |
 | [AAAA-MM-DD] | [Qué cambia] | [Nombre y rol] | [Contra el Outcome y la evidencia] | [Aprobado / Rechazado] | [Sprints o días] |
 
-### 4 · Design Review · Checkpoint 1 (mitad del Sprint)
+### 4 · Design Review · Checkpoint 1 (en el Product Jam)
 
 - **Fecha:** [AAAA-MM-DD]
 - **Revisa (PD):** [Nombre]
@@ -158,6 +182,7 @@ _Cada cambio de alcance se documenta aquí **antes** de ejecutarse. Solo PM lo a
 
 - **Fecha:** [AAAA-MM-DD]
 - **Revisa (PD):** [Nombre]
+- **Desviaciones de la revisión continua:** [encontradas] · [corregidas] · [aceptadas como deuda]
 - **Resultado:** [Aprobado / Requiere iteración]
 - **Observaciones finales:** [lista o «Ninguna»]
 
@@ -168,7 +193,7 @@ _Cómo se conducen: [Cómo llevar un Design Review](#/guias/design-review)._
 - [ ] Checkpoints 1 y 2 completados y aprobados
 - [ ] Tests automatizados pasando
 - [ ] Eventos de analytics instrumentados en el código
-- [ ] Plan de rollback implementado (feature flag u otro mecanismo)
+- [ ] Plan de rollback implementado (feature flag u otro mecanismo) y probado
 - [ ] Sin bugs críticos abiertos
 - [ ] ADR documentado, si aplica
 - [ ] Scope Creep Log al día
@@ -180,6 +205,12 @@ El contenido es el [Release Checklist](#/plantillas/release-checklist). Si la in
 ## D5 · Deliver
 
 El contenido es el [Impact Report](#/plantillas/impact-report). Su fecha se agenda desde el Kick-off de D4.
+
+### Voto de cierre
+
+- **Decisión:** [Sigue / Se ajusta / Se retira]
+- **Votó (PM):** [Nombre] · [AAAA-MM-DD]
+- **Siguiente fecha de revisión:** [AAAA-MM-DD, o «No aplica» si se retira]
 
 ### ¿Aplica Post Mortem?
 
