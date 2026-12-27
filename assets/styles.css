@@ -6,12 +6,6 @@
    (sin su línea @import: las fuentes se sirven desde assets/fonts).
    =========================================================================== */
 
-/* -------------------------------- Fuentes ------------------------------- */
-@font-face { font-family: "Bitter"; src: url("fonts/bitter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
-@font-face { font-family: "Hanken Grotesk"; src: url("fonts/hanken-grotesk-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
-@font-face { font-family: "Hanken Grotesk"; src: url("fonts/hanken-grotesk-latin-wght-italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
-@font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2"); font-weight: 100 800; font-display: swap; }
-
 /* --------------------------------- Color -------------------------------- */
 :root {
   color-scheme: light;

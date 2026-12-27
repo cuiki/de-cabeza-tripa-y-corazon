@@ -1,103 +1,59 @@
-<!-- Portada. Los textos se editan aquí, entre las etiquetas.
-     Los testimonios que digan «Testimonio pendiente» no se muestran en el sitio publicado. -->
-
-<section class="l-hero">
+<section class="e-hero">
   <div class="l-wrap">
-    <h1 class="style-display-l">Tu equipo no debería escoger entre investigar y lanzar</h1>
-    <p class="l-sub style-body-l">Producir ya es rápido y barato. Lo valioso es el juicio para decidir qué se lanza, qué se investiga antes y qué se queda fuera. De Cabeza, Tripa y Corazón es un marco gratuito para tomar esas decisiones y sacarlas adelante, seas una persona sola o un equipo completo.</p>
+    <div class="nombre">
+      <h1 class="rotulo rotulo-xl">De <span class="junto"><span class="brocha b-azul">Cabeza</span>,</span> <span class="brocha b-ambar">Tripa</span><br> y <span class="brocha b-rosa">Corazón</span></h1>
+      <a class="nota n1" href="#/evidencia">el motor de evidencia</a>
+      <a class="nota n2" href="#/desarrollo">marco de desarrollo</a>
+      <a class="nota n3" href="#/disciplinas">playbooks de disciplinas</a>
+    </div>
+    <h2 class="style-display-l">Un sistema operativo para hacer producto</h2>
+    <p class="style-body-l">Producir ya es rápido y barato. Lo valioso es el juicio para decidir qué se lanza, qué se investiga antes y qué se queda fuera. Un marco gratuito para tomar esas decisiones y sacarlas adelante, seas una persona sola o un equipo completo.</p>
     <p class="l-acts">
-      <button class="btn firm style-body-m-semibold" type="button" data-ir="rol">Empezar según mi rol</button>
-      <button class="btn style-body-m-semibold" type="button" data-ir="plantilla">Copiar una plantilla</button>
+      <button class="btn firm style-label-m" type="button" data-ir="rol">Empezar según mi rol</button>
+      <button class="btn style-label-m" type="button" data-ir="plantilla">Copiar una plantilla</button>
     </p>
   </div>
-  <img src="assets/graficos/dos-lineas.svg" data-clase="pistas" alt="Dos líneas que avanzan al mismo tiempo. En la de investigar hay entrevistas, prototipo, prueba con usuarios y veredicto. Lo que pasa el veredicto baja a la línea de lanzar, con kick-off, sprint, release e Impact Report, y lo aprendido regresa a investigar. Lo que no pasa se queda fuera." />
 </section>
 
-<section class="l-wrap l-two" id="suena">
-  <h2 class="style-heading-l">¿Te suena?</h2>
-  <div>
-    <ul class="l-pains">
-      <li class="style-heading-s">En la junta todos defienden la investigación. En el calendario es lo primero que se recorta.</li>
-      <li class="style-heading-s">En una tarde salen cinco prototipos, y nadie sabe cuál resuelve el problema.</li>
-      <li class="style-heading-s">Hay una idea buenísima que lleva meses sin pasar de la demo.</li>
-    </ul>
-    <p class="l-muted style-body-l">Le pasa a gente muy buena. Decidir bien, empujar y cuidar el oficio rara vez vienen en la misma persona, o en la misma área.</p>
+<section id="nombre">
+  <div class="l-wrap l-two e-porque">
+    <h2 class="style-display-l">¿Por qué se llama así?</h2>
+    <p class="style-body-l">Representan los 3 componentes humanos más importantes para mí, que se necesitan para lograr crear productos y servicios de alta calidad. Hacer producto no es para todos.</p>
+  </div>
+  <div class="paredes">
+    <a class="pared" style="--p: var(--azul)" href="#/evidencia"><h3 class="rotulo">Cabeza</h3><p class="style-body-l">La cabeza es análisis y pensamiento crítico. <span class="ir style-label-m">Evidencia</span></p></a>
+    <a class="pared" style="--p: var(--ambar)" href="#/desarrollo"><h3 class="rotulo">Tripa</h3><p class="style-body-l">La tripa es lo que en México llamamos apretar y empujar: disciplina y constancia ante los desafíos del día a día. <span class="ir style-label-m">Desarrollo</span></p></a>
+    <a class="pared" style="--p: var(--rosa)" href="#/disciplinas"><h3 class="rotulo">Corazón</h3><p class="style-body-l">El corazón es el amor por el oficio. <span class="ir style-label-m">Disciplinas</span></p></a>
   </div>
 </section>
 
-<section class="l-band" id="nombre">
+<section class="tablero" id="ciclo">
   <div class="l-wrap">
-    <div class="l-head">
-      <h2 class="style-heading-l">Por qué se llama así</h2>
-      <p class="l-muted style-body-l">En México, la cabeza y la tripa se comen en taco. A un buen producto le hacen falta las dos, y además corazón.</p>
-    </div>
-    <dl class="l-names">
-      <div><dt class="style-display-l">Cabeza</dt><dd class="style-body-l">Averigua por qué la gente hace lo que hace, antes de gastar tiempo y dinero. <a class="style-body-m-semibold" href="#/evidencia">Evidencia</a></dd></div>
-      <div><dt class="style-display-l">Tripa</dt><dd class="style-body-l">Disciplina y constancia, sprint tras sprint, hasta que una buena decisión llega a producción. <a class="style-body-m-semibold" href="#/desarrollo">Desarrollo</a></dd></div>
-      <div><dt class="style-display-l">Corazón</dt><dd class="style-body-l">El oficio de cada quien, con sus principios, sus herramientas y su forma de crecer. <a class="style-body-m-semibold" href="#/disciplinas">Disciplinas</a></dd></div>
-    </dl>
+    <h2 class="style-display-l">De una idea a saber si funcionó</h2>
+    <ol class="platillos">
+      <li><h3 class="style-display-l">Discover</h3><span class="puntos"></span><a class="style-label-m" href="#/plantillas/prd">PRD</a><p class="style-body-m">Eliges qué problema vale la pena.</p></li>
+      <li><h3 class="style-display-l">Design</h3><span class="puntos"></span><a class="style-label-m" href="#/plantillas/product-design-brief">Product Design Brief</a><p class="style-body-m">Escribes tus apuestas y las pruebas con usuarios.</p></li>
+      <li><h3 class="style-display-l">Develop</h3><span class="puntos"></span><a class="style-label-m" href="#/plantillas/design-review-deck">Design Review Deck</a><p class="style-body-m">El equipo construye y revisa junto lo que va saliendo.</p></li>
+      <li><h3 class="style-display-l">Deploy</h3><span class="puntos"></span><a class="style-label-m" href="#/plantillas/release-checklist">Release Checklist</a><p class="style-body-m">Lanzas con todo listo y con responsables.</p></li>
+      <li><h3 class="style-display-l">Deliver</h3><span class="puntos"></span><a class="style-label-m" href="#/plantillas/impact-report">Impact Report</a><p class="style-body-m">Mides qué cambió y decides qué sigue.</p></li>
+    </ol>
   </div>
-</section>
-
-<section class="l-wrap" id="decidir">
-  <div class="l-head">
-    <h2 class="style-heading-l">Qué se lanza, qué se investiga y qué se queda fuera</h2>
-    <p class="l-muted style-body-l">La IA acelera lo que ya decidiste, también cuando decidiste mal. Por eso el marco empieza por el juicio.</p>
-  </div>
-  <ol class="l-lanes">
-    <li>
-      <p class="from style-body-l">Evidencia suficiente</p>
-      <svg class="lane" viewBox="-3 0 326 40" aria-hidden="true"><path class="k-l" d="M8 20H312"/><circle class="k-s" cx="8" cy="20" r="7"/><circle class="k-s" cx="312" cy="20" r="7"/></svg>
-      <div><h3 class="style-heading-s">Se construye y se lanza</h3><p class="style-body-m">Camino corto: el equipo define la solución y arranca</p></div>
-    </li>
-    <li>
-      <p class="from style-body-l">Una apuesta grande y muchas dudas</p>
-      <svg class="lane" viewBox="-3 0 326 40" aria-hidden="true"><path class="k-i" d="M8 20H312"/><circle class="k-si" cx="8" cy="20" r="7"/><circle class="k-si" cx="109" cy="20" r="7"/><circle class="k-si" cx="210" cy="20" r="7"/><circle class="k-si" cx="312" cy="20" r="7"/></svg>
-      <div><h3 class="style-heading-s">Se investiga primero</h3><p class="style-body-m">Un prototipo, usuarios reales y un veredicto</p></div>
-    </li>
-    <li>
-      <p class="from style-body-l">Evidencia de que no funciona</p>
-      <svg class="lane" viewBox="-3 0 326 40" aria-hidden="true"><path class="k-x" d="M8 20H200"/><circle class="k-sx" cx="8" cy="20" r="7"/><path class="k-x" d="M200 7V33"/></svg>
-      <div><h3 class="style-heading-s">Se queda fuera</h3><p class="style-body-m">Se escribe por qué, y sirve para la siguiente decisión</p></div>
-    </li>
-  </ol>
-  <p class="l-more style-body-m-semibold"><a href="#/desarrollo/la-bifurcacion-discovery-vs-delivery">Cómo se decide</a></p>
-  <p class="l-note style-body-m">Si trabajas con IA, hace pareja con <a href="https://github.com/cuiki/fiel">Fiel</a>. Fiel ordena el contexto que le das a la IA, y este marco pone el método para crear productos y servicios digitales.</p>
-</section>
-
-<section class="l-wrap" id="ciclo">
-  <div class="l-head">
-    <h2 class="style-heading-l">De una idea a saber si funcionó</h2>
-    <p class="l-muted style-body-l">Cinco pasos, y cada uno trae su plantilla.</p>
-  </div>
-  <ol class="l-steps">
-    <li><h3 class="style-heading-s">Discover</h3><p class="style-body-m">Eliges qué problema vale la pena.</p><a class="style-body-m-semibold" href="#/plantillas/prd">PRD</a></li>
-    <li><h3 class="style-heading-s">Design</h3><p class="style-body-m">Escribes tus apuestas y las pruebas con usuarios.</p><a class="style-body-m-semibold" href="#/plantillas/product-design-brief">Product Design Brief</a></li>
-    <li><h3 class="style-heading-s">Develop</h3><p class="style-body-m">El equipo construye y revisa junto lo que va saliendo.</p><a class="style-body-m-semibold" href="#/plantillas/design-review-deck">Design Review Deck</a></li>
-    <li><h3 class="style-heading-s">Deploy</h3><p class="style-body-m">Lanzas con todo listo y con responsables.</p><a class="style-body-m-semibold" href="#/plantillas/release-checklist">Release Checklist</a></li>
-    <li><h3 class="style-heading-s">Deliver</h3><p class="style-body-m">Mides qué cambió y decides qué sigue.</p><a class="style-body-m-semibold" href="#/plantillas/impact-report">Impact Report</a></li>
-  </ol>
-  <p class="l-more style-body-m-semibold"><a href="#/desarrollo/el-ciclo-de-las-5ds">Ver el ciclo completo</a></p>
 </section>
 
 <section class="l-wrap l-two" id="rol">
-  <h2 class="style-heading-l">Empieza por tu rol</h2>
+  <h2 class="style-display-l">Empieza por tu rol</h2>
   <ul class="l-roles">
-    <li><a href="#/desarrollo"><b class="style-heading-s">Producto</b><span class="style-body-m">Es la mesa que te toca convocar</span><span class="to style-body-m-semibold">Desarrollo</span></a></li>
-    <li><a href="#/disciplinas/diseno"><b class="style-heading-s">Diseño</b><span class="style-body-m">Ahí está tu método completo</span><span class="to style-body-m-semibold">Playbook de Diseño</span></a></li>
-    <li><a href="#/desarrollo"><b class="style-heading-s">Ingeniería</b><span class="style-body-m">Ahí se ve cuándo entras y qué decides</span><span class="to style-body-m-semibold">Desarrollo</span></a></li>
-    <li><a href="#/evidencia"><b class="style-heading-s">Growth y Data</b><span class="style-body-m">Tus números se cruzan con lo que dice la gente</span><span class="to style-body-m-semibold">Evidencia</span></a></li>
-    <li><a href="#/evidencia"><b class="style-heading-s">Soporte</b><span class="style-body-m">Eres la voz del cliente</span><span class="to style-body-m-semibold">Evidencia</span></a></li>
-    <li><a href="#/desarrollo"><b class="style-heading-s">Trabajas en solitario</b><span class="style-body-m">Es lo mínimo para arrancar; lo demás se suma después</span><span class="to style-body-m-semibold">Desarrollo</span></a></li>
+    <li><a href="#/desarrollo"><b class="style-heading-s">Producto</b><span class="puntos"></span><span class="to style-label-m">Desarrollo</span></a><p class="style-body-m">Es la mesa que te toca convocar</p></li>
+    <li><a href="#/disciplinas/diseno"><b class="style-heading-s">Diseño</b><span class="puntos"></span><span class="to style-label-m">Playbook de Diseño</span></a><p class="style-body-m">Ahí está tu método completo</p></li>
+    <li><a href="#/desarrollo"><b class="style-heading-s">Ingeniería</b><span class="puntos"></span><span class="to style-label-m">Desarrollo</span></a><p class="style-body-m">Ahí se ve cuándo entras y qué decides</p></li>
+    <li><a href="#/evidencia"><b class="style-heading-s">Growth y Data</b><span class="puntos"></span><span class="to style-label-m">Evidencia</span></a><p class="style-body-m">Tus números se cruzan con lo que dice la gente</p></li>
+    <li><a href="#/evidencia"><b class="style-heading-s">Soporte</b><span class="puntos"></span><span class="to style-label-m">Evidencia</span></a><p class="style-body-m">Eres la voz del cliente</p></li>
   </ul>
 </section>
 
 <section class="l-band" id="plantilla">
   <div class="l-wrap">
-    <div class="l-head">
-      <h2 class="style-heading-l">Llévate una plantilla</h2>
-      <p class="l-muted style-body-l">Se copian con un botón y se pegan en tu documento.</p>
-    </div>
+    <div class="l-head"><h2 class="style-display-l">Llévate una plantilla</h2></div>
     <div class="l-picker">
       <div class="l-tabs" role="tablist" aria-label="Plantillas" aria-orientation="vertical">
         <button type="button" role="tab" data-plantilla="plantillas/initiative-spec"><b class="style-heading-s">Initiative Spec</b><span class="style-body-m">Todo lo de una iniciativa en un solo lugar, de principio a fin.</span></button>
@@ -106,75 +62,15 @@
       </div>
       <div class="l-sheet" role="tabpanel" id="hoja"></div>
     </div>
-    <p class="l-more style-body-m-semibold"><a href="#/plantillas">Ver las 24 plantillas</a></p>
   </div>
-</section>
-
-<section class="l-wrap" id="empezar-chico">
-  <div class="l-two">
-    <h2 class="style-heading-l">Empieza con un equipo que conozcas de cerca</h2>
-    <p class="style-body-l">Si es la primera vez que lo vas a implementar, escoge un proyecto que puedas gestionar y gente con la que ya trabajas. Llevarlo de golpe a un equipo grande pide mucha más capacidad de decisión y de organización, y es un riesgo grande. Empieza chico y ve escalando.</p>
-  </div>
-  <div class="l-proof">
-    <p class="l-muted style-body-l">En Platzi, una versión anterior se usó en dos equipos con los que yo trabajaba de cerca:</p>
-    <div class="l-team">
-      <h3 class="style-heading-s">Platzi Business</h3>
-      <dl>
-        <div><dt class="style-body-m">en adquisición de clientes</dt><dd class="style-metric-l">+30%</dd></div>
-        <div><dt class="style-body-m">en retención</dt><dd class="style-metric-l">+25%</dd></div>
-        <div><dt class="style-body-m">en adopción del producto</dt><dd class="style-metric-l">+40%</dd></div>
-      </dl>
-    </div>
-    <div class="l-team">
-      <h3 class="style-heading-s">Platzi móvil</h3>
-      <dl class="duo">
-        <div><dt class="style-body-m">actualizaciones en un año</dt><dd class="style-metric-l">Más de 30</dd></div>
-        <div><dt class="style-body-m">estrellas de calificación, una en cada tienda. Antes eran 2</dt><dd class="style-metric-l">4.5 y 4.7</dd></div>
-      </dl>
-    </div>
-    <p class="l-muted style-body-m">Son resultados de todo el equipo. El marco ayudó, y no los explica solo. <a href="#/acerca">La historia completa, en Acerca</a></p>
-  </div>
-</section>
-
-<section class="l-wrap" id="testimonios" data-muestra>
-  <h2 class="style-heading-l">Lo cuentan quienes estuvieron ahí</h2>
-  <div class="l-quotes">
-    <figure><blockquote class="style-heading-s">Testimonio pendiente</blockquote><figcaption class="style-body-m">Product Manager, Platzi</figcaption></figure>
-    <figure><blockquote class="style-heading-s">Testimonio pendiente</blockquote><figcaption class="style-body-m">Product Manager, Platzi</figcaption></figure>
-    <figure><blockquote class="style-heading-s">Testimonio pendiente</blockquote><figcaption class="style-body-m">Business Director, software para condominios</figcaption></figure>
-  </div>
-</section>
-
-<section class="l-wrap l-pair">
-  <div>
-    <h2 class="style-heading-m">Por qué es gratis</h2>
-    <p class="style-body-l">Buena parte de lo que sé me la enseñó gente que compartió su trabajo. Esta es mi forma de seguir la cadena. Úsalo, cámbialo y compártelo, también en trabajo pagado. Solo di de dónde salió.</p>
-  </div>
-  <div>
-    <h2 class="style-heading-m">Faltan manos</h2>
-    <p class="style-body-l">El playbook de Diseño está completo. Los de Ingeniería, Producto, Growth y Data, y Customer Success buscan quién los termine. Si uno es tu oficio, escríbeme.</p>
-    <p class="l-acts"><a class="btn style-body-m-semibold" href="mailto:hola@cuiki.com?subject=Quiero%20contribuir">Quiero contribuir</a></p>
-  </div>
-</section>
-
-<section class="l-wrap l-two" id="preguntas">
-  <h2 class="style-heading-l">Preguntas</h2>
-  <dl class="l-faq">
-    <div><dt class="style-heading-s">¿Para qué quiero un marco si la IA ya construye?</dt><dd class="style-body-m">La IA construye lo que le pides. El marco te ayuda a saber qué pedirle, qué probar antes y cuándo parar.</dd></div>
-    <div><dt class="style-heading-s">¿Voy a trabajar más rápido?</dt><dd class="style-body-m">Tal vez en algunas cosas. La meta es que decidas mejor.</dd></div>
-    <div><dt class="style-heading-s">¿Tengo que adoptar todo?</dt><dd class="style-body-m">De golpe, no. Empieza por el Marco de Desarrollo y suma lo demás conforme lo necesites.</dd></div>
-    <div><dt class="style-heading-s">¿Me sirve si trabajo en solitario?</dt><dd class="style-body-m">Sí. Vas a cargar varios sombreros a la vez, y cada playbook te dice qué le toca a cada uno.</dd></div>
-    <div><dt class="style-heading-s">¿Necesito gente de Data o de Soporte?</dt><dd class="style-body-m">Para empezar, no. Alguien del equipo puede ponerse ese sombrero.</dd></div>
-    <div><dt class="style-heading-s">¿Lo puedo usar con mis clientes?</dt><dd class="style-body-m">Sí, dando crédito y diciendo qué cambiaste. La licencia es Creative Commons Atribución 4.0, con un par de excepciones que están en <a href="#/acerca">Acerca</a>.</dd></div>
-  </dl>
 </section>
 
 <section class="l-end">
   <div class="l-wrap">
-    <h2 class="style-display-l">Empieza con lo que te haga falta hoy</h2>
+    <h2 class="rotulo">Empieza con lo que te haga falta hoy</h2>
     <p class="l-acts">
-      <button class="btn firm style-body-m-semibold" type="button" data-ir="rol">Empezar según mi rol</button>
-      <a class="btn style-body-m-semibold" href="#/sistema">Leer el marco</a>
+      <button class="btn firm style-label-m" type="button" data-ir="rol">Empezar según mi rol</button>
+      <a class="btn style-label-m" href="#/sistema">Leer el marco</a>
     </p>
   </div>
 </section>

@@ -3,35 +3,35 @@
 
 /* Reading scale · fluid · used on: API docs · Quickstart, API docs · API reference, Help centre · Help home, Help centre · Article */
 :root {
-  --font-headings: "Bitter", ui-serif, Georgia, serif;
-  --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
-  --font-numerals: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
-  --font-small: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
-  --text-3xl: clamp(2.25rem, 2.077rem + 0.769vw, 3rem);
+  --font-headings: "Bungee", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Bariol Serif", ui-serif, Georgia, serif;
+  --font-numerals: "Google Sans Code", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-small: "Bariol Serif", ui-serif, Georgia, serif;
+  --font-mono: "Google Sans Code", ui-monospace, "SF Mono", Menlo, monospace;
+  --text-3xl: clamp(2.25rem, 2.048rem + 0.897vw, 3.125rem);
   --text-3xl--line-height: 1.25;
-  --text-3xl--letter-spacing: -0.008em;
-  --text-2xl: clamp(1.875rem, 1.788rem + 0.385vw, 2.25rem);
-  --text-2xl--line-height: 1.315;
-  --text-2xl--letter-spacing: -0.006em;
-  --text-xl: clamp(1.5rem, 1.471rem + 0.128vw, 1.625rem);
-  --text-xl--line-height: 1.39;
-  --text-xl--letter-spacing: -0.004em;
-  --text-lg: clamp(1.125rem, 1.096rem + 0.128vw, 1.25rem);
-  --text-lg--line-height: 1.449;
-  --text-lg--letter-spacing: -0.001em;
+  --text-3xl--letter-spacing: -0.014em;
+  --text-2xl: clamp(1.875rem, 1.76rem + 0.513vw, 2.375rem);
+  --text-2xl--line-height: 1.31;
+  --text-2xl--letter-spacing: -0.011em;
+  --text-xl: clamp(1.5rem, 1.442rem + 0.256vw, 1.75rem);
+  --text-xl--line-height: 1.377;
+  --text-xl--letter-spacing: -0.007em;
+  --text-lg: clamp(1.125rem, 1.067rem + 0.256vw, 1.375rem);
+  --text-lg--line-height: 1.43;
+  --text-lg--letter-spacing: -0.002em;
   --text-base: 1rem;
   --text-base--line-height: 1.5;
   --text-base--letter-spacing: 0em;
   --text-sm-plus: 0.813rem;
   --text-sm-plus--line-height: 1.5;
-  --text-sm-plus--letter-spacing: 0.002em;
+  --text-sm-plus--letter-spacing: 0.004em;
   --text-sm: 0.75rem;
   --text-sm--line-height: 1.5;
-  --text-sm--letter-spacing: 0.003em;
-  --text-xs: clamp(0.5rem, 0.654rem + -0.128vw, 0.625rem);
+  --text-sm--letter-spacing: 0.005em;
+  --text-xs: 0.625rem;
   --text-xs--line-height: 1.5;
-  --text-xs--letter-spacing: 0.005em;
+  --text-xs--letter-spacing: 0.008em;
 }
 
 /* Semantic styles: each one points to a step of the scale, so it follows the scale at every breakpoint */
@@ -40,56 +40,56 @@
   --style-display-l-font-family: var(--font-headings);
   --style-display-l-font-size: calc(var(--text-3xl) * 1.1111);
   --style-display-l-line-height: 1.25;
-  --style-display-l-letter-spacing: -0.023em;
-  --style-display-l-font-weight: 600;
+  --style-display-l-letter-spacing: -0.032em;
+  --style-display-l-font-weight: 400;
   --style-display-l-text-transform: none;
   --style-heading-l-font-family: var(--font-headings);
   --style-heading-l-font-size: var(--text-2xl);
   --style-heading-l-line-height: var(--text-2xl--line-height);
   --style-heading-l-letter-spacing: calc(var(--text-2xl--letter-spacing) + -0.01em);
-  --style-heading-l-font-weight: 600;
+  --style-heading-l-font-weight: 400;
   --style-heading-l-text-transform: none;
   --style-heading-m-font-family: var(--font-headings);
   --style-heading-m-font-size: var(--text-xl);
   --style-heading-m-line-height: var(--text-xl--line-height);
   --style-heading-m-letter-spacing: calc(var(--text-xl--letter-spacing) + -0.01em);
-  --style-heading-m-font-weight: 600;
+  --style-heading-m-font-weight: 400;
   --style-heading-m-text-transform: none;
   --style-heading-s-font-family: var(--font-headings);
   --style-heading-s-font-size: var(--text-lg);
   --style-heading-s-line-height: var(--text-lg--line-height);
   --style-heading-s-letter-spacing: calc(var(--text-lg--letter-spacing) + -0.01em);
-  --style-heading-s-font-weight: 600;
+  --style-heading-s-font-weight: 400;
   --style-heading-s-text-transform: none;
   --style-heading-xs-font-family: var(--font-headings);
   --style-heading-xs-font-size: var(--text-lg);
   --style-heading-xs-line-height: var(--text-lg--line-height);
   --style-heading-xs-letter-spacing: calc(var(--text-lg--letter-spacing) + -0.01em);
-  --style-heading-xs-font-weight: 600;
+  --style-heading-xs-font-weight: 400;
   --style-heading-xs-text-transform: none;
   --style-title-l-font-family: var(--font-headings);
   --style-title-l-font-size: var(--text-xl);
   --style-title-l-line-height: var(--text-xl--line-height);
   --style-title-l-letter-spacing: calc(var(--text-xl--letter-spacing) + -0.01em);
-  --style-title-l-font-weight: 600;
+  --style-title-l-font-weight: 400;
   --style-title-l-text-transform: none;
   --style-title-m-font-family: var(--font-headings);
   --style-title-m-font-size: var(--text-lg);
   --style-title-m-line-height: var(--text-lg--line-height);
   --style-title-m-letter-spacing: calc(var(--text-lg--letter-spacing) + -0.01em);
-  --style-title-m-font-weight: 600;
+  --style-title-m-font-weight: 400;
   --style-title-m-text-transform: none;
   --style-body-l-font-family: var(--font-body);
   --style-body-l-font-size: var(--text-lg);
   --style-body-l-line-height: var(--text-lg--line-height);
   --style-body-l-letter-spacing: var(--text-lg--letter-spacing);
-  --style-body-l-font-weight: 300;
+  --style-body-l-font-weight: 400;
   --style-body-l-text-transform: none;
   --style-body-m-font-family: var(--font-body);
   --style-body-m-font-size: var(--text-base);
   --style-body-m-line-height: var(--text-base--line-height);
   --style-body-m-letter-spacing: var(--text-base--letter-spacing);
-  --style-body-m-font-weight: 300;
+  --style-body-m-font-weight: 400;
   --style-body-m-text-transform: none;
   --style-label-m-font-family: var(--font-body);
   --style-label-m-font-size: var(--text-base);
@@ -100,19 +100,19 @@
   --style-body-s-font-family: var(--font-small);
   --style-body-s-font-size: var(--text-sm-plus);
   --style-body-s-line-height: var(--text-sm-plus--line-height);
-  --style-body-s-letter-spacing: calc(var(--text-sm-plus--letter-spacing) + 0.005em);
+  --style-body-s-letter-spacing: var(--text-sm-plus--letter-spacing);
   --style-body-s-font-weight: 400;
   --style-body-s-text-transform: none;
   --style-caption-font-family: var(--font-small);
   --style-caption-font-size: var(--text-xs);
   --style-caption-line-height: var(--text-xs--line-height);
-  --style-caption-letter-spacing: calc(var(--text-xs--letter-spacing) + 0.005em);
+  --style-caption-letter-spacing: var(--text-xs--letter-spacing);
   --style-caption-font-weight: 500;
   --style-caption-text-transform: none;
   --style-overline-font-family: var(--font-small);
   --style-overline-font-size: var(--text-sm);
   --style-overline-line-height: var(--text-sm--line-height);
-  --style-overline-letter-spacing: calc(var(--text-sm--letter-spacing) + 0.065em);
+  --style-overline-letter-spacing: calc(var(--text-sm--letter-spacing) + 0.06em);
   --style-overline-font-weight: 500;
   --style-overline-text-transform: uppercase;
   --style-metric-l-font-family: var(--font-numerals);
@@ -166,27 +166,27 @@
 }
 @media (min-width: 390px) { /* SM */
   :root {
-    --style-display-l-font-size: calc(var(--text-3xl) * 1.3248);
+    --style-display-l-font-size: calc(var(--text-3xl) * 1.3234);
   }
 }
 @media (min-width: 768px) { /* MD */
   :root {
-    --style-display-l-font-size: calc(var(--text-3xl) * 1.3286);
+    --style-display-l-font-size: calc(var(--text-3xl) * 1.3111);
   }
 }
 @media (min-width: 1280px) { /* LG */
   :root {
-    --style-display-l-font-size: calc(var(--text-3xl) * 1.3929);
+    --style-display-l-font-size: calc(var(--text-3xl) * 1.3557);
   }
 }
 @media (min-width: 1440px) { /* XL */
   :root {
-    --style-display-l-font-size: calc(var(--text-3xl) * 1.3542);
+    --style-display-l-font-size: calc(var(--text-3xl) * 1.3131);
   }
 }
 @media (min-width: 1920px) { /* 2XL */
   :root {
-    --style-display-l-font-size: calc(var(--text-3xl) * 1.25);
+    --style-display-l-font-size: calc(var(--text-3xl) * 1.2);
   }
 }
 
@@ -203,22 +203,22 @@
 .style-body-s { font-family: var(--style-body-s-font-family); font-size: var(--style-body-s-font-size); line-height: var(--style-body-s-line-height); letter-spacing: var(--style-body-s-letter-spacing); font-weight: var(--style-body-s-font-weight); text-transform: var(--style-body-s-text-transform); }
 .style-caption { font-family: var(--style-caption-font-family); font-size: var(--style-caption-font-size); line-height: var(--style-caption-line-height); letter-spacing: var(--style-caption-letter-spacing); font-weight: var(--style-caption-font-weight); text-transform: var(--style-caption-text-transform); }
 .style-overline { font-family: var(--style-overline-font-family); font-size: var(--style-overline-font-size); line-height: var(--style-overline-line-height); letter-spacing: var(--style-overline-letter-spacing); font-weight: var(--style-overline-font-weight); text-transform: var(--style-overline-text-transform); }
-.style-metric-l { font-family: var(--style-metric-l-font-family); font-size: var(--style-metric-l-font-size); line-height: var(--style-metric-l-line-height); letter-spacing: var(--style-metric-l-letter-spacing); font-weight: var(--style-metric-l-font-weight); text-transform: var(--style-metric-l-text-transform); font-variant-numeric: lining-nums tabular-nums; }
-.style-metric-m { font-family: var(--style-metric-m-font-family); font-size: var(--style-metric-m-font-size); line-height: var(--style-metric-m-line-height); letter-spacing: var(--style-metric-m-letter-spacing); font-weight: var(--style-metric-m-font-weight); text-transform: var(--style-metric-m-text-transform); font-variant-numeric: lining-nums tabular-nums; }
-.style-body-figures { font-family: var(--style-body-figures-font-family); font-size: var(--style-body-figures-font-size); line-height: var(--style-body-figures-line-height); letter-spacing: var(--style-body-figures-letter-spacing); font-weight: var(--style-body-figures-font-weight); text-transform: var(--style-body-figures-text-transform); font-variant-numeric: lining-nums tabular-nums; }
-.style-body-figures-s { font-family: var(--style-body-figures-s-font-family); font-size: var(--style-body-figures-s-font-size); line-height: var(--style-body-figures-s-line-height); letter-spacing: var(--style-body-figures-s-letter-spacing); font-weight: var(--style-body-figures-s-font-weight); text-transform: var(--style-body-figures-s-text-transform); font-variant-numeric: lining-nums tabular-nums; }
+.style-metric-l { font-family: var(--style-metric-l-font-family); font-size: var(--style-metric-l-font-size); line-height: var(--style-metric-l-line-height); letter-spacing: var(--style-metric-l-letter-spacing); font-weight: var(--style-metric-l-font-weight); text-transform: var(--style-metric-l-text-transform); font-variant-numeric: lining-nums tabular-nums slashed-zero; }
+.style-metric-m { font-family: var(--style-metric-m-font-family); font-size: var(--style-metric-m-font-size); line-height: var(--style-metric-m-line-height); letter-spacing: var(--style-metric-m-letter-spacing); font-weight: var(--style-metric-m-font-weight); text-transform: var(--style-metric-m-text-transform); font-variant-numeric: lining-nums tabular-nums slashed-zero; }
+.style-body-figures { font-family: var(--style-body-figures-font-family); font-size: var(--style-body-figures-font-size); line-height: var(--style-body-figures-line-height); letter-spacing: var(--style-body-figures-letter-spacing); font-weight: var(--style-body-figures-font-weight); text-transform: var(--style-body-figures-text-transform); font-variant-numeric: lining-nums tabular-nums slashed-zero; }
+.style-body-figures-s { font-family: var(--style-body-figures-s-font-family); font-size: var(--style-body-figures-s-font-size); line-height: var(--style-body-figures-s-line-height); letter-spacing: var(--style-body-figures-s-letter-spacing); font-weight: var(--style-body-figures-s-font-weight); text-transform: var(--style-body-figures-s-text-transform); font-variant-numeric: lining-nums tabular-nums slashed-zero; }
 .style-code { font-family: var(--style-code-font-family); font-size: var(--style-code-font-size); line-height: var(--style-code-line-height); letter-spacing: var(--style-code-letter-spacing); font-weight: var(--style-code-font-weight); text-transform: var(--style-code-text-transform); }
 .style-body-s-semibold { font-family: var(--style-body-s-semibold-font-family); font-size: var(--style-body-s-semibold-font-size); line-height: var(--style-body-s-semibold-line-height); letter-spacing: var(--style-body-s-semibold-letter-spacing); font-weight: var(--style-body-s-semibold-font-weight); text-transform: var(--style-body-s-semibold-text-transform); }
 .style-body-m-semibold { font-family: var(--style-body-m-semibold-font-family); font-size: var(--style-body-m-semibold-font-size); line-height: var(--style-body-m-semibold-line-height); letter-spacing: var(--style-body-m-semibold-letter-spacing); font-weight: var(--style-body-m-semibold-font-weight); text-transform: var(--style-body-m-semibold-text-transform); }
 .style-body-l-semibold { font-family: var(--style-body-l-semibold-font-family); font-size: var(--style-body-l-semibold-font-size); line-height: var(--style-body-l-semibold-line-height); letter-spacing: var(--style-body-l-semibold-letter-spacing); font-weight: var(--style-body-l-semibold-font-weight); text-transform: var(--style-body-l-semibold-text-transform); }
 
-.text-3xl { font-family: var(--font-headings); font-size: var(--text-3xl); line-height: var(--text-3xl--line-height); letter-spacing: var(--text-3xl--letter-spacing); font-weight: 600; }
-.text-2xl { font-family: var(--font-headings); font-size: var(--text-2xl); line-height: var(--text-2xl--line-height); letter-spacing: var(--text-2xl--letter-spacing); font-weight: 600; }
-.text-xl { font-family: var(--font-headings); font-size: var(--text-xl); line-height: var(--text-xl--line-height); letter-spacing: var(--text-xl--letter-spacing); font-weight: 600; }
-.text-lg { font-family: var(--font-headings); font-size: var(--text-lg); line-height: var(--text-lg--line-height); letter-spacing: var(--text-lg--letter-spacing); font-weight: 600; }
-.text-base { font-family: var(--font-body); font-size: var(--text-base); line-height: var(--text-base--line-height); letter-spacing: var(--text-base--letter-spacing); font-weight: 300; }
+.text-3xl { font-family: var(--font-headings); font-size: var(--text-3xl); line-height: var(--text-3xl--line-height); letter-spacing: var(--text-3xl--letter-spacing); font-weight: 400; }
+.text-2xl { font-family: var(--font-headings); font-size: var(--text-2xl); line-height: var(--text-2xl--line-height); letter-spacing: var(--text-2xl--letter-spacing); font-weight: 400; }
+.text-xl { font-family: var(--font-headings); font-size: var(--text-xl); line-height: var(--text-xl--line-height); letter-spacing: var(--text-xl--letter-spacing); font-weight: 400; }
+.text-lg { font-family: var(--font-headings); font-size: var(--text-lg); line-height: var(--text-lg--line-height); letter-spacing: var(--text-lg--letter-spacing); font-weight: 400; }
+.text-base { font-family: var(--font-body); font-size: var(--text-base); line-height: var(--text-base--line-height); letter-spacing: var(--text-base--letter-spacing); font-weight: 400; }
 .text-sm-plus { font-family: var(--font-small); font-size: var(--text-sm-plus); line-height: var(--text-sm-plus--line-height); letter-spacing: var(--text-sm-plus--letter-spacing); font-weight: 500; }
 .text-sm { font-family: var(--font-small); font-size: var(--text-sm); line-height: var(--text-sm--line-height); letter-spacing: var(--text-sm--letter-spacing); font-weight: 500; }
 .text-xs { font-family: var(--font-small); font-size: var(--text-xs); line-height: var(--text-xs--line-height); letter-spacing: var(--text-xs--letter-spacing); font-weight: 500; }
-.numerals { font-family: var(--font-numerals); font-weight: 500; font-variant-numeric: lining-nums tabular-nums; }
+.numerals { font-family: var(--font-numerals); font-weight: 500; font-variant-numeric: lining-nums tabular-nums slashed-zero; }
 .code { font-family: var(--font-mono); }

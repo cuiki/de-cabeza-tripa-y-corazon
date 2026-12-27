@@ -84,6 +84,8 @@
     const on = MENU[id] || id, app = $("#app");
     document.querySelectorAll("#topnav a").forEach((a) => a.dataset.menu === on ? a.setAttribute("aria-current", id === a.hash.slice(2) ? "page" : "true") : a.removeAttribute("aria-current"));
     document.querySelectorAll(".nav-group").forEach((g) => g.classList.toggle("on", g.dataset.menu === on));
+    const pieza = id.split("/")[0];
+    document.documentElement.dataset.pieza = /^(evidencia|desarrollo|disciplinas)$/.test(pieza) ? pieza : MENU[id] ? "neutra" : "";
     app.classList.toggle("solo", !MENU[id]);                        // sin menú lateral
     app.classList.toggle("landing", !!(BY_ID[id] && BY_ID[id].portada));
   }
@@ -192,6 +194,17 @@
     ["p, li, td, blockquote", "body-m"], ["th", "overline"], ["code, pre", "code"],
   ];
   const FIGURE = /^[≈~<>≤≥+\-−$]*\d[\d.,:/–-]*\s?(%|pp|px|h|min|k|K|M|MXN|USD)?$/;   // celda que es solo un número
+  /* Las portadas de cada parte llevan su nombre en un letrero */
+  function cartel(md, id) {
+    const h1 = md.querySelector("h1");
+    if (!h1 || (id.split("/").length > 1 && !(id.startsWith("disciplinas/") && id.split("/").length === 2))) return;
+    const [, pre, name] = /^(Motor de|Marco de|Playbooks de|Playbook:?(?: de)?)\s+(.+)$/.exec(h1.textContent.trim()) || [, "", h1.textContent.trim()];
+    h1.className = "";
+    h1.innerHTML = (pre ? '<span class="antetitulo">' + esc(pre.replace(":", "")) + "</span> " : "") + '<span class="rotulo rotulo-l">' + esc(name) + "</span>";
+    const box = el("div", "cartel");
+    h1.replaceWith(box);
+    box.appendChild(h1);
+  }
   function applyType(md, id) {
     STYLES.forEach(([sel, style]) => md.querySelectorAll(sel).forEach((n) => n.classList.add("style-" + style)));
     md.querySelectorAll("td").forEach((td) => {
@@ -425,6 +438,7 @@
     page.insertAdjacentHTML("beforeend", (MENU[id] ? buildPageNav(id) : "") + footer(node));
     if (id.startsWith("plantillas/")) wrapTemplate(body);
     applyType(body, id);
+    cartel(body, id);
     placeTools(body, node, md);
     main.replaceChildren(page);                            // los diagramas se miden ya dentro del documento
     finish([page], body, postProcess(body));
