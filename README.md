@@ -14,7 +14,7 @@ Son cuatro skills con las mismas reglas y plantillas del wiki: `mesa`, `cabeza`,
   /plugin install cabeza-tripa-corazon@de-cabeza-tripa-y-corazon
   ```
 
-- **Codex, Cursor y otros:** `npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g`
+- **Codex, Grok Build (antes Cursor) y otros:** `npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g`
 
 El marco hace equipo con [Fiel](https://github.com/cuiki/fiel), que guarda las decisiones y el contexto de cada proyecto.
 

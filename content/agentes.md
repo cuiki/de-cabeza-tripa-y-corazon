@@ -32,7 +32,7 @@ Si la cuenta es de tu empresa, puede que esa opción la tenga que activar quien 
 /plugin install cabeza-tripa-corazon@de-cabeza-tripa-y-corazon
 ```
 
-### En Codex, Cursor y otros agentes
+### En Codex, Grok Build (antes Cursor) y otros agentes
 
 Con [skills.sh](https://skills.sh). Te pregunta cuáles quieres y en qué agentes:
 

@@ -25,7 +25,7 @@ Escoge un trabajo y entra a conocerlas. Muchas sirven para más de uno. La lista
 
 | Herramienta | Qué hace | Sirve para |
 | --- | --- | --- |
-| [Figma](https://www.figma.com) | El canvas para diseñar y prototipar en equipo. Con Figma Make armas prototipos con IA | Explorar · Refinar · Escribir las reglas |
+| [Figma](https://www.figma.com) | El canvas para diseñar en equipo. También hace prototipos con IA, y en Specs, que está en beta, escribes el spec junto al diseño | Explorar · Refinar · Escribir las reglas |
 | [Dessn](https://www.dessn.com) | Un canvas que corre el código real de tu producto. Cambias algo ahí y tu agente recibe el código | Explorar · Refinar · Construir |
 | [Paper](https://paper.design) | Un canvas hecho de HTML y CSS. Tu agente lee y edita lo mismo que tú ves | Explorar · Refinar |
 | [Claude Design](https://support.claude.com/en/articles/14604416-get-started-with-claude-design) | Pantallas, prototipos y sistemas de diseño dentro de Claude, y también desde Claude Code | Explorar · Refinar · Escribir las reglas |
@@ -36,7 +36,7 @@ Escoge un trabajo y entra a conocerlas. Muchas sirven para más de uno. La lista
 | [Lovable](https://lovable.dev) | Describes una app y te la entrega funcionando. Se conecta con GitHub | Explorar · Construir |
 | [Claude Code](https://claude.com/product/claude-code) | Un agente que lee, escribe y prueba código en tu repositorio | Explorar · Construir |
 | [Codex](https://openai.com/codex/) | El agente de código de OpenAI. También abre el navegador para revisar lo que hizo | Explorar · Construir |
-| [Cursor](https://cursor.com) | Un editor de código con agentes adentro | Explorar · Construir |
+| [Grok Build](https://cursor.com) | Un editor de código con agentes adentro. Antes se llamaba Cursor | Explorar · Construir |
 | [Storybook](https://storybook.js.org) | Enseña cada componente funcionando. Tu agente también lo consulta, con su servidor MCP | Escribir las reglas · Construir |
 | [Maze](https://maze.co) | Pruebas de prototipos con usuarios y encuestas, sin que tengas que estar presente | Probar con usuarios |
 | [Useberry](https://www.useberry.com) | Pruebas de prototipos, card sorting, tree testing y encuestas | Probar con usuarios |
