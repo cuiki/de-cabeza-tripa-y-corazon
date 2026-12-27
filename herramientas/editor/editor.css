@@ -1,0 +1,72 @@
+/* Editor del wiki. Solo se carga en tu computadora (herramientas/editor/editor.py). */
+.ed, .ed button, .ed input, .ed textarea { font: 500 14px/1.35 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0; text-transform: none; }
+.ed { --e-fondo: #1c1a17; --e-texto: #f6f3ec; --e-suave: #b9b2a3; --e-linea: rgba(246, 243, 236, .16); --e-firme: #3b7cff; color: var(--e-texto); box-sizing: border-box; }
+.ed *, .ed *::before { box-sizing: border-box; }
+.ed[hidden], .ed [hidden] { display: none !important; }
+.ed button { min-height: 36px; padding: 0 12px; border: 0; border-radius: 8px; background: none; color: inherit; cursor: pointer; white-space: nowrap; }
+.ed button:hover { background: rgba(246, 243, 236, .12); }
+.ed button:focus-visible, .ed input:focus-visible, .ed textarea:focus-visible, .ed a:focus-visible { outline: 2px solid #9dbcff; outline-offset: 1px; }
+.ed button:disabled { opacity: .45; cursor: default; }
+.ed .ed-firme { background: var(--e-firme); color: #fff; }
+.ed .ed-firme:hover { background: #2f6cea; }
+.ed-abajo, .ed-formato, .ed-dialogo { background: var(--e-fondo); box-shadow: 0 0 0 1px var(--e-linea), 0 12px 32px rgba(0, 0, 0, .35); }
+
+/* La barra de abajo */
+.ed-abajo { position: fixed; z-index: 90; left: 50%; bottom: 20px; display: flex; align-items: center; gap: 4px; max-width: calc(100vw - 24px); padding: 6px; border-radius: 14px; translate: -50% 0; }
+.ed-abajo .ed-editar { padding-inline: 16px; border-radius: 9px; box-shadow: inset 0 0 0 1px var(--e-linea); }
+.ed-abajo .ed-editar[aria-pressed="true"] { background: var(--e-firme); box-shadow: none; }
+.ed-aviso { max-width: 30rem; padding: 0 10px; color: var(--e-suave); }
+.ed-aviso:empty { display: none; }
+.ed-mal .ed-aviso { color: #ffb4a8; }
+.ed-publicar b { display: inline-block; min-width: 20px; margin-left: 8px; padding: 1px 6px; border-radius: 99px; background: #ffd27a; color: #1c1a17; font-weight: 600; text-align: center; }
+
+/* La barra de cada texto */
+.ed-formato { position: fixed; z-index: 91; top: 0; left: 0; display: flex; align-items: center; gap: 2px; padding: 4px; border-radius: 12px; }
+.ed-formato span { display: contents; }
+.ed-formato button { min-height: 34px; padding: 0 10px; border-radius: 8px; }
+.ed-formato button code { font: 500 12px/1 ui-monospace, Menlo, monospace; }
+.ed-raya { width: 1px; height: 20px; margin: 0 4px; background: var(--e-linea); }
+.ed-menu, .ed-enlace { position: absolute; top: calc(100% + 6px); left: 0; min-width: 220px; padding: 6px; border-radius: 12px; background: var(--e-fondo); box-shadow: 0 0 0 1px var(--e-linea), 0 12px 32px rgba(0, 0, 0, .35); }
+.ed-menu button, .ed-enlace li button { display: block; width: 100%; text-align: left; }
+.ed-menu hr { height: 1px; margin: 6px 4px; border: 0; background: var(--e-linea); }
+.ed-enlace { width: min(420px, calc(100vw - 24px)); }
+.ed-enlace input { width: 100%; height: 38px; padding: 0 12px; border: 0; border-radius: 8px; background: rgba(246, 243, 236, .1); color: inherit; }
+.ed-enlace input::placeholder { color: var(--e-suave); }
+.ed-enlace ul { margin: 4px 0 0; padding: 0; list-style: none; }
+.ed-enlace ul:empty { display: none; }
+.ed-enlace li button { padding-block: 7px; white-space: normal; }
+.ed-enlace small { display: block; color: var(--e-suave); font-size: 12px; }
+.ed-enlace p { display: flex; gap: 4px; margin: 4px 0 0; }
+
+/* El texto que se puede tocar y el que se está editando */
+.ed-encima { outline: 1.5px dashed color-mix(in srgb, #3b7cff 75%, transparent) !important; outline-offset: 5px; border-radius: 3px; cursor: text; }
+.ed-activo #content [data-ed] :is(a, button), .ed-activo #content :is(a, button)[data-ed] { cursor: text; }
+.ed-campo { outline: 2px solid #3b7cff !important; outline-offset: 6px; border-radius: 3px; cursor: text; caret-color: #3b7cff; }
+.ed-campo:empty::before, .ed-campo:has(> br:only-child)::before { content: "Escribe aquí"; opacity: .45; }
+.ed-activo td[data-ed]:empty { min-width: 6rem; height: 3rem; }
+.ed-activo .fichas h3 a::after { display: none; }                 /* en la ficha se toca el texto, no el enlace */
+.ed-linea { display: inline-block; vertical-align: top; max-width: 100%; }
+.app .sitefoot { padding-bottom: 112px; }                        /* que la barra no tape el pie */
+@media print { .ed { display: none !important; } }
+
+/* Ventanas */
+.ed-dialogo { width: min(560px, calc(100vw - 32px)); max-height: calc(100vh - 48px); margin: auto; padding: 24px; border: 0; border-radius: 16px; overflow: auto; }
+.ed-dialogo::backdrop { background: rgba(20, 16, 8, .55); }
+.ed-dialogo.ed-ancho { width: min(1080px, calc(100vw - 48px)); }
+.ed-dialogo h2 { margin: 0 0 12px; font: 600 20px/1.25 system-ui, -apple-system, sans-serif; color: inherit; }
+.ed-dialogo p, .ed-dialogo li { margin: 0 0 10px; line-height: 1.5; }
+.ed-dialogo a { color: #a9c4ff; }
+.ed-pie { display: flex; justify-content: flex-end; gap: 8px; margin: 18px 0 0 !important; }
+.ed-area { display: block; width: 100%; min-height: 12rem; padding: 14px 16px; border: 0; border-radius: 10px; background: #0f0e0c; color: var(--e-texto); resize: vertical; font: 400 14px/1.6 ui-monospace, Menlo, monospace !important; }
+.ed-area-alta { height: min(68vh, 46rem); }
+.ed-lista { margin: 0 0 16px; padding: 0; list-style: none; }
+.ed-lista li { padding: 8px 0; border-top: 1px solid var(--e-linea); margin: 0; }
+.ed-lista input, .ed-error input { width: 16px; height: 16px; margin: 0 6px 0 0; vertical-align: -3px; accent-color: var(--e-firme); }
+.ed-lista .ed-ver { min-height: 28px; padding: 0 8px; color: #a9c4ff; }
+.ed-dif { margin: 8px 0 4px 24px; padding: 10px 14px; border-radius: 8px; background: #0f0e0c; }
+.ed-dif p { margin: 0 0 8px; } .ed-dif p:last-child { margin: 0; }
+.ed-dif ins { background: rgba(88, 184, 110, .28); text-decoration: none; } .ed-dif del { background: rgba(226, 92, 72, .28); }
+.ed-revision { color: var(--e-suave); }
+.ed-error { color: #ffb4a8; } .ed-error ul { margin: 0 0 10px; padding-left: 20px; } .ed-error label { color: var(--e-texto); }
+@media (max-width: 720px) { .ed-formato { flex-wrap: wrap; max-width: calc(100vw - 24px); } .ed-aviso { display: none; } .ed-mal .ed-aviso { display: block; } }
+@media (prefers-reduced-motion: no-preference) { .ed button { transition: background-color 120ms ease-out; } }

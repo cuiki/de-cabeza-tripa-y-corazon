@@ -32,6 +32,23 @@ python3 -m http.server 8000
 
 Luego abre <http://localhost:8000>.
 
+## Editarlo en tu computadora
+
+En una Mac, haz doble clic en `Editar el wiki.command`. Se abre el sitio en tu navegador, con todo su diseño y una barra abajo:
+
+- **Cambia un texto:** haz clic en él y escribe. Se guarda al hacer clic afuera, y Esc lo deja como estaba.
+- **Agrega, mueve o quita** párrafos, puntos de lista, filas y tarjetas con la barra que sale junto al texto. Enter crea el siguiente y ⌘Z deshace.
+- **Markdown** abre la página completa como texto, para cambios grandes.
+- **Publicar** enseña qué cambió, revisa enlaces y nombres confidenciales, y lo sube a GitHub solo si tú lo confirmas.
+
+Los cambios se guardan en `content/`. Si un agente cambia la misma página mientras la editas, el editor conserva los dos cambios o te avisa. Las páginas nuevas, el menú y los gráficos se cambian aparte.
+
+Necesita Python 3 y Git, que en una Mac se instalan con `xcode-select --install`. En otros sistemas, o si el doble clic no abre, usa la Terminal en la carpeta del repositorio:
+
+```bash
+python3 herramientas/editor/editor.py
+```
+
 ## Publicarlo
 
 GitHub Pages sirve la rama `main` desde la raíz (Settings → Pages → Deploy from a branch). Lo que llega a `main` queda público en uno o dos minutos. Las rutas son relativas, así que funciona en un subdirectorio.
@@ -40,6 +57,7 @@ GitHub Pages sirve la rama `main` desde la raíz (Settings → Pages → Deploy 
 
 ```
 index.html              estructura de la página
+Editar el wiki.command  abre el editor con doble clic
 assets/
   manifest.js           el mapa del sitio: menú de arriba, menú lateral, estados y contacto
   app.js                navegación, buscador, copiar plantilla, diagramas
@@ -60,6 +78,7 @@ herramientas/
   skills.js             arma las referencias de las skills y los ZIP
   graficos.py           genera los gráficos
   iconos.py             genera la fuente de íconos
+  editor/               el editor del wiki; solo corre en tu computadora
   enlaces.js            revisa enlaces y archivos
   estilo.js             marca las muletillas que evita la guía de contenido
 ```
@@ -68,7 +87,7 @@ Mermaid es lo único que viene de fuera (jsDelivr) y solo se carga en las págin
 
 ## Cambiar algo
 
-- **Un texto:** edita su `.md` en `content/`. La forma de escribir está en [CONTENT-GUIDE.md](CONTENT-GUIDE.md).
+- **Un texto:** usa el editor o cambia su `.md` en `content/`. La forma de escribir está en [CONTENT-GUIDE.md](CONTENT-GUIDE.md).
 - **Una regla o una plantilla que usan las skills:** cámbiala en `content/` y corre `node herramientas/skills.js`. Sube la versión en `plugin/.claude-plugin/plugin.json`.
 - **La portada:** edita `content/inicio.html`. El texto va entre las etiquetas. Los testimonios que digan «Testimonio pendiente» solo se ven en tu computadora.
 - **El menú de arriba y la palabra junto al nombre:** `menu` y `complemento`, en `assets/manifest.js`.
