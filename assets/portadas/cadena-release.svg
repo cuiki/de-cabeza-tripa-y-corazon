@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
+<g transform="rotate(12 62 126)"><rect x="6" y="96" width="112" height="60" rx="30" fill="none" stroke="#1a0101" stroke-width="26"/><rect x="6" y="96" width="112" height="60" rx="30" fill="none" stroke="#6089b8" stroke-width="18"/></g>
+<g transform="rotate(-14 160 126)"><rect x="104" y="96" width="112" height="60" rx="30" fill="none" stroke="#1a0101" stroke-width="26"/><rect x="104" y="96" width="112" height="60" rx="30" fill="none" stroke="#f3d9a4" stroke-width="18"/></g>
+<g transform="rotate(12 258 126)"><rect x="202" y="96" width="112" height="60" rx="30" fill="none" stroke="#1a0101" stroke-width="26"/><rect x="202" y="96" width="112" height="60" rx="30" fill="none" stroke="#cf677d" stroke-width="18"/></g>
+<path d="M32 188L27 193L26 238L89 235L94 230L31 233Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M32 188L93 190L94 230L31 233Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="62" y="217" text-anchor="middle" fill="#1a0101" style="font:400 19px Bungee,sans-serif;letter-spacing:-.01em">EM</text>
+<path transform="translate(86 184) scale(0.95)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M128 190L123 195L124 236L185 238L190 233L129 231Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M128 190L193 188L190 233L129 231Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="160" y="217" text-anchor="middle" fill="#1a0101" style="font:400 19px Bungee,sans-serif;letter-spacing:-.01em">D&amp;A</text>
+<path transform="translate(184 184) scale(0.95)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M227 189L222 194L220 238L286 236L291 231L225 233Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M227 189L288 188L291 231L225 233Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="258" y="217" text-anchor="middle" fill="#1a0101" style="font:400 19px Bungee,sans-serif;letter-spacing:-.01em">PM</text>
+<path transform="translate(282 184) scale(0.95)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

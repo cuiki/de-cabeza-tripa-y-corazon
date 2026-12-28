@@ -12,10 +12,7 @@ Cada iniciativa pasa por cinco hitos de validación. Las 5Ds le dicen al equipo 
 | D4 | Deploy | Lanzamiento por pasos, con preparación total | [Release Checklist](#/plantillas/release-checklist) → Grupo chico → Go to Market | Feature en producción + Release Checklist completado + materiales publicados + fecha de revisión |
 | D5 | Deliver | Evaluar el valor real y recolectar aprendizajes | Measure & Learn → Impact Report → Voto de cierre | [Impact Report](#/plantillas/impact-report) y una decisión: sigue, se ajusta o se retira |
 
-```mermaid
-flowchart LR
-    D1["D1 · Discover"] --> D2["D2 · Design"] --> D3["D3 · Develop"] --> D4["D4 · Deploy"] --> D5["D5 · Deliver"]
-```
+![Las cinco fases en orden: Discover, Design, Develop, Deploy y Deliver. Lo que se aprende al final regresa al principio.](assets/graficos/ciclo-5ds.svg)
 
 ## Las 5Ds son el orden de las decisiones
 

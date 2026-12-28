@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 450">
+<path d="M0 0H896V450H0Z" fill="#f2efe8"/>
+<path d="M31 7H865Q865 31 889 31V419Q865 419 865 443H31Q31 419 7 419V31Q31 31 31 7Z" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 13H860Q860 36 883 36V414Q860 414 860 437H36Q36 414 13 414V36Q36 36 36 13Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(181)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(203)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(225)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 7) rotate(247)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(269)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 443) rotate(271)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 443) rotate(293)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 443) rotate(315)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 443) rotate(337)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 443) rotate(359)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 443) rotate(1)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 443) rotate(23)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 443) rotate(45)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 443) rotate(67)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 443) rotate(89)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(745.058 48.9) rotate(62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(745.058 58) rotate(88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(745.058 66.4) rotate(112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(150.942 48.9) rotate(-62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(150.942 58) rotate(-88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(150.942 66.4) rotate(-112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(448 74) rotate(-1.2)">
+<text x="-6" y="6" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Un plan y sus anexos</text>
+<text x="-5" y="5" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Un plan y sus anexos</text>
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Un plan y sus anexos</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Un plan y sus anexos</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Un plan y sus anexos</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Un plan y sus anexos</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke">Un plan y sus anexos</text>
+</g>
+<path d="M176.942 93.3Q448 85.0 721.058 86.9" fill="none" stroke="#cf677d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(28 120)">
+<path d="M252 0L248 4L247 71L586 68L590 64L251 67Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M252 0L589 2L590 64L251 67Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="420" y="28.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Plan de Investigación</text>
+<text x="420" y="46.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">documento padre, por iniciativa</text>
+<path d="M420 71L420 126" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415 120L420 126L425 120" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 105L420 109Q420 113 416 113L148.5 113Q142 113 142 119.5L142 126" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M137 120L142 126L147 120" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 105L420 109Q420 113 424 113L691.5 113Q698 113 698 119.5L698 126" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M693 120L698 126L703 120" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 132L20 136L21 197L254 199L258 195L25 193Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M24 132L261 130L258 195L25 193Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="142" y="157.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Research Brief</text>
+<text x="142" y="175.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">uno por test individual</text>
+<path d="M303 131L299 135L297 199L535 197L539 193L301 195Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M303 131L536 130L539 193L301 195Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="420" y="157.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Estrategia de Análisis</text>
+<text x="420" y="175.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">cómo se procesa el dato</text>
+<path d="M581 130L577 134L578 197L811 198L815 194L582 193Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M581 130L816 131L815 194L582 193Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="698" y="157.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Reporte de Hallazgos</text>
+<text x="698" y="175.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">se anexa al Initiative Spec</text>
+<path d="M142 199L142 226" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M137 220L142 226L147 220" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 232L22 236L21 301L256 298L260 294L25 297Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M26 232L259 234L260 294L25 297Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="142" y="259.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Notas de Sesión</text>
+<text x="142" y="277.6" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">una por sesión moderada</text>
+</g>
+</svg>

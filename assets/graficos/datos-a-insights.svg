@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 430">
+<path d="M0 0H896V430H0Z" fill="#f2efe8"/>
+<path d="M31 7H865Q865 31 889 31V399Q865 399 865 423H31Q31 399 7 399V31Q31 31 31 7Z" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 13H860Q860 36 883 36V394Q860 394 860 417H36Q36 394 13 394V36Q36 36 36 13Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(181)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(203)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(225)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 7) rotate(247)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(269)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 423) rotate(271)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 423) rotate(293)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 423) rotate(315)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 423) rotate(337)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 423) rotate(359)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 423) rotate(1)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 423) rotate(23)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 423) rotate(45)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 423) rotate(67)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 423) rotate(89)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(731.695 48.9) rotate(62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(731.695 58) rotate(88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(731.695 66.4) rotate(112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(164.305 48.9) rotate(-62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(164.305 58) rotate(-88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(164.305 66.4) rotate(-112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(448 74) rotate(-1.2)">
+<text x="-6" y="6" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">De datos a insights</text>
+<text x="-5" y="5" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">De datos a insights</text>
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">De datos a insights</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">De datos a insights</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">De datos a insights</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">De datos a insights</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke">De datos a insights</text>
+</g>
+<path d="M190.305 93.3Q448 85.0 707.695 86.9" fill="none" stroke="#cf677d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(28 120)">
+<path transform="translate(-6 6)" d="M198 0H342L392.277 82H147.723Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M198 0H342L392.277 82H147.723Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="270" y="48" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Insights</text>
+<path d="M375.139 41.0H548" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<text x="560" y="46" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">implicación que permite decidir</text>
+<path transform="translate(-6 6)" d="M139.139 96H400.861L451.139 178H88.8613Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M139.139 96H400.861L451.139 178H88.8613Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="270" y="144" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Hallazgos</text>
+<path d="M434 137.0H548" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<text x="560" y="142" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">patrones con N≥3</text>
+<path transform="translate(-6 6)" d="M80.2774 192H459.723L510 274H30Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M80.2774 192H459.723L510 274H30Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="270" y="240" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Datos</text>
+<path d="M492.861 233.0H548" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<text x="560" y="238" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">observaciones crudas: citas, métricas</text>
+</g>
+</svg>

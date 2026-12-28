@@ -13,17 +13,7 @@ El flujo estándar usa 5 plantillas.
 
 **Cómo se relacionan**
 
-```
-Plan de Investigación  ←  Documento padre por iniciativa
-    │
-    ├─ Research Brief                  (anexo · uno por test individual)
-    │     │
-    │     └─ Notas de Sesión           (una por sesión moderada)
-    │
-    ├─ Estrategia de Análisis          (anexo · cómo se procesa el dato)
-    │
-    └─ Reporte de Hallazgos            (output final · se anexa al Initiative Spec)
-```
+![El Plan de Investigación es el documento padre de la iniciativa. De él cuelgan el Research Brief, uno por test, con sus Notas de Sesión; la Estrategia de Análisis, que dice cómo se procesa el dato, y el Reporte de Hallazgos, que se anexa al Initiative Spec.](assets/graficos/plantillas-de-research.svg)
 
 **Regla de oro:** ningún test sin Brief firmado · ningún reporte sin Estrategia · ningún hallazgo al Initiative Spec sin presentación al equipo.
 

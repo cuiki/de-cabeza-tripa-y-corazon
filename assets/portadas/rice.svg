@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
+<path d="M30 236H296" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M46 90L41 95L40 238L85 235L90 230L45 233Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M46 90L89 92L90 230L45 233Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<g transform="translate(67 82) rotate(0)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">R</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">R</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">R</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">R</text>
+<text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">R</text>
+</g>
+<path d="M106 138L101 143L102 236L145 238L150 233L107 231Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M106 138L153 136L150 233L107 231Z" fill="#6089b8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<g transform="translate(129 128) rotate(0)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">I</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">I</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">I</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">I</text>
+<text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">I</text>
+</g>
+<path d="M169 63L164 68L162 238L210 236L215 231L167 233Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M169 63L212 62L215 231L167 233Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<g transform="translate(191 54) rotate(0)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">C</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">C</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">C</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">C</text>
+<text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">C</text>
+</g>
+<path d="M231 170L226 175L227 236L270 237L275 232L232 231Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M231 170L276 171L275 232L232 231Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<g transform="translate(253 162) rotate(0)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">E</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">E</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">E</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">E</text>
+<text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 34px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">E</text>
+</g>
+</svg>

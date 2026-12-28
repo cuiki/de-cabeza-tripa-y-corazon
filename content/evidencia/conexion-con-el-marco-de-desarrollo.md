@@ -14,13 +14,7 @@ Cada fase del [Marco de Desarrollo](#/desarrollo) pide un research distinto. El 
 | D4 · Deploy | [Release Checklist](#/plantillas/release-checklist) | Validación con beta users · soft launch | Antes del release general. |
 | D5 · Deliver | [Impact Report](#/plantillas/impact-report) | Análisis de cohort post-release · encuesta de satisfacción · A/B test | 30 días post-release (continuo) o mes 1 + mes 3 (periódico). |
 
-```mermaid
-flowchart LR
-    EV["Motor de Evidencia · research continuo"] --> D1["D1 · Discover"]
-    EV --> D2["D2 · Design"]
-    EV --> D5["D5 · Deliver"]
-    class EV firme;
-```
+![El Motor de Evidencia hace research continuo y alimenta tres fases: D1 · Discover, D2 · Design y D5 · Deliver.](assets/graficos/evidencia-y-fases.svg)
 
 ## 11.2 · Cadencia: Sprint vs Cooldown
 

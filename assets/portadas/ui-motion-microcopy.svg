@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
+<path d="M38 40L32 46L31 173L166 170L172 164L37 167Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M38 40L171 42L172 164L37 167Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M54 148V58M54 148H156" fill="none" stroke="#1a0101" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 148C70 70 84 62 152 60" fill="none" stroke="#6089b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="54" cy="148" r="6" fill="#d78b15" stroke="#1a0101" stroke-width="2.6"/>
+<circle cx="152" cy="60" r="6" fill="#d78b15" stroke="#1a0101" stroke-width="2.6"/>
+<g transform="translate(236 118) rotate(0)">
+<text x="-5" y="5" text-anchor="middle" fill="#1a0101" style="font:400 62px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="4.3" stroke-linejoin="round" aria-hidden="true">Aa</text>
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 62px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="4.3" stroke-linejoin="round" aria-hidden="true">Aa</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 62px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="4.3" stroke-linejoin="round" aria-hidden="true">Aa</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 62px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="4.3" stroke-linejoin="round" aria-hidden="true">Aa</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 62px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="4.3" stroke-linejoin="round" aria-hidden="true">Aa</text>
+<text x="0" y="0" text-anchor="middle" fill="#f3d9a4" style="font:400 62px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="4.3" stroke-linejoin="round" paint-order="stroke">Aa</text>
+</g>
+<path d="M110 192L103 199L104 240L235 242L242 235L111 233Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M110 192L245 190L242 235L111 233Z" fill="#d78b15" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M132 212h62" fill="none" stroke="#1a0101" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222 206L258 226L242 230L252 248L243 253L233 235L222 246Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+</svg>

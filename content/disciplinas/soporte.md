@@ -17,13 +17,7 @@ Soporte es el canal de voz del cliente, la línea directa con lo que el usuario 
 
 **A [Desarrollo](#/desarrollo), la autonomía del usuario.** Materiales de ayuda y guías para que el usuario se valga solo después de un release, y feedback continuo durante el ciclo. Customer Success es parte del [equipo de producto](#/desarrollo/responsabilidad): va al standup diario, presenta las fricciones de los clientes en el [Opportunity Mapping](#/plantillas/opportunity-solution-tree) y participa en las dos retrospectivas.
 
-```mermaid
-flowchart LR
-    T["Tickets y conversaciones"] --> C["Categorización etnográfica"]
-    C --> E["Evidencia cualitativa"]
-    E --> H["Motor de Evidencia"]
-    class H acento;
-```
+![Los tickets y las conversaciones pasan por una categorización etnográfica, se vuelven evidencia cualitativa y llegan al Motor de Evidencia.](assets/graficos/voz-del-cliente.svg)
 
 ## Con agentes en la mesa
 

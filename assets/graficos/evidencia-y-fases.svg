@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 370">
+<path d="M0 0H896V370H0Z" fill="#f2efe8"/>
+<path d="M31 7H865Q865 31 889 31V339Q865 339 865 363H31Q31 339 7 339V31Q31 31 31 7Z" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 13H860Q860 36 883 36V334Q860 334 860 357H36Q36 334 13 334V36Q36 36 36 13Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(181)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(203)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(225)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 7) rotate(247)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(269)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 363) rotate(271)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 363) rotate(293)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 363) rotate(315)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 363) rotate(337)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 363) rotate(359)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 363) rotate(1)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 363) rotate(23)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 363) rotate(45)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 363) rotate(67)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 363) rotate(89)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(766.161 48.9) rotate(62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(766.161 58) rotate(88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(766.161 66.4) rotate(112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(129.839 48.9) rotate(-62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(129.839 58) rotate(-88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(129.839 66.4) rotate(-112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(448 74) rotate(-1.2)">
+<text x="-6" y="6" text-anchor="middle" fill="#1a0101" style="font:400 40px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round" aria-hidden="true">Evidencia todo el tiempo</text>
+<text x="-5" y="5" text-anchor="middle" fill="#1a0101" style="font:400 40px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round" aria-hidden="true">Evidencia todo el tiempo</text>
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 40px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round" aria-hidden="true">Evidencia todo el tiempo</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 40px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round" aria-hidden="true">Evidencia todo el tiempo</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 40px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round" aria-hidden="true">Evidencia todo el tiempo</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 40px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round" aria-hidden="true">Evidencia todo el tiempo</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 40px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Evidencia todo el tiempo</text>
+</g>
+<path d="M155.839 90.8Q448 83.6 742.161 85.2" fill="none" stroke="#cf677d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(28 120)">
+<path d="M222 0L218 4L217 81L616 78L620 74L221 77Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M222 0L619 2L620 74L221 77Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="420" y="33.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Motor de Evidencia</text>
+<text x="420" y="51.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">research continuo</text>
+<g transform="translate(92 -6) scale(0.56)"><path fill="#d78b15" d="M10 81 5 59l18 8-12-30 24 15L30 8l23 24 17-21 9 66-24 28-53 8 20-21ZM128 31l35-26-6 19 28-5-48 30ZM75 120l23-14 2 20 12-15 18 27-30-5-22 11 8-17Z"/>
+<path fill="#1a0101" d="M28 136q24-11 45-13l-12 5 10 2Z"/>
+<path fill="#cf677d" d="M8 21q2-6 8 0l11 21-16-14ZM5 130q-2-5 32-12l-23 12q-8 3-9 0ZM135 11q4-8 8-6 4 2-17 17Z"/>
+<path fill="#1a0101" d="M103 97l19-22 16 11q6-2 10 1l41 29c12 9-1 31-15 27-9-3-37-29-44-34l-7-1Z"/>
+<path fill="#fffdf8" d="m111 96 9-14 14 9q-8 3-9 11ZM129 104q3-13 14-13l-8 11-4 4ZM137 108q2-11 12-14l35 24-43-6Z"/>
+<path fill="#cf677d" d="M139 109q2-9 11-13l34 23q4 11-9 17Z"/>
+<path fill="#d78b15" d="m139 109 2-6 35 25-2 8Z"/>
+<path fill="#fffdf8" d="M148 100l6 1 25 20Z"/>
+<path fill="#1a0101" d="M20 72C17 32 59 5 92 7c34 1 56 28 45 59-10 29-41 49-74 47-26-1-42-20-43-41Z"/>
+<path fill="#d78b15" d="M32 91q18 21 56 12 32-10 45-38-4 26-43 40-41 13-58-14Z"/>
+<path fill="#fffdf8" d="M25 69C25 34 68 5 101 13 69 10 32 35 25 69ZM31 72C25 51 55 17 87 17c24-1 43 14 40 35-3 25-31 46-58 47-24 1-35-12-38-27Z"/>
+<path fill="#1a0101" d="M35 62q7-33 48-40-40 16-43 51l-2-14ZM58 88q30 11 57-24l-4 10q11-9 12-23-3 31-34 40-19 6-31-3Z"/>
+<path fill="#d78b15" d="M94 17q-6 40 25 38-35 2-43 40 0-37-31-33 35-5 49-45Z"/>
+<path fill="#cf677d" d="M86 21Q81 54 114 50 79 54 71 91 77 56 42 62 77 54 86 21Z"/>
+<path fill="#fffdf8" d="M82 43q-2 10 9 10-10 0-15 13 2-11-10-9 10-3 16-14Z"/>
+<path fill="#1a0101" d="M106 25q-2 13 9 12-13 1-15 13 1-11-10-11 13-1 16-14ZM157 44q4-19 9-15 4 4-9 15ZM155 72q29-12 29-6-1 6-29 6ZM50 68q6-8 8-4 5 4-8 4ZM8 86q-5-6-1-8 5-2 6 8Z"/>
+<path fill="#cf677d" d="M176 27Q171 52 197 50q-25 5-32 28 3-22-21-21 24-4 32-30ZM99 112q1 16 17 15-18 2-22 19 0-15-17-15 16-1 22-19Z"/>
+<path fill="#d78b15" d="M182 89q3-5 6-1t-6 1ZM55 129q33-16 26-8ZM187 91q-1 4-25-5 25-1 25 5Z"/></g>
+<path d="M420 81L420 146" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415 140L420 146L425 140" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 125L420 129Q420 133 416 133L196.5 133Q190 133 190 139.5L190 146" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M185 140L190 146L195 140" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 125L420 129Q420 133 424 133L643.5 133Q650 133 650 139.5L650 146" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M645 140L650 146L655 140" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M98 152L94 156L95 219L276 221L280 217L99 215Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M98 152L283 150L280 217L99 215Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="190" y="178.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">D1 · Discover</text>
+<text x="190" y="196.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">el problema</text>
+<path d="M329 151L325 155L323 221L509 219L513 215L327 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M329 151L510 150L513 215L327 217Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="420" y="178.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">D2 · Design</text>
+<text x="420" y="196.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">la solución</text>
+<path d="M559 150L555 154L556 219L737 220L741 216L560 215Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M559 150L742 151L741 216L560 215Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="650" y="178.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">D5 · Deliver</text>
+<text x="650" y="196.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">lo que cambió</text>
+</g>
+</svg>

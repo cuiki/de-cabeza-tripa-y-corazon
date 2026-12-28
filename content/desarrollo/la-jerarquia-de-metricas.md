@@ -12,14 +12,7 @@ Son tres niveles:
 | Outcome del trimestre | Un comportamiento específico del usuario que Producto puede mover directamente y que contribuye a la NSM | Trío de producto (PM, PD, EM) con Data & Analytics | Trimestral, con checkpoint al tercer ciclo |
 | Oportunidad | Un problema concreto del usuario que, si se resuelve, mueve el Outcome | Cualquier área que aporta evidencia; el PM prioriza | Se actualiza durante el trimestre |
 
-```mermaid
-flowchart TD
-    NSM["North Star Metric · resultado de negocio"] --> O["Outcome del trimestre · comportamiento del usuario"]
-    O --> Op1["Oportunidad"]
-    O --> Op2["Oportunidad"]
-    O --> Op3["Oportunidad"]
-    class Op1,Op2,Op3 acento;
-```
+![Tres niveles: la North Star Metric, que mide el resultado de negocio; debajo, el Outcome del trimestre, que es un comportamiento del usuario; y debajo, las oportunidades, que son problemas del usuario.](assets/graficos/jerarquia-de-metricas.svg)
 
 ## La North Star Metric (NSM)
 

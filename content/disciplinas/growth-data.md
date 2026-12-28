@@ -18,14 +18,7 @@ Growth y Data mantiene al sistema honesto con los números. En un modelo Product
 
 **A [Desarrollo](#/desarrollo), la medición y el impacto.** El plan de medición y los KPIs de activación, el diseño de experimentos y el [Impact Report](#/plantillas/impact-report) que cierra cada iniciativa.
 
-```mermaid
-flowchart LR
-    N["NSM"] --> O["Outcome del trimestre"]
-    O --> M["Métricas y experimentos"]
-    M --> I["Impact Report"]
-    I -. "alimenta" .-> OST["Árbol de oportunidades"]
-    class O,I acento;
-```
+![La NSM baja al Outcome del trimestre, y de ahí a métricas y experimentos. Con eso se escribe el Impact Report, que alimenta el árbol de oportunidades.](assets/graficos/metrica-al-arbol.svg)
 
 ## Con agentes en la mesa
 

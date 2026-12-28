@@ -31,10 +31,7 @@ Un agente te ayuda a encontrar evidencia, a ordenarla y a cruzarla. Cuando le pr
 
 ## 6.2 · La pirámide Datos → Hallazgos → Insights
 
-```mermaid
-flowchart TD
-    D["Datos · observaciones crudas: citas, métricas"] --> H["Hallazgos · patrones con N≥3"] --> I["Insights · implicación que permite decidir"]
-```
+*Gráfico: Una pirámide de tres pisos. Abajo, los datos: observaciones crudas, como citas y métricas. En medio, los hallazgos: patrones con N mayor o igual a 3. Arriba, los insights: la implicación que permite decidir.*
 
 - **Datos:** información cruda sin procesar. Citas textuales, observaciones literales, métricas en bruto. *"En el minuto 12, P3 dijo: 'no entiendo qué significa este preset'."*
 - **Hallazgos:** patrones que aparecen en los datos y se categorizan. *Aún no son conclusiones.* Se construyen con N≥3. *"5 de 6 administradores eligen un preset al primer set-up en vez de empezar en blanco."*

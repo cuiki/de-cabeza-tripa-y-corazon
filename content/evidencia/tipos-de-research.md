@@ -11,12 +11,7 @@
 | Pregunta qué problema vale la pena resolver. | Pregunta si esta solución resuelve el problema. |
 | Métodos típicos: entrevistas, etnografía, análisis de tickets. | Métodos típicos: prueba de concepto, prueba de usabilidad, A/B test, encuesta. |
 
-```mermaid
-flowchart TD
-    Q["¿Qué necesito saber?"] --> G["Generativo · espacio del problema · ¿qué vale la pena resolver?"]
-    Q --> E["Evaluativo · espacio de la solución · ¿esta solución resuelve?"]
-    class E acento;
-```
+![La pregunta «¿Qué necesito saber?» abre dos caminos. El generativo vive en el espacio del problema y pregunta qué vale la pena resolver. El evaluativo vive en el espacio de la solución y pregunta si esta solución resuelve.](assets/graficos/tipos-de-research.svg)
 
 En un producto que evoluciona todo el tiempo, el research evaluativo carga con la mayor parte del trabajo. Las apuestas se validan con prototipos o con cambios incrementales en producción. El generativo se usa cuando hay una apuesta grande con mucha incertidumbre: un módulo nuevo, una expansión de scope o una hipótesis de mercado adyacente.
 
