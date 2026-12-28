@@ -70,7 +70,9 @@ assets/
   marked.min.js         convierte el Markdown en HTML
   iconos.css, fonts/    íconos y fuentes, con sus licencias
   graficos/             los gráficos, en SVG
-  logo.svg              el logo; index.html lleva el mismo dibujo en la barra
+  dibujos/              los dibujos sueltos, en SVG, con su índice: símbolos, trabajo, gente, cocina, mesa y adornos
+  logo.svg              el logo para tamaños chicos; index.html lleva el mismo dibujo en la barra
+  logo/                 el logo completo, con el nombre y como sello
   logos/                los logos de las herramientas, y de dónde salió cada uno
   personas/             las fotos, con permiso de quien sale en ellas
   portadas/             los dibujos de las tarjetas de Guías y Especialidad, en SVG
@@ -85,12 +87,17 @@ plugin/                 el plugin con las cuatro skills
 dist/                   los ZIP para subir a Claude
 herramientas/
   skills.js             arma las referencias de las skills y los ZIP
+  trazo.py              el trazo: la línea, los colores, el brillo y la sombra de todos los dibujos
+  piezas.py             cada pieza dibujada con ese trazo; de aquí toman todos los que siguen
+  logo.py               genera el logo en todas sus versiones
+  dibujos.py            saca cada pieza como su propio archivo
   graficos.py           genera los gráficos
   graficos_marco.py     los de cada página; los corre graficos.py
   graficos_en.py        los mismos gráficos, en inglés
   escenas.py            genera las escenas vistas desde arriba
   portadas.py           genera los dibujos de las tarjetas
   iconos.py             genera la fuente de íconos
+  ilustraciones/        dibujos de versiones anteriores; ya no se usan
   editor/               el editor del wiki; solo corre en tu computadora
   enlaces.js            revisa enlaces y archivos, y avisa qué páginas en inglés quedaron atrás
   ingles.json           cómo estaba el español cuando se tradujo; lo escribe enlaces.js
@@ -108,7 +115,8 @@ Mermaid es lo único que viene de fuera (jsDelivr) y solo se carga si una págin
 - **Una página en inglés:** los pasos y las palabras están en [CONTENT-GUIDE.md](CONTENT-GUIDE.md), en "El sitio en inglés". Los textos de la interfaz están en `assets/en.js`.
 - **Una página nueva:** agrega su nodo en `assets/manifest.js` y crea `content/<id>.md`. El menú y la navegación se actualizan solos.
 - **La tipografía:** exporta de nuevo desde Tipo, reemplaza `assets/tipo.css` y quítale la línea `@import`. `app.js` le pone a cada elemento su clase `.style-*`. Si cambian las fuentes, cámbialas también en `herramientas/graficos.py` y vuelve a generar los gráficos.
-- **Los colores:** son variables al inicio de `assets/rotulo.css`.
+- **Los colores:** son variables al inicio de `assets/rotulo.css`. Los de los dibujos están en `COLOR`, en `herramientas/trazo.py`.
+- **Un dibujo:** cambia la pieza en `herramientas/piezas.py` y corre `logo.py`, `dibujos.py`, `portadas.py`, `graficos.py`, `graficos_en.py` y `escenas.py`. Todos usan las mismas piezas, así que el cambio llega a todos lados.
 - **El contacto:** está en `contacto`, en `assets/manifest.js`. Un canal vacío no se muestra.
 
 Antes de guardar, revisa los enlaces y los textos:

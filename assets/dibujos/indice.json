@@ -1,0 +1,571 @@
+[
+ {
+  "grupo": "simbolos",
+  "nombre": "cabeza",
+  "uso": "Cabeza, el Motor de Evidencia. Siempre azul"
+ },
+ {
+  "grupo": "simbolos",
+  "nombre": "tripa",
+  "uso": "Tripa, el Marco de Desarrollo. Siempre ámbar"
+ },
+ {
+  "grupo": "simbolos",
+  "nombre": "corazon",
+  "uso": "Corazón, los Manuales de Oficio. Siempre rosa"
+ },
+ {
+  "grupo": "simbolos",
+  "nombre": "tortilla",
+  "uso": "La base compartida"
+ },
+ {
+  "grupo": "simbolos",
+  "nombre": "taco",
+  "uso": "Las tres partes juntas. Es el logo"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "lupa",
+  "uso": "Buscar, investigar"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "foco",
+  "uso": "Una idea"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "matraz",
+  "uso": "Un experimento"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "cohete",
+  "uso": "Lanzar"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "diana",
+  "uso": "Una meta"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "brujula",
+  "uso": "Dirección, visión"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "mapa",
+  "uso": "Una guía, un recorrido"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "alfiler",
+  "uso": "Un lugar en el mapa"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "senal",
+  "uso": "Escoger un camino"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "puerta",
+  "uso": "Una decisión que se puede deshacer"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "sirena",
+  "uso": "Una urgencia"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "herramientas",
+  "uso": "Construir, mantener"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "llave",
+  "uso": "Ajustar"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "desarmador",
+  "uso": "Arreglar"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "balanza",
+  "uso": "Comparar, priorizar"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "hoja",
+  "uso": "Un documento"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "libreta",
+  "uso": "Notas de campo, un registro"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "tablilla",
+  "uso": "Una lista de revisión"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "comanda",
+  "uso": "Un pedido que llega"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "nota",
+  "uso": "Una nota adhesiva"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "libro",
+  "uso": "Un manual"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "carpeta",
+  "uso": "Un proyecto"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "archivero",
+  "uso": "Un catálogo"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "burbuja",
+  "uso": "Lo que alguien dijo"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "reloj",
+  "uso": "Tiempo"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "palomita",
+  "uso": "Aprobado, listo"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "tache",
+  "uso": "Rechazado, fuera"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "tachuela",
+  "uso": "Fijar algo"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "semaforo",
+  "uso": "Un umbral"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "embudo",
+  "uso": "Filtrar"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "bote",
+  "uso": "Descartar"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "bolita",
+  "uso": "Un papel que se tiró"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "eslabon",
+  "uso": "Una dependencia"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "barras",
+  "uso": "Un dato"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "lapiz",
+  "uso": "Escribir"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "pincel",
+  "uso": "Diseñar"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "regla",
+  "uso": "Medir"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "muestrario",
+  "uso": "Colores y tokens"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "ventana",
+  "uso": "Una pantalla"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "boton",
+  "uso": "Un componente"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "cursor",
+  "uso": "Una interacción"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "laptop",
+  "uso": "Trabajo en computadora"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "agente",
+  "uso": "Un agente de IA"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "cuadro",
+  "uso": "Una imagen"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "cascada",
+  "uso": "De la visión a la tarea"
+ },
+ {
+  "grupo": "trabajo",
+  "nombre": "puesto",
+  "uso": "Un mercado, el ejemplo del sitio"
+ },
+ {
+  "grupo": "gente",
+  "nombre": "lupe",
+  "uso": "Trenzas y blusa rosa"
+ },
+ {
+  "grupo": "gente",
+  "nombre": "memo",
+  "uso": "Bigote y camisa azul"
+ },
+ {
+  "grupo": "gente",
+  "nombre": "ines",
+  "uso": "Chongo y suéter ámbar"
+ },
+ {
+  "grupo": "gente",
+  "nombre": "beto",
+  "uso": "Gorra y playera turquesa"
+ },
+ {
+  "grupo": "gente",
+  "nombre": "sol",
+  "uso": "Chinos y playera amarilla"
+ },
+ {
+  "grupo": "gente",
+  "nombre": "raul",
+  "uso": "Canas, lentes y camisa verde"
+ },
+ {
+  "grupo": "gente",
+  "nombre": "nadia",
+  "uso": "Melena y blusa azul claro"
+ },
+ {
+  "grupo": "gente",
+  "nombre": "teo",
+  "uso": "Barba y playera roja"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "chile",
+  "uso": "Chile"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "limon",
+  "uso": "Limón"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "gajo",
+  "uso": "Gajo de limón"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "aguacate",
+  "uso": "Aguacate"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "elote",
+  "uso": "Elote"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "cebollita",
+  "uso": "Cebollita"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "rabano",
+  "uso": "Rábano"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "nopal",
+  "uso": "Nopal"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "cilantro",
+  "uso": "Cilantro"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "frijol",
+  "uso": "Frijol"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "grano",
+  "uso": "Grano de maíz"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "totopo",
+  "uso": "Totopo"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "jarrito",
+  "uso": "Jarrito"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "molcajete",
+  "uso": "Molcajete"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "cazuela",
+  "uso": "Cazuela"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "tortillero",
+  "uso": "Tortillero"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "salsa",
+  "uso": "Botella de salsa"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "concha",
+  "uso": "Concha"
+ },
+ {
+  "grupo": "cocina",
+  "nombre": "gota",
+  "uso": "Gota"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "silla",
+  "uso": "Un lugar en la mesa"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "plato",
+  "uso": "Un plato vacío"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "tacos-de-cabeza",
+  "uso": "El plato de Cabeza"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "tacos-de-tripa",
+  "uso": "El plato de Tripa"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "tacos-de-corazon",
+  "uso": "El plato de Corazón"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "taquito-de-cabeza",
+  "uso": "Un taco de Cabeza"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "taquito-de-tripa",
+  "uso": "Un taco de Tripa"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "taquito-de-corazon",
+  "uso": "Un taco de Corazón"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "canasta",
+  "uso": "Las tortillas, en su canasta"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "molcajete-de-arriba",
+  "uso": "Molcajete con salsa"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "salsera",
+  "uso": "Salsa con cuchara"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "cafe",
+  "uso": "Café de olla"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "agua",
+  "uso": "Agua fresca"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "compu",
+  "uso": "El lugar de un agente"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "telefono",
+  "uso": "Un dato a la mano"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "servilletero",
+  "uso": "Servilletas"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "salero",
+  "uso": "Salero"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "cuchara",
+  "uso": "Cuchara"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "pinzas",
+  "uso": "Pinzas"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "corcholata",
+  "uso": "Corcholata"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "rodaja",
+  "uso": "Rodaja de pepino"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "aro-de-cebolla",
+  "uso": "Cebolla morada"
+ },
+ {
+  "grupo": "mesa",
+  "nombre": "charola",
+  "uso": "Charola de la barra"
+ },
+ {
+  "grupo": "adornos",
+  "nombre": "flor",
+  "uso": "Flor bordada, para las esquinas"
+ },
+ {
+  "grupo": "adornos",
+  "nombre": "hojita",
+  "uso": "Hoja"
+ },
+ {
+  "grupo": "adornos",
+  "nombre": "azulejo",
+  "uso": "Azulejo de talavera. Se repite a los cuatro lados",
+  "mide": [
+   120,
+   60
+  ]
+ },
+ {
+  "grupo": "adornos",
+  "nombre": "cuadros-azul",
+  "uso": "Mantel de cuadros azul. Se repite a los cuatro lados",
+  "mide": [
+   48,
+   48
+  ]
+ },
+ {
+  "grupo": "adornos",
+  "nombre": "cuadros-ambar",
+  "uso": "Mantel de cuadros ámbar. Se repite a los cuatro lados",
+  "mide": [
+   48,
+   48
+  ]
+ },
+ {
+  "grupo": "adornos",
+  "nombre": "cuadros-rosa",
+  "uso": "Mantel de cuadros rosa. Se repite a los cuatro lados",
+  "mide": [
+   48,
+   48
+  ]
+ },
+ {
+  "grupo": "adornos",
+  "nombre": "ondas",
+  "uso": "Orilla de ondas con puntadas. Se repite hacia los lados",
+  "mide": [
+   72,
+   36
+  ]
+ },
+ {
+  "grupo": "adornos",
+  "nombre": "mantelito",
+  "uso": "Marco de los gráficos. Va como border-image, con cortes de 44",
+  "mide": [
+   202,
+   202
+  ]
+ }
+]

@@ -223,7 +223,9 @@ Marca como probado solo lo que de verdad se usó con un equipo. Si a una página
 
 - Los gráficos grandes son SVG en `assets/graficos/`. No se editan a mano: se cambian en `herramientas/graficos.py`, que explica cómo generarlos. Los de cada página de Evidencia, Desarrollo y Disciplinas están en `herramientas/graficos_marco.py`, y se generan con el mismo comando.
 - Se insertan con un texto alternativo que cuente lo que se ve: `![Qué muestra](assets/graficos/cascada.svg)`. En pantallas angostas la app pone sola la versión vertical.
-- Son letreros pintados a mano, con dirección de rotulismo popular mexicano. Los dibujos sueltos están en `herramientas/ilustraciones/`.
+- Todos los dibujos llevan el mismo trazo: una sola línea gruesa, color plano con una sombra y un brillo, y formas redondas. Las reglas están en `herramientas/trazo.py`.
+- Antes de dibujar algo nuevo, busca en `assets/dibujos/`. Hay más de cien piezas sueltas y `indice.json` dice para qué sirve cada una.
+- La gente sale de `assets/dibujos/gente/`. Son ocho personas distintas, para que en un mismo dibujo no salga siempre la misma cara.
 - Un color significa lo mismo en todos: azul, exploración; ámbar, construcción; rosa, el resultado y las oportunidades; línea rosa punteada, lo que regresa; caja punteada, lo descartado o lo que queda fuera.
 - Los diagramas chicos también son letreros. Un bloque `mermaid` se ve, pero en el estilo anterior: sirve de borrador mientras se dibuja.
 

@@ -6,11 +6,29 @@ versión horizontal y la vertical. Si un texto no cabe, caja() se detiene y dice
 import math, os, re
 from graficos import *
 from graficos import dib, CINCO, CUADRADOS
-from portadas import Portada, cara
+from piezas import Piezas
 
-VE = "#7fa86a"                                                    # verde: solo en los semáforos
-class L(Lienzo): pass
-for _n in ("bola", "renglones", "sombra", "forma", "guion", "lupa", "burbuja"): setattr(L, _n, getattr(Portada, _n))
+QUIEN = ("lupe", "memo", "sol", "raul", "ines", "teo", "nadia", "beto")
+class L(Lienzo):
+    """El lienzo con las piezas que se piden por su centro y su tamaño."""
+    n = 0
+    def bola(s, x, y, r, c, g=None): s.p.bola(x, y, r, CLAVE.get(c, c), luz={"largo": .18, "dist": s.g * .7, "g": s.g * .7} if r > 10 and c not in (B, P) else 0, sombra={"largo": .3, "g": s.g} if r > 10 else 0, g=s.g if g is None or g > 1.5 else g or .01)
+    def renglones(s, x, y, w, n, paso=11, c="#cbbda2", g=None): s.p.renglones(x, y, w, n, paso, c, g or s.g * .85)
+    def chip(s, x, y, w, h, c): s.p.pieza(barro(x, y, w, h, 4, .5), CLAVE.get(c, c), luz=0, sombra=0, g=s.g * .9)
+    def toldo(s, x, y, w, c, n=6, h=34):
+        """Un toldo de puesto, con sus ondas."""
+        a, b = (w - 20) / n, w / n
+        for i in range(n): x0, x1 = x + 10 + i * a, x + i * b; s.p.pieza(f"M{n1(x0)} {n1(y)}H{n1(x0 + a)}L{n1(x1 + b)} {n1(y + h)}C{n1(x1 + b)} {n1(y + h + b * .66)} {n1(x1)} {n1(y + h + b * .66)} {n1(x1)} {n1(y + h)}Z", CLAVE.get(c, c) if i % 2 == 0 else "papel", luz=0, sombra=0)
+        s.p.linea(f"M{n1(x)} {n1(y + h)}H{n1(x + w)}", s.g * .8)
+    def guion(s, d, w=None): s.trazo(d, w or s.g, T, stroke_dasharray="0.1 6.6")
+    def lupa(s, x, y, r, c=AZC):
+        with s.p.en(x, y, r / 25):
+            with s.p.en(12, 12): s.p.lupa(CLAVE.get(c))
+    def burbuja(s, x, y, w, h, c, lado=1): s.p.burbuja(w, h, CLAVE.get(c, "papel"), lado, 15, x + w / 2, y + h / 2)
+def cara(g, x, y, r, c=B, ojos=1, boca="s"):
+    """Una persona de hombros para arriba. x, y es el centro de la cabeza y r, su tamaño; cada una sale distinta."""
+    q = QUIEN[L.n % 8]; L.n += 1; k = r / 23
+    with g.p.en(x, y + 3.1 * r, k): g.p.gente(q, CLAVE.get(c, c), {"s": "feliz", "n": "seria", "t": "triste"}[boca])
 def mano(g, x, y, txt, px=24, c=T, a="start", giro=0): g.o.append(f'<text transform="translate({x:g} {y:g}) rotate({giro})" text-anchor="{a}" fill="{c}" style="font:400 {px}px \'Swanky and Moo Moo\',cursive">{escape(tr(txt))}</text>')
 def portada(g, n, x, y, w):
     t = open(os.path.join(RAIZ, "portadas", n + ".svg"), encoding="utf8").read(); t = re.sub(r"^.*?<svg[^>]*>|</svg>\s*$", "", t, flags=re.S).strip()
@@ -31,7 +49,7 @@ def caja(g, x, y, w, h, c, tit=None, *txt, a="middle", hondo=5, m=12, arriba=Fal
         yy += 5
         for l in ls: yy += EST[e][3]; g.t(X, yy - 4.5, l, e, k, a)
     return yy
-def num(g, x, y, n, c=AZ, px=26): g.talla(x, y, str(n), px, c, 3)
+def num(g, x, y, n, c=AZ, px=26): g.talla(x, y, str(n), px, c, 0)
 def gente(g, x, y, k=1, cs=(AMC, AZC, ROC)):
     for i, c in enumerate(cs): cara(g, x + (i - (len(cs) - 1) / 2) * 46 * k, y, 13 * k, c)
 
@@ -124,7 +142,7 @@ def g6():
     E = (AM, AZ, None, RO, AM); F = (AM, AZ, RO, None, AM)
     def notas(g, x, y, w, h, tit, L_):
         g.tabla(x, y, w, h, B, 6, 2.6); g.t(x + 16, y + 28, tit, "fuerte"); p = (h - 46) / len(L_)
-        for i, c in enumerate(L_): Y = y + 42 + i * p; g.d(f"M{x + 16} {Y}h16v14h-16Z", c or B, stroke=T, stroke_width=2.2); g.trazo(f"M{x + 42} {Y + 7}h{(w - 62) * (1 - i % 3 * .16):g}", 3, "#b9ab95")
+        for i, c in enumerate(L_): Y = y + 42 + i * p; g.chip(x + 15, Y - 1, 18, 16, c or B); g.trazo(f"M{x + 43} {Y + 7}h{(w - 62) * (1 - i % 3 * .16):g}", 3, "#cbbda2")
     g = L(840); g.tabla(4, 62, 150, 132, AMC, 6, 2.6); g.t(79, 92, "Las mismas\ntranscripciones", "fuerte", a="middle"); g.renglones(26, 132, 106, 4, 13, T)
     g.linea([(162, 110), (184, 110), (184, 58), (212, 58)]); g.linea([(162, 150), (184, 150), (184, 214), (212, 214)])
     notas(g, 222, 0, 196, 122, "Facilitador", E); notas(g, 222, 152, 196, 122, "Observador o tercero", F); g.trazo("M206 137H434", 6); g.sobre(320, 137, "sin verse", T)
@@ -175,10 +193,7 @@ def g9():
     V = [("Producto", "Qué debe hacer", "PM", "PRD", AZ), ("Diseño", "Cómo lo usa la gente", "PD", "Resumen y Especificación", RO), ("Técnico", "Cómo se construye", "EM", "RFC", AM)]
     def puesto(g, x, y, w, h, q):
         a, b, r, d, c = q; g.tabla(x + 8, y + 40, w - 16, h - 40, B, 6, 2.6); n = 6; p = w / n
-        g.d(f"M{x + 10} {y}H{x + w - 10}L{x + w} {y + 34}H{x}Z", B, stroke=T, stroke_width=3)
-        for i in range(0, n, 2): q0 = (w - 20) / n; g.d(f"M{x + 10 + i * q0:g} {y + 1}h{q0:g}L{x + (i + 1) * p:g} {y + 33}H{x + i * p:g}Z", c)
-        g.trazo(f"M{x + 10} {y}H{x + w - 10}L{x + w} {y + 34}H{x}Z", 3)
-        for i in range(n): g.d(f"M{x + i * p:g} {y + 34}q{p / 2:g} 22 {p:g} 0Z", c if i % 2 == 0 else B, stroke=T, stroke_width=2.6, stroke_linejoin="round")
+        g.toldo(x, y, w, c, n)
         g.t(x + w / 2, y + 74, a, "heading-xs", a="middle"); g.t(x + w / 2, y + 95, b, "fuerte", a="middle"); g.tabla(x + 24, y + 108, w - 48, 30, c, 3, 2.2); g.t(x + w / 2, y + 128, "Decide " + r, "fuerte", a="middle"); g.t(x + w / 2, y + 158, d, c="g-m", a="middle")
     g = L(840); w, s = 218, 90
     for i, q in enumerate(V): puesto(g, 4 + i * (w + s), 0, w, 172, q)
@@ -222,10 +237,10 @@ def g11():
     P_ = [("El equipo", "en el ambiente de pruebas", "Lo abre EM, o un agente", AZC, 2), ("Un grupo chico", "que aceptó probar", "Lo abre EM", AMC, 6), ("Todos", "", "Lo abre PM, con EM y Data y Analítica", RO, 19)]
     S = ["La sección técnica de la lista está completa", "Lo usaron de verdad y el regreso se probó"]
     def bulto(g, cx, cy, r, c, n):
-        g.sombra(f"M{cx - r} {cy}a{r} {r} 0 1 0 {2 * r} 0a{r} {r} 0 1 0 {-2 * r} 0Z", 6); g.bola(cx, cy, r, c, 3); k = 0
+        g.bola(cx, cy, r, c, 3); k = 0
         for i in range(60):
             if k >= n: break
-            a = i * 2.39996; q = 12.5 * math.sqrt(i + (.35 if n > 2 else 1)); 
+            a = i * 2.39996; q = 12.5 * math.sqrt(i + (.35 if n > 2 else 1));
             if q < r - 12: g.bola(cx + q * math.cos(a), cy + q * math.sin(a), 6.4, B, 2.2); k += 1
         g.baja(cy + r + 8)
     g = L(840); X, R = (110, 392, 700), (42, 66, 98)
@@ -291,7 +306,7 @@ def g14():
 # ------------------------------------------------------------ G15 · De cerca y de lejos
 def g15():
     U = ("Usuarios", "De cerca: la persona", "¿Cómo usa el producto? ¿Por qué actúa así?", AZC); M_ = ("Mercado", "De lejos: la industria", "¿Quién es quién? ¿Qué oportunidades y amenazas hay?", AMC)
-    def cerca(g, x, y): g.lupa(x, y, 46, B); cara(g, x, y - 8, 17, AZC)
+    def cerca(g, x, y): g.lupa(x - 6, y - 6, 39, B); cara(g, x - 6, y - 14, 14, AM)
     def lejos(g, x, y):
         g.trazo(f"M{x - 84} {y + 50}H{x + 84}", 4)
         for i, (h, c) in enumerate(((34, B), (58, AM), (44, AZC), (76, RO), (50, B), (30, AMC))): X = x - 78 + i * 27; g.tabla(X, y + 48 - h, 21, h, c, 3, 2.3); g.d(f"M{X + 6} {y + 56 - h}h9v7h-9Z", T)
@@ -329,7 +344,7 @@ def g17():
 
 # ------------------------------------------------------------ G18 · Del veredicto a la decisión
 def g18():
-    Q = [("Pasa", "la evidencia la respalda", "p"), ("Ambiguo", "es mixta o no alcanza", "a"), ("No pasa", "la evidencia la contradice", "t")]; S = [("Rojo", "2 o menos pasan", "descartar", RO), ("Ámbar", "3 o 4 pasan", "cambio acotado", AM), ("Verde", "5 o más pasan", "construir", VE)]
+    Q = [("Pasa", "la evidencia la respalda", "p"), ("Ambiguo", "es mixta o no alcanza", "a"), ("No pasa", "la evidencia la contradice", "t")]; S = [("Rojo", "2 o menos pasan", "descartar", COLOR["chile"][0]), ("Ámbar", "3 o 4 pasan", "cambio acotado", AM), ("Verde", "5 o más pasan", "construir", VE)]
     def marca(g, x, y, k): g.palomita(x, y, 1.2) if k == "p" else g.tache(x, y, 1.2) if k == "t" else g.letra(x, y + 9, "?", 27, "#875200")
     def lista(g, x, y, w, p):
         for i, (a, b, k) in enumerate(Q): Y = y + i * p; g.tabla(x, Y, w, p - 16, B, 5, 2.5); marca(g, x + 34, Y + (p - 16) / 2, k); g.t(x + 66, Y + (p - 16) / 2 - 3, a, "heading-xs"); g.t(x + 66, Y + (p - 16) / 2 + 17, b)
@@ -425,7 +440,7 @@ def g24():
 def g25():
     C = [("Buena decisión, buen resultado", "Cuenta a su favor: decidió bien.", AZ), ("Buena decisión, mal resultado", "No cuenta en su contra: algo cambió fuera de su control.", AZC), ("Mala decisión, buen resultado", "Fue suerte. No cuenta a su favor.", ROC), ("Mala decisión, mal resultado", "Cuenta cómo decidió: ahí hay qué mejorar.", RO)]
     def tabla(g, x, y, w, h, s, px):
-        for i, (a, b, c) in enumerate(C): caja(g, x + i % 2 * (w + s), y + i // 2 * (h + s), w, h, c, None, (b, "fuerte"), dy=20 if px > 14 else 12, m=10); X, Y = x + i % 2 * (w + s) + w / 2, y + i // 2 * (h + s) + 34; (g.palomita if i < 2 else g.tache)(X - 22, Y, 1.25); (g.palomita if i % 2 == 0 else g.tache)(X + 22, Y, 1.25)
+        for i, (a, b, c) in enumerate(C): caja(g, x + i % 2 * (w + s), y + i // 2 * (h + s), w, h, c, None, (b, "fuerte"), dy=20, m=10); X, Y = x + i % 2 * (w + s) + w / 2, y + i // 2 * (h + s) + 34; (g.palomita if i < 2 else g.tache)(X - 22, Y, 1.25); (g.palomita if i % 2 == 0 else g.tache)(X + 22, Y, 1.25)
         for i, t in enumerate(("Salió bien", "Salió mal")): g.letra(x + i * (w + s) + w / 2, y - 14, t, px)
         for i, t in enumerate(("Decidió bien", "Decidió mal")): g.o.append(f'<g transform="translate({x - 16} {y + i * (h + s) + h / 2}) rotate(-90)">'); g.letra(0, 0, t, px); g.o.append("</g>")
     g = L(840); tabla(g, 100, 34, 340, 116, 20, 17); g.t(450, 318, "Lo que se evalúa es la fila. La columna, no.", "fuerte", "r", "middle"); g.guarda("decision-y-resultado", "Se evalúa la decisión", px=42)
@@ -466,8 +481,8 @@ def partes():
     def tortilla(g, x, y, w, h, comba, manchas):
         """Vista de lado: la orilla de arriba se hunde donde carga."""
         d = f"M{x} {y}Q{x + w / 2} {y + 2 * comba} {x + w} {y}C{x + w * .955:g} {y + h * .78:g} {x + w * .74:g} {y + h} {x + w / 2} {y + h}C{x + w * .26:g} {y + h} {x + w * .045:g} {y + h * .78:g} {x} {y}Z"
-        g.forma(d, "#efe0b9", 8); g.baja(y + h + 9)
-        for a, b, r, t in manchas: g.o.append(f'<ellipse cx="{a}" cy="{b}" rx="{r}" ry="{r * .55:g}" transform="rotate({t} {a} {b})" fill="#d9bd80"/>')
+        g.forma(d, COLOR["masa"][0]); g.baja(y + h + 9)
+        for a, b, r, t in manchas: g.o.append(f'<ellipse cx="{a}" cy="{b}" rx="{r}" ry="{r * .55:g}" transform="rotate({t} {a} {b})" fill="{COLOR["masa"][1]}"/>')
     g = L(840)
     for i, (a, b, t, c) in enumerate(N):
         x = 46 + i * 256; g.tabla(x, 0, 236, 236, c, 7, 2.6); g.talla(x + 118, 44, a, 30, B, 4); lb = partir(b, 206, "heading-xs"); g.t(x + 118, 78, "\n".join(lb), "heading-xs", a="middle"); g.t(x + 118, 78 + len(lb) * 23, t, a="middle", w=204)
@@ -510,7 +525,7 @@ def regla():
         """Una pantalla chica con tres botones: en la buena, uno solo lleva el color principal."""
         g.tabla(x, y, 112, 146, B, 5, 2.6); g.renglones(x + 14, y + 20, 62, 2, 13, T, 3)
         for k in range(3): g.tabla(x + 14, y + 54 + k * 29, 84, 20, (AM if k == 0 else B) if bien else AM, 0, 2.2)
-        (g.palomita if bien else g.tache)(x + 104, y + 6, 1.5)
+        (g.palomita if bien else g.tache)(x + 108, y + (8 if bien else 14), 1.5)
     g = L(840); h = hoja(g, 30, 500, "La acción principal"); g.t(700, 22, "Correcto", "heading-xs", a="middle"); pantalla(g, 644, 38, True); g.t(700, 222, "Incorrecto", "heading-xs", a="middle"); pantalla(g, 644, 238, False); g.guarda("regla-completa", "Una regla completa")
     g = L(350); h = hoja(g, 6, 340, "La acción principal") + 40
     for x, t, b in ((36, "Correcto", True), (206, "Incorrecto", False)): g.t(x + 56, h, t, "heading-xs", a="middle"); pantalla(g, x, h + 18, b)
@@ -520,10 +535,10 @@ def ciclo_ds():
     N = [("Revisar", "Compara el cambio contra las reglas", "Script y agente", AZC), ("Reportar", "Dice qué, dónde y qué tan grave", "Agente", AZC), ("Proponer", "Trae el arreglo exacto y su porqué", "Agente", AZC), ("Aprobar", "Acepta el arreglo o la excepción", "Una persona", AM), ("Corregir", "Lo aplica", "Agente o quien programa", AMC)]
     g = L(840); w = 150
     for i, (a, b, q, c) in enumerate(N):
-        x = 4 + i * 171; (cara(g, x + w / 2, 2, 21, B) if a == "Aprobar" else None); g.tabla(x, 26, w, 178, c, 6, 2.6); g.letra(x + w / 2, 72, a, 18); g.t(x + w / 2, 98, b, a="middle", w=w - 22); g.raya(x + 14, 156, x + w - 14, 156); g.t(x + w / 2, 178, "\n".join(partir(q, w - 20, "fuerte")), "fuerte", a="middle")
+        x = 4 + i * 171; (cara(g, x + w / 2, -26, 19, RO) if a == "Aprobar" else None); g.tabla(x, 26, w, 178, c, 6, 2.6); g.letra(x + w / 2, 72, a, 18); g.t(x + w / 2, 98, b, a="middle", w=w - 22); g.raya(x + 14, 156, x + w - 14, 156); g.t(x + w / 2, 178, "\n".join(partir(q, w - 20, "fuerte")), "fuerte", a="middle")
         if i < 4: g.linea([(x + w + 3, 115), (x + 165, 115)])
     x0, x4 = 4 + w / 2, 4 + 4 * 171 + w / 2
-    g.linea([(x4, 216), (x4, 246), (x0, 246), (x0, 218)], dash=True); g.sobre(420, 246, "y se vuelve a revisar"); g.baja(258); g.guarda("ciclo-del-sistema", "Revisar y corregir")
+    g.linea([(x4, 216), (x4, 246), (x0, 246), (x0, 218)], dash=True); g.sobre(420, 246, "y se vuelve a revisar"); g.o.insert(0, '<g transform="translate(0 40)">'); g.o.append("</g>"); g.baja(298); g.guarda("ciclo-del-sistema", "Revisar y corregir")
     g = L(350)
     for i, (a, b, q, c) in enumerate(N):
         y = i * 112; g.tabla(42, y, 304, 88, c, 5, 2.5); g.t(60, y + 30, a, "heading-xs"); g.t(60, y + 52, b); g.t(60, y + 74, q, "fuerte"); (cara(g, 316, y + 34, 15, B) if a == "Aprobar" else None)
@@ -533,24 +548,25 @@ def ciclo_ds():
 # ------------------------------------------------------------ El cierre de la portada: las tres piezas y la comanda que da la vuelta.
 # Va sin marco ni versión vertical. Las piezas (pz) y las flechas (fl) entran con rotulo.css; la comanda (viaja) la mueve el scroll, con app.js
 def cierre():
-    g = L(640); logo = re.sub(r"^.*?<svg[^>]*>|</svg>\s*$", "", open(os.path.join(RAIZ, "logo.svg"), encoding="utf8").read(), flags=re.S)
+    g = L(640)
     def grupo(cls, i, f): g.o.append(f'<g class="{cls}" style="--i:{i}">'); f(); g.o.append("</g>")
     def marco():
-        g.tabla(170, 8, 300, 206, AMC, 9, 3); g.o.append(f'<g transform="translate(276 20) scale(1.3)">{logo}</g>')
+        g.tabla(170, 8, 300, 206, AMC, r=12)
+        with g.p.en(320, 64, .7): g.p.taco()
         g.t(320, 134, "Cabeza, Tripa\ny Corazón", "heading-xs", a="middle"); g.t(320, 184, "Cómo se decide y quién decide", "fuerte", a="middle")
     def fiel():
-        g.tabla(362, 384, 270, 206, AZC, 9, 3); x = 442; g.tabla(x, 402, 110, 78, B, 5, 3); g.trazo(f"M{x + 22} 403V479", 2.4)
-        for k in range(4): g.bola(x + 1, 414 + k * 18, 4.4, AZ, 2)
-        g.renglones(x + 34, 420, 62, 3, 16, T, 3); g.palomita(x + 100, 472, 1.4); g.t(497, 516, "Fiel", "heading-xs", a="middle"); g.t(497, 542, "Recuerda qué se decidió,\nquién y por qué", "fuerte", a="middle")
+        g.tabla(362, 384, 270, 206, AZC, r=12)
+        with g.p.en(499, 441): g.p.libreta(106, 80, renglones=3, lomo="azul")
+        g.palomita(548, 470, 1.5); g.t(497, 516, "Fiel", "heading-xs", a="middle"); g.t(497, 542, "Recuerda qué se decidió,\nquién y por qué", "fuerte", a="middle")
     def espejo():
-        g.tabla(8, 384, 270, 206, ROC, 9, 3); g.tabla(66, 408, 58, 66, AZC, 4, 3); g.renglones(76, 424, 38, 3, 15, T, 3); g.trazo("M143 398V486", 3, T, stroke_dasharray="1 8"); g.tabla(164, 408, 58, 66, B, 4, 3); g.renglones(174, 424, 38, 3, 15, T, 3); g.trazo("M172 470L214 452", 5, RO)
+        g.tabla(8, 384, 270, 206, ROC, r=12); g.p.hoja(62, 78, "azul-c", 3, 13, 1, 96, 441); g.trazo("M143 400V484", None, T, stroke_dasharray="0.1 7"); g.p.hoja(62, 78, "papel", 3, 13, 1, 190, 441); g.p.lente(166, 476, 214, 448, 0, 3, RO)
         g.t(143, 516, "Ephemeris", "heading-xs", a="middle"); g.t(143, 542, "Enseña qué pasó, junto\na lo que se planeó", "fuerte", a="middle")
     def f1(): g.linea([(484, 110), (556, 110), (556, 368)]); g.t(532, 268, "lo que se\ndecidió", "fuerte", a="end")
     def f2(): g.linea([(352, 487), (290, 487)]); g.t(320, 512, "el plan", "fuerte", a="middle")
     def f3(): g.linea([(84, 370), (84, 110), (156, 110)]); g.t(108, 268, "lo que se\naprendió", "fuerte")
     for i, (c, f) in enumerate((("pz", marco), ("fl", f1), ("pz", fiel), ("fl", f2), ("pz", espejo), ("fl", f3))): grupo(c, i, f)
     # la comanda que viaja: sale del sistema, pasa por Fiel y por Ephemeris, y regresa
-    g.o.append('<g class="viaja" style="offset-path:path(\'M470 110H556V384L470 487H362L278 487H170L84 384V110H170\');offset-rotate:0deg">'); g.d("M-17 -22H17V20L11 15L5 20L-1 15L-7 20L-13 15L-17 20Z", B, stroke=T, stroke_width=2.6, stroke_linejoin="round"); g.renglones(-10, -12, 20, 3, 8, RO, 2.6); g.o.append("</g>")
+    g.o.append('<g class="viaja" style="offset-path:path(\'M470 110H556V384L470 487H362L278 487H170L84 384V110H170\');offset-rotate:0deg">'); g.p.pieza("M-18 -23H18V21L12 16L6 21L0 16L-6 21L-12 16L-18 21Z", "papel", luz=0, sombra=0); g.renglones(-10, -12, 20, 3, 8.5, RO, 2.8); g.o.append("</g>")
     with open(os.path.join(RAIZ, SALE["carpeta"], "cierra-la-pinza.svg"), "w", encoding="utf8") as f: f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 0 656 606">\n' + "\n".join(g.o) + "\n</svg>\n")
 
 TODOS = (g1, g2, g3, g4, g5, g6, g7, g8, g9, g10, g11, g12, g13, g14, g15, g16, g17, g18, g19, g20, g21, g22, g23, g24, g25, g26, mesa, partes, tres_rutas, regla, ciclo_ds, cierre)

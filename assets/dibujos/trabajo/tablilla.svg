@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="Una lista de revisión">
+<g transform="translate(70 74.4) scale(1.12 1.12)">
+<path d="M-29 -46Q0 -47.2 29 -46C33.4 -46 37 -42.4 37 -38Q38.2 0 37 38C37 42.4 33.4 46 29 46Q0 47.2 -29 46C-33.4 46 -37 42.4 -37 38Q-38.2 0 -37 -38C-37 -42.4 -33.4 -46 -29 -46Z" fill="#bd7550"/>
+<path d="M-29 -46Q0 -47.2 29 -46C33.4 -46 37 -42.4 37 -38Q38.2 0 37 38C37 42.4 33.4 46 29 46Q0 47.2 -29 46C-33.4 46 -37 42.4 -37 38Q-38.2 0 -37 -38C-37 -42.4 -33.4 -46 -29 -46Z" fill="none" stroke="#1a0101" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-26 -35Q0 -36.2 26 -35C27.6 -35 29 -33.6 29 -32Q30.2 1.5 29 35C29 36.6 27.6 38 26 38Q0 39.2 -26 38C-27.6 38 -29 36.6 -29 35Q-30.2 1.5 -29 -32C-29 -33.6 -27.6 -35 -26 -35Z" fill="#fffdf8"/>
+<path d="M29.5 -12c0 1.5 .1 5.8 .1 8.7c0 3 0 5.9 0 8.8c0 2.9 0 5.8-.1 8.7c0 2.9-.1 5.8-.1 8.7c-.1 2.9 .4 6.2-.3 8.8c-.7 2.5-1.7 5.2-3.8 6.3c-2.1 1.1-5.8 .3-8.7 .4c-2.9 0-5.9 .1-8.8 .1c-2.9 .1-5.8 .1-8.7 .1c-2.9 0-7.3-.1-8.7-.1L-9.6 38.5c1.4-.3 5.8-1.2 8.7-1.7c2.9-.4 5.8-.8 8.7-1.2c2.9-.4 6.1-.8 8.7-1c2.5-.3 5.5 .2 6.8-.4c1.4-.7 1.1-1.7 1.4-3.6c.3-1.8 .2-5 .3-7.8c.2-2.7 .4-5.8 .7-8.6c.3-2.9 .6-5.8 .9-8.7c.4-2.9 .8-5.8 1.2-8.7c.5-3 1.4-7.3 1.7-8.8Z" fill="#e2d6c0"/>
+<path d="M-26 -35Q0 -36.2 26 -35C27.6 -35 29 -33.6 29 -32Q30.2 1.5 29 35C29 36.6 27.6 38 26 38Q0 39.2 -26 38C-27.6 38 -29 36.6 -29 35Q-30.2 1.5 -29 -32C-29 -33.6 -27.6 -35 -26 -35Z" fill="none" stroke="#1a0101" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-15 -37V-47H-8C-8 -57 8 -57 8 -47H15V-37Q15 -33 11 -33H-11Q-15 -33 -15 -37Z" fill="#eb9c22"/>
+<path d="M-15 -37V-47H-8C-8 -57 8 -57 8 -47H15V-37Q15 -33 11 -33H-11Q-15 -33 -15 -37Z" fill="none" stroke="#1a0101" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-20 -14l3.5 4L-10 -18M-20 4l3.5 4L-10 0" fill="none" stroke="#4479b3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-2 -14H20M-2 4H20M-20 22H20" fill="none" stroke="#dccdb6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

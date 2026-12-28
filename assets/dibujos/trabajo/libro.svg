@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="Un manual">
+<g transform="translate(70 126) scale(1.4 1.4)">
+<path d="M-8 -80Q0 -81.2 8 -80C10.2 -80 12 -78.2 12 -76Q13.2 -40 12 -4C12 -1.8 10.2 0 8 0Q0 1.2 -8 0C-10.2 0 -12 -1.8 -12 -4Q-13.2 -40 -12 -76C-12 -78.2 -10.2 -80 -8 -80Z" fill="#6ba3da"/>
+<path d="M12.1 -74.1c0 1.5 .1 5.7 .2 8.6c.1 2.8 .1 5.7 .2 8.5c0 2.9 0 5.7 .1 8.6c0 2.8 0 5.7 0 8.5c0 2.9 0 5.7 0 8.6c-.1 2.9-.1 5.7-.1 8.6c-.1 2.8-.1 5.7-.2 8.5c-.1 2.9-.2 7.1-.2 8.6L12.1 -5.6c-.3-1.5-1.1-5.8-1.5-8.6c-.4-2.9-.6-5.7-.9-8.6c-.2-2.8-.4-5.7-.5-8.5c-.1-2.9-.2-5.7-.2-8.6c0-2.8 .1-5.6 .2-8.5c.1-2.8 .3-5.7 .5-8.5c.3-2.9 .5-5.7 .9-8.6c.4-2.8 1.2-7.1 1.5-8.6Z" fill="#4479b3"/>
+<path d="M-8 -80Q0 -81.2 8 -80C10.2 -80 12 -78.2 12 -76Q13.2 -40 12 -4C12 -1.8 10.2 0 8 0Q0 1.2 -8 0C-10.2 0 -12 -1.8 -12 -4Q-13.2 -40 -12 -76C-12 -78.2 -10.2 -80 -8 -80Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-5.3 -68Q-5.3 -52 -5.3 -36Q-2.3 -52 -5.3 -68Z" fill="#ffffff"/>
+<path d="M-12 -16H12" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-12 -24H12" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/>
+</g>
+</svg>

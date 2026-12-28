@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="Flor bordada, para las esquinas">
+<g transform="translate(70 70) scale(1.42 1.42)">
+<g transform="translate(0 0)">
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="#e0607f"/>
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-4 -34.4Q-5 -27.2 -4 -20Q-2 -27.2 -4 -34.4Z" fill="#ffffff"/>
+</g>
+<g transform="translate(0 0) rotate(45)">
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="#e0607f"/>
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-4 -34.4Q-5 -27.2 -4 -20Q-2 -27.2 -4 -34.4Z" fill="#ffffff"/>
+</g>
+<g transform="translate(0 0) rotate(90)">
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="#e0607f"/>
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-4 -34.4Q-5 -27.2 -4 -20Q-2 -27.2 -4 -34.4Z" fill="#ffffff"/>
+</g>
+<g transform="translate(0 0) rotate(135)">
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="#e0607f"/>
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-4 -34.4Q-5 -27.2 -4 -20Q-2 -27.2 -4 -34.4Z" fill="#ffffff"/>
+</g>
+<g transform="translate(0 0) rotate(180)">
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="#e0607f"/>
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-4 -34.4Q-5 -27.2 -4 -20Q-2 -27.2 -4 -34.4Z" fill="#ffffff"/>
+</g>
+<g transform="translate(0 0) rotate(225)">
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="#e0607f"/>
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-4 -34.4Q-5 -27.2 -4 -20Q-2 -27.2 -4 -34.4Z" fill="#ffffff"/>
+</g>
+<g transform="translate(0 0) rotate(270)">
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="#e0607f"/>
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-4 -34.4Q-5 -27.2 -4 -20Q-2 -27.2 -4 -34.4Z" fill="#ffffff"/>
+</g>
+<g transform="translate(0 0) rotate(315)">
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="#e0607f"/>
+<path d="M0 -9.6C-13.6 -20 -12 -40 0 -40C12 -40 13.6 -20 0 -9.6Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-4 -34.4Q-5 -27.2 -4 -20Q-2 -27.2 -4 -34.4Z" fill="#ffffff"/>
+</g>
+<path d="M-12 0a12 12 0 1 1 24 0a12 12 0 1 1 -24 0Z" fill="#ffd24d"/>
+<path d="M-10.1 -1c0-.3 .2-1.3 .4-1.9c.2-.7 .4-1.3 .7-1.9c.3-.6 .7-1.1 1.1-1.6c.5-.6 .9-1 1.5-1.5c.5-.4 1-.8 1.6-1.1c.6-.3 1.2-.5 1.9-.7c.6-.2 1.6-.4 1.9-.4L-1 -10.1c-.2 .2-1.1 .9-1.6 1.4c-.5 .4-1 .8-1.4 1.2c-.4 .4-.8 .8-1.2 1.2c-.3 .4-.7 .8-1.1 1.1c-.4 .4-.8 .8-1.2 1.2c-.4 .4-.8 .9-1.2 1.4c-.5 .5-1.2 1.4-1.4 1.6Z" fill="#ffffff"/>
+<path d="M-12 0a12 12 0 1 1 24 0a12 12 0 1 1 -24 0Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt"/>
+</g>
+</svg>

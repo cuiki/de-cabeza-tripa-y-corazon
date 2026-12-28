@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="36" viewBox="0 0 72 36" role="img" aria-label="Orilla de ondas con puntadas. Se repite hacia los lados">
+<path d="M-24 -4V24q12 13 24 0q12 13 24 0q12 13 24 0q12 13 24 0q12 13 24 0V-4Z" fill="#fff1d6" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round"/>
+<ellipse cx="12" cy="13" rx="2.4" ry="2.4" fill="#e0607f"/>
+<ellipse cx="36" cy="13" rx="2.4" ry="2.4" fill="#6ba3da"/>
+<ellipse cx="60" cy="13" rx="2.4" ry="2.4" fill="#eb9c22"/>
+</svg>

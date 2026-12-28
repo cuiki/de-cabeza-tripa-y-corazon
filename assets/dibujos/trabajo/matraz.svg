@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="Un experimento">
+<g transform="translate(70 70.9) scale(1.08 1.08)">
+<path d="M-13 -44V-18L-42 32C-49 45 -41 52 -30 52H30C41 52 49 45 42 32L13 -18V-44Z" fill="#c5dcf0"/>
+<path d="M-31 14C-20 6 -10 21 2 14C13 8 22 17 31 13L42 32C49 45 41 52 30 52H-30C-41 52 -49 45 -42 32Z" fill="#e0607f"/>
+<path d="M42 32C49 45 41 52 30 52H-22C6 46 30 44 36 22Z" fill="#b5385a"/>
+<path d="M-31 14C-20 6 -10 21 2 14C13 8 22 17 31 13" fill="none" stroke="#1a0101" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-13 -44V-18L-42 32C-49 45 -41 52 -30 52H30C41 52 49 45 42 32L13 -18V-44Z" fill="none" stroke="#1a0101" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-14 -53Q0 -54.2 14 -53C16.8 -53 19 -50.8 19 -48Q20.2 -47.5 19 -47C19 -44.2 16.8 -42 14 -42Q0 -40.8 -14 -42C-16.8 -42 -19 -44.2 -19 -47Q-20.2 -47.5 -19 -48C-19 -50.8 -16.8 -53 -14 -53Z" fill="#c5dcf0"/>
+<path d="M-14 -53Q0 -54.2 14 -53C16.8 -53 19 -50.8 19 -48Q20.2 -47.5 19 -47C19 -44.2 16.8 -42 14 -42Q0 -40.8 -14 -42C-16.8 -42 -19 -44.2 -19 -47Q-20.2 -47.5 -19 -48C-19 -50.8 -16.8 -53 -14 -53Z" fill="none" stroke="#1a0101" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-31 22Q-21.4 10.4 -17 -4Q-27.5 7.1 -31 22Z" fill="#ffffff"/>
+<ellipse cx="-14" cy="33" rx="5" ry="5" fill="#ffffff"/>
+<ellipse cx="8" cy="27" rx="3.6" ry="3.6" fill="#ffffff"/>
+<ellipse cx="4" cy="41" rx="4.2" ry="4.2" fill="#ffffff"/>
+</g>
+</svg>

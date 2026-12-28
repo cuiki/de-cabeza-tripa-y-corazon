@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="Una nota adhesiva">
+<g transform="translate(70 70) scale(1.74 1.74)">
+<g transform="translate(0 0)">
+<path d="M-29 -30Q0 -31.2 29 -30C30.6 -30 32 -28.6 32 -27Q33.2 0 32 27C32 28.6 30.6 30 29 30Q0 31.2 -29 30C-30.6 30 -32 28.6 -32 27Q-33.2 0 -32 -27C-32 -28.6 -30.6 -30 -29 -30Z" fill="#ffd24d"/>
+<path d="M32.6 -6.2c0 1.5 0 6 0 9.1c0 3-.1 6-.1 9.1c-.1 3 .1 6.1-.3 9.1c-.3 2.9 0 7-1.8 8.5c-1.8 1.5-6 .5-9 .7c-3 .1-6.1 .1-9.1 .2c-3 0-6.1 .1-9.1 .1c-3 0-7.6 0-9.1 0L-5.9 30.6c1.5-.2 6.1-1 9.1-1.4c3-.3 6.1-.6 9.1-.9c3-.3 6.3-.6 9-.7c2.8-.2 5.9 .9 7.3-.2c1.4-1.1 .6-3.9 .9-6.5c.3-2.6 .5-6 .8-9c.3-3 .6-6 .9-9c.4-3.1 1.1-7.6 1.4-9.1Z" fill="#e6a41f"/>
+<path d="M-29 -30Q0 -31.2 29 -30C30.6 -30 32 -28.6 32 -27Q33.2 0 32 27C32 28.6 30.6 30 29 30Q0 31.2 -29 30C-30.6 30 -32 28.6 -32 27Q-33.2 0 -32 -27C-32 -28.6 -30.6 -30 -29 -30Z" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-16.6 -8.4H16.6" fill="none" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-16.6 8.4H3.8" fill="none" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+</svg>

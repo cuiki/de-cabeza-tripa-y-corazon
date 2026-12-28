@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="Pinzas">
+<g transform="translate(70 79.1) scale(1.06 1.06)">
+<path d="M-5 40C-16 10 -13 -30 -4 -52" fill="none" stroke="#1a0101" stroke-width="13.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-5 40C-16 10 -13 -30 -4 -52" fill="none" stroke="#cfd6d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5 40C16 10 13 -30 4 -52" fill="none" stroke="#1a0101" stroke-width="13.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5 40C16 10 13 -30 4 -52" fill="none" stroke="#cfd6d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -54a8 8 0 1 1 16 0a8 8 0 1 1 -16 0Z" fill="#cfd6d8"/>
+<path d="M-8 -54a8 8 0 1 1 16 0a8 8 0 1 1 -16 0Z" fill="none" stroke="#1a0101" stroke-width="4" stroke-linejoin="round" stroke-linecap="butt"/>
+</g>
+</svg>

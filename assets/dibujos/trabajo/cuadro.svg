@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="Una imagen">
+<g transform="translate(70 70) scale(1.27 1.27)">
+<path d="M-38 -36Q0 -37.2 38 -36C41.3 -36 44 -33.3 44 -30Q45.2 0 44 30C44 33.3 41.3 36 38 36Q0 37.2 -38 36C-41.3 36 -44 33.3 -44 30Q-45.2 0 -44 -30C-44 -33.3 -41.3 -36 -38 -36Z" fill="#fffdf8"/>
+<path d="M-38 -36Q0 -37.2 38 -36C41.3 -36 44 -33.3 44 -30Q45.2 0 44 30C44 33.3 41.3 36 38 36Q0 37.2 -38 36C-41.3 36 -44 33.3 -44 30Q-45.2 0 -44 -30C-44 -33.3 -41.3 -36 -38 -36Z" fill="none" stroke="#1a0101" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-35 -27H35V27H-35Z" fill="#c5dcf0"/>
+<path d="M-26 -12a7 7 0 1 1 14 0a7 7 0 1 1 -14 0Z" fill="#ffd24d"/>
+<path d="M-26 -12a7 7 0 1 1 14 0a7 7 0 1 1 -14 0Z" fill="none" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-35 27L-14 4L1.4 19.8L15.4 -1.8L35 21.2V27Z" fill="#2fa56f"/>
+<path d="M-35 26L-14 4L1.4 19.8L15.4 -1.8L35 21.2" fill="none" stroke="#1a0101" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-35 -27H35V27H-35Z" fill="none" stroke="#1a0101" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="butt"/>
+</g>
+</svg>

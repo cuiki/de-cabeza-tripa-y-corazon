@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="Escribir">
+<g transform="translate(70 70.2) scale(1.13 1.13)">
+<path d="M-9 -38H9V26L0 50L-9 26Z" fill="#eb9c22"/>
+<path d="M9 -25.2c0 1.4 0 5.7 0 8.5c0 2.8 0 5.6 0 8.4c0 2.8 0 5.7 0 8.5c0 2.8 0 5.6 0 8.4c0 2.9 0 5.7 0 8.5c0 2.8 .4 5.7 0 8.4c-.5 2.8-2.3 6.7-2.8 8L6.2 33.5c0-1.4 .5-5.6 .3-8.4c-.2-2.7-1.1-5.3-1.5-8c-.3-2.8-.6-5.6-.7-8.5c-.2-2.8-.2-5.6 0-8.4c.1-2.8 .4-5.7 .7-8.5c.4-2.8 .9-5.6 1.5-8.4c.7-2.8 2.1-7.1 2.5-8.5Z" fill="#c26f10"/>
+<path d="M-9 -38H9V26L0 50L-9 26Z" fill="none" stroke="#1a0101" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-9 26Q0 20 9 26L0 50Z" fill="#efd097"/>
+<path d="M-9 26Q0 20 9 26L0 50Z" fill="none" stroke="#1a0101" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-3.5 41H3.500L0 50Z" fill="#1a0101"/>
+<path d="M-4 -50Q0 -51.2 4 -50C6.8 -50 9 -47.8 9 -45Q10.2 -44 9 -43C9 -40.2 6.8 -38 4 -38Q0 -36.8 -4 -38C-6.8 -38 -9 -40.2 -9 -43Q-10.2 -44 -9 -45C-9 -47.8 -6.8 -50 -4 -50Z" fill="#e0607f"/>
+<path d="M-4 -50Q0 -51.2 4 -50C6.8 -50 9 -47.8 9 -45Q10.2 -44 9 -43C9 -40.2 6.8 -38 4 -38Q0 -36.8 -4 -38C-6.8 -38 -9 -40.2 -9 -43Q-10.2 -44 -9 -45C-9 -47.8 -6.8 -50 -4 -50Z" fill="none" stroke="#1a0101" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-8 -40Q0 -41.2 8 -40C9.1 -40 10 -39.1 10 -38Q11.2 -35.5 10 -33C10 -31.9 9.1 -31 8 -31Q0 -29.8 -8 -31C-9.1 -31 -10 -31.9 -10 -33Q-11.2 -35.5 -10 -38C-10 -39.1 -9.1 -40 -8 -40Z" fill="#cfd6d8"/>
+<path d="M-8 -40Q0 -41.2 8 -40C9.1 -40 10 -39.1 10 -38Q11.2 -35.5 10 -33C10 -31.9 9.1 -31 8 -31Q0 -29.8 -8 -31C-9.1 -31 -10 -31.9 -10 -33Q-11.2 -35.5 -10 -38C-10 -39.1 -9.1 -40 -8 -40Z" fill="none" stroke="#1a0101" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-4.5 -26Q-4.5 -8 -4.5 10Q-0.8 -8 -4.5 -26Z" fill="#ffe3a8"/>
+</g>
+</svg>

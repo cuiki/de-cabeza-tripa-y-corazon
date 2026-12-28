@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="Un pedido que llega">
+<g transform="translate(70 71.4) scale(1.26 1.26)">
+<path d="M-34 -46H34V44L29.1 37L24.3 44L19.4 37L14.6 44L9.7 37L4.9 44L0 37L-4.9 44L-9.7 37L-14.6 44L-19.4 37L-24.3 44L-29.1 37L-34 44Z" fill="#fffdf8"/>
+<path d="M-34 -46H34V44L29.1 37L24.3 44L19.4 37L14.6 44L9.7 37L4.9 44L0 37L-4.9 44L-9.7 37L-14.6 44L-19.4 37L-24.3 44L-29.1 37L-34 44Z" fill="none" stroke="#1a0101" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M-21 -31H14" fill="none" stroke="#1a0101" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-21 -16H20M-21 -3H8" fill="none" stroke="#e2d6c0" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-21 10h38" fill="none" stroke="#6ba3da" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-21 20h30" fill="none" stroke="#eb9c22" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-21 30h34" fill="none" stroke="#e0607f" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
