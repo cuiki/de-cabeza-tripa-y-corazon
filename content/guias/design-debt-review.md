@@ -39,7 +39,7 @@ A esta sesión llega lo que toca varias pantallas, lo que cambia cómo se usa al
 | Severidad: ¿bloquea?, ¿confunde?, ¿solo desagrada? | Alto |
 | Cascada: ¿otras decisiones de diseño heredan el problema? | Medio |
 | Visibilidad externa: ¿lo ven prospectos en demos?, ¿clientes en producción? | Medio |
-| Esfuerzo: costo del arreglo en horas de PD y Ingeniería | Se toma en cuenta |
+| Esfuerzo: costo del arreglo en horas de PD e Ingeniería | Se toma en cuenta |
 
 ## Anti-patrones a evitar
 

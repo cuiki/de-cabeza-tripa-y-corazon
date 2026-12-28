@@ -42,7 +42,7 @@ Una crítica informal puede revelar un problema que requiere revisión de diseñ
 ## Anti-patrones a evitar
 
 - **Crítica como pelea de egos.** Si la sesión se vuelve pleito, parar y reagendar.
-- **Crítica como reunión de validación.** Si el PD no quiere comentarios reales, lo que quiere es un presentación para lucirse, y para eso no hacen falta 30 min.
+- **Crítica como reunión de validación.** Si el PD no quiere comentarios reales, lo que quiere es una presentación para lucirse, y para eso no hacen falta 30 min.
 - **Falta de seguimiento.** El PD que presenta documenta qué se llevó. Si no, la sesión no sirvió.
 
 ## Entregable

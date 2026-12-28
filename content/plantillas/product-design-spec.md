@@ -2,7 +2,7 @@
 
 *Plantilla de Diseño · fase D2*
 
-Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se escribe después del [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos), solo con las apuestas que pasaron. Lo escribe PD; EM aporta el [RFC](#/plantillas/rfc).
+Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se escribe después del [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos), solo con las apuestas que pasaron. La escribe PD; EM aporta el [RFC](#/plantillas/rfc).
 
 <!-- plantilla -->
 
@@ -64,7 +64,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 #### Estados posibles
 
-| Estado | Descripción | Quién puede transicionar |
+| Estado | Descripción | Quién puede cambiarlo |
 | --- | --- | --- |
 | [Estado 1] | [...] | [Actor] |
 | [Estado 2] | [...] | [Actor] |
@@ -151,7 +151,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 ### Métricas de instrumentación
 
-[Qué eventos se trackean para validar en D5 que el diseño funciona. Se conectan con las métricas del PRD. Hazlo con ayuda de Data y Analítica.]
+[Qué eventos se registran para validar en D5 que el diseño funciona. Se conectan con las métricas del PRD. Hazlo con ayuda de Data y Analítica.]
 
 | Evento | Cuándo dispara | Métrica que alimenta |
 | --- | --- | --- |
@@ -184,9 +184,9 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 - [ ] Flujos por actor descritos con enlace a Figma
 - [ ] Reglas de comportamiento y casos límite listados
 - [ ] Estados de UI obligatorios definidos por pantalla
-- [ ] Pantallas y accesibilidad especificados
+- [ ] Pantallas y accesibilidad especificadas
 - [ ] Componentes y tokens listados (DS o deuda documentada)
-- [ ] Textos finales escrito
+- [ ] Textos finales escritos
 - [ ] Métricas de instrumentación definidas y conectadas al PRD
 - [ ] Reglas para la revisión continua escritas
 - [ ] RFC (sección técnica) escrito por EM

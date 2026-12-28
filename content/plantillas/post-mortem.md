@@ -22,7 +22,7 @@ Si ninguno se cumple, se marca "No aplica" en la Especificación de Iniciativa.
 ## Antes de empezar
 
 - Se habla de procesos y sistemas, no de personas.
-- La cronología se arma con registros (registros, mensajes, tickets). La memoria engaña. Un agente la puede armar; las personas que estuvieron ahí la corrigen.
+- La cronología se arma con lo que quedó registrado (eventos del sistema, mensajes, tickets). La memoria engaña. Un agente la puede armar; las personas que estuvieron ahí la corrigen.
 - Si la causa todavía no se conoce, se escribe así. Una causa inventada es peor que una pendiente.
 
 <!-- plantilla -->

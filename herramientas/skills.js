@@ -1,14 +1,15 @@
 #!/usr/bin/env node
-/* Arma las skills de plugin/ con el texto del wiki.
+/* Arma las skills con el texto del wiki: las de español en plugin/ y las de inglés en plugin-en/.
 
    El wiki es la fuente. Cada skill lleva copias de las páginas que usa en su
-   carpeta references/, y este archivo las vuelve a sacar de content/. Así una
-   regla se cambia en un solo lugar.
+   carpeta references/, y este archivo las vuelve a sacar de content/ y de
+   content/en/. Así una regla se cambia en un solo lugar.
 
      node herramientas/skills.js           genera references/ y los ZIP de dist/
      node herramientas/skills.js --revisa  dice si algo quedó desactualizado
 
-   Lo único que se escribe a mano en plugin/ son los SKILL.md y plugin.json. */
+   Lo único que se escribe a mano en plugin/ y plugin-en/ son los SKILL.md, el
+   README.md y plugin.json. Los dos plugins llevan el mismo número de versión. */
 
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const RAIZ = path.join(__dirname, ".."), SITIO = "https://cuiki.github.io/de-cabeza-tripa-y-corazon/";
@@ -67,6 +68,64 @@ const SKILLS = {
   },
 };
 
+/* Las mismas skills en inglés, con sus nombres y sus encabezados. */
+const RULES = { "rules.md": "personas-y-agentes" };
+const SKILLS_EN = {
+  "the-table": { ...RULES, "the-table.md": "plantillas/la-mesa" },
+  head: {
+    ...RULES,
+    "routes.md": "desarrollo/la-bifurcacion-discovery-vs-delivery",
+    "evidence.md": { titulo: "Evidence: what counts and how solid it is", partes: [
+      ["evidencia/fundamentos", ["## Guiding principle: just enough research", "## What an AI generates isn't evidence"]],
+      ["evidencia/analisis", ["## The Data → Findings → Insights pyramid", "## Anatomy of a well-formed insight", "## Blind analysis", "## How solid is what we know"]],
+      ["evidencia/estandares-de-calidad", ["## Planning standards", "## Analysis standards", "## Sample sizes"]],
+      ["evidencia/anti-patrones-y-red-flags", ["## Planning anti-patterns", "## Analysis and reporting anti-patterns"]],
+    ] },
+    "methods.md": { titulo: "How to choose a method", partes: [["evidencia/metodos-disponibles", ["## Decision matrix: how to choose a method", "## Catalog of methods"]]] },
+    "prd.md": "plantillas/prd",
+    "opportunity-solution-tree.md": "plantillas/opportunity-solution-tree",
+    "research-plan.md": "plantillas/plan-de-investigacion",
+    "analysis-strategy.md": "plantillas/estrategia-de-analisis",
+    "findings-report.md": "plantillas/reporte-de-hallazgos",
+  },
+  guts: {
+    ...RULES,
+    "gates.md": { titulo: "Phases, gates and cadence", partes: [
+      ["desarrollo/el-ciclo-de-las-5ds", null], ["desarrollo/mecanismos-de-validacion-y-control", null],
+      ["desarrollo/la-cadencia-sprint-cooldown", ["## The daily standup", "## What runs all cycle long", "## What gets closed", "## The cooldown week retrospectives"]],
+    ] },
+    "emergencies.md": "desarrollo/protocolo-de-urgencias",
+    "initiative-spec.md": "plantillas/initiative-spec",
+    "design-brief.md": "plantillas/product-design-brief",
+    "design-spec.md": "plantillas/product-design-spec",
+    "rfc.md": "plantillas/rfc", "adr.md": "plantillas/adr",
+    "release-checklist.md": "plantillas/release-checklist",
+    "impact-report.md": "plantillas/impact-report",
+    "post-mortem.md": "plantillas/post-mortem",
+    "cycle-close.md": "plantillas/cierre-de-ciclo",
+  },
+  heart: {
+    ...RULES,
+    "audit-an-agent.md": "guias/auditar-a-un-agente",
+    "design-review.md": "guias/design-review",
+    "design-system.md": { titulo: "Design rules an AI can read", partes: [
+      ["sistema-de-diseno", ["## What agentic means", "## Which case are you in", "## What holds in all three cases"]],
+      ["sistema-de-diseno/como-se-escribe-una-decision", ["## First, the whole why", "## The four parts of a rule", "## From the loose phrase to the rule", "## To copy"]],
+      ["sistema-de-diseno/las-cuatro-capas", ["## What a script does"]],
+      ["sistema-de-diseno/revisar-y-corregir", null],
+      ["sistema-de-diseno/quien-hace-que", ["## The split by topic"]],
+    ] },
+    "rubrics.md": { titulo: "Product Design rubrics", partes: [["disciplinas/diseno/escalera-de-carrera-y-rubricas", ["## The four IC levels", "## The six competency dimensions", "## Detailed rubrics", "## Personal Development Plans (PDP)", "## Growing when an agent can do the task"]]] },
+  },
+};
+
+const IDIOMAS = [
+  { plugin: "plugin", content: "content", sitio: SITIO + "#/", skills: SKILLS, zip: "cabeza-tripa-corazon.zip", grafico: "Gráfico",
+    aviso: (de) => `Copia de ${de}. Se genera con herramientas/skills.js: los cambios van en el wiki.` },
+  { plugin: "plugin-en", content: "content/en", sitio: SITIO + "#/en/", skills: SKILLS_EN, zip: "head-guts-heart.zip", grafico: "Drawing",
+    aviso: (de) => `Copy of ${de}. It's generated with herramientas/skills.js: changes go in the wiki.` },
+];
+
 const nivel = (l) => (/^(#+) /.exec(l) || ["", ""])[1].length;
 function seccion(texto, inicio) {
   const ls = texto.split("\n"), i = ls.findIndex((l) => l.startsWith(inicio));
@@ -78,47 +137,52 @@ function seccion(texto, inicio) {
 
 /* Lo que en el sitio es un enlace interno o un gráfico, aquí apunta al sitio.
    Si la página destino también viene en la skill, apunta al archivo de al lado. */
-function limpia(texto, vecinas) {
+function limpia(texto, vecinas, L) {
   return texto
-    .replace(/^\*Sección de .*\*\n+/m, "")
+    .replace(/^\*(Sección de|Section of) .*\*\n+/m, "")
     .replace(/^<!-- \/?plantilla -->\n?/gm, "")
     .replace(/^<!-- \/?tarjetas -->\n?|^!\[\]\(assets\/portadas\/[^)]*\)\n?/gm, "")
-    .replace(/!\[([^\]]*)\]\(assets\/[^)]*\)/g, (_, alt) => `*Gráfico: ${alt}*`)
+    .replace(/!\[([^\]]*)\]\(assets\/[^)]*\)/g, (_, alt) => `*${L.grafico}: ${alt}*`)
     .replace(/<br>/g, " · ")
-    .replace(/\]\(#\/([^)]*)\)/g, (_, id) => vecinas[id.replace(/:.*$/, "")] ? `](${vecinas[id.replace(/:.*$/, "")]})` : `](${SITIO}#/${id})`)
+    .replace(/\]\(#\/([^)]*)\)/g, (_, id) => vecinas[id.replace(/:.*$/, "")] ? `](${vecinas[id.replace(/:.*$/, "")]})` : `](${L.sitio}${id})`)
     .replace(/\n{3,}/g, "\n\n").trim();
 }
 const baja = (t) => t.split("\n").reduce((o, l) => { if (l.startsWith("```")) o.b = !o.b; o.r.push(!o.b && nivel(l) ? "#" + l : l); return o; }, { r: [], b: false }).r.join("\n");
 
-function arma(skill) {
-  const mapa = SKILLS[skill], vecinas = {}, sale = {};
+function arma(L, skill) {
+  const mapa = L.skills[skill], vecinas = {}, sale = {}, pagina = (id) => lee(`${L.content}/${id}.md`);
   for (const [arch, f] of Object.entries(mapa)) if (typeof f === "string") vecinas[f] = arch;
   for (const [arch, f] of Object.entries(mapa)) {
     const de = typeof f === "string" ? [f] : f.partes.map((p) => p[0]);
-    const cuerpo = typeof f === "string" ? lee(`content/${f}.md`)
-      : `# ${f.titulo}\n\n` + f.partes.map(([p, h]) => { const t = lee(`content/${p}.md`); return h ? h.map((x) => seccion(t, x)).join("\n\n") : baja(t); }).join("\n\n");
-    sale[arch] = `<!-- Copia de ${de.map((x) => `content/${x}.md`).join(", ")}. Se genera con herramientas/skills.js: los cambios van en el wiki. -->\n\n${limpia(cuerpo, vecinas)}\n`;
+    const cuerpo = typeof f === "string" ? pagina(f)
+      : `# ${f.titulo}\n\n` + f.partes.map(([p, h]) => { const t = pagina(p); return h ? h.map((x) => seccion(t, x)).join("\n\n") : baja(t); }).join("\n\n");
+    sale[arch] = `<!-- ${L.aviso(de.map((x) => `${L.content}/${x}.md`).join(", "))} -->\n\n${limpia(cuerpo, vecinas, L)}\n`;
   }
   return sale;
 }
 
 const revisa = process.argv.includes("--revisa"); let viejas = 0, total = 0;
-for (const skill of Object.keys(SKILLS)) {
-  const dir = path.join(RAIZ, "plugin/skills", skill, "references"), sale = arma(skill), md = lee(`plugin/skills/${skill}/SKILL.md`);
+const versiones = IDIOMAS.map((L) => JSON.parse(lee(`${L.plugin}/.claude-plugin/plugin.json`)).version);
+if (new Set(versiones).size > 1) { console.error(`✗ Los plugins llevan versiones distintas: ${versiones.join(" y ")}`); viejas++; }
+for (const L of IDIOMAS) for (const skill of Object.keys(L.skills)) {
+  const dir = path.join(RAIZ, L.plugin, "skills", skill, "references"), sale = arma(L, skill), md = lee(`${L.plugin}/skills/${skill}/SKILL.md`);
   for (const r of new Set(md.match(/references\/[\w-]+\.md/g) || [])) if (!sale[r.slice(11)]) { console.error(`✗ ${skill}: SKILL.md cita ${r} y no existe`); viejas++; }
   for (const r of Object.keys(sale)) if (!md.includes(`references/${r}`)) console.warn(`· ${skill}: ${r} no se menciona en SKILL.md`);
   if (!revisa) { fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true }); }
   for (const [arch, t] of Object.entries(sale)) {
     total++; const f = path.join(dir, arch);
     if (!revisa) fs.writeFileSync(f, t);
-    else if (!fs.existsSync(f) || fs.readFileSync(f, "utf8") !== t) { console.error(`✗ Desactualizado: plugin/skills/${skill}/references/${arch}`); viejas++; }
+    else if (!fs.existsSync(f) || fs.readFileSync(f, "utf8") !== t) { console.error(`✗ Desactualizado: ${L.plugin}/skills/${skill}/references/${arch}`); viejas++; }
   }
 }
 if (!revisa && !viejas) {
   const dist = path.join(RAIZ, "dist"); fs.rmSync(dist, { recursive: true, force: true }); fs.mkdirSync(dist);
   const zip = (salida, cwd, que) => execFileSync("zip", ["-qrX", path.join(dist, salida), ...que, "-x", "*.DS_Store"], { cwd });
-  zip("cabeza-tripa-corazon.zip", path.join(RAIZ, "plugin"), ["."]);
-  for (const s of Object.keys(SKILLS)) zip(`${s}.zip`, path.join(RAIZ, "plugin/skills"), [s]);
+  for (const L of IDIOMAS) {
+    zip(L.zip, path.join(RAIZ, L.plugin), ["."]);
+    for (const s of Object.keys(L.skills)) zip(`${s}.zip`, path.join(RAIZ, L.plugin, "skills"), [s]);
+  }
 }
-console.log(viejas ? `\n${viejas} por corregir. Corre: node herramientas/skills.js` : `${total} referencias en ${Object.keys(SKILLS).length} skills. ${revisa ? "Todo al día." : "ZIP listos en dist/."}`);
+const cuantas = IDIOMAS.reduce((n, L) => n + Object.keys(L.skills).length, 0);
+console.log(viejas ? `\n${viejas} por corregir. Corre: node herramientas/skills.js` : `${total} referencias en ${cuantas} skills, en español y en inglés. ${revisa ? "Todo al día." : "ZIP listos en dist/."}`);
 process.exit(viejas ? 1 : 0);

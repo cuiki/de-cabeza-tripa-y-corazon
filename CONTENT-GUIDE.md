@@ -172,26 +172,29 @@ Lee la fuente completa antes de escribir: el artículo o la transcripción. La d
 
 ## El sitio en inglés
 
-En inglés se llama **Head, Guts & Heart**. Cada página traducida es un archivo aparte, con la misma ruta dentro de `content/en/`: la de `content/sistema.md` es `content/en/sistema.md`. Su dirección lleva `en/`: `#/en/sistema`. Mientras una página no esté traducida, en el sitio en inglés se lee en español, con un aviso.
+En inglés se llama **Head, Guts & Heart**. Cada página traducida es un archivo aparte, con la misma ruta dentro de `content/en/`: la de `content/sistema.md` es `content/en/sistema.md`. Su dirección lleva `en/`: `#/en/sistema`.
 
-Para traducir una:
+Todas las páginas están en los dos idiomas. **Si cambias una, cambia las dos.** El inglés no cambia solo; si se te olvida, `node herramientas/enlaces.js` te dice cuáles quedaron atrás. Una página nueva que todavía no se traduce se lee en español dentro del sitio en inglés, con un aviso.
+
+Para traducir una página nueva:
 
 1. Copia el archivo a `content/en/` y tradúcelo completo. Deja los mismos títulos, en el mismo orden: el botón de idioma lleva a la misma sección.
-2. Los enlaces se quedan igual, sin `en/`: `[Evidence Engine](#/evidencia)`. La app les pone el idioma. Si llevan a una sección, usa el título en inglés cuando esa página ya esté traducida.
-3. Si trae gráficos, suma su función y sus textos a `herramientas/graficos_en.py`, córrelo y enlaza el de `assets/graficos/en/`. Si una portada lleva letras en español, como FODA, dibuja la suya en `herramientas/portadas.py`.
-4. Agrega su `id` a `paginas`, en `assets/en.js`. Su nombre ya está en `titulos`.
-5. Corre `node herramientas/enlaces.js --al-dia`. Revisa los enlaces y anota que el inglés ya dice lo mismo que el español.
+2. Los enlaces se quedan igual, sin `en/`: `[Evidence Engine](#/evidencia)`. La app les pone el idioma. Si llevan a una sección, usa su título en inglés.
+3. Si trae gráficos, pon sus textos en `EN`, en `herramientas/graficos_en.py`, córrelo y enlaza el de `assets/graficos/en/`. Si una palabra se dice distinto en un solo gráfico, va en `SOLO`. Si una portada lleva letras en español, como FODA, dibuja la suya en `herramientas/portadas.py`.
+4. En `assets/en.js`, agrega su `id` a `paginas` y su nombre a `titulos`. Si es un atajo a una sección (`va`, en el manifest), agrega a `secciones` cómo empieza ese título en inglés.
+5. Si la usa una skill, corre `node herramientas/skills.js`.
+6. Corre `node herramientas/enlaces.js --al-dia`. Revisa los enlaces y anota que el inglés ya dice lo mismo que el español.
 
-El inglés no cambia solo. Si después corriges una de esas páginas en español, pasa el cambio a la de `content/en/`. Si se te olvida, `node herramientas/enlaces.js` te dice cuáles quedaron atrás.
+En los catálogos, la app lee unas palabras de las tablas. En inglés van así, tal cual: "All" y "Across phases" para "Todas" y "Transversal", "Any" para "Cualquiera", "D3 to D5" para "D3 a D5", "Still to be written:" para "Por escribirse:", y "Research" y "The whole team" para "Investigación" y "Todo el equipo".
 
-Falta un paso antes de traducir Plantillas, Guías, Especialidad y Herramientas: `app.js` lee en sus tablas palabras en español, como "Todas", "Transversal" o "Por escribirse", y hay que enseñarle las de inglés.
+**Las skills también van en los dos idiomas.** Son dos plugins: `plugin/`, con `mesa`, `cabeza`, `tripa` y `corazon`, y `plugin-en/`, con `the-table`, `head`, `guts` y `heart`. Los cuatro `SKILL.md` de cada uno se escriben a mano; si cambias una regla en uno, cámbiala en el otro. Llevan el mismo número de versión.
 
 | En español | En inglés |
 | --- | --- |
 | El sistema · Motor de Evidencia · Marco de Desarrollo · Manuales de Oficio | The system · Evidence Engine · Development Framework · Craft Playbooks |
 | Base compartida, la tortilla · La barra · Especialidad | Shared foundation, the tortilla · The salsa bar · Specialties |
 | La mesa: quién decide qué | The table: who decides what |
-| Voto, votar · con voto | A call, to make the call · needs a call |
+| Voto, votar · con voto · visto bueno | A call, to make the call · needs a call · go-ahead, or sign-off if it's a document |
 | Solo · tuyo · muestra | Solo · yours · sample |
 | Cambio de rumbo · deriva | Change of course · drift |
 | Sigue, se ajusta o se retira | Stays, gets adjusted or gets retired |
@@ -203,10 +206,18 @@ Falta un paso antes de traducir Plantillas, Guías, Especialidad y Herramientas:
 | Directo · D2 ligero · Lanzar para aprender · Exploración completa | Direct · Light D2 · Ship to learn · Full discovery |
 | Control D1 → D2 · punto de control · voto de cierre · votos pendientes | D1 → D2 gate · checkpoint · closing call · pending calls |
 | Dato, hallazgo, aprendizaje · regla del salto · análisis a ciegas | Data, finding, insight · no-skip rule · blind analysis |
+| Repaso · valencia · observables · guion con escenarios · no moderada | Debrief · valence · observables · scripted scenarios · unmoderated |
 | Confirmado, respaldado, direccional, supuesto, simulado | Confirmed, supported, directional, assumed, simulated |
 | PASA / AMBIGUO / NO PASA · Verde / Ámbar / Rojo | PASS / AMBIGUOUS / FAIL · Green / Amber / Red |
-| Revisión previa · observador silencioso · señal de alerta · urgencia | Pre-check · silent observer · red flag · emergency |
-| Administrador · comerciante · puesto · cuota | Manager · vendor · stall · fee |
+| Revisión previa · observador silente · señal de alerta · urgencia | Pre-check · silent observer · red flag · emergency |
+| Célula · gremio · trío · sub-página | Cell · guild · trio · subpage |
+| Retrospectiva de proceso · de resultados | Process Retrospective · Results Retrospective |
+| Agéntico · listo para agentes · valores, intención, mapa, instrucciones | Agentic · agent-ready · values, intent, map, instructions |
+| Niveles, de PD I a Lead PD · Plan de Desarrollo Personal (PDP) · diario de diseño | Levels, from PD I to Lead PD · Personal Development Plan (PDP) · design journal |
+| Pensamiento de Producto · Oficio y Ejecución · Investigación y Evidencia | Product Thinking · Craft and Execution · Research and Evidence |
+| Colaboración e Influencia · IA y Pensamiento de Sistemas · Empuje y Autoconocimiento | Collaboration and Influence · AI and Systems Thinking · Drive and Self-Knowledge |
+| Administrador · comerciante · puesto · cuota · adeudo | Manager · vendor · stall · fee · overdue payment |
+| Mesa directiva · personal del mercado · espacio común | Vendors' board · market staff · shared space |
 
 Suena igual que en español: directo, con contracciones, en inglés de Estados Unidos. Las reglas de "Cómo suena" también aplican, incluidas las rayas y el "no es X, es Y". Se traduce la idea, y un chiste que no pasa se cambia por otro.
 

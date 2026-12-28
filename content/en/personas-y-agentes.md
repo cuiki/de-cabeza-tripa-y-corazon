@@ -130,7 +130,7 @@ The first two are in the [Initiative Spec](#/desarrollo/el-initiative-spec) and 
 ## How to start
 
 1. **Fill in [The table](#/plantillas/la-mesa).** Who makes which call, what the limits are and where the record goes. A small team can do it in one sitting.
-2. **[Take the system to your agents](#/agentes).** It's four skills that carry these rules and the templates. They're written in Spanish for now.
+2. **[Take the system to your agents](#/agentes).** It's four skills that carry these rules and the templates.
 3. **Give an agent a single task to do solo.** Audit all of it the first few times. When you stop finding anything, move on to reviewing a sample and give it the next one.
 
 ## How tested it is and where it comes from
@@ -145,4 +145,4 @@ This is what others have already found, and where it matters here:
 | AI amplifies what the team was already doing, good and bad. More gets delivered, and more breaks too | [DORA 2025 report](https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf), from Google | Rules 6 and 12 |
 | They compared 12 first-click tests with 3,431 people against a model's answers. In 53% of the tasks, the clicks were significantly different | [Kuric, Demcak and Krajcovic, 2026](https://arxiv.org/abs/2605.18302) (preprint) | Rule 9 |
 | Building got cheaper, and taking something to production and keeping it running still costs | [Teresa Torres and Petra Wille](https://www.producttalk.org/delivery-isnt-free-all-things-product-podcast-with-teresa-torres-petra-wille), on their podcast | Rule 12 |
-| People who handed all of the code to AI learned less about what they were using | [Shen and Tamkin, 2026](https://arxiv.org/abs/2601.20245) (preprint) | [Growing when an agent can do the task](#/disciplinas/diseno/escalera-de-carrera-y-rubricas:crecer-cuando-un-agente-puede-hacer-la-tarea) |
+| People who handed all of the code to AI learned less about what they were using | [Shen and Tamkin, 2026](https://arxiv.org/abs/2601.20245) (preprint) | [Growing when an agent can do the task](#/disciplinas/diseno/escalera-de-carrera-y-rubricas:growing-when-an-agent-can-do-the-task) |

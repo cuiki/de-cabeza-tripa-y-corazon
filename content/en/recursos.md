@@ -30,7 +30,7 @@ The seasoning, what you don't learn by filling in a mold: methods, analysis tech
 
 ![](assets/portadas/recurso-agentes.svg)
 
-All of it packed into four skills, so an agent works with the same rules and the same templates you do. They're written in Spanish for now. [How to install them](#/agentes)
+All of it packed into four skills, so an agent works with the same rules and the same templates you do. [How to install them](#/agentes)
 
 <!-- /tarjetas -->
 
@@ -38,11 +38,11 @@ All of it packed into four skills, so an agent works with the same rules and the
 
 | What you're facing | Start with | And go with |
 | --- | --- | --- |
-| You're about to work with agents for the first time | [The table](#/plantillas/la-mesa) | The [mesa](#/agentes) skill |
+| You're about to work with agents for the first time | [The table](#/plantillas/la-mesa) | The [the-table](#/agentes) skill |
 | Someone asked for something and you don't know if it's worth it | [PRD](#/plantillas/prd) | [Prioritize with RICE](#/guias/rice) |
 | There are plenty of ideas and none of them goes first | [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) | [Build the tree, step by step](#/guias/ost-paso-a-paso) |
 | You're going to talk with users | [Research Plan](#/plantillas/plan-de-investigacion) | [Method selection matrix](#/guias/matriz-metodo) |
 | You already have interviews and don't know what they say | [Analysis Strategy](#/plantillas/estrategia-de-analisis) | [Analysis techniques](#/craft/tecnicas-analisis) |
 | You're about to launch | [Release Checklist](#/plantillas/release-checklist) | [Release approval chain](#/guias/cadena-release) |
 | It launched, and it's time to find out if it worked | [Impact Report](#/plantillas/impact-report) | [Cycle Close](#/plantillas/cierre-de-ciclo) |
-| An agent finished a long piece of work | [How to audit an agent's work](#/guias/auditar-a-un-agente) | The [corazon](#/agentes) skill |
+| An agent finished a long piece of work | [How to audit an agent's work](#/guias/auditar-a-un-agente) | The [heart](#/agentes) skill |

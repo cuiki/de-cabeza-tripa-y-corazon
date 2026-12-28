@@ -4,7 +4,7 @@
 
 *Plantilla de investigación (práctica del [Motor de Evidencia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia)) · fases D1 a D3*
 
-Define cómo se van a procesar los datos del estudio. Se escribe apenas termina la ejecución, antes de etiquetar nada. Es un anexo del [Plan de Investigación](plan-de-investigacion.md) y lo escribe PD.
+Define cómo se van a procesar los datos del estudio. Se escribe apenas termina la ejecución, antes de etiquetar nada. Es un anexo del [Plan de Investigación](plan-de-investigacion.md) y la escribe PD.
 
 ## [Nombre del estudio]
 

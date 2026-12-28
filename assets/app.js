@@ -33,7 +33,7 @@
      El inglés está en assets/en.js: los nombres, los textos de la interfaz y la lista de páginas que
      ya se tradujeron, que van en content/en/. Su dirección lleva en/ (#/en/sistema). Una página que
      falta se lee en español, con un aviso arriba. ---- */
-  const X = window.WIKI_EN || { paginas: [], titulos: {}, textos: {} };
+  const X = window.WIKI_EN || { paginas: [], titulos: {}, secciones: {}, textos: {} };
   let EN = false, READ = false;                             // el idioma del sitio, que lo dice la dirección, y el de la página abierta
   const say = (on, es, vals) => { let i = 0; return (on && X.textos[es] || es).replace(/\{\}/g, () => vals[i++]); };
   const txt = (es, ...vals) => say(EN, es, vals), txp = (es, ...vals) => say(READ, es, vals);   // txt: la interfaz. txp: lo que va dentro de la página
@@ -331,10 +331,10 @@
         items.forEach(({ li, tags }) => { li.hidden = !!job && !tags.includes(job); });
         [...bar.children].forEach((b) => b.setAttribute("aria-pressed", b.dataset.uso === job));
         const n = items.filter(({ li }) => !li.hidden).length;
-        count.textContent = n + (n === 1 ? " herramienta" : " herramientas") + (job ? " para " + job.toLowerCase() : "");
+        count.textContent = n + " " + txp(n === 1 ? "herramienta" : "herramientas") + (job ? " " + txp("para") + " " + job.toLowerCase() : "");
       };
       ["", ...jobs].forEach((job) => {
-        const b = bar.appendChild(el("button", "style-body-s-semibold", esc(job || "Todas") + " <span>" + (job ? items.filter(({ tags }) => tags.includes(job)).length : items.length) + "</span>"));
+        const b = bar.appendChild(el("button", "style-body-s-semibold", esc(job || txp("Todas")) + " <span>" + (job ? items.filter(({ tags }) => tags.includes(job)).length : items.length) + "</span>"));
         b.type = "button";
         b.dataset.uso = job;
         b.addEventListener("click", () => { box.classList.add("filtrado"); choose(job); });
@@ -396,10 +396,10 @@
         if (p && !p.textContent.trim()) p.remove();
       }
       if (!people && !c.more.children.length) { c.classList.add("sola"); c.btn.remove(); c.more.remove(); return; }    // todo cabe en la tarjeta
-      const line = people && [...c.more.querySelectorAll(":scope > p")].reverse().find((p) => /^Herramientas:/.test(p.textContent));
+      const line = people && [...c.more.querySelectorAll(":scope > p")].reverse().find((p) => /^(Herramientas|Tools):/.test(p.textContent));
       if (line) {
         const seen = new Set(), list = el("ul", "logos");
-        list.setAttribute("aria-label", "Herramientas");
+        list.setAttribute("aria-label", txp("Herramientas"));
         for (const [t] of line.textContent.matchAll(tools)) {
           if (seen.has(W.logos[t])) continue;
           seen.add(W.logos[t]);
@@ -471,8 +471,10 @@
      tarjeta lleva una portada dibujada (assets/portadas/, con herramientas/portadas.py). ---- */
   const VIEWS = {};                                                 // lo que se escogió sigue ahí al volver de una página
   const NOUNS = { plantillas: ["plantilla", "plantillas"], guias: ["guía", "guías"], craft: ["recurso", "recursos"] };
-  const wall = (craft) => ({ "Investigación": "azul", "Todo el equipo": "ambar" })[craft] || "rosa";     // la parte del sistema de donde sale
+  const wall = (craft) => /^(Investigación|Research)$/.test(craft) ? "azul" : /^(Todo el equipo|The whole team)$/.test(craft) ? "ambar" : "rosa";     // la parte del sistema de donde sale
   const cover = (id) => "assets/portadas/" + id.split("/").pop() + ".svg";
+  /* Lo que se lee en las tablas, en los dos idiomas */
+  const ALL = /^(Todas|Transversal|All|Across phases)$/, ANY = /^(Cualquiera|Any)$/, TODO = /(?:Por escribirse|Still to be written): (.+)$/;
   function placeCatalog(body, page) {
     const mark = [...body.childNodes].find((n) => n.nodeType === 8 && n.data.trim() === "catalogo");
     let tables = mark ? [...body.querySelectorAll(":scope > table")].filter((t) => mark.compareDocumentPosition(t) & 4) : [];
@@ -482,37 +484,37 @@
     const VIEW = VIEWS[page] ||= { mode: "fase", pick: "" }, noun = NOUNS[page] || NOUNS.craft;
     const box = el("div", "catalogo"), bar = box.appendChild(el("div", "cat-barra"));
     const seg = bar.appendChild(el("div", "segmentos")), chips = bar.appendChild(el("div", "filtros"));
-    box.insertBefore(el("h2", "solo-lector", "Catálogo"), bar);
+    box.insertBefore(el("h2", "solo-lector", txp("Catálogo")), bar);
     const count = box.appendChild(el("p", "cuenta style-body-s"));
     const list = box.appendChild(el("ul")), note = box.appendChild(el("div", "cat-nota"));
     count.setAttribute("role", "status");
-    [seg, chips].forEach((x, i) => { x.setAttribute("role", "group"); x.setAttribute("aria-label", ["Ordenar por", "Mostrar"][i]); });
+    [seg, chips].forEach((x, i) => { x.setAttribute("role", "group"); x.setAttribute("aria-label", txp(["Ordenar por", "Mostrar"][i])); });
 
     // disciplina: su nombre, sus plantillas y lo que falta por escribir
     const crafts = single ? [...new Set([...tables[0].tBodies[0].rows].map((x) => x.cells[2].textContent.trim()))].map((name) => ({
       name, ids: [...tables[0].tBodies[0].rows].filter((x) => x.cells[2].textContent.trim() === name).map((x) => idOf(x.querySelector("a").hash)),
     })) : [...tables[1].tBodies[0].rows].map(({ cells: [name, all] }) => ({
       name: name.textContent.split(" (")[0].trim(), ids: [...all.querySelectorAll("a")].map((a) => idOf(a.hash)),
-      falta: (/Por escribirse: (.+)$/.exec(all.textContent.trim()) || [])[1],
+      falta: (TODO.exec(all.textContent.trim()) || [])[1],
     }));
     const craftOf = (id) => (crafts.find((c) => c.ids.includes(id)) || { name: "" }).name;
-    const PHASES = ["D1", "D2", "D3", "D4", "D5"], names = { D1: "D1 · Descubrir", D2: "D2 · Diseñar", D3: "D3 · Desarrollar", D4: "D4 · Desplegar", D5: "D5 · Demostrar" };
+    const PHASES = ["D1", "D2", "D3", "D4", "D5"], names = Object.fromEntries(["D1 · Descubrir", "D2 · Diseñar", "D3 · Desarrollar", "D4 · Desplegar", "D5 · Demostrar"].map((x) => [x.slice(0, 2), txp(x)]));
     const cards = [...tables[0].tBodies[0].rows].map((row, n) => {
       const [phase, name, what] = single ? [1, 0, 3].map((i) => row.cells[i]) : row.cells, id = idOf(name.querySelector("a").hash), craft = craftOf(id);
       const text = phase.textContent.trim(), [from, to] = text.match(/D\d/g) || [];
       if (/^D\d · .+$/.test(text)) names[from] = text;
-      const phases = text === "Todas" || text === "Transversal" ? PHASES : !from ? [text] : / a /.test(text) ? PHASES.slice(PHASES.indexOf(from), PHASES.indexOf(to) + 1) : [from, to].filter(Boolean);
+      const phases = ALL.test(text) ? PHASES : !from ? [text] : / (a|to) /.test(text) ? PHASES.slice(PHASES.indexOf(from), PHASES.indexOf(to) + 1) : [from, to].filter(Boolean);
       const li = list.appendChild(el("li", "de-" + wall(craft)));
       const pared = li.appendChild(el("div", "muro", single ? '<div class="portada" aria-hidden="true"></div>' : '<div class="hoja" aria-hidden="true"><div class="hoja-in md"></div></div>'));
-      const tag = carry(phase, el("p", "cat-tag style-body-s", esc({ Todas: "Todas las fases", Transversal: "Todas las fases", Cualquiera: "Cualquier fase" }[text] || text)));
+      const tag = carry(phase, el("p", "cat-tag style-body-s", esc(ALL.test(text) ? txp("Todas las fases") : ANY.test(text) ? txp("Cualquier fase") : text)));
       li.append(tag, carry(name, el("h3", null, name.innerHTML)), carry(what, el("p", "cat-para style-body-s", what.innerHTML)));
       pared.firstElementChild.inert = true;
       return { li, id, n, phases, craft, tag, tagText: tag.textContent, pared, order: crafts.findIndex((c) => c.name === craft) * 100 + n };
     });
 
     const groups = () => VIEW.mode === "fase"
-      ? [...new Set(cards.flatMap((c) => c.phases))].sort((a, b) => rank(a) - rank(b)).map((p) => ({ name: p === "Cualquiera" ? "Cualquier fase" : names[p] || p, test: (c) => c.phases.includes(p), key: p }))
-      : crafts.map((c) => ({ name: c.name, test: (x) => x.craft === c.name, key: c.name, falta: c.falta }));
+      ? [...new Set(cards.flatMap((c) => c.phases))].sort((a, b) => rank(a) - rank(b)).map((p, i) => ({ name: ANY.test(p) ? txp("Cualquier fase") : names[p] || p, test: (c) => c.phases.includes(p), key: "f" + i }))
+      : crafts.map((c, i) => ({ name: c.name, test: (x) => x.craft === c.name, key: "d" + i, falta: c.falta }));     // la clave es el lugar, para que el filtro siga puesto al cambiar de idioma
     const first = {}; cards.forEach((c) => c.phases.forEach((p) => first[p] ??= PHASES.includes(p) ? 10 + PHASES.indexOf(p) : c.n < 2 ? c.n : 20 + c.n));
     const rank = (p) => first[p];
 
@@ -528,9 +530,9 @@
       [...seg.children].forEach((b) => b.setAttribute("aria-pressed", b.dataset.modo === VIEW.mode));
       [...chips.children].forEach((b) => b.setAttribute("aria-pressed", b.dataset.uso === VIEW.pick));
       const n = cards.filter((c) => !c.li.hidden).length;
-      count.textContent = n + " " + noun[n === 1 ? 0 : 1];
+      count.textContent = n + " " + txp(noun[n === 1 ? 0 : 1]);
       count.hidden = !n;
-      note.innerHTML = g && g.falta ? '<p class="style-body-m-semibold">Por escribirse: ' + esc(g.falta) + '</p><p class="style-body-m">Si este es tu oficio y quieres escribirla, búscame.</p>' + contact("Quiero contribuir: " + noun[1] + " de " + g.name) : "";
+      note.innerHTML = g && g.falta ? '<p class="style-body-m-semibold">' + txp("Por escribirse: {}", esc(g.falta)) + '</p><p class="style-body-m">' + txp("Si este es tu oficio y quieres escribirla, búscame.") + "</p>" + contact(txp("Quiero contribuir: {} de {}", txp(noun[1]), g.name)) : "";
       if (!was.size && !animate) return;
       cards.forEach((c) => {                                       // cada tarjeta viaja de donde estaba a donde queda
         if (c.li.hidden || calm.matches) return;
@@ -543,7 +545,7 @@
     };
     const fill = () => {
       chips.innerHTML = "";
-      [{ name: "Todas", key: "", test: () => true }, ...groups()].forEach((g) => {
+      [{ name: txp("Todas"), key: "", test: () => true }, ...groups()].forEach((g) => {
         const b = chips.appendChild(el("button", "style-body-s-semibold", esc(g.name) + " <span>" + cards.filter(g.test).length + "</span>"));
         b.type = "button";
         b.dataset.uso = g.key;
@@ -552,7 +554,7 @@
     };
     const up = () => { const y = box.getBoundingClientRect().top; if (y < 0) scrollBy(0, y - $(".topbar").offsetHeight - $("#crumbbar").offsetHeight); };   // con la barra fija arriba, el filtro enseña desde la primera
     [["fase", "Por fase"], ["disciplina", "Por disciplina"]].forEach(([mode, name]) => {
-      const b = seg.appendChild(el("button", "style-body-s-semibold", name));
+      const b = seg.appendChild(el("button", "style-body-s-semibold", txp(name)));
       b.type = "button";
       b.dataset.modo = mode;
       b.addEventListener("click", () => { if (VIEW.mode === mode) return; VIEW.mode = mode; VIEW.pick = ""; fill(); show(true); up(); });
@@ -574,17 +576,18 @@
         if (tpl) {
           const b = c.pared.appendChild(el("button", "cat-copiar", iconSwap("ph-copy", "ph-check")));
           b.type = "button";
-          b.title = "Copiar plantilla";
-          b.setAttribute("aria-label", "Copiar plantilla: " + BY_ID[c.id].title);
+          const name = nameOf(BY_ID[c.id]), label = txp("Copiar plantilla"), done = txp("Copiada. Pégala en tu documento");
+          b.title = label;
+          b.setAttribute("aria-label", label + ": " + name);
           let back;
           b.addEventListener("click", async () => {
             clearTimeout(back);
-            try { await copyTemplate(tpl); b.firstElementChild.dataset.state = "b"; b.title = "Copiada. Pégala en tu documento"; count.hidden = false; count.textContent = BY_ID[c.id].title + ": copiada. Pégala en tu documento"; }
-            catch (e) { count.textContent = "Tu navegador no dejó copiar"; }
-            back = setTimeout(() => { b.firstElementChild.dataset.state = "a"; b.title = "Copiar plantilla"; show(false); }, 3500);
+            try { await copyTemplate(tpl); b.firstElementChild.dataset.state = "b"; b.title = done; count.hidden = false; count.textContent = name + ". " + done; }
+            catch (e) { count.textContent = txp("Tu navegador no dejó copiar"); }
+            back = setTimeout(() => { b.firstElementChild.dataset.state = "a"; b.title = label; show(false); }, 3500);
           });
         }
-      } catch (e) { sheet.firstElementChild.innerHTML = '<p class="hoja-titulo">' + esc(BY_ID[c.id].title) + "</p>"; }
+      } catch (e) { sheet.firstElementChild.innerHTML = '<p class="hoja-titulo">' + esc(nameOf(BY_ID[c.id])) + "</p>"; }
       sheet.classList.add("lista");
     };
     const near = new IntersectionObserver((l) => l.forEach((x) => { if (x.isIntersecting) { near.unobserve(x.target); draw(cards.find((c) => c.li === x.target)); } }), { rootMargin: "500px" });
@@ -602,7 +605,7 @@
     if (!res.ok) throw res.status;
     const art = !tpl && /\((assets\/graficos\/[^)]+)\)/.exec(md);
     if (art) { page.innerHTML = await getGraphic(art[1]); page.classList.add("con-grafico"); return tpl; }
-    page.innerHTML = renderMarkdown(tpl ? tpl.rich ? tpl.text.replace(/^# .+\n+/, "") : tpl.text : md);
+    page.innerHTML = renderMarkdown(tpl ? tpl.rich ? tpl.text.replace(/^# .+\n+/, "") : tpl.text.replace(/<(?!!--)/g, "&lt;") : md);     // ahí <esto> es un hueco por llenar, no HTML: <title> se comía la hoja
     [...page.children].slice(16).forEach((n) => n.remove());
     page.prepend(el("p", "hoja-titulo", esc(nameOf(BY_ID[id]))));
     applyType(page, id);
@@ -706,7 +709,7 @@
       markOverflow();
     } catch (e) {
       console.error("No se pudo dibujar un diagrama", e);
-      nodes.forEach((n) => { if (!n.dataset.processed) n.replaceWith(el("p", "none style-body-s", "El diagrama no cargó. Vuelve a abrir la página con conexión.")); });
+      nodes.forEach((n) => { if (!n.dataset.processed) n.replaceWith(el("p", "none style-body-s", txp("El diagrama no cargó. Vuelve a abrir la página con conexión."))); });
     }
   }
 
@@ -770,7 +773,7 @@
     const sec = sectionOf(location.hash);
     if (sec && !pending && !(history.state && history.state.y)) pending = { id, slug: sec };
     if (node && node.va) {                       // el recurso vive en una sección de otra página
-      pending = { id: node.va[0], text: node.va[1] };
+      pending = { id: node.va[0], text: EN && hasEn(node.va[0]) && X.secciones[id] || node.va[1] };
       return location.replace(url(node.va[0]));
     }
     busy = true;
@@ -1104,9 +1107,8 @@
   function placeInvite(body, node) {
     if (node.estado === "inactivo") {
       const call = el("div", "invite",
-        '<p class="style-body-m-semibold">Falta quien lo complete</p>' +
-        '<p class="style-body-m">Si este es tu oficio y quieres escribir lo que falta, búscame.</p>' +
-        contact("Quiero contribuir: " + node.title));
+        '<p class="style-body-m-semibold">' + txp("Falta quien lo complete") + '</p><p class="style-body-m">' +
+        txp("Si este es tu oficio y quieres escribir lo que falta, búscame.") + "</p>" + contact(txp("Quiero contribuir: {}", nameOf(node))));
       (body.querySelector("h1 + .meta") || body.querySelector("h1")).after(call);
     }
   }
@@ -1333,12 +1335,13 @@
   }
 
   let pending = null;       // encabezado al que se llega desde un resultado o un atajo
+  const headsOf = (root) => [...root.querySelectorAll("h1, h2, h3, h4, h5, h6")].filter((h) => !h.closest("[inert]"));     // sin los de las hojas en chico de un catálogo
   function goToHeading(body, drawn) {
     const p = pending;
     pending = null;
     if (!p || p.id !== routeOf()) return false;
-    const heads = [...body.querySelectorAll("h1, h2, h3, h4, h5, h6")];
-    const h = p.slug ? heads.find((x) => slug(x.textContent) === p.slug) : p.text ? heads.find((x) => x.textContent.startsWith(p.text)) : heads[p.n];
+    const heads = headsOf(body), named = p.head && heads.filter((x) => slug(x.textContent) === slug(p.head));     // en un catálogo, el número no basta: las tarjetas también llevan título
+    const h = p.slug ? heads.find((x) => slug(x.textContent) === p.slug) : p.text ? heads.find((x) => x.textContent.startsWith(p.text)) : !named || !named.length || named.includes(heads[p.n]) ? heads[p.n] : named[0];
     if (!h || h === heads[0]) return false;
     if (!p.quiet) h.closest(".persona")?.dispatchEvent(new Event("abrir"));
     const go = () => h.scrollIntoView();
@@ -1438,7 +1441,7 @@
         where: [place(s.node), s.head && nameOf(s.node)].filter(Boolean).join(" / "),
         text: snippet(s, terms),
         act: (e) => {
-          pending = { id: s.node.id, n: s.n };
+          pending = { id: s.node.id, n: s.n, head: s.head };
           if (routeOf() === s.node.id) { e.preventDefault(); if (!goToHeading($("#content .md"))) window.scrollTo(0, 0); }
         },
       });
@@ -1573,7 +1576,7 @@
       try { localStorage.setItem("idioma", EN ? "es" : "en"); } catch (x) { /* sin almacenamiento */ }
       const land = $("#content > .land"), spot = land && scrollY > 0 && spotOf(land);
       if (land) { if (spot) pending = { id: HOME, spot }; return; }
-      const heads = [...document.querySelectorAll("#content .md :is(h1, h2, h3, h4, h5, h6)")], n = heads.filter((h) => h.getBoundingClientRect().top < 180).length - 1;
+      const md = $("#content .md"), heads = md ? headsOf(md) : [], n = heads.filter((h) => h.getBoundingClientRect().top < 180).length - 1;
       if (n > 0) pending = { id: routeOf(), n, quiet: true };      // sin abrir la tarjeta que estaba a la vista
     });
   }

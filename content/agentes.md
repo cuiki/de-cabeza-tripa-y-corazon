@@ -13,6 +13,8 @@ Todo este wiki también está empacado para que lo lean tus agentes. Son cuatro 
 
 Empieza por **mesa**. Las otras tres funcionan sin ella y trabajan mejor cuando ya existe.
 
+También están en inglés, con sus nombres en inglés. Cómo se instalan esas está en [esta misma página, en inglés](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/agentes).
+
 ## Cómo se instalan
 
 ### En Claude, en la web o en la computadora
@@ -34,10 +36,10 @@ Si la cuenta es de tu empresa, puede que esa opción la tenga que activar quien 
 
 ### En Codex, Grok Build (antes Cursor) y otros agentes
 
-Con [skills.sh](https://skills.sh). Te pregunta cuáles quieres y en qué agentes:
+Con [skills.sh](https://skills.sh). Te pregunta en qué agentes las quieres:
 
 ```
-npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g
+npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g --skill mesa cabeza tripa corazon
 ```
 
 ### Sin instalar nada

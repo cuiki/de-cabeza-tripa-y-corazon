@@ -118,7 +118,7 @@ The uncontrolled growth of an initiative's requirements once it's already starte
 
 ## What it's called in Spanish
 
-This system was written in Spanish first, and part of the site still is. If you work with a team in Spanish, or you open one of those pages, this is how everything is called there:
+This system was written in Spanish first, and the whole site is also in that language. If you work with a team in Spanish, this is what everything is called there:
 
 | Here | In Spanish |
 | --- | --- |

@@ -12,6 +12,10 @@ window.WIKI_EN = {
     "inicio", "sistema", "base-compartida", "personas-y-agentes", "plantillas/la-mesa", "recursos", "acerca",
     "evidencia", "evidencia/fundamentos", "evidencia/tipos-de-research", "evidencia/anatomia-del-plan-de-investigacion", "evidencia/metodos-disponibles", "evidencia/ejecucion", "evidencia/analisis", "evidencia/comunicacion", "evidencia/estandares-de-calidad", "evidencia/anti-patrones-y-red-flags", "evidencia/stack-de-herramientas", "evidencia/conexion-con-el-marco-de-desarrollo", "evidencia/plantillas", "evidencia/recursos-y-referencias", "evidencia/glosario",
     "desarrollo", "desarrollo/el-mindset-dual-track-agile", "desarrollo/la-jerarquia-de-metricas", "desarrollo/la-cadencia-sprint-cooldown", "desarrollo/el-ciclo-de-las-5ds", "desarrollo/la-bifurcacion-discovery-vs-delivery", "desarrollo/el-initiative-spec", "desarrollo/tipos-de-requerimientos-y-separacion-de-dominios", "desarrollo/matriz-de-responsabilidades-raci-por-fase", "desarrollo/mecanismos-de-validacion-y-control", "desarrollo/responsabilidad", "desarrollo/protocolos-de-memoria-tecnica", "desarrollo/red-flags", "desarrollo/protocolo-de-urgencias", "desarrollo/glosario-operativo",
+    "agentes", "plantillas", "plantillas/initiative-spec", "plantillas/opportunity-solution-tree", "plantillas/prd", "plantillas/product-design-brief", "plantillas/plan-de-investigacion", "plantillas/research-brief", "plantillas/notas-de-sesion", "plantillas/debrief-sintesis", "plantillas/estrategia-de-analisis", "plantillas/reporte-de-hallazgos", "plantillas/product-design-spec", "plantillas/rfc", "plantillas/spec-ingenieria", "plantillas/adr", "plantillas/pull-request", "plantillas/diario-de-trabajo", "plantillas/design-review-deck", "plantillas/release-checklist", "plantillas/impact-report", "plantillas/post-mortem", "plantillas/cierre-de-ciclo", "plantillas/probing-questions", "plantillas/guia-de-discusion", "plantillas/script-usabilidad", "plantillas/preguntas-dashboard",
+    "guias", "guias/auditar-a-un-agente", "guias/design-review", "guias/design-debt-review", "guias/design-critique", "guias/git-pr-changelog", "craft", "craft/workflows-de-diseno", "craft/ui-motion-microcopy", "craft/biblioteca-recursos",
+    "sistema-de-diseno", "sistema-de-diseno/como-se-escribe-una-decision", "sistema-de-diseno/las-cuatro-capas", "sistema-de-diseno/empezar-de-cero", "sistema-de-diseno/ponerlo-al-dia", "sistema-de-diseno/volverlo-agentico", "sistema-de-diseno/revisar-y-corregir", "sistema-de-diseno/quien-hace-que", "sistema-de-diseno/que-tan-probado-esta",
+    "disciplinas", "disciplinas/diseno", "disciplinas/diseno/filosofia-y-principios", "disciplinas/diseno/el-metodo-de-diseno-de-producto", "disciplinas/diseno/stack-de-herramientas", "disciplinas/diseno/papel-en-el-sistema-de-diseno", "disciplinas/diseno/escalera-de-carrera-y-rubricas", "disciplinas/diseno/reclutamiento", "disciplinas/diseno/cultura-y-liderazgo", "disciplinas/diseno/metricas", "disciplinas/diseno/roadmap-de-implementacion-del-playbook", "disciplinas/diseno/plantillas-guias-y-anexos", "disciplinas/diseno/glosario", "disciplinas/ingenieria", "disciplinas/producto", "disciplinas/growth-data", "disciplinas/soporte",
   ],
   titulos: {
     "inicio": "Home",
@@ -125,6 +129,17 @@ window.WIKI_EN = {
     "craft/biblioteca-recursos": "Resource library",
     "acerca": ["About this system", "About"],
   },
+  // los atajos que llevan a una sección de otra página: cómo empieza su título en inglés. enlaces.js los revisa
+  secciones: {
+    "guias/ost-paso-a-paso": "How to build the tree",
+    "guias/rice": "How do you use the RICE score",
+    "guias/cadena-release": "Approval chain",
+    "guias/anti-bias": "Bias checklist",
+    "guias/analisis-ciegas": "Blind analysis",
+    "guias/matriz-metodo": "Decision matrix: how to choose a method",
+    "craft/catalogo-metodos": "Catalog of methods",
+    "craft/tecnicas-analisis": "Available analysis techniques",
+  },
   textos: {
     // nombre del sitio y menú de arriba
     "Cabeza, Tripa y Corazón": "Head, Guts & Heart", "Cabeza": "Head", "Tripa": "Guts", "y": "&", "Corazón": "Heart", "Producto": "Product",
@@ -152,6 +167,14 @@ window.WIKI_EN = {
     "Copiar la página completa": "Copy the whole page", "Página copiada": "Page copied", "Ver en Markdown": "View as Markdown", "Abrir en Claude": "Open in Claude", "Abrir en ChatGPT": "Open in ChatGPT",
     "Fuente: {}": "Source: {}", "Lee {} y ayúdame a usarlo con mi equipo. Empieza por preguntarme lo que necesites saber.": "Read {} and help me use it with my team. Start by asking me whatever you need to know.",
     "Plantilla": "Template", "Ver cómo trabaja": "See how they work", "Ver completo": "See it all",
+    // catálogos y fichas
+    "Catálogo": "Catalog", "Ordenar por": "Sort by", "Mostrar": "Show", "Por fase": "By phase", "Por disciplina": "By discipline", "Todas": "All", "Todas las fases": "All phases", "Cualquier fase": "Any phase",
+    "D1 · Descubrir": "D1 · Discover", "D2 · Diseñar": "D2 · Design", "D3 · Desarrollar": "D3 · Develop", "D4 · Desplegar": "D4 · Deploy", "D5 · Demostrar": "D5 · Demonstrate",
+    "plantilla": "template", "plantillas": "templates", "guía": "guide", "guías": "guides", "recurso": "resource", "recursos": "resources", "herramienta": "tool", "herramientas": "tools", "para": "to", "Herramientas": "Tools",
+    "Por escribirse: {}": "Still to be written: {}", "Si este es tu oficio y quieres escribirla, búscame.": "If this is your craft and you'd like to write it, get in touch.",
+    "Falta quien lo complete": "This one needs someone to finish it", "Si este es tu oficio y quieres escribir lo que falta, búscame.": "If this is your craft and you'd like to write what's missing, get in touch.",
+    "Quiero contribuir: {}": "I'd like to contribute: {}", "Quiero contribuir: {} de {}": "I'd like to contribute: {} for {}",
+    "El diagrama no cargó. Vuelve a abrir la página con conexión.": "The diagram didn't load. Open the page again when you're online.",
     // contacto y pie
     "Abre un tema en GitHub": "Open an issue on GitHub", "Pie de página": "Footer", "Evidencia": "Evidence", "Desarrollo": "Development", "Disciplinas": "Disciplines", "Base compartida": "Shared foundation",
     "Para tus agentes": "For your agents", "Plantillas": "Templates", "Guías de proceso": "Process guides", "Especialidad": "Specialties", "El proyecto": "The project", "Licencia": "License", "Contribuir": "Contribute", "Escríbeme": "Write to me",

@@ -200,7 +200,7 @@ _Cómo se conducen: [Cómo llevar una revisión de diseño](#/guias/design-revie
 
 ## D4 · Desplegar
 
-El contenido es la [Lista de Lanzamiento](#/plantillas/release-checklist). Si la iniciativa sale por etapas, se llena uno por etapa.
+El contenido es la [Lista de Lanzamiento](#/plantillas/release-checklist). Si la iniciativa sale por etapas, se llena una por etapa.
 
 ## D5 · Demostrar
 

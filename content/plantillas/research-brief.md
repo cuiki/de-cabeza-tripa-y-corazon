@@ -2,7 +2,7 @@
 
 *Plantilla de investigación (práctica del [Motor de Evidencia](#/evidencia)) · fases D1 a D3*
 
-Es el anexo operativo del [Plan de Investigación](#/plantillas/plan-de-investigacion): hipótesis, observables, guion y escenarios. Se hace una por cada prueba y lo escribe PD.
+Es el anexo operativo del [Plan de Investigación](#/plantillas/plan-de-investigacion): hipótesis, observables, guion y escenarios. Se hace una por cada prueba y la escribe PD.
 
 <!-- plantilla -->
 
@@ -22,7 +22,7 @@ Es el anexo operativo del [Plan de Investigación](#/plantillas/plan-de-investig
 | Anexa a | [Especificación de Iniciativa](#/desarrollo/el-initiative-spec) D[#] · [Sub-página] |
 | Versión | [v1.0 · Borrador / v1.0 · Lista] |
 
-> **Cómo se usa.** El facilitador lo imprime o lo tiene en pantalla durante cada sesión. Lo más importante es el guion de la sesión, con sus escenarios; lo demás es contexto. No se lee tal cual: es la red de seguridad para cuando te atoras.
+> **Cómo se usa.** El facilitador la imprime o la tiene en pantalla durante cada sesión. Lo más importante es el guion de la sesión, con sus escenarios; lo demás es contexto. No se lee tal cual: es la red de seguridad para cuando te atoras.
 
 ### Contexto rápido
 

@@ -107,7 +107,7 @@ Si hubo desviaciones significativas del Plan original, mencionarlas aquí.]
 
 #### Validez de los datos
 
-Responde tres preguntas y sé específico con los límites. El lector confía más en un estudio cuyos límites conoce que en uno que parece esconder algo.
+Responde cuatro preguntas y sé específico con los límites. El lector confía más en un estudio cuyos límites conoce que en uno que parece esconder algo.
 
 - **¿La muestra es representativa?** Comparar la composición real contra las cuotas planeadas en la Ficha de Prueba. Si hubo desbalances (ej. menos prospectos de los planeados), declararlo.
 - **¿Qué tan firme es cada hallazgo principal?** Confirmado, respaldado o direccional. Las definiciones están en [Análisis](#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos).
@@ -211,7 +211,7 @@ _Se llena al terminar la sesión de presentación._
 
 - **Grabaciones:** [enlace a carpeta]
 - **Transcripciones:** [enlace]
-- **Plantilla de notas finalizada:** [enlace al Sheets con observaciones taggeadas]
+- **Plantilla de notas finalizada:** [enlace al Sheets con observaciones etiquetadas]
 - **[Plan de Investigación](#/plantillas/plan-de-investigacion):** [enlace]
 - **[Ficha de Prueba](#/plantillas/research-brief):** [enlace]
 - **Consentimientos firmados:** [enlace, solo accesible para responsable del estudio]

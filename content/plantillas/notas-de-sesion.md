@@ -26,7 +26,7 @@ Una hoja por sesión moderada. El observador captura en vivo lo que pasa, y al t
 - [ ] Grabación habilitada (audio + pantalla)
 - [ ] Guion de la Ficha de Prueba revisado
 - [ ] Consentimiento confirmado por escrito
-- [ ] Backup de invitación enviado (24h y 1h antes)
+- [ ] Recordatorio enviado (24h y 1h antes)
 
 ### Bloque 1 · Calentamiento (00:00 a 00:[XX])
 

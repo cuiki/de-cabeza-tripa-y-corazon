@@ -72,7 +72,7 @@ _Es más específica que la hipótesis de valor del PRD. Se conecta con las apue
 | P1 | [Nombre] | [Decisión concreta que dispara] |
 | P2 | [...] | [...] |
 
-### Tensiones y costos y beneficios conocidos
+### Tensiones, costos y beneficios conocidos
 
 [Tensiones entre apuestas, principios o restricciones del PRD. Decisiones que el diseñador va a tener que tomar.]
 

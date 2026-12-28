@@ -102,8 +102,8 @@ _Muchas veces esto ya salió en las preguntas de contexto. Profundiza solo si ha
 
 #### Familiaridad con métricas de negocio
 
-- ¿Qué métricas trackeas hoy? ¿Por qué son importantes para ti?
-- ¿Cómo decides qué métricas trackear?
+- ¿Qué métricas sigues hoy? ¿Por qué son importantes para ti?
+- ¿Cómo decides qué métricas seguir?
 - ¿Sabes de otras métricas que tus colegas administradores usen y tú no?
 
 #### Familiaridad con terminología y acrónimos del sector
@@ -151,7 +151,7 @@ Para ellos, lo ideal es un tablero de solo lectura y mensual, con evidencia de l
 ### Consejos para sintetizar la investigación del tablero
 
 1. **Prioriza preguntas de "decisión" sobre preguntas de "preferencia".** "¿Qué te llevaría a tomar acción?" te sirve más que "¿qué color te gusta más?".
-2. **Detecta el dato que la persona no menciona.** Si la administradora habla 30 minutos y nunca menciona el adeudo, puede que no lo trackee o que lo dé por hecho. Las dos cosas te dicen algo.
+2. **Detecta el dato que la persona no menciona.** Si la administradora habla 30 minutos y nunca menciona el adeudo, puede que no lo siga o que lo dé por hecho. Las dos cosas te dicen algo.
 3. **Diferencia "lo que pide" de "lo que necesita".** Un administrador puede pedir "ver todas las métricas" cuando le bastan las 3 con las que decide la semana.
 4. **Cuenta widgets, no campos.** Si la persona menciona 12 widgets distintos, probablemente solo 4 son críticos. Pregunta _"si tuvieras que borrar la mitad, ¿cuáles te quedarías?"_.
 

@@ -264,9 +264,9 @@ Sirve cuando varias iniciativas compiten por el mismo carril. El árbol dice qu�
 
 | Variable | Qué mide | Escala |
 | --- | --- | --- |
-| Alcance | ¿A cuántas cuentas activas impacta directamente? | 1 a 10 (1 = menos de 50 cuentas y 10 = más de 1,000 cuentas) |
-| Impacto | ¿Qué tanto mueve la Métrica Norte? | 1 a 10 (1 = mejora interna sin impacto en NSM y 10 = genera o retiene cuentas directamente) |
-| Confianza | ¿Qué tan seguros estamos de esa estimación? | 0.5 = corazonada sin evidencia y 1.0 = algunos datos o comentarios y 2.0 = experimento o datos cuantitativos |
+| Alcance | ¿A cuántas cuentas activas impacta directamente? | 1 a 10 (1 = menos de 50 cuentas; 10 = más de 1,000 cuentas) |
+| Impacto | ¿Qué tanto mueve la Métrica Norte? | 1 a 10 (1 = mejora interna sin impacto en NSM; 10 = genera o retiene cuentas directamente) |
+| Confianza | ¿Qué tan seguros estamos de esa estimación? | 0.5 = corazonada sin evidencia; 1.0 = algunos datos o comentarios; 2.0 = experimento o datos cuantitativos |
 | Esfuerzo | ¿Cuánto tiempo de tu gente pide, desde la primera decisión hasta sostenerlo un trimestre? | 1 = hasta un día · 2 = una semana · 3 = dos semanas · 4 = un mes · 5 = más de un mes |
 
 **Esfuerzo cuenta horas de personas.** Con agentes, construir puede tomar una tarde, y la iniciativa todavía pide decidir, revisar, explicarle a la gente, dar soporte y arreglar lo que falle. Eso es lo que se te acaba. Las horas que trabaja un agente no entran en la cuenta.

@@ -2,7 +2,7 @@
 
 Un sistema para que personas y agentes construyan producto en la misma mesa: qué se lanza, qué se investiga antes, qué se queda fuera y quién lo decide. Está publicado como wiki: <https://cuiki.github.io/de-cabeza-tripa-y-corazon/>
 
-*In English it's called [Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en). The home page, the pages that explain the system, the Evidence Engine and the Development Framework are translated; the rest is on its way.*
+*In English it's called [Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en). The whole site is in both languages, and so are the skills: `the-table`, `head`, `guts` and `heart`. [How to install them](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/agentes).*
 
 ## Llévalo a tus agentes
 
@@ -16,7 +16,9 @@ Son cuatro skills con las mismas reglas y plantillas del wiki: `mesa`, `cabeza`,
   /plugin install cabeza-tripa-corazon@de-cabeza-tripa-y-corazon
   ```
 
-- **Codex, Grok Build (antes Cursor) y otros:** `npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g`
+- **Codex, Grok Build (antes Cursor) y otros:** `npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g --skill mesa cabeza tripa corazon`
+
+Las mismas cuatro están en inglés en otro plugin, `head-guts-heart`. Instala un solo idioma por agente.
 
 Hace equipo con [Fiel](https://github.com/cuiki/fiel), que guarda las decisiones y el contexto de cada proyecto.
 
@@ -79,14 +81,15 @@ assets/
   escenas/              la mesa y la barra vistas desde arriba, en SVG
   brocha/               el color pintado sobre el nombre de la portada
 content/                una página por archivo .md; la portada es inicio.html
-content/en/             las páginas que ya están en inglés, con la misma ruta
+content/en/             las mismas páginas, en inglés, con la misma ruta
 plugin/                 el plugin con las cuatro skills
+plugin-en/              el mismo plugin, en inglés
   skills/*/SKILL.md     se escriben a mano
   skills/*/references/  se generan desde content/; no se editan aquí
-.claude-plugin/         lo que lee Claude Code para encontrar el plugin
-dist/                   los ZIP para subir a Claude
+.claude-plugin/         lo que lee Claude Code para encontrar los dos plugins
+dist/                   los ZIP para subir a Claude, en los dos idiomas
 herramientas/
-  skills.js             arma las referencias de las skills y los ZIP
+  skills.js             arma las referencias de las skills y los ZIP, en los dos idiomas
   trazo.py              el trazo: la línea, los colores, el brillo y la sombra de todos los dibujos
   piezas.py             cada pieza dibujada con ese trazo; de aquí toman todos los que siguen
   logo.py               genera el logo en todas sus versiones
@@ -108,8 +111,8 @@ Mermaid es lo único que viene de fuera (jsDelivr) y solo se carga si una págin
 
 ## Cambiar algo
 
-- **Un texto:** usa el editor o cambia su `.md` en `content/`. Si la página ya está en inglés, cambia también la de `content/en/`. La forma de escribir está en [CONTENT-GUIDE.md](CONTENT-GUIDE.md).
-- **Una regla o una plantilla que usan las skills:** cámbiala en `content/` y corre `node herramientas/skills.js`. Sube la versión en `plugin/.claude-plugin/plugin.json`.
+- **Un texto:** usa el editor o cambia su `.md` en `content/`, y pasa el cambio a la misma página de `content/en/`. La forma de escribir está en [CONTENT-GUIDE.md](CONTENT-GUIDE.md).
+- **Una regla o una plantilla que usan las skills:** cámbiala en `content/` y en `content/en/`, y corre `node herramientas/skills.js`. Sube la versión en los dos `plugin.json`, el de `plugin/` y el de `plugin-en/`.
 - **La portada:** edita `content/inicio.html`. El texto va entre las etiquetas. Lo que se mueve con el scroll está en `scrollScenes`, en `assets/app.js`. Los testimonios que digan "Testimonio pendiente" solo se ven en tu computadora.
 - **El menú de arriba, el botón de GitHub y la palabra junto al nombre:** `menu`, `repo` y `complemento`, en `assets/manifest.js`.
 - **Una página en inglés:** los pasos y las palabras están en [CONTENT-GUIDE.md](CONTENT-GUIDE.md), en "El sitio en inglés". Los textos de la interfaz están en `assets/en.js`.

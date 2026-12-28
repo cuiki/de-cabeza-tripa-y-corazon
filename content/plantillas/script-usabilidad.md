@@ -127,7 +127,7 @@ _Cuando terminen todas las tareas:_
 
 > _Esto nos sirvió un montón. Tu retroalimentación es muy valiosa para el equipo. ¿Tienes alguna pregunta antes de cerrar?_
 >
-> _¿Tendrías abierta la posibilidad de que volvamos a platicar más adelante para ver una versión actualizada?_
+> _¿Podríamos volver a platicar más adelante, para que veas una versión actualizada?_
 >
 > _Gracias de nuevo, ¡que tengas excelente resto del día!_
 

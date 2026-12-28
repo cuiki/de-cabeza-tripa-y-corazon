@@ -23,10 +23,14 @@ for (const f of files(C)) {
     if (to === id) self.push(own);
   }
 }
-EN.paginas.forEach((id) => { if (!read("en/" + id)) bad.push("está en la lista de assets/en.js y no tiene archivo: " + id); });
+EN.paginas.forEach((id) => { if (!read("en/" + id) && read(id)) bad.push("está en la lista de assets/en.js y no tiene archivo: " + id); });     // si tampoco lo tiene en español, sale como página por escribirse
 for (const id in N) {
   if (!EN.titulos[id]) bad.push("sin título en inglés: " + id);
-  if (N[id].va) { const [to, head] = N[id].va; if (head && !heads(to).some((h) => h.startsWith(head))) bad.push("va sin encabezado: " + id); }
+  if (N[id].va) {
+    const [to, head] = N[id].va, eng = EN.secciones[id];
+    if (head && !heads(to).some((h) => h.startsWith(head))) bad.push("va sin encabezado: " + id);
+    if (head && EN.paginas.includes(to) && !(eng && heads("en/" + to).some((h) => h.startsWith(eng)))) bad.push("va sin encabezado en inglés: " + id + " (en secciones, de assets/en.js)");
+  }
   else if (!read(id)) console.log("sin archivo:", id);
 }
 const NOTA = path.join(__dirname, "ingles.json"), huella = (t) => require("crypto").createHash("sha1").update(t.trim()).digest("hex").slice(0, 10);
