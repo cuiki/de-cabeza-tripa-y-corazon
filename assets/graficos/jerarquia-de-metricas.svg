@@ -41,7 +41,7 @@
 <g transform="translate(28 120)">
 <path d="M282 0L278 4L277 77L556 74L560 70L281 73Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M282 0L559 2L560 70L281 73Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="420" y="31.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">North Star Metric</text>
+<text x="420" y="31.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Métrica Norte</text>
 <text x="420" y="49.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">resultado de negocio</text>
 <g transform="translate(218 8) scale(0.4667)"><path fill="#d78b15" d="M17 53C18 31 39 17 58 18C39 22 25 33 17 53ZM31 97C53 112 91 103 102 71C104 98 59 122 31 97Z"/>
 <path fill="#1a0101" d="M16 62C15 38 32 16 60 16C84 15 104 34 104 59C104 82 86 103 60 103C34 104 17 85 16 62Z"/>
@@ -63,7 +63,7 @@
 <path d="M415 114L420 120L425 114" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M280 126L276 130L277 199L554 201L558 197L281 195Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M280 126L561 124L558 197L281 195Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="420" y="155.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Outcome del trimestre</text>
+<text x="420" y="155.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Resultado del trimestre</text>
 <text x="420" y="173.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">comportamiento del usuario</text>
 <g transform="translate(218 132) scale(0.4667)"><path fill="#1a0101" d="M4 113Q44 105 102 106L85 109L101 110Q39 115 4 113Z"/>
 <path fill="#d78b15" d="M34 109C4 96 4 39 46 25C90 11 105 68 84 94C71 110 54 116 34 109Z"/>

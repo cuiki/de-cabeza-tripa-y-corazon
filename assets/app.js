@@ -12,7 +12,7 @@
   const FLAT = [];      // páginas reales, en orden, para prev/next
   const BY_ID = {};     // id -> nodo (incluye atajos)
   const PARENT = {};    // id -> id del padre
-  const MENU = {};      // id -> parte del menú de arriba ("marco", "recursos" o nada)
+  const MENU = {};      // id -> parte del menú de arriba ("sistema", "recursos" o nada)
 
   (function walk(nodes, parentId, inherited) {
     nodes.forEach((n) => {
@@ -29,6 +29,42 @@
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const wait = (name) => calm.matches ? 0 : parseFloat(getComputedStyle(document.documentElement).getPropertyValue(name)) || 0;   // duraciones de styles.css
 
+  /* ---- Idioma ----
+     El inglés está en assets/en.js: los nombres, los textos de la interfaz y la lista de páginas que
+     ya se tradujeron, que van en content/en/. Su dirección lleva en/ (#/en/sistema). Una página que
+     falta se lee en español, con un aviso arriba. ---- */
+  const X = window.WIKI_EN || { paginas: [], titulos: {}, textos: {} };
+  let EN = false, READ = false;                             // el idioma del sitio, que lo dice la dirección, y el de la página abierta
+  const say = (on, es, vals) => { let i = 0; return (on && X.textos[es] || es).replace(/\{\}/g, () => vals[i++]); };
+  const txt = (es, ...vals) => say(EN, es, vals), txp = (es, ...vals) => say(READ, es, vals);   // txt: la interfaz. txp: lo que va dentro de la página
+  const hasEn = (id) => X.paginas.includes(id);
+  const nameOf = (n, short) => { const x = EN && X.titulos[n.id]; return x ? [].concat(x)[short ? 1 : 0] || [].concat(x)[0] : short && n.navLabel || n.title; };
+  const soloName = (id) => { const m = W.menu.find((x) => x.va === id); return m ? txt(m.title) : nameOf(BY_ID[id], true); };      // lejos de su menú, "Panorama" no dice de qué: va el nombre del menú de arriba
+  const url = (id) => "#/" + (EN ? "en/" : "") + id;
+  const idOf = (hash) => hash.replace(/^#?\/?(en(\/|$))?/, "").replace(/:.*$/, "");
+  const fileOf = (id, ext) => "content/" + (EN && hasEn(id) ? "en/" : "") + id + (ext || ".md");
+  const localize = (box) => { if (EN) box.querySelectorAll('a[href^="#/"]').forEach((a) => { const h = a.getAttribute("href"); if (!/^#\/en(\/|$)/.test(h)) a.setAttribute("href", "#/en/" + h.slice(2)); }); };
+  /* Lo que está escrito en index.html: se anota una vez, en español, y se vuelve a escribir en el idioma que toque */
+  const FIXED = [];
+  function shell() {
+    if (!FIXED.length) document.querySelectorAll('.skip, .topbar *, .sidebar *, .crumbbar *, .toc, .paleta, .paleta *, meta[name="description"]').forEach((n) => {
+      ["aria-label", "title", "placeholder", "content"].forEach((a) => { const v = n.getAttribute(a); if (v) FIXED.push(() => n.setAttribute(a, txt(v))); });
+      n.childNodes.forEach((c) => { const v = c.data, k = c.nodeType === 3 && v.trim(); if (k) FIXED.push(() => { c.data = v.replace(k, () => txt(k)); }); });
+    });
+    FIXED.forEach((f) => f());
+  }
+  function setLang(first) {
+    const en = /^#\/?en(\/|:|$)/.test(location.hash);
+    if (en === EN && !first) return;
+    EN = en;
+    document.documentElement.lang = EN ? "en" : "es";
+    index = null;
+    shell();
+    buildSidebar();
+    buildFooter();
+    paintTheme();
+  }
+
   /* ---- Helpers ---- */
   const $ = (sel, ctx) => (ctx || document).querySelector(sel);
   const el = (tag, cls, html) => {
@@ -42,7 +78,9 @@
   const routeOf = () => {
     let h = location.hash.replace(/:.*$/, "").replace(/^#\/?/, "").replace(/\/+$/, "").trim();
     try { h = decodeURIComponent(h); } catch (e) { /* dirección mal escrita: se busca tal cual */ }
+    h = h.replace(/^en(\/|$)/, "");
     h = h.replace(/^(cabeza|tripa|corazon)(?=\/|$)/, (old) => ({ cabeza: "evidencia", tripa: "desarrollo", corazon: "disciplinas" })[old]);   // direcciones de antes
+    h = (W.mudanzas || {})[h] || h;
     return h || HOME;
   };
   const ancestors = (id) => {
@@ -62,25 +100,27 @@
   const NODES = {};      // id -> { row, link, open(bool) }
   function buildSidebar() {
     const nav = $("#nav"), top = $("#topnav");
+    nav.innerHTML = top.innerHTML = "";
     W.menu.forEach((m) => {
-      const link = top.appendChild(el("a", "style-body-m", esc(m.title)));
-      link.href = "#/" + m.va;
+      const link = top.appendChild(el("a", "style-body-m", esc(txt(m.title))));
+      link.href = url(m.va);
       link.dataset.menu = m.menu || m.va;
       const group = nav.appendChild(el("div", "nav-group"));       // en el teléfono se ven todas las partes; en grande, solo la actual
       group.dataset.menu = m.menu || m.va;
-      if (m.menu) group.appendChild(el("p", "nav-section-label style-label-m", esc(m.title)));
+      if (m.menu) group.appendChild(el("p", "nav-section-label style-label-m", esc(txt(m.title))));
       const list = group.appendChild(el("ul"));
       W.tree.filter((n) => m.menu ? n.menu === m.menu : n.id === m.va).forEach((n) => list.appendChild(navNode(n)));
     });
-    $("#complement").textContent = W.complemento || "";
-    if (W.repo) $("#repo").href = W.repo; else $("#repo").remove();
+    $("#complement").textContent = txt(W.complemento || "");
+    $(".brand").href = url(HOME);
+    if (W.repo) $("#repo").href = W.repo; else $("#repo")?.remove();
   }
   function markMenu(id) {
     const on = MENU[id] || id, app = $("#app");
-    document.querySelectorAll("#topnav a").forEach((a) => a.dataset.menu === on ? a.setAttribute("aria-current", id === a.hash.slice(2) ? "page" : "true") : a.removeAttribute("aria-current"));
+    document.querySelectorAll("#topnav a").forEach((a) => a.dataset.menu === on ? a.setAttribute("aria-current", id === idOf(a.hash) ? "page" : "true") : a.removeAttribute("aria-current"));
     document.querySelectorAll(".nav-group").forEach((g) => g.classList.toggle("on", g.dataset.menu === on));
     const pieza = id.split("/")[0];
-    document.documentElement.dataset.pieza = /^(evidencia|desarrollo|disciplinas)$/.test(pieza) ? pieza : MENU[id] ? "neutra" : "";
+    document.documentElement.dataset.pieza = BY_ID[id]?.color || (/^(evidencia|desarrollo|disciplinas)$/.test(pieza) ? pieza : MENU[id] ? "neutra" : "");
     app.classList.toggle("solo", !MENU[id]);                        // sin menú lateral
     app.classList.toggle("landing", !!(BY_ID[id] && BY_ID[id].portada));
     app.classList.toggle("sin-nombre", app.classList.contains("landing"));      // en la portada, el nombre grande ya está en la página
@@ -90,8 +130,8 @@
     const item = el("li", "nav-node");
     const row = item.appendChild(el("div", "nav-row"));
     const chev = node.children && row.appendChild(el("button", "marker-chev", '<i class="ph ph-caret-right" aria-hidden="true"></i>'));
-    const link = row.appendChild(el("a", "nav-link style-body-s", '<span class="label">' + esc(node.navLabel || node.title) + "</span>"));
-    link.href = "#/" + node.id;
+    const link = row.appendChild(el("a", "nav-link style-body-s", '<span class="label">' + esc(nameOf(node, true)) + "</span>" + (EN && !hasEn(node.va ? node.va[0] : node.id) ? '<span class="en-es" title="' + esc(txt("Todavía en español")) + '">ES</span>' : "")));
+    link.href = url(node.id);
     link.dataset.id = node.id;
     link.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") fullLabel(link); });
     link.addEventListener("pointerleave", () => fullLabel());
@@ -103,7 +143,7 @@
     const kids = el("ul", "nav-children t-acc-panel-inner");
     node.children.forEach((c) => kids.appendChild(navNode(c, depth + 1)));
     chev.type = "button";
-    chev.setAttribute("aria-label", "Páginas de " + (node.navLabel || node.title));
+    chev.setAttribute("aria-label", txt("Páginas de {}", nameOf(node, true)));
     const open = (on) => {                                         // al abrir una sección se cierran sus vecinas
       if (on) Object.values(NODES).forEach((n) => { if (n.open && n.open !== open && n.depth === depth) n.open(false); });
       item.dataset.open = on;
@@ -159,17 +199,17 @@
 
     // empieza en la parte del menú de arriba
     const top = W.menu.find((m) => m.menu && m.menu === MENU[id]);
-    if (top) c.appendChild(el("span", "step", (top.va === id ? esc(top.title) : '<a href="#/' + top.va + '">' + esc(top.title) + "</a>") + '<span class="sep" aria-hidden="true">/</span>'));
+    if (top) c.appendChild(el("span", "step", (top.va === id ? esc(txt(top.title)) : '<a href="' + url(top.va) + '">' + esc(txt(top.title)) + "</a>") + '<span class="sep" aria-hidden="true">/</span>'));
 
     chain.forEach((cid, i) => {
       const node = BY_ID[cid];
       if (!node) return;
       const last = i === chain.length - 1;
-      const label = node.navLabel || node.title;
+      const label = nameOf(node, true);
       if (last) {
         c.appendChild(el("span", "current", esc(label)));
       } else {
-        const step = el("span", "step", '<a href="#/' + cid + '">' + esc(label) + '</a><span class="sep" aria-hidden="true">/</span>');
+        const step = el("span", "step", '<a href="' + url(cid) + '">' + esc(label) + '</a><span class="sep" aria-hidden="true">/</span>');
         c.appendChild(step);
       }
     });
@@ -184,14 +224,14 @@
     const block = (node, dir, cls) => {
       if (!node) return '<span class="empty"></span>';
       return (
-        '<a class="' + cls + '" href="#/' + node.id + '">' +
-        '<span class="dir style-body-s">' + (dir === "prev" ? "Anterior" : "Siguiente") + "</span>" +
-        '<span class="ttl style-label-m">' + esc(node.navLabel || node.title) + "</span>" +
+        '<a class="' + cls + '" href="' + url(node.id) + '">' +
+        '<span class="dir style-body-s">' + txt(dir === "prev" ? "Anterior" : "Siguiente") + "</span>" +
+        '<span class="ttl style-label-m">' + esc(nameOf(node, true)) + "</span>" +
         "</a>"
       );
     };
     return (
-      '<nav class="page-nav" aria-label="Página anterior y siguiente">' +
+      '<nav class="page-nav" aria-label="' + txt("Página anterior y siguiente") + '">' +
       block(prev, "prev", "prev") +
       block(next, "next", "next") +
       "</nav>"
@@ -213,12 +253,18 @@
   function cartel(md, id) {
     const h1 = md.querySelector("h1");
     if (!h1 || (id.split("/").length > 1 && !(id.startsWith("disciplinas/") && id.split("/").length === 2))) return;
-    const [, pre, name] = /^(Motor de|Marco de|Playbooks de|Playbook:?(?: de)?)\s+(.+)$/.exec(h1.textContent.trim()) || [, "", h1.textContent.trim()];
-    h1.className = "";
+    const [, pre, name] = /^(Motor de|Marco de|Manuales de|Manual de|Panorama del|Sistema de|The|About)\s+(.+)$/.exec(h1.textContent.trim()) || [, "", h1.textContent.trim()];
+    h1.className = pre && /[áéíóúñ]/i.test(name.split(" ")[0]) ? "con-tilde" : "";      // la tilde sube hasta la línea de arriba
     h1.innerHTML = (pre ? '<span class="antetitulo">' + esc(pre.replace(":", "")) + "</span> " : "") + '<span class="rotulo rotulo-l">' + esc(name) + "</span>";
-    const box = el("div", "cartel");
+    const box = el("div", "cartel"), scene = h1.nextElementSibling?.querySelector('img[src*="escenas/"]');
     h1.replaceWith(box);
     box.appendChild(h1);
+    if (scene) {                                                    // una escena vista desde arriba, al pie de la pared y del mismo color
+      const p = scene.closest("p");
+      box.classList.add("con-escena");
+      box.appendChild(el("div", "foto")).appendChild(scene);
+      p.remove();
+    }
     // el rótulo mide lo que deja su palabra más larga: así ninguna se parte
     const wide = (text, less) => Math.max(...text.split(/\s+/).map((w) => [...w.toLowerCase()].reduce((n, c) => n + (WIDTHS[c] || .85) - less, 0)));
     h1.style.setProperty("--ancho", Math.max(wide(name, .04) + .04, .7 * (wide(pre || "", .12) || 0)).toFixed(2));
@@ -229,7 +275,7 @@
     md.querySelectorAll("td").forEach((td) => {
       const text = td.textContent.trim();
       if (FIGURE.test(text) && !(td.cellIndex === 0 && /^\d+$/.test(text))) td.classList.replace("style-body-m", "style-body-figures");
-      if (/^D\d( a D\d| y D\d)?( · \w+)?$/.test(text)) td.classList.add("short");       // «D1 · Discover» no se parte
+      if (/^D\d( a D\d| y D\d)?( · \w+)?$/.test(text)) td.classList.add("short");       // «D1 · Descubrir» no se parte
     });
 
     // línea de contexto bajo el título; si solo repite la ruta, sobra
@@ -238,7 +284,7 @@
         next.textContent.trim() === next.firstElementChild.textContent.trim()) {
       next.classList.replace("style-body-m", "style-body-s");
       next.classList.add("meta");
-      if (/^Sección de/.test(next.textContent)) next.hidden = true;
+      if (/^(Sección de|Section of)/.test(next.textContent)) next.hidden = true;
       next = next.nextElementSibling;
       if (next?.matches("hr")) next = next.nextElementSibling;
     }
@@ -309,7 +355,7 @@
     while ((marks = [...body.childNodes].filter((n) => n.nodeType === 8 && n.data.trim().replace("/", "") === kind)).length > 1) placeSet(body, marks, kind === "personas");
   });
   function placeSet(body, marks, people) {
-    const say = people ? "Ver cómo trabaja" : "Ver completo", put = (img, box) => getGraphic(img.getAttribute("src")).then((svg) => { box.innerHTML = svg; box.classList.add("lista"); }, () => {});
+    const look = txp(people ? "Ver cómo trabaja" : "Ver completo"), put = (img, box) => getGraphic(img.getAttribute("src")).then((svg) => { box.innerHTML = svg; box.classList.add("lista"); }, () => {});
     const box = el("div", "personas" + (people ? "" : " tarjetas")), names = Object.keys(W.logos).sort((a, b) => b.length - a.length).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
     const tools = new RegExp("(?<![\\p{L}])(" + names.join("|") + ")(?![\\p{L}])", "gu");
     let card, more, level, n = 0;
@@ -367,8 +413,8 @@
       const set = (on) => {
         c.classList.toggle("abierta", on);
         if (on) c.more.removeAttribute("hidden"); else c.more.setAttribute("hidden", "until-found");
-        c.btn.firstChild.textContent = on ? "Cerrar" : say;
-        c.btn.setAttribute("aria-label", (on ? "Cerrar: " : say + ": ") + c.key);
+        c.btn.firstChild.textContent = on ? txp("Cerrar") : look;
+        c.btn.setAttribute("aria-label", (on ? txp("Cerrar") : look) + ": " + c.key);
       };
       const inline = (on) => { set(on); if (on) OPEN.add(c.key); else OPEN.delete(c.key); };
       if (!editing()) OPEN.clear();
@@ -421,11 +467,11 @@
   }
   /* ---- Catálogos: lo que va después de <!-- catalogo --> se ve como tarjetas.
      Plantillas lleva dos tablas, Fase | Plantilla | Para qué y Disciplina | Plantillas, y cada tarjeta
-     enseña la hoja de verdad. Guías y Craft llevan una, Nombre | Fase | Disciplina | Para qué, y su
+     enseña la hoja de verdad. Guías y Especialidad llevan una, Nombre | Fase | Disciplina | Para qué, y su
      tarjeta lleva una portada dibujada (assets/portadas/, con herramientas/portadas.py). ---- */
   const VIEWS = {};                                                 // lo que se escogió sigue ahí al volver de una página
   const NOUNS = { plantillas: ["plantilla", "plantillas"], guias: ["guía", "guías"], craft: ["recurso", "recursos"] };
-  const wall = (craft) => ({ "Research": "azul", "Todo el equipo": "ambar" })[craft] || "rosa";     // la pieza del marco de donde sale
+  const wall = (craft) => ({ "Investigación": "azul", "Todo el equipo": "ambar" })[craft] || "rosa";     // la parte del sistema de donde sale
   const cover = (id) => "assets/portadas/" + id.split("/").pop() + ".svg";
   function placeCatalog(body, page) {
     const mark = [...body.childNodes].find((n) => n.nodeType === 8 && n.data.trim() === "catalogo");
@@ -444,15 +490,15 @@
 
     // disciplina: su nombre, sus plantillas y lo que falta por escribir
     const crafts = single ? [...new Set([...tables[0].tBodies[0].rows].map((x) => x.cells[2].textContent.trim()))].map((name) => ({
-      name, ids: [...tables[0].tBodies[0].rows].filter((x) => x.cells[2].textContent.trim() === name).map((x) => x.querySelector("a").hash.slice(2)),
+      name, ids: [...tables[0].tBodies[0].rows].filter((x) => x.cells[2].textContent.trim() === name).map((x) => idOf(x.querySelector("a").hash)),
     })) : [...tables[1].tBodies[0].rows].map(({ cells: [name, all] }) => ({
-      name: name.textContent.split(" (")[0].trim(), ids: [...all.querySelectorAll("a")].map((a) => a.hash.slice(2)),
+      name: name.textContent.split(" (")[0].trim(), ids: [...all.querySelectorAll("a")].map((a) => idOf(a.hash)),
       falta: (/Por escribirse: (.+)$/.exec(all.textContent.trim()) || [])[1],
     }));
     const craftOf = (id) => (crafts.find((c) => c.ids.includes(id)) || { name: "" }).name;
-    const PHASES = ["D1", "D2", "D3", "D4", "D5"], names = { D1: "D1 · Discover", D2: "D2 · Design", D3: "D3 · Develop", D4: "D4 · Deploy", D5: "D5 · Deliver" };
+    const PHASES = ["D1", "D2", "D3", "D4", "D5"], names = { D1: "D1 · Descubrir", D2: "D2 · Diseñar", D3: "D3 · Desarrollar", D4: "D4 · Desplegar", D5: "D5 · Demostrar" };
     const cards = [...tables[0].tBodies[0].rows].map((row, n) => {
-      const [phase, name, what] = single ? [1, 0, 3].map((i) => row.cells[i]) : row.cells, id = name.querySelector("a").hash.slice(2), craft = craftOf(id);
+      const [phase, name, what] = single ? [1, 0, 3].map((i) => row.cells[i]) : row.cells, id = idOf(name.querySelector("a").hash), craft = craftOf(id);
       const text = phase.textContent.trim(), [from, to] = text.match(/D\d/g) || [];
       if (/^D\d · .+$/.test(text)) names[from] = text;
       const phases = text === "Todas" || text === "Transversal" ? PHASES : !from ? [text] : / a /.test(text) ? PHASES.slice(PHASES.indexOf(from), PHASES.indexOf(to) + 1) : [from, to].filter(Boolean);
@@ -552,13 +598,13 @@
   const size = window.ResizeObserver && new ResizeObserver((l) => l.forEach((x) => x.target.style.setProperty("--s", x.contentRect.width / 560)));
   async function fillSheet(sheet, id) {
     const page = sheet.firstElementChild;
-    const res = await fetch("content/" + id + ".md"), md = await res.text(), tpl = templateOf(md);
+    const res = await fetch(fileOf(id)), md = await res.text(), tpl = templateOf(md);
     if (!res.ok) throw res.status;
     const art = !tpl && /\((assets\/graficos\/[^)]+)\)/.exec(md);
     if (art) { page.innerHTML = await getGraphic(art[1]); page.classList.add("con-grafico"); return tpl; }
     page.innerHTML = renderMarkdown(tpl ? tpl.rich ? tpl.text.replace(/^# .+\n+/, "") : tpl.text : md);
     [...page.children].slice(16).forEach((n) => n.remove());
-    page.prepend(el("p", "hoja-titulo", esc(BY_ID[id].title)));
+    page.prepend(el("p", "hoja-titulo", esc(nameOf(BY_ID[id]))));
     applyType(page, id);
     postProcess(page);
     page.querySelectorAll("[tabindex], [id]").forEach((n) => { n.removeAttribute("tabindex"); n.removeAttribute("id"); });
@@ -583,7 +629,7 @@
       const cols = t.rows[0] ? t.rows[0].cells.length : 1;
       t.style.setProperty("--cols", cols);
       box.classList.toggle("dense", cols >= 6);
-      if (cols === 2 && /^(Campo|Elemento|)$/.test(t.rows[0].cells[0].textContent.trim())) t.classList.add("record");
+      if (cols === 2 && /^(Campo|Elemento|Field|Item|)$/.test(t.rows[0].cells[0].textContent.trim())) t.classList.add("record");
       t.replaceWith(box);
       box.appendChild(t);
     });
@@ -624,7 +670,7 @@
         box.tabIndex = 0;                                     // se recorre con el teclado, y el lector dice qué es
         if (!named) {
           box.setAttribute("role", "group");
-          box.setAttribute("aria-label", (box.matches("pre") ? "Código" : box.matches(".table-wrap") ? "Tabla" : "Diagrama") + " que se desplaza hacia los lados");
+          box.setAttribute("aria-label", txp(box.matches("pre") ? "Código que se desplaza hacia los lados" : box.matches(".table-wrap") ? "Tabla que se desplaza hacia los lados" : "Diagrama que se desplaza hacia los lados"));
         }
         if (!box.onscroll) box.onscroll = markOverflow;
       } else (named ? ["tabindex"] : ["tabindex", "role", "aria-label"]).forEach((a) => box.removeAttribute(a));
@@ -695,7 +741,7 @@
       return { h, b };
     });
     if (!tocItems.length) return;
-    toc.appendChild(el("h2", "style-overline", "En esta página"));
+    toc.appendChild(el("h2", "style-overline", txt("En esta página")));
     const list = toc.appendChild(el("div", "toc-list"));
     tocItems.forEach((t) => list.appendChild(t.b));
     list.appendChild(el("span", "toc-mark"));
@@ -723,7 +769,7 @@
     if (sec && !pending && !(history.state && history.state.y)) pending = { id, slug: sec };
     if (node && node.va) {                       // el recurso vive en una sección de otra página
       pending = { id: node.va[0], text: node.va[1] };
-      return location.replace("#/" + node.va[0]);
+      return location.replace(url(node.va[0]));
     }
     busy = true;
     const y = history.state && history.state.y || 0;       // al volver atrás, donde se quedó
@@ -734,7 +780,9 @@
       markMenu(node ? id : HOME === id ? id : "");
       $("#crumbbar .split")?.remove();
       buildCrumbs(id);
-      document.title = (node ? (id === HOME ? "" : node.title + " · ") : "Página no encontrada · ") + W.title;
+      document.title = (node ? (id === HOME ? "" : nameOf(node) + " · ") : txt("Página no encontrada") + " · ") + txt(W.title);
+      if (EN && !READ && node) main.lang = "es"; else main.removeAttribute("lang");
+      paintLang(id);
       main.replaceChildren(...content);
       main.removeAttribute("aria-busy");
       buildToc(body);
@@ -754,24 +802,26 @@
       return box;
     };
 
-    if (!node) return message("Página no encontrada", "No hay nada en <code>#/" + esc(id) + '</code>. Búscala arriba o empieza por <a href="#/sistema">El sistema</a>.');
+    READ = EN && hasEn(id);
+    if (!node) return message(txt("Página no encontrada"), txt("No hay nada en {}. Búscala arriba o empieza por el {}.", "<code>#/" + esc(id) + "</code>", '<a href="' + url("sistema") + '">' + txt("Panorama") + "</a>"));
 
     let md, status = 0;
     try {
-      const res = await fetch("content/" + id + (node.portada ? ".html" : ".md"), { cache: "no-cache" });
+      const res = await fetch(fileOf(id, node.portada ? ".html" : ".md"), { cache: "no-cache" });
       status = res.status;
       if (res.ok) md = await res.text();
     } catch (e) { /* sin conexión */ }
     if (reqId !== currentReq) return;                      // ya se pidió otra página
 
     if (!md || !md.trim()) {
-      if (md !== undefined || status === 404) return message(esc(node.title), "Esta página está por escribirse.", buildPageNav(id) + footer(node));
-      message("No se pudo cargar la página", 'Revisa tu conexión. <button class="retry style-body-m-semibold" type="button">Volver a intentar</button>');
+      if (md !== undefined || status === 404) return message(esc(nameOf(node)), txt("Esta página está por escribirse."), buildPageNav(id) + footer(node));
+      message(txt("No se pudo cargar la página"), txt("Revisa tu conexión.") + ' <button class="retry style-body-m-semibold" type="button">' + txt("Volver a intentar") + "</button>");
       return main.querySelector(".retry").addEventListener("click", () => render(id));
     }
 
     if (node.portada) {
       const land = el("div", "land", md);
+      localize(land);
       await placeGraphics(land);
       if (reqId !== currentReq) return;
       finish([land]);
@@ -779,11 +829,12 @@
     }
 
     const body = el("div", "md", renderMarkdown(md));
+    localize(body);
     await placeGraphics(body);
     if (reqId !== currentReq) return;
     const page = el("div", "page");
     page.appendChild(body);
-    body.querySelectorAll("[data-contacto]").forEach((n) => { n.outerHTML = contact("Cabeza, Tripa y Corazón"); });
+    body.querySelectorAll("[data-contacto]").forEach((n) => { n.outerHTML = contact(txt(W.title)); });
     page.insertAdjacentHTML("beforeend", (MENU[id] ? buildPageNav(id) : "") + footer(node));
     if (id.startsWith("plantillas/")) wrapTemplate(body);
     placeCards(body);
@@ -792,6 +843,7 @@
     applyType(body, id);
     cartel(body, id);
     placeInvite(body, node);
+    if (EN && !READ) (body.querySelector(":scope > .cartel, :scope > h1") || body.firstChild).after(Object.assign(el("p", "aviso-idioma style-body-s", txt("Esta página todavía está en español. En inglés ya están {}.", X.paginas.filter((p) => BY_ID[p] && p !== HOME).map((p) => '<a href="' + url(p) + '">' + esc(soloName(p)) + "</a>").join(", "))), { lang: "en" }));
     main.replaceChildren(page);                            // los diagramas se miden ya dentro del documento
     finish([page], body, postProcess(body));
     $("#crumbbar").appendChild(splitButton(node, md, id.startsWith("plantillas/") ? templateOf(md) : null));
@@ -800,7 +852,7 @@
 
   /* ---- Portada: botones que bajan a una sección, plantillas que se ven y se copian, y los testimonios, que no salen mientras estén pendientes ---- */
   function wireLanding(land) {
-    land.querySelectorAll("[data-muestra]").forEach((s) => { if (/Testimonio pendiente/.test(s.textContent)) s.remove(); });
+    land.querySelectorAll("[data-muestra]").forEach((s) => { if (/Testimonio pendiente|Testimonial pending/.test(s.textContent)) s.remove(); });
     land.querySelectorAll('a[href^="http"]').forEach((a) => { a.target = "_blank"; a.rel = "noopener noreferrer"; });
     land.querySelectorAll("[data-ir]").forEach((b) => b.addEventListener("click", () => {
       const to = land.querySelector("#" + b.dataset.ir), h = to.querySelector("h2");
@@ -809,78 +861,166 @@
       to.scrollIntoView();
     }));
 
+    scrollScenes(land);
+    const p = pending;
+    pending = null;
+    if (p?.spot) toSpot(land, p.spot);                     // viene del botón de idioma: a la misma altura
     reveal(land, LAND, scrollY);
-
     collage(land.querySelector(".collage"));
     /* El nombre entra a la barra cuando el grande ya se fue con el scroll, y se guarda cuando regresa */
     const title = land.querySelector("h1"), bar = $(".topbar").offsetHeight + 12;
     if (window.IntersectionObserver) new IntersectionObserver((l) => { if (land.isConnected) $("#app").classList.toggle("sin-nombre", l[l.length - 1].isIntersecting); }, { rootMargin: -bar + "px 0px 0px" }).observe(title);
     else $("#app").classList.remove("sin-nombre");
-    scrollScenes(land);
+  }
+
+  /* En qué parte de la portada está quien lee: el bloque y qué tanto lleva de él. Los dos idiomas tienen los mismos bloques */
+  const spotsOf = (land) => [...land.querySelectorAll(":scope > section, .como-inicio, .paso")];
+  function spotOf(land) {
+    const top = $(".topbar").offsetHeight, boxes = spotsOf(land).map((n) => n.getBoundingClientRect()), i = boxes.findLastIndex((r) => r.top <= top + 1);
+    return i < 0 ? null : [i, (top - boxes[i].top) / boxes[i].height];
+  }
+  function toSpot(land, [i, part]) {
+    const n = spotsOf(land)[i];
+    if (!n) return;
+    const go = () => { const r = n.getBoundingClientRect(); window.scrollTo(0, scrollY + r.top + r.height * part - $(".topbar").offsetHeight); };
+    go();
+    const y = scrollY;
+    getGraphic(land.querySelector(".cierre").dataset.grafico).then(() => { if (scrollY === y) go(); }, () => {});      // el dibujo del cierre llega después y empuja lo de abajo
+  }
+
+  /* ---- Leer con el scroll ----
+     Las palabras esperan en gris y se oscurecen una por una. Lo pintan los resaltados del
+     navegador (CSS.highlights) y el texto de la página no se toca: ni el lector de pantalla
+     ni el editor lo notan. Donde no existen, el texto se ve completo desde el principio.
+     Safari no pinta el texto suelto que va junto a un bloque: en ese caso va dentro de un <span>. ---- */
+  const SHADES = 6, SOFT = 5;                               // tonos entre el gris y el color final, y cuántas palabras van cambiando a la vez
+  const clamp = (n) => Math.max(0, Math.min(1, n)), ease = (n) => n * n * (3 - 2 * n);
+  const inks = window.Highlight && CSS.highlights ? Array.from({ length: SHADES }, (_, i) => { const h = new Highlight(); CSS.highlights.set("leo-" + i, h); return h; }) : null;
+  function wordsOf(nodes) {
+    const out = [];
+    nodes.forEach((root) => {
+      const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      for (let n; (n = walk.nextNode());) for (const m of n.data.matchAll(/\S+/g)) out.push({ at: SHADES, r: new StaticRange({ startContainer: n, startOffset: m.index, endContainer: n, endOffset: m.index + m[0].length }) });
+    });
+    return out;
+  }
+  function ink(words, p) {                                  // p: qué tanto va leído, de 0 a 1
+    const front = p * (words.length + SOFT);
+    words.forEach((w, i) => {
+      const at = Math.round(clamp((front - i) / SOFT) * SHADES);
+      if (at === w.at) return;
+      if (w.at < SHADES) inks[w.at].delete(w.r);
+      if (at < SHADES) inks[at].add(w.r);
+      w.at = at;
+    });
   }
 
   /* ---- La portada y el scroll ----
      El scroll es el del navegador; esto solo lee dónde va.
      1. ¿Te suena?: cada fila se recorre de lado, una hacia un lado y la siguiente hacia el otro.
-     2. Cómo funciona: tres paredes. La de quien lleva el paso se abre y ahí se queda la comanda,
-        que pasa de una a otra y se llena con lo que cada una le escribe. Al final una hoja las tapa,
-        con el dibujo de las tres piezas.
+     2. Cómo funciona: cada paso se queda fijo al centro mientras se lee, y al terminar sigue la
+        página. A la derecha hay tres paredes. La de quien lleva el paso se abre y ahí se queda la
+        comanda, que pasa de una a otra y se llena con lo que cada una le escribe. Al final las
+        paredes se van una por una, y una hoja da la vuelta entre las tres piezas conforme se leen.
      3. Recursos: el muro está fijo y la sección es la ventana por donde se ve. ---- */
-  // dónde empieza cada pared, la hoja del cierre y la comanda, en % del escenario. Todo entra por la derecha,
-  // y la comanda siempre avanza hacia la derecha
-  const TURNS = { inicio: [100, 118, 136, 100, 8], pedido: [100, 118, 136, 100, 8], cabeza: [0, 64, 82, 100, 18], tripa: [0, 18, 82, 100, 36], corazon: [0, 18, 36, 100, 54], cierre: [-54, -36, -18, 0, 54] };
+  // dónde empieza cada pared y la comanda, en % del escenario. Todo entra por la derecha, y la comanda siempre avanza hacia allá
+  const TURNS = { inicio: [100, 118, 136, 8], pedido: [100, 118, 136, 8], cabeza: [0, 64, 82, 18], tripa: [0, 18, 82, 36], corazon: [0, 18, 36, 54] };
+  const PACE = 14;                                          // píxeles de scroll por palabra
+  let leaveScenes = null;                                   // apaga la portada anterior: los resaltados son de toda la página, y si se limpian tarde borran los de la nueva
   function scrollScenes(land) {
+    leaveScenes?.();
     const rows = [...land.querySelectorAll(".fila-t")], stage = land.querySelector(".escena"), wallbox = land.querySelector(".collage"), sec = wallbox.parentElement;
-    const stops = [land.querySelector(".como-inicio"), ...land.querySelectorAll(".paso")], lines = [...stage.querySelectorAll("li")];
-    const wide = matchMedia("(min-width: 1100px)"), clamp = (n) => Math.max(0, Math.min(1, n));
+    const lines = [...stage.querySelectorAll("li")], sheet = stage.querySelector(".cierre"), bar = $(".topbar");
+    const wide = matchMedia("(min-width: 1100px)");
+    // un paso: su caja, lo que se lee y cuánto scroll dura cada tramo. El último lee también las tres piezas, y al final la hoja regresa
+    const stops = [land.querySelector(".como-inicio"), ...land.querySelectorAll(".paso")].map((n) => {
+      const box = n.firstElementChild, leg = (nodes, min) => { const words = wordsOf(nodes); return { nodes, words, len: Math.max(min, words.length * PACE) }; };
+      const legs = [leg([...box.querySelectorAll(":scope > .style-body-l")], 320), ...[...box.querySelectorAll(".piezas > div")].map((d) => leg([d], 280))];
+      if (legs.length > 1) legs.push(leg([], 320));
+      return { n, box, legs, turn: TURNS[n.dataset.lleva || "inicio"], wait: 0 };
+    });
+    const end = stops[stops.length - 1];
     // las filas siempre llegan a las dos orillas: si la pantalla es más ancha que la fila, sus papelitos se repiten
     const own = rows.map((row) => [...row.children]);
     const fill = () => rows.forEach((row, i) => {
       while (row.children.length > own[i].length) row.lastChild.remove();
       for (let k = 0; !calm.matches && k < 40 && row.scrollWidth < row.parentElement.clientWidth * 1.32; k++) row.appendChild(own[i][k % own[i].length].cloneNode(true)).setAttribute("aria-hidden", "true");
     });
-    const sheet = stage.querySelector(".cierre");
     getGraphic(sheet.dataset.grafico).then((svg) => { sheet.innerHTML = svg; }, () => {});
+    const reads = () => inks && !calm.matches && !document.documentElement.classList.contains("ed-activo");      // con el editor prendido el texto va completo
+    const pins = () => wide.matches && reads();
+    const measure = () => stops.forEach((s) => {
+      s.wait = pins() ? s.legs.reduce((a, l) => a + l.len, 60) : 0;
+      s.n.style.setProperty("--espera", s.wait + "px");
+    });
     let last = -1;
     const draw = () => {
-      if (!land.isConnected) return stop();
-      const vh = innerHeight;
-      if (!calm.matches) rows.forEach((row, i) => {
+      if (!live || !land.isConnected) return stop();
+      const vh = innerHeight, top = bar.offsetHeight, still = calm.matches;
+      if (!still) rows.forEach((row, i) => {
         const r = row.parentElement.getBoundingClientRect();
         if (r.bottom < 0 || r.top > vh) return;
         const p = clamp((vh - r.top) / (vh + r.height)), extra = row.scrollWidth - r.width, way = Math.min(extra, Math.max(420, r.width * .28));
         row.style.transform = "translate3d(" + (way * (i % 2 ? p - .5 : .5 - p) - extra / 2) + "px, 0, 0)";
       });
-      const s = stage.getBoundingClientRect();
-      if (wide.matches && s.top < vh && s.bottom > 0) {
-        const mid = s.top + s.height / 2, at = stops.map((n) => { const r = n.getBoundingClientRect(); return r.top + r.height / 2; });
+      const s = stage.getBoundingClientRect(), near = s.top < vh && s.bottom > 0;
+      if (wide.matches && near) {
+        stops.forEach((x) => { x.gone = top - x.n.getBoundingClientRect().top; });          // cuánto lleva fijo
         let i = 0;
-        while (i < at.length - 1 && at[i + 1] <= mid) i++;
-        let t = i < at.length - 1 ? clamp((mid - at[i]) / (at[i + 1] - at[i])) : 0;
-        t = clamp((t - .3) / .4);
-        t = calm.matches ? Math.round(t) : t * t * (3 - 2 * t);
-        const a = TURNS[stops[i].dataset.lleva || "inicio"], b = TURNS[(stops[i + 1] || stops[i]).dataset.lleva || "inicio"], m = a.map((x, k) => x + (b[k] - x) * t);
-        ["--x0", "--x1", "--x2", "--x3", "--cx"].forEach((v, k) => stage.style.setProperty(v, m[k].toFixed(3)));
-        const now = t > .5 ? i + 1 : i;
+        while (i < stops.length - 1 && stops[i + 1].gone >= -.5) i++;
+        const a = stops[i], b = stops[i + 1] || a, away = clamp((a.gone - a.wait) / a.box.offsetHeight);           // de este paso al siguiente
+        const out = b === end;
+        let t = a === end ? 1 : clamp((away - .3) / .4), x, r = [100, 100, 100], c;
+        t = still ? Math.round(t) : ease(t);
+        if (out) {                                                                         // la salida: azul, ámbar y rosa, cada una a su tiempo
+          const from = stops[stops.length - 2].turn, right = [from[1], from[2], 100], go = a === end ? 1 : clamp((away - .1) / .8);
+          const e = right.map((_, k) => still ? Math.round(go) : ease(clamp((go - k * .2) / .6)));
+          x = e.map((q, k) => from[k] - right[k] * q);
+          r = e.map((q, k) => right[k] * (1 - q));
+          c = from[3] - right[0] * e[0];
+          t = go;
+        } else { x = [0, 1, 2].map((k) => a.turn[k] + (b.turn[k] - a.turn[k]) * t); c = a.turn[3] + (b.turn[3] - a.turn[3]) * t; }
+        x.forEach((v, k) => { stage.style.setProperty("--x" + k, v.toFixed(3)); stage.style.setProperty("--r" + k, r[k].toFixed(3)); });
+        stage.style.setProperty("--cx", c.toFixed(3));
+        stage.classList.toggle("cierra", out && t > 0);
+        const now = t > .5 && a !== end ? i + 1 : i;
         if (now !== last) {
           last = now;
           lines.forEach((l, k) => l.classList.toggle("escrita", k < now));
-          stops.forEach((n, k) => n.classList.toggle("va", k === now));
           sheet.classList.toggle("va", now === stops.length - 1);
         }
       } else if (!wide.matches && s.top < vh * .6) sheet.classList.add("va");
+      if (reads()) stops.forEach((x) => {
+        let gone = x.gone || 0;
+        x.legs.forEach((l, k) => {
+          if (!l.words.length) return;
+          let p = 1;
+          if (wide.matches) { p = clamp(gone / l.len); gone -= l.len; }
+          else if (!k) { const u = l.nodes[0].getBoundingClientRect().top, d = l.nodes[l.nodes.length - 1].getBoundingClientRect().bottom; p = clamp((vh * .8 - u) / (d - u + vh * .3)); }       // en el celular no se detiene: se lee al pasar
+          if (p !== l.p) ink(l.words, l.p = p);
+        });
+      });
+      else stops.forEach((x) => x.legs.forEach((l) => { if (inks && l.p !== 1) ink(l.words, l.p = 1); }));
+      // la hoja que da la vuelta: un tercio con cada pieza
+      if (near) {
+        let v = 0;
+        if (pins()) { let gone = end.gone - end.legs[0].len - end.legs[1].len; end.legs.slice(2).forEach((l) => { v += ease(clamp(gone / l.len)) / 3; gone -= l.len; }); }
+        else if (!wide.matches) v = clamp((vh * .55 - s.top) / (vh * .5));
+        if (!still) sheet.style.setProperty("--v", (v * 100).toFixed(2) + "%");
+      }
       const r = sec.getBoundingClientRect();
-      if (!calm.matches && r.top < vh && r.bottom > 0) wallbox.style.setProperty("--p", ((vh - r.top) / (vh + r.height) - .5).toFixed(4));
+      if (!still && r.top < vh && r.bottom > 0) wallbox.style.setProperty("--p", ((vh - r.top) / (vh + r.height) - .5).toFixed(4));
     };
-    const size = () => { fill(); draw(); };
-    const stop = () => { removeEventListener("scroll", draw); removeEventListener("resize", size); };
+    const size = () => { fill(); measure(); draw(); };
+    let live = true;
+    const stop = leaveScenes = () => { if (!live) return; live = false; removeEventListener("scroll", draw); removeEventListener("resize", size); inks?.forEach((h) => h.clear()); };
     addEventListener("scroll", draw, { passive: true });
     addEventListener("resize", size);
     document.fonts.ready.then(size);
     size();
   }
 
-  /* El muro de recursos: plantillas de verdad y las portadas de Guías y Craft. Se dibuja al acercarse */
+  /* El muro de recursos: plantillas de verdad y las portadas de Guías y Especialidad. Se dibuja al acercarse */
   const WALL = ["plantillas/la-mesa", "guias/rice", "plantillas/prd", "craft/tecnicas-analisis", "plantillas/opportunity-solution-tree", "guias/auditar-a-un-agente",
     "guias/ost-paso-a-paso", "plantillas/initiative-spec", "craft/workflows-de-diseno", "plantillas/impact-report", "guias/design-critique", "plantillas/release-checklist",
     "plantillas/research-brief", "guias/cadena-release", "plantillas/product-design-brief", "guias/design-review", "plantillas/rfc", "guias/analisis-ciegas",
@@ -890,8 +1030,8 @@
   function collage(box) {
     const cols = Array.from({ length: 6 }, () => box.appendChild(el("div", "col")));
     const items = WALL.filter((id) => BY_ID[id]).map((id, i) => {
-      const a = cols[i % 6].appendChild(el("a", "pieza p-" + (TONES[id.split("/").pop()] || "rosa"), (id.startsWith("plantillas/") ? '<span class="hoja"><span class="hoja-in md"></span></span>' : '<span class="portada"></span>') + '<span class="pieza-n style-label-m">' + esc(BY_ID[id].title) + "</span>"));
-      a.href = "#/" + id;
+      const a = cols[i % 6].appendChild(el("a", "pieza p-" + (TONES[id.split("/").pop()] || "rosa"), (id.startsWith("plantillas/") ? '<span class="hoja"><span class="hoja-in md"></span></span>' : '<span class="portada"></span>') + '<span class="pieza-n style-label-m">' + esc(nameOf(BY_ID[id])) + "</span>"));
+      a.href = url(id);
       a.tabIndex = -1;                                              // los tres enlaces del letrero llevan a lo mismo con el teclado
       return { a, id };
     });
@@ -931,24 +1071,28 @@
     addEventListener("scroll", end, { passive: true });
     root.addEventListener("focusin", (e) => { const n = e.target.closest(".por-ver"); if (n) show(n); });
   }
-  const LAND = "section:not(.e-hero, .recursos) :is(h2, .l-two > p, .l-lead, .pared, .paso > :not(.enlaces), .platillos > li, .l-roles > li, .equipo-t > p, .l-team, .l-quotes > *, .l-faq > div, .l-pair > div, .l-acts)";
+  const LAND = "section:not(.e-hero, .recursos) :is(h2, .l-two > p, .l-lead, .pared, .fijo > :not(.enlaces), .platillos > li, .l-roles > li, .equipo-t > p, .l-team, .l-quotes > *, .l-faq > div, .l-pair > div, .l-acts)";
   const PAGE = ".md > :is(h2, h3, p, ul, ol, blockquote, .table-wrap, .grafico, .mermaid, .sheet, pre), .fichas li, .catalogo > ul > li, .persona, .page-nav a";
 
   /* ---- Pie del sitio, igual en todas las páginas ---- */
+  let footWired = false;
   function buildFooter() {
     const { correo, linkedin, github } = W.contacto;
-    const col = (title, links) => '<div><h2 class="style-label-m">' + title + '</h2><ul class="style-body-m">' + links.filter((l) => l[1]).map(([text, href, head]) =>
-      '<li><a href="' + esc(href) + '"' + (/^http/.test(href) ? ' target="_blank" rel="noopener noreferrer"' : "") + (head ? ' data-encabezado="' + head + '"' : "") + ">" + text + "</a></li>").join("") + "</ul></div>";
-    $("#sitefoot").innerHTML = '<div class="l-wrap"><nav class="cols" aria-label="Pie de página">' +
-      col("El marco", [["El sistema", "#/sistema"], ["Personas y agentes", "#/personas-y-agentes"], ["Evidencia", "#/evidencia"], ["Desarrollo", "#/desarrollo"], ["Disciplinas", "#/disciplinas"]]) +
-      col("Recursos", [["Para tus agentes", "#/agentes"], ["Plantillas", "#/plantillas"], ["Guías de proceso", "#/guias"], ["Craft", "#/craft"]]) +
-      col("El proyecto", [["Acerca", "#/acerca"], ["Licencia", "#/acerca", "Licencia"], ["Contribuir", "#/acerca", "Escríbeme"]]) +
+    const col = (title, links) => '<div><h2 class="style-label-m">' + txt(title) + '</h2><ul class="style-body-m">' + links.filter((l) => l[1]).map(([text, href, head]) =>
+      '<li><a href="' + esc(/^(https?|mailto):/.test(href) ? href : url(href)) + '"' + (/^http/.test(href) ? ' target="_blank" rel="noopener noreferrer"' : "") + (head ? ' data-encabezado="' + txt(head) + '"' : "") + ">" + txt(text) + "</a></li>").join("") + "</ul></div>";
+    const name = '<a href="' + url("acerca") + '">Darío Muñoz</a>', credit = '<a href="https://creativecommons.org/licenses/by/4.0/deed.' + (EN ? "en" : "es") + '" target="_blank" rel="noopener noreferrer">' + txt("dando crédito") + "</a>";
+    $("#sitefoot").innerHTML = '<div class="l-wrap"><nav class="cols" aria-label="' + txt("Pie de página") + '">' +
+      col("El sistema", [["Panorama", "sistema"], ["Evidencia", "evidencia"], ["Desarrollo", "desarrollo"], ["Disciplinas", "disciplinas"], ["Base compartida", "base-compartida"]]) +
+      col("Recursos", [["Para tus agentes", "agentes"], ["Plantillas", "plantillas"], ["Guías de proceso", "guias"], ["Especialidad", "craft"]]) +
+      col("El proyecto", [["Acerca", "acerca"], ["Licencia", "acerca", "Licencia"], ["Contribuir", "acerca", "Escríbeme"]]) +
       col("Escríbeme", [[correo, correo && "mailto:" + correo], ["LinkedIn", linkedin], ["GitHub", github]]) +
-      '</nav><div class="firma style-body-m"><p>Cabeza, Tripa y Corazón, por <a href="#/acerca">Darío Muñoz</a>. Úsalo y adáptalo <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">dando crédito</a>.</p><p>Última actualización: ' + new Date(document.lastModified).toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" }) + "</p></div></div>";      // la fecha del archivo publicado: cambia sola con cada publicación
+      '</nav><div class="firma style-body-m"><p>' + txt("Cabeza, Tripa y Corazón, por {}. Úsalo y adáptalo {}.", name, credit) + "</p><p>" + txt("Última actualización: {}", new Date(document.lastModified).toLocaleDateString(EN ? "en-US" : "es-MX", { day: "numeric", month: "long", year: "numeric" })) + "</p></div></div>";      // la fecha del archivo publicado: cambia sola con cada publicación
+    if (footWired) return;
+    footWired = true;
     $("#sitefoot").addEventListener("click", (e) => {
       const a = e.target.closest("a[href^='#/']");
       if (!a) return;
-      const id = a.hash.slice(2);
+      const id = idOf(a.hash);
       if (a.dataset.encabezado) pending = { id, text: a.dataset.encabezado };
       if (routeOf() === id) { e.preventDefault(); if (!goToHeading($("#content .md"))) window.scrollTo(0, 0); }
     });
@@ -968,41 +1112,41 @@
   /* Botón de copiar y, en su flecha, las otras salidas de la página */
   function splitButton(node, md, tpl) {
     const base = location.href.split("#")[0].replace(/[^/]*$/, "");
-    const file = base + "content/" + node.id + ".md";
-    const ask = encodeURIComponent("Lee " + file + " y ayúdame a usarlo con mi equipo. Empieza por preguntarme lo que necesites saber.");
-    const clean = md.replace(/<!--[\s\S]*?-->\n?/g, "").replace(/<div data-contacto><\/div>\n?/g, "").replace(/\]\(#\//g, "](" + base + "#/").replace(/\]\(assets\//g, "](" + base + "assets/");
-    const page = "Fuente: " + base + "#/" + node.id + "\n\n" + clean;
-    const label = tpl ? "Copiar plantilla" : "Copiar página";
+    const file = base + fileOf(node.id);
+    const ask = encodeURIComponent(txt("Lee {} y ayúdame a usarlo con mi equipo. Empieza por preguntarme lo que necesites saber.", file));
+    const clean = md.replace(/<!--[\s\S]*?-->\n?/g, "").replace(/<div data-contacto><\/div>\n?/g, "").replace(/\]\(#\//g, "](" + base + url("")).replace(/\]\(assets\//g, "](" + base + "assets/");
+    const page = txt("Fuente: {}", base + url(node.id)) + "\n\n" + clean;
+    const label = txt(tpl ? "Copiar plantilla" : "Copiar página");
 
     const box = el("div", "split" + (tpl ? " main-action" : ""));
     const b = box.appendChild(el("button", "copy style-body-s-semibold",
       iconSwap("ph-copy", "ph-check") + '<span class="t-text-swap" aria-live="polite">' + label + "</span>"));
     b.type = "button";
-    if (!tpl) b.title = "Copia el texto para pegarlo en una IA o en tus notas";
+    if (!tpl) b.title = txt("Copia el texto para pegarlo en una IA o en tus notas");
     const icons = b.firstElementChild, text = b.lastElementChild;
     let back;
     const copy = async (work, done) => {
       clearTimeout(back);
       try { await work(); icons.dataset.state = "b"; swapText(text, done); }
-      catch (e) { swapText(text, "Tu navegador no dejó copiar"); }
+      catch (e) { swapText(text, txt("Tu navegador no dejó copiar")); }
       back = setTimeout(() => { icons.dataset.state = "a"; swapText(text, label); }, 3500);
     };
-    b.addEventListener("click", () => tpl ? copy(() => copyTemplate(tpl), "Copiada. Pégala en tu documento") : copy(() => navigator.clipboard.writeText(page), "Copiada"));
+    b.addEventListener("click", () => tpl ? copy(() => copyTemplate(tpl), txt("Copiada. Pégala en tu documento")) : copy(() => navigator.clipboard.writeText(page), txt("Copiada")));
 
     const more = box.appendChild(el("button", "more-btn", '<i class="ph ph-caret-down" aria-hidden="true"></i>'));
     more.type = "button";
-    more.setAttribute("aria-label", "Más formas de llevarte esta página");
+    more.setAttribute("aria-label", txt("Más formas de llevarte esta página"));
     more.setAttribute("aria-expanded", "false");
     const menu = box.appendChild(el("div", "menu t-dropdown"));
     menu.hidden = true;
     const row = (icon, name) => '<i class="ph ' + icon + '" aria-hidden="true"></i>' + name;
     if (tpl) {
-      const all = menu.appendChild(el("button", "style-body-s", row("ph-copy", "Copiar la página completa")));
+      const all = menu.appendChild(el("button", "style-body-s", row("ph-copy", txt("Copiar la página completa"))));
       all.type = "button";
-      all.addEventListener("click", () => { toggle(false); copy(() => navigator.clipboard.writeText(page), "Página copiada"); });
+      all.addEventListener("click", () => { toggle(false); copy(() => navigator.clipboard.writeText(page), txt("Página copiada")); });
     }
     [["ph-markdown-logo", "Ver en Markdown", file], ["ph-arrow-square-out", "Abrir en Claude", "https://claude.ai/new?q=" + ask], ["ph-arrow-square-out", "Abrir en ChatGPT", "https://chatgpt.com/?q=" + ask]].forEach(([icon, name, href]) => {
-      const a = menu.appendChild(el("a", "style-body-s", row(icon, name)));
+      const a = menu.appendChild(el("a", "style-body-s", row(icon, txt(name))));
       a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer";
       a.addEventListener("click", () => toggle(false));
     });
@@ -1037,7 +1181,7 @@
     const start = marks[0] || body.querySelector("pre > code.language-markdown")?.parentElement;
     if (!start) return;
     const sheet = el("section", "sheet");
-    sheet.setAttribute("aria-label", "Plantilla");
+    sheet.setAttribute("aria-label", txp("Plantilla"));
     const inside = [];
     if (marks[0]) { for (let n = start.nextSibling; n && n !== marks[1]; n = n.nextSibling) inside.push(n); }
     else inside.push(start);
@@ -1063,7 +1207,7 @@
   async function copyTemplate({ text, rich }) {
     if (!rich || !window.ClipboardItem) return navigator.clipboard.writeText(text);
     // los enlaces internos se vuelven direcciones completas para que sirvan fuera del wiki
-    text = text.replace(/\]\(#\//g, "](" + location.href.split("#")[0] + "#/");
+    text = text.replace(/\]\(#\//g, "](" + location.href.split("#")[0] + url(""));
     const doc = el("div", null, renderMarkdown(text));
     doc.querySelectorAll("table").forEach((t) => { t.border = "1"; });
     doc.querySelectorAll("li > input[type=checkbox]").forEach((c) => c.replaceWith(c.checked ? "☑" : "☐"));   // muchos editores descartan las casillas
@@ -1095,12 +1239,12 @@
     return '<ul class="contact">' +
       (correo ? link("mailto:" + correo + "?subject=" + s, "ph-envelope-simple", correo) : "") +
       (linkedin ? link(linkedin, "ph-linkedin-logo", "LinkedIn") : "") +
-      (github ? link(github + "?title=" + s, "ph-github-logo", "Abre un tema en GitHub") : "") + "</ul>";
+      (github ? link(github + "?title=" + s, "ph-github-logo", txt("Abre un tema en GitHub")) : "") + "</ul>";
   }
   function footer(node) {
-    const mail = "mailto:" + W.contacto.correo + "?subject=" + encodeURIComponent("Cómo nos fue con: " + node.title);
+    const mail = "mailto:" + W.contacto.correo + "?subject=" + encodeURIComponent(txt("Cómo nos fue con: {}", nameOf(node)));
     return node.id === "acerca" ? "" :       // ahí ya está el contacto completo
-      '<p class="foot style-body-s">¿Tu equipo ya probó esto? <a href="' + esc(mail) + '">Cuéntame cómo les fue</a>.</p>';
+      '<p class="foot style-body-s">' + txt("¿Tu equipo ya probó esto? {}.", '<a href="' + esc(mail) + '">' + txt("Cuéntame cómo les fue") + "</a>") + "</p>";
   }
 
   function placeholder(title, body) {
@@ -1128,7 +1272,7 @@
   function loadIndex() {
     return index ||= Promise.all(FLAT.map(async (node) => {
       let md = "";
-      try { const r = await fetch("content/" + node.id + ".md"); if (r.ok) md = await r.text(); } catch (e) { /* sin conexión: queda el título */ }
+      try { const r = EN && !hasEn(node.id) ? null : await fetch(fileOf(node.id)); if (r?.ok) md = await r.text(); } catch (e) { /* sin conexión: queda el título */ }
       const out = [{ node, n: 0, head: "", body: "" }];
       let fence = false, n = -1;
       md.split("\n").forEach((line) => {
@@ -1139,7 +1283,7 @@
       });
       out.forEach((s) => {
         s.body = plain(s.body);
-        s.nt = norm(node.title); s.nh = norm(s.head); s.nb = norm(s.body);
+        s.nt = norm(nameOf(node)); s.nh = norm(s.head); s.nb = norm(s.body);
       });
       return out;
     })).then((all) => all.flat());
@@ -1207,7 +1351,7 @@
   /* ---- Buscador: una ventana con el campo arriba y los resultados debajo, como las paletas de
      comandos. Vacía, ofrece a dónde ir y qué hacer; al escribir, busca en todo el wiki. ---- */
   function wireSearch() {
-    const input = $("#search"), panel = $("#results"), box = $("#palette"), say = $("#paletteStatus");
+    const input = $("#search"), panel = $("#results"), box = $("#palette"), status = $("#paletteStatus");
     const mac = /Mac|iPhone|iPad/.test(navigator.platform);
     $("#searchKey").textContent = mac ? "⌘K" : "Ctrl K";
     let items = [], on = -1, turn = 0, shut;
@@ -1265,40 +1409,41 @@
       g.appendChild(el("p", "style-overline", title)).setAttribute("aria-hidden", "true");
       list.forEach((x) => g.appendChild(option(x)));
     };
-    const place = (node) => { const up = BY_ID[PARENT[node.id]]; return up ? up.navLabel || up.title : ""; };
+    const place = (node) => { const up = BY_ID[PARENT[node.id]]; return up ? nameOf(up, true) : ""; };
     const start = () => {
       const now = routeOf(), node = BY_ID[now];
-      const to = (id) => ({ icon: "ph-file-text", title: esc(BY_ID[id].navLabel || BY_ID[id].title), href: "#/" + id });
-      group("Ir a", ["sistema", "personas-y-agentes", "evidencia", "desarrollo", "disciplinas", "plantillas", "guias", "agentes"].filter((id) => BY_ID[id] && id !== now).map(to));
-      const dark = $("#themeToggle").getAttribute("aria-label") === "Usar tema claro", copy = $(".crumbbar .split .copy, .md .split .copy");
-      group("Hacer", [
-        copy && node && { icon: "ph-copy", title: copy.textContent.trim(), where: node.navLabel || node.title, act: () => copy.click() },
+      const to = (id) => ({ icon: "ph-file-text", title: esc(soloName(id)), href: url(id) });
+      group(txt("Ir a"), ["sistema", "evidencia", "desarrollo", "disciplinas", "personas-y-agentes", "sistema-de-diseno", "recursos", "plantillas", "agentes"].filter((id) => BY_ID[id] && id !== now).map(to));
+      const dark = $("#themeToggle").getAttribute("aria-label") === txt("Usar tema claro"), copy = $(".crumbbar .split .copy, .md .split .copy");
+      group(txt("Hacer"), [
+        copy && node && { icon: "ph-copy", title: copy.textContent.trim(), where: soloName(now), act: () => copy.click() },
         { icon: dark ? "ph-sun" : "ph-moon", title: $("#themeToggle").getAttribute("aria-label"), act: () => $("#themeToggle").click() },
+        X.paginas.length && { icon: "ph-translate", title: $("#lang").lastElementChild.textContent, act: () => $("#lang").click() },
       ].filter(Boolean));
     };
     const run = async () => {
       const q = input.value.trim(), mine = ++turn;
       const reset = () => { panel.innerHTML = ""; items = []; on = -1; };
-      if (!q) { reset(); start(); pick(0); say.textContent = ""; return; }
-      const slow = setTimeout(() => { if (mine === turn) { reset(); panel.innerHTML = '<p class="none style-body-m">Buscando…</p>'; } }, 150);
+      if (!q) { reset(); start(); pick(0); status.textContent = ""; return; }
+      const slow = setTimeout(() => { if (mine === turn) { reset(); panel.innerHTML = '<p class="none style-body-m">' + txt("Buscando…") + "</p>"; } }, 150);
       const found = find(await loadIndex(), q);
       clearTimeout(slow);
       if (mine !== turn) return;
       reset();
       const row = ({ s, terms }) => ({
-        icon: s.n ? "ph-hash" : "ph-file-text", href: "#/" + s.node.id,
-        title: mark(s.head || s.node.title, terms),
-        where: [place(s.node), s.head && s.node.title].filter(Boolean).join(" / "),
+        icon: s.n ? "ph-hash" : "ph-file-text", href: url(s.node.id),
+        title: mark(s.head || nameOf(s.node), terms),
+        where: [place(s.node), s.head && nameOf(s.node)].filter(Boolean).join(" / "),
         text: snippet(s, terms),
         act: (e) => {
           pending = { id: s.node.id, n: s.n };
           if (routeOf() === s.node.id) { e.preventDefault(); if (!goToHeading($("#content .md"))) window.scrollTo(0, 0); }
         },
       });
-      group("Páginas", found.filter((x) => !x.s.n).map(row));
-      group("Dentro de las páginas", found.filter((x) => x.s.n).map(row));
-      if (!items.length) panel.innerHTML = '<p class="none style-body-m">Nada con “' + esc(q) + "”. Prueba con menos palabras o con otra.</p>";
-      say.textContent = items.length === 1 ? "1 resultado" : items.length + " resultados";
+      group(txt("Páginas"), found.filter((x) => !x.s.n).map(row));
+      group(txt("Dentro de las páginas"), found.filter((x) => x.s.n).map(row));
+      if (!items.length) panel.innerHTML = '<p class="none style-body-m">' + txt("Nada con “{}”. Prueba con menos palabras o con otra.", esc(q)) + "</p>";
+      status.textContent = items.length === 1 ? txt("1 resultado") : txt("{} resultados", items.length);
       panel.scrollTop = 0;
       pick(0);
     };
@@ -1354,7 +1499,7 @@
     app.classList.toggle("nav-open", open);
     $(".main").inert = $("#sitefoot").inert = open;                               // con el menú abierto, el teclado no se va a la página
     b.setAttribute("aria-expanded", String(open));
-    b.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    b.setAttribute("aria-label", txt(open ? "Cerrar menú" : "Abrir menú"));
     b.firstElementChild.dataset.state = open ? "b" : "a";
   }
   function wireChrome() {
@@ -1387,14 +1532,15 @@
   }
 
   /* ---- Tema claro u oscuro: sigue al sistema hasta que la persona elige ---- */
+  let paintTheme = () => {};
   function wireTheme() {
     const root = document.documentElement;
     const system = matchMedia("(prefers-color-scheme: dark)");
     const isDark = () => root.dataset.tema ? root.dataset.tema === "oscuro" : system.matches;
     const b = $("#themeToggle"), tip = b.appendChild(el("span", "tip style-body-s"));
     tip.setAttribute("aria-hidden", "true");
-    const paint = () => {
-      const label = isDark() ? "Usar tema claro" : "Usar tema oscuro";
+    const paint = paintTheme = () => {
+      const label = txt(isDark() ? "Usar tema claro" : "Usar tema oscuro");
       b.firstElementChild.dataset.state = isDark() ? "b" : "a";
       tip.textContent = label;
       b.setAttribute("aria-label", label);
@@ -1408,20 +1554,43 @@
     paint();
   }
 
+  /* ---- Español o inglés: el botón lleva a la misma página en el otro idioma, a la misma altura ---- */
+  function paintLang(id) {
+    const b = $("#lang"), label = EN ? "Leer en español" : "Read in English";
+    if (!X.paginas.length) return b.remove();
+    b.hidden = false;
+    b.href = "#/" + (EN ? "" : "en/") + id;
+    b.lang = b.hreflang = EN ? "es" : "en";
+    b.setAttribute("aria-label", (EN ? "ES: " : "EN: ") + label);
+    b.firstElementChild.textContent = EN ? "ES" : "EN";
+    b.lastElementChild.textContent = label;
+  }
+  function wireLang() {
+    $("#lang")?.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey) return;
+      try { localStorage.setItem("idioma", EN ? "es" : "en"); } catch (x) { /* sin almacenamiento */ }
+      const land = $("#content > .land"), spot = land && scrollY > 0 && spotOf(land);
+      if (land) { if (spot) pending = { id: HOME, spot }; return; }
+      const heads = [...document.querySelectorAll("#content .md :is(h1, h2, h3, h4, h5, h6)")], n = heads.filter((h) => h.getBoundingClientRect().top < 180).length - 1;
+      if (n > 0) pending = { id: routeOf(), n };
+    });
+  }
+
   /* ---- Arranque ---- */
   function start() {
     history.scrollRestoration = "manual";
+    try { if (/^#?\/?$/.test(location.hash) && localStorage.getItem("idioma") === "en" && X.paginas.length) history.replaceState(null, "", "#/en"); } catch (e) { /* sin almacenamiento */ }
     document.querySelectorAll("[data-swap]").forEach((b) => { b.innerHTML = iconSwap(...b.dataset.swap.split(" ")); });
-    buildSidebar();
-    buildFooter();
     wireSearch();
     wireResize();
     wireChrome();
     wireTheme();
-    window.addEventListener("hashchange", () => render(routeOf()));
+    wireLang();
+    setLang(true);
+    window.addEventListener("hashchange", () => { setLang(); render(routeOf()); });
     $("#content").addEventListener("click", (e) => {         // un enlace a otra sección de esta misma página solo baja hasta ahí
       const a = e.target.closest("a[href^='#/'][href*=':']");
-      if (!a || a.isContentEditable || a.hash.slice(2).replace(/:.*$/, "") !== routeOf()) return;
+      if (!a || a.isContentEditable || idOf(a.hash) !== routeOf()) return;
       e.preventDefault();
       pending = { id: routeOf(), slug: sectionOf(a.hash) };
       goToHeading($("#content .md"));

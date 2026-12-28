@@ -1,4 +1,4 @@
-# La Bifurcación: Discovery vs. Delivery
+# La bifurcación: exploración y construcción
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
@@ -9,12 +9,12 @@ El camino de una iniciativa depende de dos preguntas:
 
 Antes bastaba con la primera, porque construir casi siempre salía caro. Hoy hay cosas que puedes probar con diez personas en lo que organizas la junta para discutirlas, y otras en las que un error cuesta lo mismo que siempre. La segunda pregunta las separa.
 
-![Una matriz de dos ejes: qué tanto sabemos y cuánto cuesta equivocarse. Con alta incertidumbre, si es fácil de arreglar se lanza para aprender, y si cuesta caro va a Discovery completo. Con baja incertidumbre, si es fácil de arreglar va directo, y si cuesta caro lleva un D2 ligero. Lo que no mueve el Outcome o no tiene evidencia no entra.](assets/graficos/rutas.svg)
+![Una matriz de dos ejes: qué tanto sabemos y cuánto cuesta equivocarse. Con alta incertidumbre, si es fácil de arreglar se lanza para aprender, y si cuesta caro va a exploración completa. Con baja incertidumbre, si es fácil de arreglar va directo, y si cuesta caro lleva un D2 ligero. Lo que no mueve el resultado o no tiene evidencia no entra.](assets/graficos/rutas.svg)
 
 | | Fácil de arreglar | Cuesta caro |
 | --- | --- | --- |
-| **Alta incertidumbre** · carril Discovery | Lanzar para aprender | Discovery completo |
-| **Baja incertidumbre** · carril Delivery | Directo | D2 ligero |
+| **Alta incertidumbre** · carril de exploración (*discovery*) | Lanzar para aprender | Exploración completa |
+| **Baja incertidumbre** · carril de construcción (*delivery*) | Directo | D2 ligero |
 
 Los carriles siguen siendo dos. Cada uno tiene ahora una ruta corta y una completa.
 
@@ -28,36 +28,36 @@ Ya sabemos qué es correcto y, si sale mal, se regresa el mismo día sin que cas
 - **Qué pide:** una línea en la bitácora con qué cambió, contra qué regla se revisó y cómo se regresa.
 - **Quién lo hace:** quien lo vea primero, o un agente solo.
 
-No lleva Initiative Spec ni Kick-off, y tampoco espera al Opportunity Mapping. Después se [audita una muestra](#/guias/auditar-a-un-agente).
+No lleva Especificación de Iniciativa ni arranque, y tampoco espera al Mapeo de Oportunidades. Después se [audita una muestra](#/guias/auditar-a-un-agente).
 
 ## D2 ligero
 
-Ya sabemos qué hacer, y un error costaría caro. Como no hay apuestas que validar, no se escribe Product Design Brief ni se hace research. Sí hacen falta el [RFC](#/plantillas/rfc) y el [Product Design Spec](#/plantillas/product-design-spec), aprobados en el Kick-off. Se omite la investigación, pero la solución sí se define.
+Ya sabemos qué hacer, y un error costaría caro. Como no hay apuestas que validar, no se escribe Resumen de Diseño ni se hace investigación. Sí hacen falta el [RFC](#/plantillas/rfc) y la [Especificación de Diseño](#/plantillas/product-design-spec), aprobados en el arranque. Se omite la investigación, pero la solución sí se define.
 
 ## Lanzar para aprender
 
-A veces la manera más honesta de salir de la duda es que la gente use algo de verdad. Se construye una versión chica y se abre a un grupo chico para aprender. Eso es research, y lleva sus reglas:
+A veces la manera más honesta de salir de la duda es que la gente use algo de verdad. Se construye una versión chica y se abre a un grupo chico para aprender. Eso es investigación, y lleva sus reglas:
 
 1. **El grupo es chico y sabe que está probando algo.**
 2. **El umbral y la fecha de cierre se escriben antes.** Qué tendríamos que ver para seguir, y qué día se apaga.
 3. **El regreso está listo y ya se probó.**
 4. **Alguien platica con esas personas.** Los datos de uso te dicen qué hicieron. Para saber por qué, habla con al menos tres.
-5. **Nunca con dinero, datos personales o algo legal.** Eso va por Discovery completo.
+5. **Nunca con dinero, datos personales o algo legal.** Eso va por exploración completa.
 
 Lleva un [Plan de Investigación](#/plantillas/plan-de-investigacion) corto, con el objetivo, el grupo, el umbral y la fecha. Lo firma PM.
 
-El día del cierre, el equipo discute Build, Pivot o No build y PM firma. Si es Build, la iniciativa pasa a Delivery con un D2 ligero para abrirse a todos. Si no, se apaga y se anota lo que enseñó. Dejarlo encendido "mientras vemos" es lanzarlo sin que nadie lo haya decidido.
+El día del cierre, el equipo discute construir, cambiar o descartar y PM firma. Si es construir, la iniciativa pasa a construcción con un D2 ligero para abrirse a todos. Si no, se apaga y se anota lo que enseñó. Dejarlo encendido "mientras vemos" es lanzarlo sin que nadie lo haya decidido.
 
-*Ejemplo: no sabemos si a los administradores les sirve ver los puestos en un mapa. Se arma un mapa sencillo y se abre a ocho tianguis que aceptaron probarlo, durante tres semanas. Umbral: que al menos cinco lo abran en tres días de tianguis distintos. A la segunda semana, PD platica con cuatro de ellos.*
+*Ejemplo: no sabemos si a los administradores les sirve ver los puestos en un mapa. Se arma un mapa sencillo y se abre a ocho mercados que aceptaron probarlo, durante tres semanas. Umbral: que al menos cinco lo abran en tres días de mercado distintos. A la segunda semana, PD platica con cuatro de ellos.*
 
-## Discovery completo
+## Exploración completa
 
-Sabemos poco y equivocarse cuesta caro. Es el camino largo: [Product Design Brief](#/plantillas/product-design-brief) con sus apuestas, [research](#/evidencia) y Design Spec, antes de construir para producción. En este recorrido los agentes ayudan a preparar, ordenar y cruzar. Hablar con los usuarios y escoger las apuestas le toca a una persona.
+Sabemos poco y equivocarse cuesta caro. Es el camino largo: [Resumen de Diseño](#/plantillas/product-design-brief) con sus apuestas, [investigación](#/evidencia) y Especificación de Diseño, antes de construir para producción. En este recorrido los agentes ayudan a preparar, ordenar y cruzar. Hablar con los usuarios y escoger las apuestas le toca a una persona.
 
 ## Quién decide la ruta
 
-El PM decide la ruta de cada iniciativa durante el Opportunity Mapping y la anota en el campo "Carril" de su Initiative Spec. Un agente puede proponerla, con las dos respuestas y el dato que las sostiene.
+El PM decide la ruta de cada iniciativa durante el Mapeo de Oportunidades y la anota en el campo "Carril" de su Especificación de Iniciativa. Un agente puede proponerla, con las dos respuestas y el dato que las sostiene.
 
-La decisión puede cambiar. Si durante Delivery aparece mucha incertidumbre nueva, la iniciativa regresa a Discovery. Si algo que iba Directo resulta que toca dinero o que no se puede deshacer, se detiene y pide voto.
+La decisión puede cambiar. Si durante construcción aparece mucha incertidumbre nueva, la iniciativa regresa a exploración. Si algo que iba Directo resulta que toca dinero o que no se puede deshacer, se detiene y pide voto.
 
-En la herramienta de gestión conviene tener un board para Discovery y otro para Delivery, los dos dentro de una carpeta "Product".
+En la herramienta de gestión conviene tener un tablero para exploración y otro para construcción, los dos dentro de una carpeta "Product".

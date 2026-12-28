@@ -6,10 +6,10 @@ Describe un cambio de código para quien lo revisa.
 
 ```markdown
 ## Qué resuelve
-<feature o issue, en una o dos oraciones>
+<función o problema, en una o dos oraciones>
 
 ## Cómo
-<enfoque de la solución; enlaza el spec>
+<enfoque de la solución; enlaza la especificación>
 
 ## Entrada de CHANGELOG
 - [ ] Agregada en Unreleased (Added / Fixed / Changed)

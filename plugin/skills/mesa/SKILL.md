@@ -1,6 +1,6 @@
 ---
 name: mesa
-description: Define y consulta quién decide qué cuando una persona o un equipo trabaja con agentes de IA. Dice qué puede hacer un agente solo, qué lleva el voto de una persona, cómo pedir ese voto y dónde queda el registro. Úsala al empezar un proyecto con agentes, cuando alguien pregunte "¿puedes hacerlo sin preguntarme?", "¿quién decide esto?", "dame reglas para mis agentes", "RACI con IA" o "todo se atora en aprobaciones", cuando dos agentes o dos áreas no coincidan, y antes de hacer algo que no se pueda deshacer, que pueda afectar a mucha gente o que toque dinero, datos personales o algo legal. Parte del marco Cabeza, Tripa y Corazón.
+description: Define y consulta quién decide qué cuando una persona o un equipo trabaja con agentes de IA. Dice qué puede hacer un agente solo, qué lleva el voto de una persona, cómo pedir ese voto y dónde queda el registro. Úsala al empezar un proyecto con agentes, cuando alguien pregunte "¿puedes hacerlo sin preguntarme?", "¿quién decide esto?", "dame reglas para mis agentes", "RACI con IA" o "todo se atora en aprobaciones", cuando dos agentes o dos áreas no coincidan, y antes de hacer algo que no se pueda deshacer, que pueda afectar a mucha gente o que toque dinero, datos personales o algo legal. Parte del sistema Cabeza, Tripa y Corazón.
 ---
 
 # La mesa
@@ -51,7 +51,7 @@ La segunda es por el daño. Una errata corregida la ven todos y casi nadie la re
 | Tres sí | Hazlo completo y deja registro (paso 6) |
 | Al menos un no, o no sabes | Prepáralo completo y pide voto (paso 4) |
 | Toca dinero, datos personales o algo legal | Pide voto, aunque las tres sean sí |
-| Es hablar con un usuario, escoger qué problema importa o darle feedback a alguien | Le toca a una persona. Ofrece prepararle el material |
+| Es hablar con un usuario, escoger qué problema importa o darle comentarios a alguien | Le toca a una persona. Ofrece prepararle el material |
 
 Un permiso vale para lo que se pidió. Si el trabajo cambió de tamaño, vuelve a contestar las tres.
 

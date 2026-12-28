@@ -1,6 +1,6 @@
 <!-- Copia de content/plantillas/product-design-spec.md. Se genera con herramientas/skills.js: los cambios van en el wiki. -->
 
-# Product Design Spec
+# Especificación de Diseño
 
 *Plantilla de Diseño · fase D2*
 
@@ -13,29 +13,29 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 | Autor (diseño) | [PD · Nombre] |
 | Preparó el borrador | [Persona o agente] |
 | Autor (técnico, RFC) | [EM · Nombre] |
-| Sign-off | PM (R/A) · Data & Analytics (R) · EM (R) |
+| Visto bueno | PM (R/A) · Data y Analítica (R) · EM (R) |
 | Fecha | [Mes Año] |
 | Versión | [1.0] |
-| Estado | [Draft · Aprobado en Kick-off] |
-| Basado en | PRD · sub-página D1 · Brief · sub-página D2 · [Reporte de Hallazgos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/reporte-de-hallazgos) |
+| Estado | [Borrador · Aprobado en el arranque] |
+| Basado en | PRD · sub-página D1 · Resumen · sub-página D2 · [Reporte de Hallazgos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/reporte-de-hallazgos) |
 | Audiencia | Ingeniería, QA, Diseño |
-| Sub-página | [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) · D2 (cierre) |
+| Sub-página | [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) · D2 (cierre) |
 
 ### Resumen ejecutivo
 
-[1 párrafo. Qué se construye, para qué problema, qué apuestas del Brief quedaron validadas y entran como decisiones firmes aquí.]
+[1 párrafo. Qué se construye, para qué problema, qué apuestas del Resumen quedaron validadas y entran como decisiones firmes aquí.]
 
 ### Apuestas validadas
 
-[Tabla compacta. Cada apuesta del Brief con su veredicto del Reporte y cómo se manifiesta en esta solución. Aquí solo se citan; la justificación está en el Brief.]
+[Tabla compacta. Cada apuesta del Resumen con su veredicto del Reporte y cómo se manifiesta en esta solución. Aquí solo se citan; la justificación está en el Resumen.]
 
-| Apuesta del Brief | Veredicto | Cómo se manifiesta aquí |
+| Apuesta del Resumen | Veredicto | Cómo se manifiesta aquí |
 | --- | --- | --- |
-| A1 · [nombre corto] | [Pasa · Pasa con ajuste · Pivot] | [Manifestación concreta en la solución] |
+| A1 · [nombre corto] | [Pasa · Pasa con ajuste · Cambiar] | [Manifestación concreta en la solución] |
 | A2 · [...] | [...] | [...] |
 | A3 · [...] | [...] | [...] |
 
-> Las apuestas con veredicto "No pasa" no aparecen aquí, porque reabrieron el Brief.
+> Las apuestas con veredicto "No pasa" no aparecen aquí, porque reabrieron el Resumen.
 
 ### Modelo de entidades
 
@@ -47,7 +47,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 | Atributo | Tipo | Descripción |
 | --- | --- | --- |
-| [atributo 1] | string/enum/boolean | [descripción] |
+| [atributo 1] | texto / lista / sí o no | [descripción] |
 | [atributo 2] | [...] | [...] |
 
 #### Entidad 2: [Nombre]
@@ -71,11 +71,11 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 #### Transiciones permitidas
 
-[Diagrama o lista narrativa. Ej: "Borrador → Programada (administrador). Programada → En ejecución (staff)."]
+[Diagrama o lista narrativa. Ej: "Borrador → Programada (administrador). Programada → En ejecución (personal)."]
 
 ### Flujos por actor
 
-[Flujos finales por cada actor. Wireframes o enlace a Figma.]
+[Flujos finales por cada actor. Bocetos o enlace a Figma.]
 
 #### Actor 1: [Nombre]
 
@@ -85,7 +85,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 2. [Paso 2]
 3. [Paso 3]
 
-[Enlace a Figma · Frame específico]
+[Enlace a Figma · Pantalla específica]
 
 #### Actor 2: [Nombre]
 
@@ -101,61 +101,61 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 ### Estados de UI obligatorios
 
-[Loading, empty, error, success por cada pantalla principal.]
+[Carga, vacío, error, éxito por cada pantalla principal.]
 
-| Pantalla | Loading | Empty | Error | Success |
+| Pantalla | Carga | Vacío | Error | Éxito |
 | --- | --- | --- | --- | --- |
 | [Pantalla 1] | [Descripción] | [Descripción] | [Descripción] | [Descripción] |
 | [Pantalla 2] | [...] | [...] | [...] | [...] |
 
-### Responsive y accesibilidad
+### Pantallas y accesibilidad
 
 | Aspecto | Especificación |
 | --- | --- |
-| Breakpoints | [Mobile · Tablet · Desktop · cuáles aplican] |
+| Pantallas | [Celular · Tableta · Computadora · cuáles aplican] |
 | Navegación por teclado | [Validada · sí/no · qué se valida] |
 | Contraste | [WCAG AA · AAA · cuál cumple] |
-| Jerarquía semántica | [Heading levels, landmarks] |
+| Jerarquía semántica | [Niveles de título, regiones de la página] |
 
-### Motion y microinteracciones
+### Movimiento y microinteracciones
 
-[Solo si la solución depende de motion para funcionar. Si no aplica, eliminar.]
+[Solo si la solución depende de movimiento para funcionar. Si no aplica, eliminar.]
 
 ### Anatomía de componentes
 
-[Componentes nuevos o modificados del Design System. Tokens. Si todo es componentes existentes, sección corta diciéndolo.]
+[Componentes nuevos o modificados del sistema de diseño. Tokens. Si todo es componentes existentes, sección corta diciéndolo.]
 
 | Componente | Estado | Tokens involucrados |
 | --- | --- | --- |
 | [Componente 1] | [Existente · Modificado · Nuevo] | [Tokens] |
 | [Componente 2] | [...] | [...] |
 
-### Copy final
+### Textos finales
 
-[Strings de UI, mensajes de error, mensajes vacíos, confirmaciones.]
+[Textos de la interfaz, mensajes de error, mensajes vacíos, confirmaciones.]
 
-| Contexto | String |
+| Contexto | Texto |
 | --- | --- |
 | [Botón principal] | "[Texto]" |
 | [Error de validación] | "[Texto]" |
-| [Empty state] | "[Texto]" |
+| [Estados vacíos] | "[Texto]" |
 
-### Edge cases
+### Casos límite
 
 [Qué pasa cuando algo falla, condiciones no esperadas, acciones no previstas del usuario.]
 
 | Caso | Comportamiento esperado |
 | --- | --- |
-| [Edge case 1] | [Acción] |
-| [Edge case 2] | [Acción] |
+| [Caso límite 1] | [Acción] |
+| [Caso límite 2] | [Acción] |
 
 ### Métricas de instrumentación
 
-[Qué eventos se trackean para validar en D5 que el diseño funciona. Se conectan con las métricas del PRD. Hazlo con ayuda de Data & Analytics.]
+[Qué eventos se trackean para validar en D5 que el diseño funciona. Se conectan con las métricas del PRD. Hazlo con ayuda de Data y Analítica.]
 
 | Evento | Cuándo dispara | Métrica que alimenta |
 | --- | --- | --- |
-| `[event_name]` | [Trigger] | [Métrica del PRD] |
+| `[event_name]` | [Qué lo dispara] | [Métrica del PRD] |
 | `[event_name]` | [...] | [...] |
 
 ### Decisiones técnicas (RFC · EM)
@@ -164,7 +164,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 ### Reglas para la revisión continua
 
-[Lo que un agente va a comparar contra cada cambio mientras se construye. Escribe solo lo que se puede contestar con sí o no. Lo demás se ve en los Design Reviews.]
+[Lo que un agente va a comparar contra cada cambio mientras se construye. Escribe solo lo que se puede contestar con sí o no. Lo demás se ve en las revisiones de diseño.]
 
 | Regla | Qué es correcto | Qué cuenta como excepción |
 | --- | --- | --- |
@@ -174,35 +174,35 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 **Lo que ninguna regla alcanza a revisar y PD quiere ver en persona:** [lista]
 
-### Definition of Done de este Spec
+### Definición de terminado de esta Especificación
 
-[Se marca al cierre, antes del Kick-off.]
+[Se marca al cierre, antes del arranque.]
 
 - [ ] Apuestas validadas referenciadas con veredicto del Reporte
 - [ ] Modelo de entidades documentado
 - [ ] Máquina de estados (si aplica) modelada
 - [ ] Flujos por actor descritos con enlace a Figma
-- [ ] Reglas de comportamiento y edge cases listados
+- [ ] Reglas de comportamiento y casos límite listados
 - [ ] Estados de UI obligatorios definidos por pantalla
-- [ ] Responsive y accesibilidad especificados
+- [ ] Pantallas y accesibilidad especificados
 - [ ] Componentes y tokens listados (DS o deuda documentada)
-- [ ] Copy final escrito
+- [ ] Textos finales escrito
 - [ ] Métricas de instrumentación definidas y conectadas al PRD
 - [ ] Reglas para la revisión continua escritas
 - [ ] RFC (sección técnica) escrito por EM
-- [ ] Sign-off: PM (R/A) · Data & Analytics (R) · EM (R)
+- [ ] Visto bueno: PM (R/A) · Data y Analítica (R) · EM (R)
 
 ### Changelog
 
 - v1.0 · [Fecha] · Versión inicial.
 
-### Notas de uso del Spec
+### Notas de uso de la Especificación
 
-Estas cosas no van en el Spec, porque ya están en otro documento:
+Estas cosas no van en la Especificación, porque ya están en otro documento:
 
-- Por qué se eligió esta solución: Brief (apuestas) y Reporte de Hallazgos.
-- Hipótesis de valor, principios de diseño y tensiones abiertas: Brief.
+- Por qué se eligió esta solución: Resumen (apuestas) y Reporte de Hallazgos.
+- Hipótesis de valor, principios de diseño y tensiones abiertas: Resumen.
 - Problema, JTBD y contexto de negocio: PRD.
-- Metodología de research: [Plan de Investigación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/plan-de-investigacion) ([Motor de Evidencia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia)).
+- Metodología de investigación: [Plan de Investigación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/plan-de-investigacion) ([Motor de Evidencia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia)).
 
-En el Spec todas las decisiones están cerradas. Lo que siga abierto al cierre de D2 es deuda del Brief.
+En la Especificación todas las decisiones están cerradas. Lo que siga abierto al cierre de D2 es deuda del Resumen.

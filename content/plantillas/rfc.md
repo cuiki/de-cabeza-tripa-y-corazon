@@ -2,7 +2,7 @@
 
 *Plantilla de Ingeniería · fase D2*
 
-El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Traduce los requerimientos de producto y de diseño a una solución que se puede construir. Lo escribe EM, va en la sub-página D2 del [Initiative Spec](#/plantillas/initiative-spec) y se aprueba en el Kick-off. Un agente puede preparar el borrador y también probar si la idea funciona antes de proponerla.
+El RFC (Request for Comments, o petición de comentarios) es la **propuesta técnica** de la iniciativa. Traduce los requerimientos de producto y de diseño a una solución que se puede construir. Lo escribe EM, va en la sub-página D2 de la [Especificación de Iniciativa](#/plantillas/initiative-spec) y se aprueba en el arranque. Un agente puede preparar el borrador y también probar si la idea funciona antes de proponerla.
 
 > **Regla:** el RFC no redefine el alcance. Si aparece una capacidad que no está en el [PRD](#/plantillas/prd), EM informa y PM decide.
 
@@ -12,8 +12,8 @@ El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Tra
 | --- | --- |
 | Responsable (EM) | [Nombre] |
 | Preparó el borrador | [Persona o agente] |
-| Estado | [Borrador / En revisión / Aprobado en Kick-off] |
-| Basado en | [PRD] · [Design Spec] |
+| Estado | [Borrador / En revisión / Aprobado en el arranque] |
+| Basado en | [PRD] · [Especificación de Diseño] |
 
 ## Alcance
 
@@ -53,10 +53,10 @@ El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Tra
 
 | Aspecto | Requerimiento |
 | --- | --- |
-| Performance | [Umbral medible] |
+| Desempeño | [Umbral medible] |
 | Escalabilidad | [Carga esperada] |
 | Seguridad | [Datos sensibles, permisos] |
-| Observabilidad | [Logs, métricas, alertas y eventos] |
+| Observabilidad | [Registros, métricas, alertas y eventos] |
 
 ## Riesgos técnicos y mitigaciones
 
@@ -70,9 +70,9 @@ El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Tra
 | --- | --- | --- |
 | [Etapa] | [Qué se despliega y a quién] | [Qué debe cumplirse] |
 
-**Rollback:** [cómo se revierte, quién lo hace y en cuánto tiempo.]
+**Marcha atrás:** [cómo se revierte, quién lo hace y en cuánto tiempo.]
 
-**Lo que no se puede deshacer:** [migraciones, borrados, mensajes enviados, cobros. Si hay algo aquí, el release es de Datos Críticos.]
+**Lo que no se puede deshacer:** [migraciones, borrados, mensajes enviados, cobros. Si hay algo aquí, el lanzamiento es de Datos Críticos.]
 
 ## Estimación de esfuerzo
 
@@ -92,4 +92,4 @@ _En días de personas. Lo que trabaja un agente no se cuenta; revisarlo, sí._
 | --- | --- | --- | --- |
 | P1 | [Qué falta decidir] | [Abierto / Resuelto] | [Nombre] |
 
-_Los pendientes que cambien la solución se cierran antes del Kick-off._
+_Los pendientes que cambien la solución se cierran antes del arranque._

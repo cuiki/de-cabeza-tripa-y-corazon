@@ -1,6 +1,6 @@
-# Script para Prueba de Usabilidad Moderada
+# Guion para Prueba de Usabilidad Moderada
 
-*Plantilla de Research (práctica del [Motor de Evidencia](#/evidencia)) · transversal*
+*Plantilla de investigación (práctica del [Motor de Evidencia](#/evidencia)) · transversal*
 
 ## Cuándo se usa
 
@@ -8,10 +8,10 @@ Una prueba de usabilidad es como dejar que alguien maneje tu coche por primera v
 
 | Campo | Valor |
 | --- | --- |
-| Fase del [Marco de Desarrollo](#/desarrollo) | D2 · Design (validación de prototipo antes del Kick-off, para evitar entrar a D3 con un diseño que no se sostiene). También en D3 · Develop si en un [Design Review](#/guias/design-review) aparece un flujo dudoso y hay que validar rápido antes del checkpoint de cierre. |
-| Quién facilita | PD. Recomendado: 1 facilitador + 1 tomador de notas (otro PD, Data & Analytics o Customer Success). |
-| Output esperado | Lista de hallazgos priorizados (críticos / altos / bajos) que ajustan el Design Spec antes del Kick-off. Si los hallazgos son críticos, regresa la iniciativa de D2 a D1 (Marco de Desarrollo lo permite). |
-| Reglas básicas | (1) Lo que se prueba es el prototipo. Dilo al inicio. (2) Pedir think aloud. (3) No ayudar antes de tiempo. (4) No defender el diseño cuando lo critiquen. |
+| Fase del [Marco de Desarrollo](#/desarrollo) | D2 · Diseñar (validación de prototipo antes del arranque, para evitar entrar a D3 con un diseño que no se sostiene). También en D3 · Desarrollar si en una [revisión de diseño](#/guias/design-review) aparece un flujo dudoso y hay que validar rápido antes del punto de control de cierre. |
+| Quién facilita | PD. Recomendado: 1 facilitador + 1 tomador de notas (otro PD, Data y Analítica o Customer Success). |
+| Entregable esperado | Lista de hallazgos priorizados (críticos / altos / bajos) que ajustan la Especificación de Diseño antes del arranque. Si los hallazgos son críticos, regresa la iniciativa de D2 a D1 (Marco de Desarrollo lo permite). |
+| Reglas básicas | (1) Lo que se prueba es el prototipo. Dilo al inicio. (2) Pedir que piense en voz alta. (3) No ayudar antes de tiempo. (4) No defender el diseño cuando lo critiquen. |
 
 <!-- plantilla -->
 
@@ -23,7 +23,7 @@ Una prueba de usabilidad es como dejar que alguien maneje tu coche por primera v
 | Facilita | [Nombre · rol] |
 | Toma notas | [Nombre · rol] |
 | Duración estimada | 45 a 60 min |
-| Prototipo | [link al Figma / Lovable / staging] |
+| Prototipo | [enlace al Figma / Lovable / ambiente de pruebas] |
 
 ## Introducción
 
@@ -47,13 +47,13 @@ Una prueba de usabilidad es como dejar que alguien maneje tu coche por primera v
 - ¿Cómo se ve un día típico entre semana?
 - ¿Qué te gusta hacer cuando no estás trabajando?
 - ¿Tienes alguna app o página web favorita?
-- ¿Has usado alguna herramienta para [contexto, ej. "administrar tu tianguis" / "controlar accesos como vigilante" / "reservar un espacio como comerciante"]? ¿Cuáles?
+- ¿Has usado alguna herramienta para [contexto, ej. "administrar tu mercado" / "controlar accesos como vigilante" / "reservar un espacio como comerciante"]? ¿Cuáles?
 
-## Setup
+## Configuración
 
 > _Listo, ya con eso terminamos las preguntas iniciales y vamos a ver el prototipo. Lo primero que te voy a pedir es que compartas tu pantalla. Para hacerlo, [instrucción]. Antes de compartir, asegúrate de cerrar pestañas con información personal o sensible._
 >
-> _Perfecto. Ahora abre el link que te mandé. Cuando cargue, antes de hacer nada, dime qué impresión te da. ¿Para qué crees que sirve esta pantalla? Puedes pasar el cursor sobre las cosas, pero no le des clic todavía._
+> _Perfecto. Ahora abre el enlace que te mandé. Cuando cargue, antes de hacer nada, dime qué impresión te da. ¿Para qué crees que sirve esta pantalla? Puedes pasar el cursor sobre las cosas, pero no le des clic todavía._
 
 ## Escenario y tareas
 
@@ -61,7 +61,7 @@ Una prueba de usabilidad es como dejar que alguien maneje tu coche por primera v
 
 _Adáptalo a tu prototipo. Que sea corto y aterrizado._
 
-**Ejemplo:** Eres administradora de un tianguis de 60 puestos en Iztapalapa, CDMX. Acabas de recibir la solicitud de un comerciante para apartar un espacio extra de carga el próximo sábado. Quieres revisar disponibilidad, confirmar el apartado y notificar al comerciante.
+**Ejemplo:** Eres administradora de un mercado de 60 puestos en Iztapalapa, CDMX. Acabas de recibir la solicitud de un comerciante para apartar un espacio extra de carga el próximo sábado. Quieres revisar disponibilidad, confirmar el apartado y notificar al comerciante.
 
 ### Tarea 1
 
@@ -93,9 +93,9 @@ _Adáptalo a tu prototipo. Que sea corto y aterrizado._
 - ¿Qué harías a continuación? ¿Por qué?
 - ¿Hay algo más que harías en este punto?
 
-### Tarea 2 · Ejemplo alternativo (módulo de Actividades · staff)
+### Tarea 2 · Ejemplo alternativo (módulo de Actividades · personal)
 
-> **Escenario:** _Eres personal de mantenimiento del tianguis. Tu administrador te asignó tres tareas para esta semana. Es martes y acabas de terminar la limpieza del pasillo central._
+> **Escenario:** _Eres personal de mantenimiento del mercado. Tu administrador te asignó tres tareas para esta semana. Es martes y acabas de terminar la limpieza del pasillo central._
 >
 > **Tarea:** _Marca como completada la tarea de "Limpieza del pasillo central" y sube como evidencia la foto que tienes en tu teléfono._
 _(Aplica los mismos seguimientos / camino esperado / prompts.)_
@@ -140,4 +140,4 @@ _Cuando terminen todas las tareas:_
 - **No celebres aciertos.** Con un "¡Exacto, eso es!", la persona empieza a buscar tu aprobación.
 - **No interrumpas el silencio.** A veces lo más importante sale después de 8 segundos incómodos.
 
-Los hallazgos de cada sesión se capturan de inmediato con [Debrief y Síntesis Rápida](#/plantillas/debrief-sintesis). Si son críticos y regresan la iniciativa a D1, anótalo en la bitácora del [Initiative Spec](#/desarrollo/el-initiative-spec).
+Los hallazgos de cada sesión se capturan de inmediato con [repaso y síntesis rápida](#/plantillas/debrief-sintesis). Si son críticos y regresan la iniciativa a D1, anótalo en la bitácora de la [Especificación de Iniciativa](#/desarrollo/el-initiative-spec).

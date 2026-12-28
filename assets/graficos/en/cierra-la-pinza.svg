@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 0 656 606">
+<g class="pz" style="--i:0">
+<path d="M172 8L163 17L162 224L461 221L470 212L171 215Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M172 8L469 10L470 212L171 215Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<g transform="translate(276 20) scale(1.3)"><clipPath id="abre"><path d="M23 63C7 65 0 49 4.5 33C10 15 28 3.5 47 6.5L53 12Z"/></clipPath><path d="M23 63C7 65 0 49 4.5 33C10 15 28 3.5 47 6.5L53 12Z" fill="#f2efe8" stroke="#1a0101" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="41.5" cy="13.5" r="8.95" fill="#1a0101"/><circle cx="31.5" cy="16.5" r="9.35" fill="#1a0101"/><circle cx="41.5" cy="13.5" r="6.25" fill="#cf677d"/><circle cx="31.5" cy="16.5" r="6.65" fill="#cf677d"/><circle cx="24.5" cy="25" r="9.95" fill="#1a0101"/><circle cx="18" cy="33.5" r="9.75" fill="#1a0101"/><circle cx="24.5" cy="25" r="7.25" fill="#d78b15"/><circle cx="18" cy="33.5" r="7.05" fill="#d78b15"/><circle cx="15" cy="44.5" r="9.55" fill="#1a0101"/><circle cx="18.5" cy="53" r="8.35" fill="#1a0101"/><circle cx="15" cy="44.5" r="6.85" fill="#6089b8"/><circle cx="18.5" cy="53" r="5.65" fill="#6089b8"/><path d="M23 63C22 46 31 22 48 9C57 3 67 10 66.5 23C66 37 56 43 46 47C36 51 29 55 23 63Z" fill="#1a0101" stroke="#1a0101" stroke-width="5.7" stroke-linejoin="round" clip-path="url(#abre)"/><path d="M23 63C22 46 31 22 48 9C57 3 67 10 66.5 23C66 37 56 43 46 47C36 51 29 55 23 63Z" fill="#f2efe8" stroke="#1a0101" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="50" cy="21" rx="2.8" ry="1.9" transform="rotate(-38 50 21)" fill="#d78b15"/><ellipse cx="42" cy="34" rx="2.5" ry="1.7" transform="rotate(-38 42 34)" fill="#d78b15"/><ellipse cx="57" cy="31" rx="2.4" ry="1.7" transform="rotate(-38 57 31)" fill="#d78b15"/><ellipse cx="33.5" cy="47" rx="1.9" ry="1.4" transform="rotate(-38 33.5 47)" fill="#d78b15"/></g>
+<text x="320" y="134" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Head, Guts</text>
+<text x="320" y="157" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">&amp; Heart</text>
+<text x="320" y="184" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">How to decide, and who decides</text>
+</g>
+<g class="fl" style="--i:1">
+<path d="M484 110L546 110Q556 110 556 120L556 368" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M551 362L556 368L561 362" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="532" y="268" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">what was</text>
+<text x="532" y="286" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">decided</text>
+</g>
+<g class="pz" style="--i:2">
+<path d="M362 386L353 395L354 598L621 600L630 591L363 589Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M362 386L633 384L630 591L363 589Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M443 403L438 408L436 486L548 484L553 479L441 481Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M443 403L550 402L553 479L441 481Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M464 403V479" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="443" cy="414" r="4.4" fill="#6089b8" stroke="#1a0101" stroke-width="2"/>
+<circle cx="443" cy="432" r="4.4" fill="#6089b8" stroke="#1a0101" stroke-width="2"/>
+<circle cx="443" cy="450" r="4.4" fill="#6089b8" stroke="#1a0101" stroke-width="2"/>
+<circle cx="443" cy="468" r="4.4" fill="#6089b8" stroke="#1a0101" stroke-width="2"/>
+<path d="M476 420H538" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M476 436H538" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M476 452H513.2" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(542 472) scale(1.4)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="497" y="516" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Fiel</text>
+<text x="497" y="542" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Remembers what was</text>
+<text x="497" y="560" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">decided, by whom and why</text>
+</g>
+<g class="fl" style="--i:3">
+<path d="M352 487L290 487" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M296 482L290 487L296 492" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="512" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">the plan</text>
+</g>
+<g class="pz" style="--i:4">
+<path d="M9 384L0 393L1 598L268 599L277 590L10 589Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M9 384L278 385L277 590L10 589Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M68 408L64 412L63 479L120 476L124 472L67 475Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M68 408L123 410L124 472L67 475Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M76 424H114" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76 439H114" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76 454H98.8" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M143 398V486" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 8"/>
+<path d="M164 410L160 414L161 477L216 479L220 475L165 473Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M164 410L223 408L220 475L165 473Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M174 424H212" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 439H212" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 454H196.8" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M172 470L214 452" fill="none" stroke="#cf677d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="143" y="516" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Ephemeris</text>
+<text x="143" y="542" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Shows what happened,</text>
+<text x="143" y="560" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">next to the plan</text>
+</g>
+<g class="fl" style="--i:5">
+<path d="M84 370L84 120Q84 110 94 110L156 110" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 105L156 110L150 115" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="268" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">what was</text>
+<text x="108" y="286" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">learned</text>
+</g>
+<g class="viaja" style="offset-path:path('M470 110H556V384L470 487H362L278 487H170L84 384V110H170');offset-rotate:0deg">
+<path d="M-17 -22H17V20L11 15L5 20L-1 15L-7 20L-13 15L-17 20Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M-10 -12H10" fill="none" stroke="#cf677d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10 -4H10" fill="none" stroke="#cf677d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10 4H2" fill="none" stroke="#cf677d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

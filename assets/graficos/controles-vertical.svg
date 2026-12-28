@@ -49,7 +49,7 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D1</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D1</text>
 </g>
-<text x="52" y="55" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Discover</text>
+<text x="52" y="55" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Descubrir</text>
 <g transform="translate(44 104)">
 <path d="M-9 0H9V34H-9Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
 <g transform="rotate(-38 0 4)">
@@ -73,7 +73,7 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D2</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D2</text>
 </g>
-<text x="52" y="242" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Design</text>
+<text x="52" y="242" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Diseñar</text>
 <g transform="translate(44 291)">
 <path d="M-9 0H9V34H-9Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
 <g transform="rotate(-38 0 4)">
@@ -86,10 +86,11 @@
 </g>
 <path d="M119 249L114 254L115 371L340 372L345 367L120 366Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M119 249L346 250L345 367L120 366Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="232" y="282.5" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Kick-off</text>
-<text x="232" y="307" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Brief, Reporte de Hallazgos,</text>
-<text x="232" y="325" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">RFC y Design Spec publicados.</text>
-<text x="232" y="348" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Vota PM</text>
+<text x="232" y="273.5" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Arranque</text>
+<text x="232" y="298" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Resumen, Reporte de</text>
+<text x="232" y="316" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Hallazgos, RFC y Especificación</text>
+<text x="232" y="334" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">publicados.</text>
+<text x="232" y="357" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Vota PM</text>
 <path d="M8 374L3 379L2 446L93 443L98 438L7 441Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M8 374L97 376L98 438L7 441Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <g transform="translate(52 406) rotate(0)">
@@ -98,7 +99,7 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D3</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D3</text>
 </g>
-<text x="52" y="429" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Develop</text>
+<text x="52" y="429" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Desarrollar</text>
 <g transform="translate(44 478)">
 <path d="M-9 0H9V34H-9Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
 <g transform="rotate(-38 0 4)">
@@ -111,10 +112,9 @@
 </g>
 <path d="M118 438L113 443L114 540L339 542L344 537L119 535Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M118 438L347 436L344 537L119 535Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="232" y="458" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Dos Design</text>
-<text x="232" y="481" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Reviews</text>
-<text x="232" y="505.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Se respetó lo que se diseñó.</text>
-<text x="232" y="528.5" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Los conduce PD</text>
+<text x="232" y="469.5" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Dos revisiones</text>
+<text x="232" y="494" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Se respetó lo que se diseñó.</text>
+<text x="232" y="517" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Las conduce PD</text>
 <path d="M7 562L2 567L0 633L94 631L99 626L5 628Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M7 562L96 561L99 626L5 628Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <g transform="translate(52 593) rotate(0)">
@@ -123,7 +123,7 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D4</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D4</text>
 </g>
-<text x="52" y="616" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deploy</text>
+<text x="52" y="616" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Desplegar</text>
 <g transform="translate(44 665)">
 <path d="M-9 0H9V34H-9Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
 <g transform="rotate(-38 0 4)">
@@ -139,7 +139,7 @@
 <text x="232" y="656.5" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Datos de uso</text>
 <text x="232" y="681" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Lanzar no cierra el proyecto.</text>
 <text x="232" y="699" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Los datos dicen si se resolvió.</text>
-<text x="232" y="722" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Mide Data &amp; Analytics</text>
+<text x="232" y="722" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Mide Data y Analítica</text>
 <path d="M8 748L3 753L2 820L93 817L98 812L7 815Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M8 748L97 750L98 812L7 815Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <g transform="translate(52 780) rotate(0)">
@@ -148,7 +148,7 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D5</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D5</text>
 </g>
-<text x="52" y="803" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deliver</text>
+<text x="52" y="803" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Demostrar</text>
 <path d="M118 750L113 755L114 818L339 820L344 815L119 813Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M118 750L347 748L344 815L119 813Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="232" y="776.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Voto de cierre de PM:</text>
@@ -156,8 +156,9 @@
 <text x="176" y="862" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Las rutas cortas</text>
 <path d="M7 881L2 886L0 966L342 964L347 959L5 961Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M7 881L344 880L347 959L5 961Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="176" y="915" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">D2 ligero</text>
-<text x="176" y="939.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Al Kick-off llegan solo el RFC y el Design Spec.</text>
+<text x="176" y="906" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">D2 ligero</text>
+<text x="176" y="930.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Al arranque llegan solo el RFC y la</text>
+<text x="176" y="948.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Especificación de Diseño.</text>
 <path d="M7 974L2 979L3 1058L340 1059L345 1054L8 1053Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M7 974L346 975L345 1054L8 1053Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="176" y="1000" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Lanzar para aprender</text>
@@ -166,7 +167,7 @@
 <path d="M8 1068L3 1073L2 1154L341 1151L346 1146L7 1149Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M8 1068L345 1070L346 1146L7 1149Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="176" y="1094" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Directo</text>
-<text x="176" y="1118.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sin Kick-off. Se revisa contra su regla y se</text>
+<text x="176" y="1118.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sin arranque. Se revisa contra su regla y se</text>
 <text x="176" y="1136.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">audita una muestra.</text>
 </g>
 </svg>

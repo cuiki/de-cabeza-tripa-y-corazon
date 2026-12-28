@@ -41,7 +41,7 @@
 <path d="M185 49L181 53L179 103L329 101L333 97L183 99Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M185 49L330 48L333 97L183 99Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <text x="258" y="68.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Estrategia</text>
-<text x="258" y="86.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">NSM y Outcomes</text>
+<text x="258" y="86.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">NSM y resultados</text>
 <path d="M175 122L175 143" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M170 137L175 143L180 137" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M10 149H114.667V596L97.92 591L79.08 597L51.8667 591L30.9333 597L10 592Z" fill="#f0cfd5"/>
@@ -56,7 +56,7 @@
 <path d="M3 151L347 150L348 267L2 268Z" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="5" y="154" width="340" height="40" fill="#f2efe8"/>
 <text x="12" y="180" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Célula A</text>
-<text x="340" y="180" text-anchor="end" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">mueve el Outcome 1</text>
+<text x="340" y="180" text-anchor="end" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">mueve el resultado 1</text>
 <path d="M17 206L13 210L14 255L103.667 256L107.667 252L18 251Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M17 206L108.667 207L107.667 252L18 251Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <text x="62.3333" y="233.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Producto</text>
@@ -69,7 +69,7 @@
 <path d="M3 285L347 284L348 401L2 402Z" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="5" y="288" width="340" height="40" fill="#f2efe8"/>
 <text x="12" y="314" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Célula B</text>
-<text x="340" y="314" text-anchor="end" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">mueve el Outcome 2</text>
+<text x="340" y="314" text-anchor="end" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">mueve el resultado 2</text>
 <path d="M17 341L13 345L11 391L105.667 389L109.667 385L15 387Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M17 341L106.667 340L109.667 385L15 387Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <text x="62.3333" y="367.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Producto</text>
@@ -82,7 +82,7 @@
 <path d="M2 418H348V536H2Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
 <rect x="5" y="422" width="340" height="40" fill="#f2efe8"/>
 <text x="12" y="448" text-anchor="start" fill="#574640" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Otra célula</text>
-<text x="340" y="448" text-anchor="end" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">otro Outcome</text>
+<text x="340" y="448" text-anchor="end" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">otro resultado</text>
 <path d="M16 474H108.667V522H16Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
 <path d="M128.667 474H221.333V522H128.667Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
 <path d="M241.333 474H334V522H241.333Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>

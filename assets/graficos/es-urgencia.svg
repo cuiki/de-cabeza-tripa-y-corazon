@@ -83,11 +83,11 @@
 <text x="509" y="113.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">y deja un registro</text>
 <path d="M630 72L626 76L625 133L830 130L834 126L629 129Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M630 72L833 74L834 126L629 129Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="731" y="95.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">4. Post-mortem</text>
+<text x="731" y="95.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">4. Post Mortem</text>
 <text x="731" y="113.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">de 30 minutos</text>
 <path d="M406 154L401 159L402 234L827 236L832 231L407 229Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M406 154L835 152L832 231L407 229Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="620" y="177.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Entra al siguiente Opportunity Mapping</text>
+<text x="620" y="177.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Entra al siguiente Mapeo de Oportunidades</text>
 <text x="620" y="200.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Aunque un cliente presione, o alguien lo quiera para una</text>
 <text x="620" y="218.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">fecha.</text>
 </g>

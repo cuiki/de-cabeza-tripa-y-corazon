@@ -1,4 +1,4 @@
-# El Initiative Spec
+# La Especificación de Iniciativa
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
@@ -6,22 +6,22 @@ Cada iniciativa tiene **un solo documento**. Nace cuando se aprueba y se llena p
 
 Con agentes pesa todavía más que sea uno solo. Es lo que lee un agente que no estuvo en la junta, y si hay dos versiones, dos agentes van a construir dos cosas distintas.
 
-La plantilla [Initiative Spec](#/plantillas/initiative-spec) trae la página raíz y los registros de cada fase, listos para llenarse.
+La plantilla [Especificación de Iniciativa](#/plantillas/initiative-spec) trae la página raíz y los registros de cada fase, listos para llenarse.
 
 ## Estructura
 
-![Un expediente con una página raíz y cinco pestañas. En D1, el PRD. En D2, el Product Design Brief, el Plan de Investigación, el Reporte de Hallazgos, el RFC y el Product Design Spec. En D3, el ADR si aplica. En D4, el Release Checklist. En D5, el Impact Report y el Post Mortem si aplica.](assets/graficos/initiative-spec.svg)
+![Un expediente con una página raíz y cinco pestañas. En D1, el PRD. En D2, el Resumen de Diseño, el Plan de Investigación, el Reporte de Hallazgos, el RFC y la Especificación de Diseño. En D3, el ADR si aplica. En D4, la Lista de Lanzamiento. En D5, el Reporte de Impacto y el Post Mortem si aplica.](assets/graficos/initiative-spec.svg)
 
 Vive adentro de la tarea de la iniciativa, en la herramienta de gestión. La tarea lleva el estado, el responsable, las fechas y las subtareas.
 
 | Parte | Qué lleva |
 | --- | --- |
 | Página raíz | Resumen ejecutivo, bitácora y estado actual de la iniciativa |
-| D1 | PRD: contexto, evidencia, JTBD, requerimientos de producto, hipótesis e hipótesis causal, de la Oportunidad al Outcome y a la NSM |
-| D2 | Product Design Brief (estrategia, apuestas y riesgos UX), Plan de Investigación, Reporte de Hallazgos, RFC (solución técnica) y Product Design Spec (solución final y handoff a Ingeniería) |
+| D1 | PRD: contexto, evidencia, JTBD, requerimientos de producto, hipótesis e hipótesis causal, de la Oportunidad al resultado y a la NSM |
+| D2 | Resumen de Diseño (estrategia, apuestas y riesgos UX), Plan de Investigación, Reporte de Hallazgos, RFC (solución técnica) y Especificación de Diseño (solución final y entrega a Ingeniería) |
 | D3 | ADR, si aplica |
-| D4 | Release Checklist |
-| D5 | Impact Report, y Post Mortem si aplica |
+| D4 | Lista de Lanzamiento |
+| D5 | Reporte de Impacto, y Post Mortem si aplica |
 
 ## Quién prepara y quién aprueba
 
@@ -31,11 +31,11 @@ Un agente puede escribir el borrador de cualquier sección, y varias se pueden e
 
 | Fase | Responsable | Qué la aprueba o la dispara |
 | --- | --- | --- |
-| D1: Discover | PM / Data & Analytics / PD | Aprobación en Opportunity Mapping |
-| D2: Design (apertura) | PD escribe el Design Brief · consultor de método revisa · PM firma · PD escribe el Plan de Investigación y ejecuta el research | Gate D1 → D2 (Brief firmado dispara el research) |
-| D2: Design (cierre) | PD (Design Spec, parte diseño) + EM (RFC, parte técnica) | Reporte de Hallazgos publicado dispara el Spec · Kick-off cierra D2 |
-| D3: Develop | EM | Gate D2 → D3, que es el Kick-off |
-| D4: Deploy | EM + Customer Success + PD + Data & Analytics | Gate D3 → D4 + Kick-off de D4 |
-| D5: Deliver | Data & Analytics + PM | Gate D4 → D5 · el voto de cierre dice si sigue, se ajusta o se retira |
+| D1: Descubrir | PM / Data y Analítica / PD | Aprobación en el Mapeo de Oportunidades |
+| D2: Diseñar (apertura) | PD escribe el Resumen de Diseño · consultor de método revisa · PM firma · PD escribe el Plan de Investigación y ejecuta la investigación | Compuerta D1 → D2 (Resumen firmado dispara la investigación) |
+| D2: Diseñar (cierre) | PD (Especificación de Diseño, parte diseño) + EM (RFC, parte técnica) | Reporte de Hallazgos publicado dispara la Especificación · Arranque cierra D2 |
+| D3: Desarrollar | EM | Compuerta D2 → D3, que es el arranque |
+| D4: Desplegar | EM + Customer Success + PD + Data y Analítica | Compuerta D3 → D4 + arranque de D4 |
+| D5: Demostrar | Data y Analítica + PM | Compuerta D4 → D5 · el voto de cierre dice si sigue, se ajusta o se retira |
 
-> **D2 ligero:** en las iniciativas de baja incertidumbre, D2 no tiene apertura. Se escriben el RFC y el Design Spec, y se aprueban en el Kick-off. Lo que va por la ruta Directo no lleva Initiative Spec, solo su línea en la bitácora. Ver [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
+> **D2 ligero:** en las iniciativas de baja incertidumbre, D2 no tiene apertura. Se escriben el RFC y la Especificación de Diseño, y se aprueban en el arranque. Lo que va por la ruta Directo no lleva Especificación de Iniciativa, solo su línea en la bitácora. Ver [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).

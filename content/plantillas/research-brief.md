@@ -1,45 +1,45 @@
-# Research Brief
+# Ficha de Prueba
 
-*Plantilla de Research (práctica del [Motor de Evidencia](#/evidencia)) · fases D1 a D3*
+*Plantilla de investigación (práctica del [Motor de Evidencia](#/evidencia)) · fases D1 a D3*
 
-Es el anexo operativo del [Plan de Investigación](#/plantillas/plan-de-investigacion): hipótesis, observables, guion y escenarios. Se hace uno por cada test y lo escribe PD.
+Es el anexo operativo del [Plan de Investigación](#/plantillas/plan-de-investigacion): hipótesis, observables, guion y escenarios. Se hace una por cada prueba y lo escribe PD.
 
 <!-- plantilla -->
 
-## [Nombre del test]
+## [Nombre de la prueba]
 
 | Campo | Valor |
 | --- | --- |
-| Test | [Tipo · ej: Concept Test moderado de la funcionalidad X] |
-| Pregunta | [Pregunta del test, derivada del Plan] |
-| Hipótesis | [Hipótesis específica del test] |
-| Participantes | [N · mezcla cliente/prospect · perfil base] |
-| Modalidad | [Moderada · videollamada / Async · herramienta de test / etc. · duración] |
+| Prueba | [Tipo · ej: Evaluación de concepto moderada de la funcionalidad X] |
+| Pregunta | [Pregunta de la prueba, derivada del Plan] |
+| Hipótesis | [Hipótesis específica de la prueba] |
+| Participantes | [N · mezcla cliente/prospecto · perfil base] |
+| Modalidad | [Moderada · videollamada / asíncrona · herramienta de prueba / etc. · duración] |
 | Facilitador | [Nombre] |
 | Observador | [Nombre · sesiones que cubre] |
 | Apuestas que cubre | [Códigos: A1, A2, ... A#] |
-| Output | Notas etiquetadas · Repositorio de evidencia · Reporte de hallazgos |
-| Anexa a | [Initiative Spec](#/desarrollo/el-initiative-spec) D[#] · [Sub-página] |
-| Versión | [v1.0 · Draft / v1.0 · Lista] |
+| Entregable | Notas etiquetadas · Repositorio de evidencia · Reporte de hallazgos |
+| Anexa a | [Especificación de Iniciativa](#/desarrollo/el-initiative-spec) D[#] · [Sub-página] |
+| Versión | [v1.0 · Borrador / v1.0 · Lista] |
 
 > **Cómo se usa.** El facilitador lo imprime o lo tiene en pantalla durante cada sesión. Lo más importante es el guion de la sesión, con sus escenarios; lo demás es contexto. No se lee tal cual: es la red de seguridad para cuando te atoras.
 
 ### Contexto rápido
 
-Este Brief es un anexo del [Plan de Investigación](#/plantillas/plan-de-investigacion) · {iniciativa}. Si ya leíste el Plan, aquí está lo que necesitas a la mano durante la sesión.
+Esta Ficha de Prueba es un anexo del [Plan de Investigación](#/plantillas/plan-de-investigacion) · {iniciativa}. Si ya leíste el Plan, aquí está lo que necesitas a la mano durante la sesión.
 
-#### La hipótesis del test
+#### La hipótesis de la prueba
 
-> **Hipótesis principal:** Si [condición / estímulo del test], entonces [efecto esperado en el participante], resultando en [output observable que valida la hipótesis].
+> **Hipótesis principal:** Si [condición / estímulo de la prueba], entonces [efecto esperado en el participante], resultando en [resultado observable que valida la hipótesis].
 
-La hipótesis se divide en las apuestas del Plan. Cada escenario scripted del guion activa una o más.
+La hipótesis se divide en las apuestas del Plan. Cada escenario del guion activa una o más.
 
 #### Lo que no estamos probando
 
 Recuérdale al participante, y a quien facilita, qué queda fuera:
 
 - [Diseño visual / UI a detalle]
-- [Performance, velocidad, microinteracciones]
+- [Desempeño, velocidad, microinteracciones]
 - [Funcionalidades de otros roles]
 - [Otro elemento explícitamente fuera]
 
@@ -50,27 +50,27 @@ Así nadie extrapola de más los hallazgos.
 | Elemento | Detalle |
 | --- | --- |
 | Duración | [60 a 75 min / 30 min / etc.] |
-| Plataforma | [Videollamada / herramienta de test async] |
+| Plataforma | [Videollamada / herramienta de prueba asíncrona] |
 | Grabación | [Audio + pantalla] |
-| Consentimiento | [Link al doc] |
+| Consentimiento | [Enlace al doc] |
 | Prototipo | [URL + URL de respaldo] |
-| Plantilla de notas | [Link a Sheets / al template] |
+| Plantilla de notas | [Enlace a Sheets / a la plantilla] |
 
-### Reclutamiento de este test
+### Reclutamiento de esta prueba
 
-Cuotas específicas de este test (deben ser consistentes con el Plan):
+Cuotas específicas de esta prueba (deben ser consistentes con el Plan):
 
 | Tipo | N objetivo | Notas |
 | --- | --- | --- |
 | Clientes activos | [N] | [Criterios específicos] |
-| Prospects | [N] | [Criterios específicos] |
+| Prospectos | [N] | [Criterios específicos] |
 | Otros perfiles | [N] | [...] |
 
 #### Criterios de exclusión
 
 - [Quién no debe participar y por qué]
 
-#### Manejo de no-shows
+#### Manejo de ausencias
 
 [Política: ej. "Pagar incentivo por la disposición. Eliminar de futuros estudios si lo solicita."]
 
@@ -100,29 +100,29 @@ La sesión tiene cuatro bloques. **Tiempo total: [60 a 75 min].** El facilitador
 
 #### Bloque 2 · Exploración abierta ([15 a 18] min)
 
-**Propósito:** Think-aloud sin tareas. Captura mental model y reacción inicial al concepto. Sin guiar.
-**Disclaimer al inicio:**
+**Propósito:** Pensar en voz alta sin tareas. Captura modelo mental y reacción inicial al concepto. Sin guiar.
+**Aviso al inicio:**
 > _"Lo que vas a ver es un prototipo en construcción, hecho rápido para probar la idea. Va a tener inconsistencias visuales y cosas que se ven raras, y está bien. Lo que me interesa es qué piensas del concepto: cómo te imaginas usándolo, qué te serviría que tuviera, qué te confunde. Del diseño visual no te preocupes, ese viene después."_
 
 **Prompts base:**
 - _"Navega esto y dime qué crees que es y cómo lo usarías."_
 - _"¿Qué esperabas encontrar aquí?"_
 
-#### Bloque 3 · Escenarios scripted ([30 a 35] min)
+#### Bloque 3 · Escenarios con guion ([30 a 35] min)
 
 **Propósito:** [N] situaciones realistas que activan las apuestas A1 a A#. El facilitador observa, contesta con preguntas, deja silencios.
 
 ##### Escenario 1: [Nombre]
 
 - **Activa apuestas:** [A#]
-- **Setup:** [Contexto que se presenta al participante]
+- **Configuración:** [Contexto que se presenta al participante]
 - **Tarea/pregunta:** _"[Prompt textual]"_
 - **Qué observar:** [Comportamientos clave a registrar]
 
 ##### Escenario 2: [Nombre]
 
 - **Activa apuestas:** [A#]
-- **Setup:** [...]
+- **Configuración:** [...]
 - **Tarea/pregunta:** _"[...]"_
 - **Qué observar:** [...]
 
@@ -130,7 +130,7 @@ La sesión tiene cuatro bloques. **Tiempo total: [60 a 75 min].** El facilitador
 
 #### Bloque 4 · Cierre y deseabilidad ([8 a 10] min)
 
-**Propósito:** Preguntas explícitas. Captura intent-to-use cualitativo. Sin sondeo de UI.
+**Propósito:** Preguntas explícitas. Captura intención de uso cualitativa. Sin sondeo de UI.
 **Prompts base:**
 - _"¿Lo usarías? ¿Cuándo?"_
 - _"¿Qué te gustaría que tuviera?"_
@@ -169,11 +169,11 @@ Si la falla no deja seguir, pasa al Bloque 4 (preguntas verbales) y reagenda la 
 
 ### Plantilla de notas
 
-El observador (y el facilitador, en debrief post-sesión) llena esta plantilla por sesión. Está en [Sheets / link al template].
+El observador (y el facilitador, en repaso post-sesión) llena esta plantilla por sesión. Está en [Sheets / enlace a la plantilla].
 
 #### Estructura de la hoja
 
-| Timestamp | Bloque | Tipo | Observación literal | Etiqueta |
+| Marca de tiempo | Bloque | Tipo | Observación literal | Etiqueta |
 | --- | --- | --- | --- | --- |
 | 00:08:34 | B2 | Cita | "[Cita textual]" | A[#] · [descriptor] |
 | 00:14:12 | B2 | Observación | [Comportamiento sin interpretar] | A[#] · [descriptor] |
@@ -185,12 +185,12 @@ El observador (y el facilitador, en debrief post-sesión) llena esta plantilla p
 - **Tipo "Cita":** transcripción literal entre comillas. Si no se pudo capturar exacta en vivo, marcar como "Parafraseo" y validar contra transcripción.
 - **Tipo "Observación":** lo que se ve, sin interpretación. Tiempo en encontrar algo, dónde hace clic, qué pasa por alto.
 - **Tipo "Inferencia":** lo que se interpreta del lenguaje corporal o tono. Se marca siempre como inferencia, para tomarla con reserva en el análisis.
-- **Etiqueta:** código de apuesta (A1 a A#) + descriptor (positivo, negativo, friction, gap, mental model, etc.).
+- **Etiqueta:** código de apuesta (A1 a A#) + descriptor (positivo, negativo, fricción, hueco, modelo mental, etc.).
 
-#### Workflow operativo
+#### Flujo de trabajo operativo
 
 - Durante la sesión: el observador toma notas en tiempo real.
-- Inmediatamente post-sesión (15 min): debrief facilitador + observador. Validar las observaciones más críticas.
+- Inmediatamente post-sesión (15 min): repaso facilitador + observador. Validar las observaciones más críticas.
 - Mismo día (1 a 2h): el facilitador revisa transcripción, completa entradas faltantes, valida etiquetas.
 - Día de análisis: se agregan todas las hojas en una vista única, filtrable por etiqueta.
 
@@ -198,4 +198,4 @@ El observador (y el facilitador, en debrief post-sesión) llena esta plantilla p
 
 ### Cierre
 
-Si ajustas el guion entre sesiones, anótalo al pie del Brief. No lo reescribas sin avisar.
+Si ajustas el guion entre sesiones, anótalo al pie de la Ficha de Prueba. No lo reescribas sin avisar.

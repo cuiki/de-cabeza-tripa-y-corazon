@@ -40,8 +40,8 @@ Por qué funciona así está en [Personas y agentes](#/personas-y-agentes).
 ## La mesa de [nombre del producto o equipo]
 
 - **Última revisión:** [AAAA-MM-DD]
-- **Outcome del trimestre:** [de línea base a meta, con fecha]
-- **Dónde está lo decidido:** [link a la bitácora o a los Initiative Specs]
+- **Resultado del trimestre:** [de línea base a meta, con fecha]
+- **Dónde está lo decidido:** [enlace a la bitácora o a las Especificaciones de Iniciativa]
 
 ### Quién se sienta
 
@@ -54,7 +54,7 @@ Por qué funciona así está en [Personas y agentes](#/personas-y-agentes).
 
 | Tema | Vota | Consulta antes a |
 | --- | --- | --- |
-| Outcome, prioridad y alcance | [Nombre] | [Nombre] |
+| Resultado, prioridad y alcance | [Nombre] | [Nombre] |
 | Experiencia y diseño | [Nombre] | [Nombre] |
 | Arquitectura, datos y seguridad | [Nombre] | [Nombre] |
 | Lanzar a todos | [Nombre] | [Nombre] |
@@ -74,8 +74,8 @@ _Se puede deshacer hoy, un error afecta a poca gente y hay regla escrita. Las tr
 
 | Tarea | Contra qué regla se revisa | Muestra que se audita |
 | --- | --- | --- |
-| [Clasificar tickets] | [Link a las categorías] | [Todos / 1 de cada 5 / 1 de cada 10] |
-| [Corregir textos] | [Link a la guía de tono] | [ ] |
+| [Clasificar tickets] | [Enlace a las categorías] | [Todos / 1 de cada 5 / 1 de cada 10] |
+| [Corregir textos] | [Enlace a la guía de tono] | [ ] |
 | [Tarea] | [Regla] | [ ] |
 
 ### Qué lleva voto siempre
@@ -114,17 +114,17 @@ _Cada vez que corrijas lo mismo por segunda vez, escríbelo aquí._
 
 _Es un ejemplo inventado._
 
-Laura lleva producto y soporte, Memo diseña y Nadia programa. Hacen una app para cobrar las cuotas de los puestos en tianguis.
+Laura lleva producto y soporte, Memo diseña y Nadia programa. Hacen una app para cobrar las cuotas de los puestos en mercados.
 
 | Tema | Vota | Consulta antes a |
 | --- | --- | --- |
-| Outcome, prioridad y alcance | Laura | Memo y Nadia |
+| Resultado, prioridad y alcance | Laura | Memo y Nadia |
 | Experiencia y diseño | Memo | Laura |
 | Arquitectura, datos y seguridad | Nadia | Laura |
 | Lanzar a todos | Laura | Nadia |
 | Si algo sigue, se ajusta o se retira | Laura | Memo y Nadia |
 
-- **"Poca gente" aquí quiere decir:** hasta 10 tianguis que aceptaron probar cosas nuevas.
+- **"Poca gente" aquí quiere decir:** hasta 10 mercados que aceptaron probar cosas nuevas.
 - **"Deshacer hoy" quiere decir:** apagar el interruptor de la función. Nadia y Memo saben hacerlo.
 - **Lo que un agente ya hace solo:** clasificar tickets, corregir textos contra la guía de tono y arreglar errores que tienen una prueba automática.
 - **Regla que ya aprendieron:** el total de un recibo se escribe con centavos aunque sean cero. La corrigieron dos veces en febrero y ahora una prueba lo revisa.

@@ -39,10 +39,10 @@
 <path d="M75.1934 108.2Q195 102.8 316.807 104.0" fill="none" stroke="#cf677d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <g transform="translate(20 133.6)">
 <path transform="translate(14 13) scale(1.05)" d="M-9 -11Q-2 -5 1 -2Q6 -9 12 -13Q6 -5 4 1Q9 7 11 12Q4 8 0 4Q-5 10 -11 13Q-6 5 -3 0Q-7 -6 -9 -11Z" fill="#a23450" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
-<text x="36" y="20" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Solicitudes de feature</text>
-<path d="M95 42L91 46L90 87L253 84L257 80L94 83Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M95 42L256 44L257 80L94 83Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="175" y="66.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Outcome del trimestre</text>
+<text x="36" y="20" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Solicitudes</text>
+<path d="M79 42L75 46L74 87L269 84L273 80L78 83Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M79 42L272 44L273 80L78 83Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="175" y="66.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Resultado del trimestre</text>
 <path d="M175 86L175 97" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M175 97L175 101Q175 105 171 105L63.5 105Q57 105 57 111.5L57 118" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M52 112L57 118L62 112" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -84,9 +84,9 @@
 <path d="M4 418L346 418" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
 <path transform="translate(14 457) scale(1.05)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
 <text x="36" y="464" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Problemas del usuario</text>
-<path d="M94 487L90 491L88 531L254 529L258 525L92 527Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M94 487L255 486L258 525L92 527Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="175" y="510.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Outcome del trimestre</text>
+<path d="M78 487L74 491L72 531L270 529L274 525L76 527Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M78 487L271 486L274 525L76 527Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="175" y="510.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Resultado del trimestre</text>
 <path d="M175 530L175 541" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M175 541L175 545Q175 549 171 549L63.5 549Q57 549 57 555.5L57 562" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M52 556L57 562L62 556" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>

@@ -50,7 +50,7 @@
 <text x="0" y="0" text-anchor="middle" fill="#6089b8" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" paint-order="stroke">1</text>
 </g>
 <text x="114" y="234" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">El equipo</text>
-<text x="110" y="255" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">en staging</text>
+<text x="110" y="255" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">en el ambiente de pruebas</text>
 <text x="110" y="278" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Lo abre EM, o un agente</text>
 <path transform="translate(-6 6)" d="M326 134a66 66 0 1 0 132 0a66 66 0 1 0 -132 0Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="392" cy="134" r="66" fill="#f3d9a4" stroke="#1a0101" stroke-width="3"/>
@@ -97,17 +97,17 @@
 <text x="0" y="0" text-anchor="middle" fill="#cf677d" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" paint-order="stroke">3</text>
 </g>
 <text x="704" y="234" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Todos</text>
-<text x="700" y="257" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Lo abre PM, con EM y Data &amp;</text>
-<text x="700" y="275" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Analytics</text>
+<text x="700" y="257" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Lo abre PM, con EM y Data y</text>
+<text x="700" y="275" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Analítica</text>
 <path d="M160 150L316 150" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M310 145L316 150L310 155" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="235" y="102" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">La sección técnica</text>
-<text x="235" y="120" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">del checklist está</text>
+<text x="235" y="120" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">de la lista está</text>
 <text x="235" y="138" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">completa</text>
 <path d="M466 150L592 150" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M586 145L592 150L586 155" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="526" y="102" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Lo usaron de verdad</text>
-<text x="526" y="120" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">y el regreso se</text>
-<text x="526" y="138" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">probó</text>
+<text x="526" y="102" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Lo usaron de</text>
+<text x="526" y="120" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">verdad y el</text>
+<text x="526" y="138" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">regreso se probó</text>
 </g>
 </svg>

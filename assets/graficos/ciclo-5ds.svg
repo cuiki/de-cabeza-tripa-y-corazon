@@ -65,7 +65,7 @@
 <path fill="#1a0101" d="M106 25q-2 13 9 12-13 1-15 13 1-11-10-11 13-1 16-14ZM157 44q4-19 9-15 4 4-9 15ZM155 72q29-12 29-6-1 6-29 6ZM50 68q6-8 8-4 5 4-8 4ZM8 86q-5-6-1-8 5-2 6 8Z"/>
 <path fill="#cf677d" d="M176 27Q171 52 197 50q-25 5-32 28 3-22-21-21 24-4 32-30ZM99 112q1 16 17 15-18 2-22 19 0-15-17-15 16-1 22-19Z"/>
 <path fill="#d78b15" d="M182 89q3-5 6-1t-6 1ZM55 129q33-16 26-8ZM187 91q-1 4-25-5 25-1 25 5Z"/></g>
-<text x="78" y="130" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Discover</text>
+<text x="78" y="130" text-anchor="middle" fill="#1a0101" style="font:400 17px Bungee,sans-serif;letter-spacing:-.01em">Descubrir</text>
 <text x="78" y="150" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">el problema, con</text>
 <text x="78" y="168" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">evidencia</text>
 <path d="M154 88L170 88" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -90,7 +90,7 @@
 <path fill="#1a0101" d="M63 80Q74 77 81 61Q75 68 67 70ZM70 28Q75 28 77 36Z"/>
 </g>
 <path fill="#1a0101" d="M12 98Q25 93 28 78Q28 90 39 91Q26 92 23 105Q22 97 12 98Z"/></g>
-<text x="251" y="130" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Design</text>
+<text x="251" y="130" text-anchor="middle" fill="#1a0101" style="font:400 17px Bungee,sans-serif;letter-spacing:-.01em">Diseñar</text>
 <text x="251" y="150" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">las apuestas y la</text>
 <text x="251" y="168" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">solución</text>
 <path d="M327 88L343 88" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -127,7 +127,7 @@
 <path fill="#1a0101" d="M28 11q-1 17 16 16-16 2-22 20 2-16-18-15 17-2 24-21ZM169 100q1 13 14 13-14 2-18 15-2-13-15-13 15-2 19-15ZM46 96q-5 6-10 9l3-5-12 5ZM113 15q12-12 15-7t-15 7Z"/>
 <path fill="#cf677d" d="M108 110q-1 17 17 15-21 3-24 22 1-16-19-16 19-2 26-21Z"/>
 <path fill="#d78b15" d="M190 110q-3 7-6 1t6-1ZM35 13q15-13 14-6Z"/></g>
-<text x="424" y="130" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Develop</text>
+<text x="424" y="130" text-anchor="middle" fill="#1a0101" style="font:400 17px Bungee,sans-serif;letter-spacing:-.01em">Desarrollar</text>
 <text x="424" y="150" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">construir con poco</text>
 <text x="424" y="168" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">riesgo</text>
 <path d="M500 88L516 88" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -169,7 +169,7 @@
 <path fill="#cf677d" d="M89 3q1 15 12 15-13 0-17 15 0-15-13-15Q86 18 89 3ZM137 111l38-23q6-3 7 0 1 4-45 23ZM41 43l18-17q4-3 6-1 2 3-24 18Z"/>
 <path fill="#1a0101" d="M179 50Q177 68 194 66 177 68 173 86q3-17-13-16 17-2 19-20ZM112 22l17-15q4-2 5 0 2 3-22 15ZM87 141l43-25-34 25q-12 7-9 0Z"/>
 <path fill="#d78b15" d="M187 45q8-4 8 1-1 5-8-1ZM62 16q8-6 8-1t-8 1ZM9 98q3-7 7-2t-7 2ZM103 129l13-13q6-4 7-2Z"/></g>
-<text x="597" y="130" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Deploy</text>
+<text x="597" y="130" text-anchor="middle" fill="#1a0101" style="font:400 17px Bungee,sans-serif;letter-spacing:-.01em">Desplegar</text>
 <text x="597" y="150" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">lanzar por pasos</text>
 <path d="M673 88L689 88" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M683 83L689 88L683 93" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -197,7 +197,7 @@
 <path fill="#cf677d" d="M20 26Q-1 18 5 12Q9 8 20 26ZM15 33Q1 33 3 28Q4 25 15 33ZM27 21Q13 5 19 4Q23 2 27 21Z"/>
 <path fill="#d78b15" d="M80 21Q81 4 85 6Q89 8 80 21ZM74 20L67 8Q72 4 74 20ZM97 51L116 42Q119 49 97 51ZM98 57Q121 57 114 62Z"/>
 <path fill="#1a0101" d="M93 98Q101 89 102 77Q105 86 113 86Q102 88 93 98ZM32 12L36 12L37 18Q33 16 32 12Z"/></g>
-<text x="770" y="130" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Deliver</text>
+<text x="770" y="130" text-anchor="middle" fill="#1a0101" style="font:400 17px Bungee,sans-serif;letter-spacing:-.01em">Demostrar</text>
 <text x="770" y="150" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">medir qué cambió</text>
 <path d="M770 188L770 206Q770 216 760 216L88 216Q78 216 78 206L78 190" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
 <path d="M73 196L78 190L83 196" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>

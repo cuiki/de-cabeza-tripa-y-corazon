@@ -45,7 +45,7 @@
 <path d="M171 79L176 85L181 79" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M4 92L0 96L1 155L342 157L346 153L5 151Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M4 92L349 90L346 153L5 151Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="176" y="125.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Outcome del trimestre</text>
+<text x="176" y="125.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Resultado del trimestre</text>
 <path d="M176 159L176 175" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M171 169L176 175L181 169" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M5 181L1 185L-1 247L345 245L349 241L3 243Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
@@ -55,7 +55,7 @@
 <path d="M171 259L176 265L181 259" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M5 270L1 274L2 335L343 336L347 332L6 331Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M5 270L348 271L347 332L6 331Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="176" y="305.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Impact Report</text>
+<text x="176" y="305.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Reporte de Impacto</text>
 <path d="M176 339L176 375" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
 <path d="M171 369L176 375L181 369" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="190" y="362" text-anchor="start" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">alimenta</text>

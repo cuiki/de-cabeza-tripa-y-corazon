@@ -49,8 +49,8 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke">25%</text>
 </g>
-<text x="106" y="107.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Getting Things Done</text>
-<text x="106" y="130.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Drive y la ejecución de Craft</text>
+<text x="106" y="107.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Sacar el trabajo</text>
+<text x="106" y="130.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Empuje y la parte de ejecución</text>
 <path d="M6 168L1 173L2 262L339 264L344 259L7 257Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
 <path d="M6 168L347 166L344 259L7 257Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
 <g transform="translate(54 222) rotate(0)">
@@ -59,9 +59,9 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke">25%</text>
 </g>
-<text x="106" y="198.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Creating Strong Relationships</text>
-<text x="106" y="221.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Collaboration y parte de</text>
-<text x="106" y="239.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Self-Awareness</text>
+<text x="106" y="198.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Crear buenas relaciones</text>
+<text x="106" y="221.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Colaboración y parte de</text>
+<text x="106" y="239.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Autoconocimiento</text>
 <path d="M7 267L2 272L0 364L342 362L347 357L5 359Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
 <path d="M7 267L344 266L347 357L5 359Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
 <g transform="translate(54 322) rotate(0)">
@@ -70,9 +70,9 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke">25%</text>
 </g>
-<text x="106" y="298.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Improving the Team</text>
-<text x="106" y="321.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">parte de Collaboration y de AI</text>
-<text x="106" y="339.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Fluency</text>
+<text x="106" y="298.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Mejorar al equipo</text>
+<text x="106" y="321.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">parte de Colaboración y de IA y</text>
+<text x="106" y="339.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sistemas</text>
 <path d="M7 366L2 371L3 462L340 463L345 458L8 457Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
 <path d="M7 366L346 367L345 458L8 457Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
 <g transform="translate(54 422) rotate(0)">
@@ -81,9 +81,8 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke">25%</text>
 </g>
-<text x="106" y="389.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Technical Skills, Empathy &amp;</text>
-<text x="106" y="407.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Vision</text>
-<text x="106" y="430.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Product Thinking, Craft, Research</text>
-<text x="106" y="448.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">y AI Fluency</text>
+<text x="106" y="398.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Habilidades técnicas, empatía y</text>
+<text x="106" y="416.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">visión</text>
+<text x="106" y="439.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Producto, Oficio, Investigación e IA</text>
 </g>
 </svg>

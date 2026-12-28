@@ -1,12 +1,12 @@
 # Cabeza, Tripa y Corazón para agentes
 
-Cuatro skills en español para que tus agentes trabajen con el mismo marco que tu equipo: sirven para una persona sola y para un equipo completo.
+Cuatro skills en español para que tus agentes trabajen con el mismo sistema que tu equipo. Sirven para una persona sola y para un equipo completo.
 
 | Skill | Para qué |
 | --- | --- |
 | `mesa` | Quién decide cada tema, qué puede hacer un agente solo y cómo pedir un voto |
 | `cabeza` | Qué vale la pena construir y con qué evidencia |
-| `tripa` | Llevar una iniciativa hasta el final: Kick-off, release por pasos, cierre |
+| `tripa` | Llevar una iniciativa hasta el final: arranque, lanzamiento por pasos y cierre |
 | `corazon` | Auditar lo que hizo un agente, convertir correcciones en reglas y crecer con rúbricas |
 
 ## Instalar
@@ -28,7 +28,7 @@ Empieza con `mesa`. Las otras tres funcionan sin ella y trabajan mejor cuando ya
 
 ## Qué tan probado está
 
-La base del marco se usó con equipos reales. El reparto entre personas y agentes es nuevo y todavía no tiene resultados. Si lo pruebas, cuéntame cómo te fue: hola@cuiki.com.
+La base se usó con equipos reales. El reparto entre personas y agentes es nuevo y todavía no tiene resultados. Si lo pruebas, cuéntame cómo te fue: hola@cuiki.com.
 
 ## Crédito y licencia
 

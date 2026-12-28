@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 557">
+<path d="M0 0H896V557H0Z" fill="#f2efe8"/>
+<path d="M31 7H865Q865 31 889 31V526Q865 526 865 550H31Q31 526 7 526V31Q31 31 31 7Z" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 13H860Q860 36 883 36V521Q860 521 860 544H36Q36 521 13 521V36Q36 36 36 13Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(181)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(203)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(225)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 7) rotate(247)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(269)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 550) rotate(271)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 550) rotate(293)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 550) rotate(315)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 550) rotate(337)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 550) rotate(359)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 550) rotate(1)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 550) rotate(23)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 550) rotate(45)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 550) rotate(67)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 550) rotate(89)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(706.896 48.9) rotate(62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(706.896 58) rotate(88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(706.896 66.4) rotate(112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(189.104 48.9) rotate(-62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(189.104 58) rotate(-88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(189.104 66.4) rotate(-112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(448 74) rotate(-1.2)">
+<text x="-6" y="6" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿En qué caso estás?</text>
+<text x="-5" y="5" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿En qué caso estás?</text>
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿En qué caso estás?</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿En qué caso estás?</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿En qué caso estás?</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿En qué caso estás?</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" paint-order="stroke">¿En qué caso estás?</text>
+</g>
+<path d="M215.104 91.6Q448 84.1 682.896 85.8" fill="none" stroke="#cf677d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(28 120)">
+<path d="M8 0L2 6L1 65L262 62L268 56L7 59Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M8 0L267 2L268 56L7 59Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="137" y="37" text-anchor="middle" fill="#1a0101" style="font:400 21px Bungee,sans-serif;letter-spacing:-.01em">No tienes</text>
+<path d="M137 68L137 84" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132 78L137 84L142 78" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 94L1 99L2 152L261 154L266 149L7 147Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M6 94L269 92L266 149L7 147Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="54" y="127" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Escribe diez decisiones</text>
+<g transform="translate(31 130) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="0" y="0" text-anchor="middle" fill="#6089b8" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" paint-order="stroke">1</text>
+</g>
+<path d="M137 156L137 163" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 165L2 170L0 226L264 224L269 219L5 221Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M7 165L266 164L269 219L5 221Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="54" y="199" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Escoge una librería</text>
+<g transform="translate(31 202) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="0" y="0" text-anchor="middle" fill="#6089b8" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" paint-order="stroke">2</text>
+</g>
+<path d="M137 228L137 235" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 236L2 241L3 296L262 297L267 292L8 291Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M7 236L268 237L267 292L8 291Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="54" y="262" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Haz seis componentes</text>
+<text x="54" y="280" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">completos</text>
+<g transform="translate(31 274) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="0" y="0" text-anchor="middle" fill="#6089b8" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" paint-order="stroke">3</text>
+</g>
+<path d="M137 302L137 322" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132 316L137 322L142 316" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M291 0L285 6L284 65L545 62L551 56L290 59Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M291 0L550 2L551 56L290 59Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="420" y="37" text-anchor="middle" fill="#1a0101" style="font:400 21px Bungee,sans-serif;letter-spacing:-.01em">Se quedó corto</text>
+<path d="M420 68L420 84" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415 78L420 84L425 78" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M289 94L284 99L285 152L544 154L549 149L290 147Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M289 94L552 92L549 149L290 147Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="337" y="127" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cuenta lo que hay</text>
+<g transform="translate(314 130) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" paint-order="stroke">1</text>
+</g>
+<path d="M420 156L420 163" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290 165L285 170L283 226L547 224L552 219L288 221Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M290 165L549 164L552 219L288 221Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="337" y="199" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Decide qué se queda</text>
+<g transform="translate(314 202) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" paint-order="stroke">2</text>
+</g>
+<path d="M420 228L420 235" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290 236L285 241L286 296L545 297L550 292L291 291Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M290 236L551 237L550 292L291 291Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="337" y="262" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cambia cada pantalla al</text>
+<text x="337" y="280" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">tocarla</text>
+<g transform="translate(314 274) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" paint-order="stroke">3</text>
+</g>
+<path d="M420 302L420 322" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415 316L420 322L425 316" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M574 0L568 6L567 65L828 62L834 56L573 59Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M574 0L833 2L834 56L573 59Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="703" y="37" text-anchor="middle" fill="#1a0101" style="font:400 21px Bungee,sans-serif;letter-spacing:-.01em">Ya es robusto</text>
+<path d="M703 68L703 84" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M698 78L703 84L708 78" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M572 94L567 99L568 152L827 154L832 149L573 147Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M572 94L835 92L832 149L573 147Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="620" y="118" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Mide cómo le va a un</text>
+<text x="620" y="136" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">agente</text>
+<g transform="translate(597 130) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="0" y="0" text-anchor="middle" fill="#cf677d" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" paint-order="stroke">1</text>
+</g>
+<path d="M703 156L703 163" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M573 165L568 170L566 226L830 224L835 219L571 221Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M573 165L832 164L835 219L571 221Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="620" y="190" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Escribe para qué es cada</text>
+<text x="620" y="208" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">cosa</text>
+<g transform="translate(597 202) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="0" y="0" text-anchor="middle" fill="#cf677d" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" paint-order="stroke">2</text>
+</g>
+<path d="M703 228L703 235" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M573 236L568 241L569 296L828 297L833 292L574 291Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M573 236L834 237L833 292L574 291Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="620" y="271" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Prende la revisión</text>
+<g transform="translate(597 274) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="0" y="0" text-anchor="middle" fill="#cf677d" style="font:400 27px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.9" stroke-linejoin="round" paint-order="stroke">3</text>
+</g>
+<path d="M703 302L703 322" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M698 316L703 322L708 316" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 330L1 337L0 408L827 405L834 398L7 401Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M8 330L833 332L834 398L7 401Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="420" y="360" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Un sistema que leen personas y agentes</text>
+<text x="420" y="384.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Dice qué va, dice por qué y avisa cuando algo se desvía.</text>
+</g>
+</svg>

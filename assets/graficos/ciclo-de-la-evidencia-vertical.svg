@@ -46,8 +46,8 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D1</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D1</text>
 </g>
-<text x="76" y="28" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Insights</text>
-<text x="76" y="49" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">del research generativo</text>
+<text x="76" y="28" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Aprendizajes</text>
+<text x="76" y="49" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">de la investigación generativa</text>
 <path d="M176 71L176 82" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M171 76L176 82L181 76" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M6 90L1 95L2 156L339 158L344 153L7 151Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
@@ -58,7 +58,7 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D2</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D2</text>
 </g>
-<text x="76" y="116" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Concept test</text>
+<text x="76" y="116" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Concepto</text>
 <text x="76" y="137" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">reporte y veredicto por apuesta</text>
 <path d="M176 159L176 170" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M171 164L176 170L181 164" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -82,8 +82,8 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D4</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D4</text>
 </g>
-<text x="76" y="292" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Beta users</text>
-<text x="76" y="313" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">o soft launch</text>
+<text x="76" y="292" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Beta</text>
+<text x="76" y="313" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">o lanzamiento discreto</text>
 <path d="M176 335L176 346" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M171 340L176 346L181 340" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M8 352L3 357L2 422L341 419L346 414L7 417Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
@@ -94,13 +94,13 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D5</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 25px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D5</text>
 </g>
-<text x="76" y="380" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Impact Report</text>
+<text x="76" y="380" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Impacto</text>
 <text x="76" y="401" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">lo que pasó de verdad</text>
 <path d="M176 423L176 434" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M171 428L176 434L181 428" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M6 442L1 447L2 492L339 494L344 489L7 487Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M6 442L347 440L344 489L7 487Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="176" y="471" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">¿Se cumplió lo que predijo el research?</text>
+<text x="176" y="471" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">¿Se cumplió lo que predijo la investigación?</text>
 <path d="M176 493L176 505" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M176 505L176 509Q176 513 172 513L94.5 513Q88 513 88 519.5L88 526" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M83 520L88 526L93 520" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -108,10 +108,11 @@
 <path d="M259 520L264 526L269 520" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M7 535L2 540L0 678L164 676L169 671L5 673Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M7 535L166 534L169 671L5 673Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="87" y="580" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">No</text>
-<text x="87" y="604.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Es una red flag. La</text>
-<text x="87" y="622.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">práctica se revisa en</text>
-<text x="87" y="640.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">el Cooldown.</text>
+<text x="87" y="571" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">No</text>
+<text x="87" y="595.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Es una señal de</text>
+<text x="87" y="613.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">alerta. La práctica se</text>
+<text x="87" y="631.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">revisa en la semana</text>
+<text x="87" y="649.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">de cierre.</text>
 <path d="M185 534L180 539L181 676L340 677L345 672L186 671Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M185 534L346 535L345 672L186 671Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="265" y="571" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Sí</text>

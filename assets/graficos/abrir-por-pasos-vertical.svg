@@ -49,11 +49,11 @@
 <text x="0" y="0" text-anchor="middle" fill="#6089b8" style="font:400 22px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.5" stroke-linejoin="round" paint-order="stroke">1</text>
 </g>
 <text x="184" y="14" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">El equipo</text>
-<text x="160" y="35" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">en staging</text>
+<text x="160" y="35" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">en el ambiente de pruebas</text>
 <text x="160" y="57" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Lo abre EM, o un agente</text>
 <path d="M78 84L78 126" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M73 120L78 126L83 120" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="96" y="102" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">La sección técnica del checklist está</text>
+<text x="96" y="102" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">La sección técnica de la lista está</text>
 <text x="96" y="120" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">completa</text>
 <path transform="translate(-6 6)" d="M30 186a48 48 0 1 0 96 0a48 48 0 1 0 -96 0Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="78" cy="186" r="48" fill="#f3d9a4" stroke="#1a0101" stroke-width="3"/>
@@ -102,6 +102,6 @@
 </g>
 <text x="184" y="342" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Todos</text>
 <text x="160" y="364" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Lo abre PM, con EM y Data</text>
-<text x="160" y="382" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">&amp; Analytics</text>
+<text x="160" y="382" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">y Analítica</text>
 </g>
 </svg>

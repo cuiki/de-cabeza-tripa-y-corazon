@@ -1,41 +1,41 @@
-# Spec de Ingeniería
+# Especificación de Ingeniería
 
 *Plantilla de Ingeniería · fases D2 y D3*
 
 Detalla una pieza técnica antes de implementarla.
 
 ```markdown
-# Spec: <título>
+# Especificación: <título>
 
-**Disclaimer:** <estado: incompleto / completo, qué falta>
-**Author:** <una sola persona>
+**Aviso:** <estado: incompleto / completo, qué falta>
+**Autor:** <una sola persona>
 
-## Problem Overview
+## Panorama del problema
 <el panorama; diagramas si ayudan>
 
-## Constraints
+## Restricciones
 - <condición>: <importancia>
 
-## Background
+## Antecedentes
 <trabajo previo, investigación, intentos fallidos>
 
-## Theory of Operation
+## Teoría de operación
 ### Caja negra
 <diagrama ASCII: entradas, salidas, mensajes>
 
 ### Hipótesis
 - <una oración falsable>
-<cómo se probó: prototipo / benchmark / datos>
+<cómo se probó: prototipo / comparación / datos>
 
-### Functional Specification
+### Especificación funcional
 <estados, pantallas, APIs, piezas en movimiento>
 
-### Technical Specification
+### Especificación técnica
 <pseudocódigo: API + implementación, agnóstico al lenguaje>
 
-## Open Issues
+## Pendientes por resolver
 - <debe quedar vacío antes de implementar>
 
 <!-- Nota técnica: ... -->
-<!-- Nota de testing: ... -->
+<!-- Nota de pruebas: ... -->
 ```

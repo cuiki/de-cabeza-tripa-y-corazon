@@ -1,6 +1,6 @@
-# Playbook: Producto
+# Manual de Producto
 
-Este playbook describe el oficio de decidir qué se construye y por qué (Product Management). Ya tiene lo mínimo para usarse: en qué cree la disciplina y qué aporta a las mesas compartidas.
+Este manual describe el oficio de decidir qué se construye y por qué (Product Management). Ya tiene lo mínimo para usarse: en qué cree la disciplina y qué aporta a las mesas compartidas.
 
 > **Producto tiene un doble papel.** Es una disciplina con su propio oficio y también el rol que convoca la mesa de [Desarrollo](#/desarrollo): prioriza, cuida el alcance y decide con el trío. Funciona como una banda de jazz. Cada músico domina su instrumento en su sala de ensayo, y en el escenario Producto marca el tiempo.
 
@@ -9,15 +9,15 @@ Este playbook describe el oficio de decidir qué se construye y por qué (Produc
 Producto mantiene al equipo construyendo lo correcto.
 
 - **Es dueño del problema.** Define qué problema vale la pena resolver y por qué. El cómo es de Diseño e Ingeniería.
-- **Cuida el alcance.** Es el único con autoridad para aceptar o rechazar que algo entre, venga de donde venga el scope creep.
-- **Prioriza con evidencia.** Cada prioridad se justifica contra el Outcome del trimestre y la evidencia, aunque alguien opine más fuerte.
+- **Cuida el alcance.** Es el único con autoridad para aceptar o rechazar que algo entre, venga de donde venga. Así el alcance no crece solo.
+- **Prioriza con evidencia.** Cada prioridad se justifica contra el resultado del trimestre y la evidencia, aunque alguien opine más fuerte.
 - **Decide con el trío.** Decide junto con Diseño e Ingeniería, cada quien desde su dominio.
 
 ## Qué método aporta a Evidencia y a Desarrollo
 
-**A [Evidencia](#/evidencia), la prioridad estratégica.** Decide qué vale la pena investigar y aprueba el alcance de los planes que alimentan el árbol de oportunidades.
+**A [Evidencia](#/evidencia), la prioridad estratégica.** Decide qué vale la pena investigar y aprueba el alcance de los planes que alimentan el Árbol de Oportunidades.
 
-**A [Desarrollo](#/desarrollo), la estructura de la mesa.** Convoca la célula, cuida el alcance, decide y sostiene la jerarquía NSM → Outcome → Oportunidad que ordena el trabajo.
+**A [Desarrollo](#/desarrollo), la estructura de la mesa.** Convoca la célula, cuida el alcance, decide y sostiene la jerarquía NSM → Resultado → Oportunidad que ordena el trabajo.
 
 ## Con agentes en la mesa
 
@@ -29,7 +29,7 @@ Las reglas están en [Personas y agentes](#/personas-y-agentes).
 
 | Sección | Qué iría ahí |
 | --- | --- |
-| Operación día a día | Gestión del [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree), priorización, redacción de PRDs y cómo se convoca y sostiene la cadencia de la célula |
-| Herramientas | Gestión del roadmap, documentación de iniciativas y el stack concreto |
+| Operación día a día | Gestión del [Árbol de Oportunidades](#/plantillas/opportunity-solution-tree), priorización, redacción de PRDs y cómo se convoca y sostiene la cadencia de la célula |
+| Herramientas | Gestión del plan (*roadmap*), documentación de iniciativas y las herramientas concretas |
 | Crecimiento profesional | Niveles, rúbricas y trayectoria |
 | Reclutamiento | Cómo se evalúa y se incorpora talento de producto |

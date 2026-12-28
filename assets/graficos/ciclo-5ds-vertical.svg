@@ -39,7 +39,7 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 26px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D1</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 26px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D1</text>
 </g>
-<text x="112" y="38" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Discover</text>
+<text x="112" y="38" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Descubrir</text>
 <text x="112" y="60" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">el problema, con evidencia</text>
 <g transform="translate(293.333 18) scale(0.2267)"><path fill="#d78b15" d="M10 81 5 59l18 8-12-30 24 15L30 8l23 24 17-21 9 66-24 28-53 8 20-21ZM128 31l35-26-6 19 28-5-48 30ZM75 120l23-14 2 20 12-15 18 27-30-5-22 11 8-17Z"/>
 <path fill="#1a0101" d="M28 136q24-11 45-13l-12 5 10 2Z"/>
@@ -69,7 +69,7 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 26px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D2</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 26px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D2</text>
 </g>
-<text x="112" y="148" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Design</text>
+<text x="112" y="148" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Diseñar</text>
 <text x="112" y="170" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">las apuestas y la solución</text>
 <g transform="translate(293 128) scale(0.3833)"><path fill="#cf677d" d=" M33 30Q9 17 15 13Q20 9 33 30ZM23 39Q2 34 6 28Q9 24 23 39ZM38 23Q24 3 31 3Q36 2 38 23ZM98 34Q113 22 116 27Q119 32 98 34ZM98 44Q116 40 117 45Q116 50 98 44ZM90 28Q99 9 104 13Q109 17 90 28Z"/>
 <path fill="#d78b15" d="M53 12Q45 3 50 3Q55 2 53 12ZM76 13Q82 0 87 4Q91 7 76 13ZM24 66L8 73L12 66L3 63L23 59ZM96 62L114 62L106 67L113 75L94 67ZM88 83Q99 83 103 78Q97 84 98 97Q95 88 88 83Z"/>
@@ -93,7 +93,7 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 26px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D3</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 26px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D3</text>
 </g>
-<text x="112" y="258" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Develop</text>
+<text x="112" y="258" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Desarrollar</text>
 <text x="112" y="280" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">construir con poco riesgo</text>
 <g transform="translate(293.333 238) scale(0.2267)"><path fill="#d78b15" d="M17 99 50 77l-9-4 29-4 25-37-1 20 29-33-3 29 25 21 38-1-30 14 33 10-68 7-4 25-10-18-21 32-1-25-25 10-5-26Z"/>
 <path fill="#cf677d" d="M14 94q-7-6 26-11l-21 11ZM23 113q-8-9 29-16ZM154 89q40-1 39 6 0 7-39-6ZM156 77l27-16q8-4 8 1 1 5-35 15ZM89 38l7-30q2-8 7-5t-14 35Z"/>
@@ -129,7 +129,7 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 26px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D4</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 26px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D4</text>
 </g>
-<text x="112" y="368" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Deploy</text>
+<text x="112" y="368" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Desplegar</text>
 <text x="112" y="390" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">lanzar por pasos</text>
 <g transform="translate(293.333 348) scale(0.2267)"><path fill="#d78b15" d="M11 73 41 45l-13 2 41-16-11 9 38-13L40 65l7-13zM109 114l40-28-12 15 36-16-48 34 9-13-30 21z"/>
 <path fill="#1a0101" d="M5 122q4-13 17-10 3-15 18-12 10-19 28-6l11 17-21 16q6 14-11 15l1-6q-14 13-31 3l5-5q-16 1-17-12Z"/>
@@ -170,7 +170,7 @@
 <text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 26px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">D5</text>
 <text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 26px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.8" stroke-linejoin="round" paint-order="stroke">D5</text>
 </g>
-<text x="112" y="478" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Deliver</text>
+<text x="112" y="478" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Demostrar</text>
 <text x="112" y="500" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">medir qué cambió</text>
 <g transform="translate(293 458) scale(0.3833)"><path fill="#1a0101" d="M4 113Q44 105 102 106L85 109L101 110Q39 115 4 113Z"/>
 <path fill="#d78b15" d="M34 109C4 96 4 39 46 25C90 11 105 68 84 94C71 110 54 116 34 109Z"/>

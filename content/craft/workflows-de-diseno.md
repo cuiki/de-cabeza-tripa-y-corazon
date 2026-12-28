@@ -1,6 +1,6 @@
-# Workflows de diseño con IA
+# Flujos de trabajo de diseño con IA
 
-Así trabajan personas que diseñan o hacen producto con IA, desde quien lo hace por su cuenta hasta quien está en un equipo grande. Cada una lleva su fecha, porque estas formas de trabajar cambian en semanas. Toma lo que te sirva. Las herramientas están en [Stack de herramientas](#/disciplinas/diseno/stack-de-herramientas).
+Así trabajan personas que diseñan o hacen producto con IA, desde quien lo hace por su cuenta hasta quien está en un equipo grande. Cada una lleva su fecha, porque estas formas de trabajar cambian en semanas. Toma lo que te sirva. Las herramientas que nombran, y otras, están en [su propia página](#/disciplinas/diseno/stack-de-herramientas).
 
 <!-- personas -->
 
@@ -14,9 +14,9 @@ Así trabajan personas que diseñan o hacen producto con IA, desde quien lo hace
 
 1. **Empiezo en código.** Hago prototipos en artefactos de Claude y los voy moviendo hasta que la idea llega a un punto suficiente.
 2. **En el camino refino algunas pantallas clave en Figma.** Es un ir y venir. Si el producto es nuevo, de esas pantallas le ayudo al agente a sacar las reglas de un sistema de diseño. Si ya está lanzado, uso el sistema que tiene.
-3. **Escribo los specs** y me los llevo a Claude Code, que lo construye en forma.
+3. **Escribo las especificaciones** y me las llevo a Claude Code, que lo construye en forma.
 
-Figma sigue en mi proceso, con un papel bastante más chico que antes. También estoy probando [Dessn](https://www.dessn.com), que pinta en un canvas el sitio directo de su repositorio. Todavía no sé cómo va a cambiar mi forma de trabajar.
+Figma sigue en mi proceso, con un papel bastante más chico que antes. También estoy probando [Dessn](https://www.dessn.com), que pinta en un lienzo el sitio directo de su repositorio. Todavía no sé cómo va a cambiar mi forma de trabajar.
 
 **Herramientas:** Claude, Figma, Claude Code y Dessn.
 
@@ -30,7 +30,7 @@ Siempre le entregó sus diseños a ingeniería. Este es el primer sitio de un cl
 
 1. **Se fabrica herramientas chicas.** Con una dibuja variaciones de las formas en L del logo, y un botón las cambia al azar. Con otra hace caras de puntos. Lo que le gusta se lo lleva a Figma.
 2. **Diseña en Figma, directo en alta fidelidad.** Ahí compara caminos, porque le es más fácil verlos.
-3. **Le pasa un artboard a Claude** con el MCP de Figma y le describe cómo se tiene que mover. De ahí lo ajusta platicando. Antes dibujaba un storyboard para explicarle la animación a alguien más.
+3. **Le pasa una pantalla a Claude** con el MCP de Figma y le describe cómo se tiene que mover. De ahí lo ajusta platicando. Antes dibujaba un guion gráfico para explicarle la animación a alguien más.
 4. **Le pregunta a Claude qué le falta.** En su app para ver cámaras salieron casos raros, como una que funciona con batería o una sin conexión. Esos los diseñó en Figma.
 5. **Guarda lo que descarta.** Una animación que quitó de una sección le sirvió en otra, unas dos semanas después.
 
@@ -42,12 +42,12 @@ Siempre le entregó sus diseños a ingeniería. Este es el primer sitio de un cl
 
 *Noviembre de 2026. Lo escribió en [UX Collective](https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e), en inglés.*
 
-Está en una empresa de e-commerce para negocios. Cuenta qué le ha funcionado y qué no.
+Está en una empresa de comercio electrónico para negocios. Cuenta qué le ha funcionado y qué no.
 
 - **Prototipa casi a diario con Claude Code.** Empieza con un boceto en papel, acomoda las pantallas en Figma y el recorrido en FigJam. El prototipo sale en un archivo HTML, y lo publica en un espacio privado hecho con Figma Make.
 - **Con eso hace pruebas de usabilidad.** El prototipo funciona de principio a fin, así que la gente lo recorre a su modo. Antes de una sesión le cambia el contenido, por ejemplo de ropa a electrónica.
 - **Volvió a analizar las entrevistas a mano.** Gemini le resumía las sesiones, y dos semanas después se acordaba de muy poco. Ahora saca las citas y los temas por su cuenta, y usa la IA para revisar el texto.
-- **Hizo una skill que da feedback de UX.** Revisa una pantalla contra los lineamientos del equipo. La están probando producto y front-end, y aclara que no reemplaza la investigación con usuarios.
+- **Hizo una skill que da comentarios de UX.** Revisa una pantalla contra los lineamientos del equipo. La están probando producto y front-end, y aclara que no reemplaza la investigación con usuarios.
 - **Para buscar un estilo visual nuevo, la IA no le sirvió.** Probó Claude Design y Google Stitch, y se alejaron mucho de lo que pidió.
 
 **Herramientas:** Claude Code, Figma, FigJam, Figma Make, Gemini, Google Meet y Atlassian Rovo.
@@ -56,7 +56,7 @@ Está en una empresa de e-commerce para negocios. Cuenta qué le ha funcionado y
 
 > Primero resuelve la lógica. Luego unos agentes revisan la pantalla.
 
-*Diciembre de 2026. Lo escribió en [su newsletter](https://katerinabulkina.substack.com/p/half-a-year-of-designing-in-claude), en inglés.*
+*Diciembre de 2026. Lo escribió en [su boletín](https://katerinabulkina.substack.com/p/half-a-year-of-designing-in-claude), en inglés.*
 
 Desde hace medio año arma las pantallas en código. En Figma se quedaron el sistema de diseño y su documentación.
 
@@ -70,13 +70,13 @@ Desde hace medio año arma las pantallas en código. En Figma se quedaron el sis
 
 ## Belén Beneyto · Líder de diseño de producto en Shakers
 
-> En el canvas discuten solo las pantallas clave. Lo demás va en código.
+> En el lienzo discuten solo las pantallas clave. Lo demás va en código.
 
 *Noviembre de 2026. Lo contó en una plática que está en el [blog de Shakers](https://blog.shakersworks.com/de-figma-a-codigo-diseno-con-ia), en español.*
 
 En el verano pasaron a todo el equipo de Figma al código de un jalón, y salió mal. Perdieron el lugar donde todos comentaban, nadie veía los avances y acabaron con más reuniones. Después de corregirlo, trabajan así:
 
-1. **En el canvas discuten solo las pantallas clave.** En un registro son cuatro. Los casos raros, los errores, los textos y la accesibilidad los resuelven en código, con IA.
+1. **En el lienzo discuten solo las pantallas clave.** En un registro son cuatro. Los casos raros, los errores, los textos y la accesibilidad los resuelven en código, con IA.
 2. **El prototipo sale de una rama del código real** con datos de prueba, y toda la empresa lo puede abrir.
 3. **Trae un selector con todos los casos.** Quien revisa brinca al que quiere ver sin recorrer el flujo completo.
 4. **El criterio de diseño está escrito para los agentes,** en un archivo `design.md`. Si alguien de otra área pide "una etiqueta", su agente sabe qué componente usar.
@@ -116,7 +116,7 @@ Entra unos meses a un proyecto, lo mejora y deja las reglas para que siga bien s
 - **Convierte sus pláticas en reglas.** Al terminar una larga, pide un resumen con las preguntas que cambiaron el resultado. Otro agente lo pasa a un perfil de cómo trabaja, para no tener que repetirlas.
 - **Anota lo que le corrige al código** en el archivo de instrucciones del agente. También lo va podando, porque los modelos nuevos necesitan menos indicaciones.
 - **Comparte esas reglas como skills,** para que a diseño y a ingeniería les salga bien aunque él no esté.
-- **Recomienda volver al artboard.** Dice que un agente repite lo que ya existe, y que lo nuevo todavía sale de ajustar con las manos.
+- **Recomienda volver al lienzo.** Dice que un agente repite lo que ya existe, y que lo nuevo todavía sale de ajustar con las manos.
 
 **Herramientas:** Codex, Claude Code y archivos Markdown con sus reglas.
 
@@ -128,12 +128,12 @@ Entra unos meses a un proyecto, lo mejora y deja las reglas para que siga bien s
 
 Son cerca de 70 personas en diseño, y así hacen Figma:
 
-1. **Parten de una copia ligera del producto.** Cada noche varios agentes la comparan con la versión real y la ponen al día. En la mañana la arrastran al canvas y trabajan encima.
+1. **Parten de una copia ligera del producto.** Cada noche varios agentes la comparan con la versión real y la ponen al día. En la mañana la arrastran al lienzo y trabajan encima.
 2. **Una pregunta decide dónde prototipar:** ¿la idea necesita datos reales o el código completo? Si los necesita, un agente en Slack les arma una versión con su propia dirección web. Si no, basta con la copia, que es lo más común.
-3. **Primero hacen el prototipo y luego escogen dónde platicarlo.** Puede ser en FigJam, en una presentación o en un spec. Casi no se detienen en wireframes.
-4. **A la crítica llevan prototipos que todos pueden usar.** Una diseñadora pone arriba qué tan avanzada va la idea y qué feedback necesita. Una skill junta los comentarios en tres grupos: hacer, probar y considerar.
+3. **Primero hacen el prototipo y luego escogen dónde platicarlo.** Puede ser en FigJam, en una presentación o en una especificación. Casi no se detienen en bocetos.
+4. **A la crítica llevan prototipos que todos pueden usar.** Una diseñadora pone arriba qué tan avanzada va la idea y qué comentarios necesita. Una skill junta los comentarios en tres grupos: hacer, probar y considerar.
 5. **Combinan prompts con ajustes a mano.** Calcula que escribir prompts es cerca del 40% del trabajo. También sacan un estado del prototipo como capas y lo mueven ellos.
-6. **El archivo de entrega lleva todo.** Arriba va el prototipo, abajo cada estado, y un spec donde también escriben producto e ingeniería. Los agentes de quien programa lo leen con el MCP.
+6. **El archivo de entrega lleva todo.** Arriba va el prototipo, abajo cada estado, y una especificación donde también escriben producto e ingeniería. Los agentes de quien programa lo leen con el MCP.
 
 Dice que lo que ahora tarda es decidir qué hacer, porque prototipa mucha más gente.
 
@@ -157,4 +157,4 @@ Dice que lo que ahora tarda es decidir qué hacer, porque prototipa mucha más g
 
 [The Design Report 2026](https://designbetter.com/design-report), de Design Better, salió en noviembre con las respuestas de 604 personas. La contestó quien quiso, así que toma los porcentajes como una pista. De las herramientas que lista este wiki, las que más gente usa seguido son Figma (73%), Claude (68%), ChatGPT (43%) y Claude Code (37%).
 
-Si quieres que tu workflow esté aquí, [escríbeme](#/acerca).
+Si quieres que tu flujo de trabajo esté aquí, [escríbeme](#/acerca).

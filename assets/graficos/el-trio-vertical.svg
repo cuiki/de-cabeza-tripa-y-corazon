@@ -80,7 +80,7 @@
 <circle cx="34.24" cy="376.08" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
 <circle cx="45.76" cy="376.08" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
 <path d="M34.56 384.08Q40 388.88 45.44 384.08" fill="none" stroke="#1a0101" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="80" y="380" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Data &amp; Analytics</text>
+<text x="80" y="380" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Data y Analítica</text>
 <text x="80" y="401" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">pone los números que sostienen las tres</text>
 <text x="80" y="419" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">respuestas</text>
 <path d="M12.8 519.6Q12.8 488.4 40 488.4Q67.2 488.4 67.2 519.6Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>

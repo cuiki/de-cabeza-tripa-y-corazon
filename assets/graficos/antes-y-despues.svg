@@ -52,8 +52,8 @@
 <path d="M282 68L288 73L282 78" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M298 2L293 7L294 150L527 152L532 147L299 145Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M298 2L535 0L532 147L299 145Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="416" y="38.5" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Outcome</text>
-<text x="416" y="63" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Avisa antes (leading)</text>
+<text x="416" y="38.5" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Resultado</text>
+<text x="416" y="63" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Avisa antes: es adelantado</text>
 <text x="416" y="86" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">% de administradores nuevos</text>
 <text x="416" y="104" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">que completan la activación en</text>
 <text x="416" y="122" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">14 días.</text>
@@ -64,7 +64,7 @@
 <path d="M591 1L586 6L584 152L822 150L827 145L589 147Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M591 1L824 0L827 145L589 147Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="708" y="56.5" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">NSM</text>
-<text x="708" y="81" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Confirma después (lagging)</text>
+<text x="708" y="81" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Confirma después: es rezagado</text>
 <text x="708" y="104" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Número de cuentas activas.</text>
 <path d="M708 156L708 180" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="708" cy="196" r="11" fill="#d78b15" stroke="#1a0101" stroke-width="3.4"/>

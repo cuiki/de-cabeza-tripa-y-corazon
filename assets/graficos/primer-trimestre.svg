@@ -41,7 +41,7 @@
 <g transform="translate(28 120)">
 <path d="M8 0L3 5L2 50L829 47L834 42L7 45Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M8 0L833 2L834 42L7 45Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="420" y="29" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Antes: todos leen el playbook, y en 90 minutos se validan principios, niveles, rúbricas y presupuesto.</text>
+<text x="420" y="29" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Antes: todos leen el manual, y en 90 minutos se validan principios, niveles, rúbricas y presupuesto.</text>
 <path d="M137 54L137 71" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M132 65L137 71L142 65" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M6 80L0 86L1 325L260 327L266 321L7 319Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
@@ -55,14 +55,13 @@
 <text x="62" y="102" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Ciclo 1</text>
 <text x="62" y="124" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Arranque</text>
 <path d="M17 137L256 136L259 229L15 231Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="137" y="160.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Sprint</text>
-<text x="137" y="183.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Se presenta el playbook, se mide</text>
-<text x="137" y="201.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">la línea base y arrancan los</text>
-<text x="137" y="219.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">rituales.</text>
+<text x="137" y="169.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Sprint</text>
+<text x="137" y="192.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Se presenta el manual, se mide la</text>
+<text x="137" y="210.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">línea base y arrancan los rituales.</text>
 <path d="M17 236L258 237L257 310L18 309Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="137" y="259.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cooldown</text>
-<text x="137" y="282.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Primer Design Debt Review y</text>
-<text x="137" y="300.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">primera auditoría.</text>
+<text x="137" y="259.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Semana de cierre</text>
+<text x="137" y="282.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Primera Revisión de Deuda de</text>
+<text x="137" y="300.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Diseño y primera auditoría.</text>
 <path d="M272 190L283 190" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M277 185L283 190L277 195" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M291 78L285 84L284 327L545 324L551 318L290 321Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
@@ -80,7 +79,7 @@
 <text x="420" y="192.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Primer Sprint completo dentro</text>
 <text x="420" y="210.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">del modelo.</text>
 <path d="M300 237L539 236L542 309L298 311Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="420" y="259.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cooldown</text>
+<text x="420" y="259.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Semana de cierre</text>
 <text x="420" y="282.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Lo que no funciona se cambia o se</text>
 <text x="420" y="300.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">quita.</text>
 <path d="M555 190L566 190" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -99,7 +98,7 @@
 <text x="703" y="178.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Sprint</text>
 <text x="703" y="201.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">El trabajo sigue igual.</text>
 <path d="M582 238L825 236L822 311L583 309Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="703" y="259.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cooldown</text>
+<text x="703" y="259.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Semana de cierre</text>
 <text x="703" y="282.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Evaluación formal, métricas de la</text>
 <text x="703" y="300.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">función y el siguiente PDP.</text>
 </g>

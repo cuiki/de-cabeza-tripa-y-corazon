@@ -37,9 +37,9 @@
 
 **Pruebas de Usabilidad:** NN/g · [Usability (User) Testing 101](https://www.nngroup.com/articles/usability-testing-101/) · Adrián Solca · [Pruebas de usabilidad](https://www.adriansolca.com/metodos)
 
-**Tests A/B:** Optimizely · [A/B testing](https://www.optimizely.com/optimization-glossary/ab-testing/) · User Interviews · [A/B Testing](https://www.userinterviews.com/ux-research-field-guide-chapter/ab-testing)
+**A/B tests:** Optimizely · [A/B testing](https://www.optimizely.com/optimization-glossary/ab-testing/) · User Interviews · [A/B Testing](https://www.userinterviews.com/ux-research-field-guide-chapter/ab-testing)
 
-**Card Sorting:** NN/g · [Card Sorting](https://www.nngroup.com/articles/card-sorting-definition/) · Adobe · [Card Sorting Best Practices](https://xd.adobe.com/ideas/process/user-research/card-sorting-best-practices/)
+**Clasificación de tarjetas:** NN/g · [Card Sorting](https://www.nngroup.com/articles/card-sorting-definition/) · Adobe · [Card Sorting Best Practices](https://xd.adobe.com/ideas/process/user-research/card-sorting-best-practices/)
 
 ## Análisis
 
@@ -53,7 +53,7 @@
 - NN/g · [How to Present UX Research Findings](https://www.nngroup.com/articles/research-findings/)
 - NN/g · [Reporting User Research Findings: A 5-Step Process](https://www.nngroup.com/articles/research-reports-presentations/)
 
-## Frameworks complementarios al Marco de Desarrollo
+## Lecturas que acompañan al Marco de Desarrollo
 
 - Marty Cagan · *Inspired* · [SVPG](https://www.svpg.com/inspired-how-to-create-products-customers-love/) · *Empowered* · [SVPG](https://www.svpg.com/empowered/)
 - Teresa Torres · *Continuous Discovery Habits* · [Product Talk](https://www.producttalk.org/continuous-discovery-habits/)
@@ -76,9 +76,9 @@ Si vas a leer poco, empieza por estos.
 - **Erika Hall** · *Just Enough Research* (Rosenfeld). Origen del principio rector "justo la investigación necesaria". Corto y muy útil. Para todo el equipo.
 - **Steve Portigal** · *Interviewing Users* (Rosenfeld). El manual de entrevistas. Lee los capítulos 4 a 7 antes de tu primera entrevista generativa.
 - **Marty Cagan** · *Inspired* y *Empowered* (Wiley). Origen del Dual-Track Agile que adopta el Marco de Desarrollo.
-- **Teresa Torres** · *Continuous Discovery Habits* (Product Talk). El Opportunity Solution Tree viene de aquí.
-- **Indi Young** · *Mental Models* y *Practical Empathy* (Rosenfeld). Metodología de [mental model diagrams](#/evidencia/analisis:mental-model-diagrams-indi-young).
-- **Virginia Braun & Victoria Clarke** · *Thematic Analysis: A Practical Guide* (Sage, 2022) · [paper original (2006)](https://www.tandfonline.com/doi/abs/10.1191/1478088706qp063oa).
+- **Teresa Torres** · *Continuous Discovery Habits* (Product Talk). El Árbol de Oportunidades viene de aquí.
+- **Indi Young** · *Mental Models* y *Practical Empathy* (Rosenfeld). Metodología de los [diagramas de modelo mental](#/evidencia/analisis:diagramas-de-modelo-mental-indi-young).
+- **Virginia Braun & Victoria Clarke** · *Thematic Analysis: A Practical Guide* (Sage, 2022) · [artículo original (2006)](https://www.tandfonline.com/doi/abs/10.1191/1478088706qp063oa).
 - **Donna Spencer** · *Card Sorting: Designing Usable Categories* (Rosenfeld).
 - **Jeff Sauro** · *Quantifying the User Experience* (Morgan Kaufmann).
 
@@ -88,4 +88,4 @@ Este documento adopta vocabulario y marcos del **Cuaderno de Trabajo: Fundamento
 
 ## Mantenimiento de esta sección
 
-Si encuentras un recurso que deba estar aquí, un link roto o algo que ya caducó, avísame por los canales de [Acerca](#/acerca) y dime con qué lo cambiarías.
+Si encuentras un recurso que deba estar aquí, un enlace roto o algo que ya caducó, avísame por los canales de [Acerca](#/acerca) y dime con qué lo cambiarías.

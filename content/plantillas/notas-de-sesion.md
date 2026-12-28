@@ -1,8 +1,8 @@
 # Notas de Sesión
 
-*Plantilla de Research (práctica del [Motor de Evidencia](#/evidencia)) · fases D1 a D3*
+*Plantilla de investigación (práctica del [Motor de Evidencia](#/evidencia)) · fases D1 a D3*
 
-Una hoja por sesión moderada. El observador captura en vivo lo que pasa, y al terminar hace el debrief con el facilitador.
+Una hoja por sesión moderada. El observador captura en vivo lo que pasa, y al terminar hace el repaso con el facilitador.
 
 <!-- plantilla -->
 
@@ -12,19 +12,19 @@ Una hoja por sesión moderada. El observador captura en vivo lo que pasa, y al t
 | --- | --- |
 | Sesión | S[#] |
 | Participante (anonimizado) | P[#] |
-| Perfil | [Cliente / Prospect · tamaño · uso] |
+| Perfil | [Cliente / prospecto · tamaño · uso] |
 | Fecha | [DD/MM/AAAA] |
 | Duración real | [min] |
 | Facilitador | [Nombre] |
 | Observador | [Nombre] |
-| Grabación | [link] |
-| Transcripción | [link] |
+| Grabación | [enlace] |
+| Transcripción | [enlace] |
 
-### Pre-flight check
+### Revisión previa
 
 - [ ] Prototipo cargado y funcionando
 - [ ] Grabación habilitada (audio + pantalla)
-- [ ] Guion del Brief revisado
+- [ ] Guion de la Ficha de Prueba revisado
 - [ ] Consentimiento confirmado por escrito
 - [ ] Backup de invitación enviado (24h y 1h antes)
 
@@ -34,19 +34,19 @@ Una hoja por sesión moderada. El observador captura en vivo lo que pasa, y al t
 
 ### Bloque 2 · Exploración abierta (00:[XX] a 00:[XX])
 
-| Timestamp | Tipo | Observación literal | Etiqueta |
+| Marca de tiempo | Tipo | Observación literal | Etiqueta |
 | --- | --- | --- | --- |
 | 00:[mm:ss] | [Cita/Observación/Inferencia] | "[Texto literal]" o [comportamiento sin interpretar] | A[#] · [descriptor] |
 |  |  |  |  |
 |  |  |  |  |
 
-### Bloque 3 · Escenarios scripted (00:[XX] a 00:[XX])
+### Bloque 3 · Escenarios con guion (00:[XX] a 00:[XX])
 
 #### Escenario 1 · [Nombre]
 
 _Activa apuestas: [A#]_
 
-| Timestamp | Tipo | Observación | Etiqueta |
+| Marca de tiempo | Tipo | Observación | Etiqueta |
 | --- | --- | --- | --- |
 | 00:[mm:ss] |  |  |  |
 |  |  |  |  |
@@ -55,7 +55,7 @@ _Activa apuestas: [A#]_
 
 _Activa apuestas: [A#]_
 
-| Timestamp | Tipo | Observación | Etiqueta |
+| Marca de tiempo | Tipo | Observación | Etiqueta |
 | --- | --- | --- | --- |
 | 00:[mm:ss] |  |  |  |
 |  |  |  |  |
@@ -66,21 +66,21 @@ _Activa apuestas: [A#]_
 
 ### Bloque 4 · Cierre y deseabilidad (00:[XX] a 00:[XX])
 
-#### Pregunta de intent-to-use
+#### Pregunta de intención de uso
 
-- **Score 1 a 5:** [Número]
-- **Razón citada:** _"[Verbatim del por qué de ese número]"_
+- **Puntaje 1 a 5:** [Número]
+- **Razón citada:** _"[Cita textual del por qué de ese número]"_
 
 #### Otras observaciones del cierre
 
-| Timestamp | Tipo | Observación | Etiqueta |
+| Marca de tiempo | Tipo | Observación | Etiqueta |
 | --- | --- | --- | --- |
 | 00:[mm:ss] |  |  |  |
 |  |  |  |  |
 
-### Debrief post-sesión (15 min con observador)
+### Repaso post-sesión (15 min con observador)
 
-#### Top 5 observaciones más críticas
+#### Las 5 observaciones más críticas
 
 1. [Observación + por qué importa + apuesta a la que mapea]
 2. [...]
@@ -96,15 +96,15 @@ _Activa apuestas: [A#]_
 
 [Si un prompt no funciona o falta un escenario, anótalo aquí.]
 
-#### Señales tempranas para mid-point check
+#### Señales tempranas para revisión a la mitad
 
 [Si hay algo que el equipo deba saber antes del análisis formal, anótalo.]
 
-### Workflow
+### Flujo de trabajo
 
-- [ ] Tagging completo el mismo día de la sesión
+- [ ] Etiquetado completo el mismo día de la sesión
 - [ ] Etiquetas validadas contra transcripción de Otter
-- [ ] Hoja consolidada al sheet maestro del estudio
+- [ ] Observaciones pasadas a la hoja maestra del estudio
 - [ ] Citas críticas marcadas para verificación
 
 > **No acumules.** Etiqueta el mismo día de la sesión.

@@ -1,6 +1,6 @@
 # Reporte de Hallazgos
 
-*Plantilla de Research (práctica del [Motor de Evidencia](#/evidencia)) · fases D2, D3 y D5*
+*Plantilla de investigación (práctica del [Motor de Evidencia](#/evidencia)) · fases D2, D3 y D5*
 
 Cierra el estudio con un veredicto por apuesta y una recomendación. Lo escribe PD y lo presenta en vivo, en una sesión de 30 minutos donde el equipo discute y PM firma la decisión. Si el borrador lo preparó un agente, lo presenta de todos modos una persona que pueda defenderlo sin leerlo.
 
@@ -13,11 +13,11 @@ Cierra el estudio con un veredicto por apuesta y una recomendación. Lo escribe 
 | Estudio | [Nombre] |
 | Iniciativa | [Nombre] |
 | Fase del [Marco de Desarrollo](#/desarrollo) | D[#] |
-| Owner del reporte | [Nombre] |
+| Responsable del reporte | [Nombre] |
 | Preparó el análisis | [Persona o agente · quién lo revisó] |
 | Fecha de cierre | [Fecha] |
 | Audiencia | [Equipo · roles] |
-| Anexa a | [Initiative Spec](#/desarrollo/el-initiative-spec) D[#] · [Sub-página] |
+| Anexa a | [Especificación de Iniciativa](#/desarrollo/el-initiative-spec) D[#] · [Sub-página] |
 | Versión | [v1.0 · Final] |
 
 ### Resumen ejecutivo
@@ -26,19 +26,19 @@ Cierra el estudio con un veredicto por apuesta y una recomendación. Lo escribe 
 
 #### Veredicto global
 
-> - **Verde: Build** · _[N de N] apuestas pasan. Avanzar a [siguiente fase / Delivery]._
-> - **Ámbar: Pivot** · _[N de N] apuestas pasan. Ajustar [aspectos específicos] antes de Build._
-> - **Rojo: No build** · _[N de N] apuestas pasan. Volver al backlog de oportunidades._
+> - **Verde: Construir** · _[N de N] apuestas pasan. Avanzar a [siguiente fase / construcción]._
+> - **Ámbar: Cambiar** · _[N de N] apuestas pasan. Ajustar [aspectos específicos] antes de construir._
+> - **Rojo: Descartar** · _[N de N] apuestas pasan. Volver a los pendientes (*backlog*) de oportunidades._
 >
 > Deja solo el veredicto que aplica y borra los otros dos.
 
 #### Resumen del estudio
 
-[Una frase: _"Concept test moderado de [funcionalidad]. N=[#] participantes. Ejecutado entre [fecha] y [fecha]. [N] apuestas evaluadas."_]
+[Una frase: _"Evaluación de concepto moderada de [funcionalidad]. N=[#] participantes. Ejecutado entre [fecha] y [fecha]. [N] apuestas evaluadas."_]
 
 #### Hallazgos principales
 
-> [Tres a cinco bullets cortos. Cada uno con su N específico.]
+> [Tres a cinco puntos cortos. Cada uno con su N específico.]
 >
 > - Los administradores (X de Y) [comportamiento] cuando [condición]. La estrategia de [X] funciona.
 > - X de Y administradores expresan [preocupación/observación] sobre [aspecto]. Implicación: [...].
@@ -48,9 +48,9 @@ Cierra el estudio con un veredicto por apuesta y una recomendación. Lo escribe 
 
 > [Una sola frase con la acción que el equipo debe tomar.]
 >
-> - Si Build: _"Avanzar a UI a detalle de [X] sin cambios estructurales al concepto. Programar [siguiente fase] para [fecha]."_
-> - Si Pivot: _"Avanzar a UI a detalle con [N] rediseños puntuales: (1) [...], (2) [...], (3) [...]."_
-> - Si No build: _"Descartar [X] en su forma actual. Documentar los hallazgos para informar futuros intentos. Liberar capacidad para [siguiente iniciativa]."_
+> - Si es construir: _"Avanzar a UI a detalle de [X] sin cambios estructurales al concepto. Programar [siguiente fase] para [fecha]."_
+> - Si es cambiar: _"Avanzar a UI a detalle con [N] rediseños puntuales: (1) [...], (2) [...], (3) [...]."_
+> - Si es descartar: _"Descartar [X] en su forma actual. Documentar los hallazgos para informar futuros intentos. Liberar capacidad para [siguiente iniciativa]."_
 
 ### Contexto del estudio
 
@@ -58,11 +58,11 @@ Cierra el estudio con un veredicto por apuesta y una recomendación. Lo escribe 
 
 [Dos párrafos máximo:
 1. Qué es [iniciativa] (en una frase) y qué fricción busca resolver.
-2. Por qué entró a Discovery Track (referencia al PRD y al Plan).]
+2. Por qué entró a carril de exploración (referencia al PRD y al Plan).]
 
 #### La pregunta de investigación
 
-> **Pregunta principal:** [Una frase, copiada del Brief sin modificar.]  
+> **Pregunta principal:** [Una frase, copiada de la Ficha de Prueba sin modificar.]  
 > **Sub-preguntas:**  
 > [Sobre A1]  
 > [Sobre A2]  
@@ -86,15 +86,15 @@ _El detalle de cada apuesta va en "Hallazgos por apuesta"._
 - [Diseño visual / UI a detalle (se valida en Fase 2 con prototipo de UI definitiva)]
 - [Operabilidad real bajo condiciones de uso]
 - [Funcionalidades de otros roles]
-- [Performance, velocidad, microinteracciones]
-- [Decisiones que el owner dio por hechas y no se probaron]
+- [Desempeño, velocidad, microinteracciones]
+- [Decisiones que el responsable dio por hechas y no se probaron]
 - [Limitaciones que aparecieron durante la ejecución]
 
 ### Validez del estudio
 
 #### Metodología
 
-[Una frase: _"Concept test moderado vía Zoom, [N] participantes, [duración promedio] por sesión, ejecutado entre [fecha] y [fecha]."_
+[Una frase: _"Evaluación de concepto moderada vía Zoom, [N] participantes, [duración promedio] por sesión, ejecutado entre [fecha] y [fecha]."_
 Si hubo desviaciones significativas del Plan original, mencionarlas aquí.]
 
 #### Participantes
@@ -109,14 +109,14 @@ Si hubo desviaciones significativas del Plan original, mencionarlas aquí.]
 
 Responde tres preguntas y sé específico con los límites. El lector confía más en un estudio cuyos límites conoce que en uno que parece esconder algo.
 
-- **¿La muestra es representativa?** Comparar la composición real contra las cuotas planeadas en el Brief. Si hubo desbalances (ej. menos prospects de los planeados), declararlo.
+- **¿La muestra es representativa?** Comparar la composición real contra las cuotas planeadas en la Ficha de Prueba. Si hubo desbalances (ej. menos prospectos de los planeados), declararlo.
 - **¿Qué tan firme es cada hallazgo principal?** Confirmado, respaldado o direccional. Las definiciones están en [Análisis](#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos).
-- **¿Los hallazgos están triangulados?** Para cada hallazgo principal, qué fuente alternativa lo confirma (Customer Success, analytics, demos previas). Si un hallazgo solo viene de las sesiones, marcarlo como _"no triangulado, confianza media"_.
+- **¿Los hallazgos están triangulados?** Para cada hallazgo principal, qué fuente alternativa lo confirma (Customer Success, analítica, demos previas). Si un hallazgo solo viene de las sesiones, marcarlo como _"no triangulado, confianza media"_.
 - **¿Hubo factores que comprometen los datos?** Sesiones acortadas, problemas técnicos, sesgos del facilitador identificados durante el análisis.
 
 ### Hallazgos por apuesta
 
-> **Repetir esta estructura para cada apuesta A1 a A#.** Usa el mismo orden del Brief. Si las ordenas por veredicto, sesgas la lectura.
+> **Repetir esta estructura para cada apuesta A1 a A#.** Usa el mismo orden de la Ficha de Prueba. Si las ordenas por veredicto, sesgas la lectura.
 
 #### Apuesta A[#] · [Nombre]
 
@@ -139,9 +139,9 @@ Responde tres preguntas y sé específico con los límites. El lector confía m�
 
 ##### Cita ilustrativa
 
-> _"[Verbatim que resume el hallazgo, anonimizado con código de participante.]"_ P[#]
+> _"[Cita textual que resume el hallazgo, anonimizado con código de participante.]"_ P[#]
 
-##### Insight
+##### Aprendizaje
 
 > **Hallazgo:** [resumen del hallazgo central]. **Interpretación:** [qué significa para la decisión]. **Implicación:** [acción concreta que el equipo puede tomar].
 
@@ -156,9 +156,9 @@ Aparecieron durante el análisis y no corresponden a ninguna apuesta. Se reporta
 - **[Tema emergente 1]:** [N sesiones donde apareció]. [Implicación].
 - **[Tema emergente 2]:** [...]
 
-### Insights consolidados
+### Aprendizajes consolidados
 
-[Los 3 a 5 insights centrales del estudio, formulados con la fórmula Hallazgo · Interpretación · Implicación. Son los que se presentan en la sesión en vivo.]
+[Los 3 a 5 aprendizajes centrales del estudio, formulados con la fórmula Hallazgo · Interpretación · Implicación. Son los que se presentan en la sesión en vivo.]
 
 ### Recomendación
 
@@ -175,18 +175,18 @@ Aparecieron durante el análisis y no corresponden a ninguna apuesta. Se reporta
 
 #### Cambios al concepto (si aplica)
 
-[Si la recomendación es Pivot, listar los rediseños específicos. Si es Build sin cambios, mencionar explícitamente. Si es No build, omitir.]
+[Si la recomendación es cambiar, listar los rediseños específicos. Si es construir sin cambios, mencionar explícitamente. Si es descartar, omitir.]
 
-| # | Cambio | Owner | Timeline |
+| # | Cambio | Responsable | Cuándo |
 | --- | --- | --- | --- |
 | 1 | [Cambio concreto] | [Rol] | [Sprint / fecha] |
 | 2 | [...] | [...] | [...] |
 
 #### Plan de Fase 2 (si aplica)
 
-[Si la recomendación es Build o Pivot, declarar cuándo y cómo se ejecuta la Fase 2. Si es No build, omitir.]
-- **Cuándo:** [timeframe estimado]
-- **Pre-requisitos:** [UI a detalle, herramienta de test async, hallazgos procesados, etc.]
+[Si la recomendación es construir o cambiar, declarar cuándo y cómo se ejecuta la Fase 2. Si es descartar, omitir.]
+- **Cuándo:** [plazo estimado]
+- **Pre-requisitos:** [UI a detalle, herramienta de prueba asíncrona, hallazgos procesados, etc.]
 - **Tamaño:** [muestra estimada]
 - **Pregunta principal:** [qué validamos en Fase 2 que no se validó aquí]
 
@@ -194,7 +194,7 @@ Aparecieron durante el análisis y no corresponden a ninguna apuesta. Se reporta
 
 _Se llena al terminar la sesión de presentación._
 
-- **Decisión:** [Build / Pivot / No build]
+- **Decisión:** [construir / cambiar / descartar]
 - **Firmó (PM):** [Nombre] · [AAAA-MM-DD]
 - **Lo que se discutió y pesó:** [una o dos líneas, con las objeciones que quedaron]
 
@@ -209,18 +209,18 @@ _Se llena al terminar la sesión de presentación._
 
 #### Repositorio de evidencia
 
-- **Grabaciones:** [link a carpeta]
-- **Transcripciones:** [link]
-- **Plantilla de notas finalizada:** [link al Sheets con observaciones taggeadas]
-- **[Plan de Investigación](#/plantillas/plan-de-investigacion):** [link]
-- **[Research Brief](#/plantillas/research-brief):** [link]
-- **Consentimientos firmados:** [link, solo accesible para owner del estudio]
+- **Grabaciones:** [enlace a carpeta]
+- **Transcripciones:** [enlace]
+- **Plantilla de notas finalizada:** [enlace al Sheets con observaciones taggeadas]
+- **[Plan de Investigación](#/plantillas/plan-de-investigacion):** [enlace]
+- **[Ficha de Prueba](#/plantillas/research-brief):** [enlace]
+- **Consentimientos firmados:** [enlace, solo accesible para responsable del estudio]
 
 #### Glosario de términos
 
 Inclúyelo si alguien de fuera del equipo va a leer el reporte. Si no, borra esta sección.
 
-[Términos comunes a definir si aplica: Apuesta · Observable · Valencia · Triangulación · N=X · Discovery Track · Initiative Spec D[#]. Las definiciones están en el [glosario](#/evidencia/glosario).]
+[Términos comunes a definir si aplica: Apuesta · Observable · Valencia · Triangulación · N=X · Carril de exploración · Especificación de Iniciativa D[#]. Las definiciones están en el [glosario](#/evidencia/glosario).]
 
 #### Cambios al plan original
 

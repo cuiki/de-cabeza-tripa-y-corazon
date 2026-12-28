@@ -1,6 +1,6 @@
 ---
 name: corazon
-description: Cuida el oficio cuando el trabajo lo hacen agentes. Audita lo que hizo una IA con cinco preguntas y una muestra, revisa diseño contra las reglas del equipo, convierte correcciones repetidas en reglas y acompaña a una persona en su crecimiento con rúbricas, sin calificarla. Úsala cuando digan "audita esto", "¿puedo confiar en lo que hizo el agente?", "revisa este trabajo", "¿cuántos tengo que revisar?", "siempre le corrijo lo mismo", "prepara el design review" o "ayúdame con mi autoevaluación o mi plan de desarrollo", y antes de aprobar un trabajo largo que nadie ha leído completo. Parte del marco Cabeza, Tripa y Corazón.
+description: Cuida el oficio cuando el trabajo lo hacen agentes. Audita lo que hizo una IA con cinco preguntas y una muestra, revisa diseño contra las reglas del equipo, convierte correcciones repetidas en reglas y acompaña a una persona en su crecimiento con rúbricas, sin calificarla. Úsala cuando digan "audita esto", "¿puedo confiar en lo que hizo el agente?", "revisa este trabajo", "¿cuántos tengo que revisar?", "siempre le corrijo lo mismo", "prepara el design review" o "ayúdame con mi autoevaluación o mi plan de desarrollo", y antes de aprobar un trabajo largo que nadie ha leído completo. Parte del sistema Cabeza, Tripa y Corazón.
 ---
 
 # Corazón: cuidar el oficio
@@ -48,20 +48,22 @@ Cuando te corrijan algo por segunda vez, o cuando alguien diga "siempre le digo 
 
 | Parte | Qué lleva |
 | --- | --- |
+| Cuándo | La situación en la que aplica |
 | Qué es correcto | Algo que se conteste con sí o no |
 | Qué es incorrecto | El caso real que se corrigió |
+| Por qué | La razón, hasta algo de afuera del trabajo: la gente, la marca, la técnica o la ley. Si nadie la sabe, dilo |
 | Excepción | Cuándo no aplica y quién la aprobó, o "ninguna" |
 | Cómo se revisa | Sola, con qué herramienta, o a ojo |
 
 Enséñala a quien tiene el voto de ese tema antes de guardarla. Si contradice otra regla, señala el choque. Si se puede revisar con una prueba automática, propónla: una regla que se revisa sola es una cosa menos que recordar.
 
-## 3. Preparar un Design Review
+## 3. Preparar una revisión de diseño
 
-1. Compara lo construido contra el Design Spec y las reglas del design system. Separa "el valor no existe en el sistema" de "existe y aquí significa otra cosa".
+1. Compara lo construido contra la Especificación de Diseño y las reglas del sistema de diseño. Separa "el valor no existe en el sistema" de "existe y aquí significa otra cosa".
 2. Entrega la lista con dónde está, qué regla rompe y qué tan visible es.
 3. Aparta lo que ninguna regla alcanza: si se entiende, si se siente bien, si resuelve el problema. Eso lo ve PD usando el producto. Plantea las preguntas y no las contestes tú.
 
-El formato de la sesión está en `references/design-review.md`, y cómo se escriben las reglas de diseño, en `references/design-system.md`.
+El formato de la sesión está en `references/design-review.md`, y cómo se escriben las reglas de diseño, en `references/design-system.md`. Si el equipo no tiene sistema de diseño, o el suyo ya se quedó corto, ahí están las cinco preguntas que dicen por dónde empezar.
 
 ## 4. Acompañar el crecimiento de alguien
 
@@ -69,11 +71,11 @@ Usa `references/rubricas.md` para ayudar a una persona a preparar su autoevaluac
 
 - Pregunta de una en una y pide ejemplos concretos: "¿cuándo fue la última vez que cambiaste de opinión por algo que dijo un usuario?".
 - Señala lo que falta: una dimensión sin ejemplos, un foco del plan que no se ha tocado.
-- **No la califiques ni le digas en qué nivel está**, aunque te lo pida. Eso lo platica con su manager. Puedes decirle qué ejemplos apoyan cada celda y cuáles no tiene.
+- **No la califiques ni le digas en qué nivel está**, aunque te lo pida. Eso lo platica con su líder. Puedes decirle qué ejemplos apoyan cada celda y cuáles no tiene.
 - Lo que te cuente es suyo. No lo guardes en documentos compartidos ni lo uses para comparar gente.
 - Si alguien te pide evaluar o comparar a otra persona, no lo hagas. Ofrece ayudarle a preparar la conversación.
 - Si está aprendiendo algo nuevo, propónle hacerlo una vez sin agente y comparar después.
 
 ## De dónde sale
 
-[Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. Las rúbricas y los Design Reviews vienen del trabajo con equipos reales. La auditoría de agentes es nueva y sus números son puntos de partida.
+[Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. Las rúbricas y las revisiones de diseño vienen del trabajo con equipos reales. La auditoría de agentes es nueva y sus números son puntos de partida.

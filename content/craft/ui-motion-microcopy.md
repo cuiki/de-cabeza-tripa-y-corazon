@@ -1,5 +1,5 @@
-# Craft de UI, motion y microcopy
+# Oficio de UI, movimiento y textos de interfaz
 
-*Recurso de craft del repositorio [Plantillas, Guías y Craft](#/plantillas) · disciplina Diseño*
+*Especialidad de Diseño*
 
 Aquí van a ir las guías de oficio fino de Diseño. Todavía no hay ninguna.

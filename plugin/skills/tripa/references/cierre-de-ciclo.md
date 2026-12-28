@@ -2,7 +2,7 @@
 
 # Cierre de ciclo
 
-*Plantilla de todo el equipo · se llena en cada Cooldown*
+*Plantilla de todo el equipo · se llena en cada semana de cierre*
 
 Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. Lo que alguien decidió mover es un **cambio de rumbo**. Lo que se movió sin que nadie lo decidiera es **deriva**. Las dos sirven para decidir mejor el siguiente ciclo y nadie sale calificado por ellas. Un plan que cambió porque llegó evidencia nueva cambió bien.
 
@@ -11,13 +11,13 @@ Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. Lo que alguien 
 | Quién la prepara | Un agente puede llenar "Lo planeado y lo que pasó", "Votos" y "Agentes" con lo que está en los registros |
 | Quién la cierra | PM, con el equipo, en la [Retrospectiva de Resultados](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/la-cadencia-sprint-cooldown) |
 | Cuánto toma | 45 minutos con el borrador ya leído |
-| Qué alimenta | El siguiente Sprint, y el [Opportunity Mapping](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/opportunity-solution-tree) si empieza un trimestre |
+| Qué alimenta | El siguiente Sprint, y el [Mapeo de Oportunidades](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/opportunity-solution-tree) si empieza un trimestre |
 
 > **Regla:** la columna "Lo planeado" se copia de lo que se escribió al abrir el ciclo. Si no se escribió, se pone "No se escribió". Reconstruirlo de memoria le quita el sentido.
 
 ## Cierre del ciclo [número] · [mes y año]
 
-- **Outcome del trimestre:** [métrica] · **al abrir:** [valor] · **hoy:** [valor o "sin medir"]
+- **Resultado del trimestre:** [métrica] · **al abrir:** [valor] · **hoy:** [valor o "sin medir"]
 - **Preparó el borrador:** [persona o agente]
 - **Cierra:** [Nombre]
 
@@ -25,7 +25,7 @@ Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. Lo que alguien 
 
 | Iniciativa | Lo planeado | Lo que pasó | Qué se movió | Quién lo decidió | Por qué |
 | --- | --- | --- | --- | --- | --- |
-| [Nombre] | [Fase o resultado esperado] | [Fase o resultado real] | [Nada / La fecha / El alcance / El resultado esperado / No se hizo / Sin datos] | [Nombre, con link al voto / Nadie] | [Una línea] |
+| [Nombre] | [Fase o resultado esperado] | [Fase o resultado real] | [Nada / La fecha / El alcance / El resultado esperado / No se hizo / Sin datos] | [Nombre, con enlace al voto / Nadie] | [Una línea] |
 
 _Con un nombre es un cambio de rumbo. Con "Nadie" es deriva._
 
@@ -49,7 +49,7 @@ _Con un nombre es un cambio de rumbo. Con "Nadie" es deriva._
 | --- | --- | --- | --- | --- |
 | [Tarea] | [número] | [número] | [número] | [Todos / 1 de cada 5 / 1 de cada 10] |
 
-**Correcciones que se repitieron y ya son regla:** [lista con link]
+**Correcciones que se repitieron y ya son regla:** [lista con enlace]
 
 ### Qué se queda y qué se va
 
@@ -80,7 +80,7 @@ _Escríbelo ahora. Es lo que vas a copiar en la columna "Lo planeado" del próxi
 | Se mueven las fechas ciclo tras ciclo | Se planea sin contar el tiempo de decidir y de sostener | ¿Qué estuvo esperando un voto, y cuánto? |
 | Cambia el alcance y nadie recuerda quién lo aceptó | El voto de Producto se está brincando | ¿Dónde está escrito? |
 | Todo sale según el plan | Todo va muy bien, o el plan se escribió al final | ¿La fecha del plan es anterior a la del trabajo? |
-| Entra mucho que no estaba | Hay urgencias de verdad, o el Outcome no le dice nada al equipo | ¿Cuántas cumplían el [protocolo de urgencias](urgencias.md)? |
-| Hay muchos "sin datos" | Se lanza sin medir | ¿Qué evento faltó en el Release Checklist? |
+| Entra mucho que no estaba | Hay urgencias de verdad, o el resultado no le dice nada al equipo | ¿Cuántas cumplían el [protocolo de urgencias](urgencias.md)? |
+| Hay muchos "sin datos" | Se lanza sin medir | ¿Qué evento faltó en la Lista de Lanzamiento? |
 
 Son pistas para la conversación. La explicación la da el equipo, con lo que sabe.

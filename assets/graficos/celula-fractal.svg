@@ -49,7 +49,7 @@
 <path d="M430 49L426 53L424 103L819 101L823 97L428 99Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M430 49L820 48L823 97L428 99Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <text x="625.5" y="68.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Estrategia</text>
-<text x="625.5" y="86.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">NSM y Outcomes</text>
+<text x="625.5" y="86.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">NSM y resultados</text>
 <path d="M420 122L420 143" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M415 137L420 143L425 137" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M230 149H421.333V490L390.72 484L356.28 491L306.533 485L268.267 491L230 486Z" fill="#f0cfd5"/>
@@ -60,7 +60,7 @@
 <text x="732.333" y="466" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Gremio de Ingeniería</text>
 <path d="M3 151L837 150L838 233L2 234Z" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="18" y="188" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Célula A</text>
-<text x="18" y="210" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">mueve el Outcome 1</text>
+<text x="18" y="210" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">mueve el resultado 1</text>
 <path d="M243 168L239 172L240 217L404.333 218L408.333 214L244 213Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M243 168L409.333 169L408.333 214L244 213Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <text x="325.667" y="195.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Producto</text>
@@ -72,7 +72,7 @@
 <text x="732.333" y="195.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Ingeniería</text>
 <path d="M3 251L837 250L838 333L2 334Z" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="18" y="288" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Célula B</text>
-<text x="18" y="310" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">mueve el Outcome 2</text>
+<text x="18" y="310" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">mueve el resultado 2</text>
 <path d="M243 269L239 273L237 319L406.333 317L410.333 313L241 315Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M243 269L407.333 268L410.333 313L241 315Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <text x="325.667" y="295.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Producto</text>
@@ -84,7 +84,7 @@
 <text x="732.333" y="295.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Ingeniería</text>
 <path d="M2 350H838V434H2Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
 <text x="18" y="388" text-anchor="start" fill="#574640" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Otra célula</text>
-<text x="18" y="410" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">mismo sistema, otro Outcome</text>
+<text x="18" y="410" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">mismo sistema, otro resultado</text>
 <path d="M242 368H409.333V416H242Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
 <path d="M445.333 368H612.667V416H445.333Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
 <path d="M648.667 368H816V416H648.667Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>

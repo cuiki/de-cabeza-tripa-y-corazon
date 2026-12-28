@@ -43,7 +43,7 @@
 <text x="17" y="387.5" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">PD I</text>
 <text x="17" y="412" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Aprende el oficio, con</text>
 <text x="17" y="430" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">supervisión.</text>
-<text x="17" y="453" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Alcanza su feature</text>
+<text x="17" y="453" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Alcanza una función</text>
 <path d="M6 242L1 247L2 350L263 352L268 347L7 345Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M6 242L271 240L268 347L7 345Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="17" y="267.5" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">PD II</text>

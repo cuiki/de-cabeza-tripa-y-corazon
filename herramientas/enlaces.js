@@ -1,9 +1,39 @@
-// Revisa enlaces internos, atajos (va) y archivos que faltan. Uso: node herramientas/enlaces.js
-global.window={};require("../assets/manifest.js");const I=new Set(),VA=new Set();(function w(n){n.forEach(x=>{I.add(x.id);if(x.va){VA.add(x.id);if(!x.va[0])console.log('va?',x.id)}if(x.children)w(x.children)})})(window.WIKI.tree);
-const fs=require("fs"),p=require("path"),C=p.join(__dirname,"..","content");function f(d){return fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>{const q=p.join(d,e.name);return e.isDirectory()?f(q):/\.(md|html)$/.test(q)?[q]:[]})}
-const slug=t=>t.replace(/\[([^\]]*)\]\([^)]*\)/g,"$1").replace(/[*`_]/g,"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");const heads=a=>{const q=C+"/"+a+".md";return fs.existsSync(q)?fs.readFileSync(q,"utf8").split("\n").filter(l=>/^#+ /.test(l)).map(l=>slug(l.replace(/^#+ /,""))):[]};
-let bad=[],n=0,self=[];for(const x of f(C)){const id=x.slice(C.length+1).replace(/\.\w+$/,""),t=fs.readFileSync(x,"utf8"),re=/(?:\]\(|href=")#\/([^)"\s]+)[)"]/g;if(!I.has(id))bad.push("sin menú: "+id);let m;while(m=re.exec(t)){n++;const [a,h]=m[1].split(":");if(!I.has(a))bad.push(id+" → #/"+m[1]);else if(h&&!heads(a).includes(h))bad.push(id+" → sección que no existe: #/"+m[1]);if(m[1]===id)self.push(id)}}
-const N={};(function w(n){n.forEach(x=>{N[x.id]=x;x.children&&w(x.children)})})(window.WIKI.tree);
-for(const i of VA){const [a,h]=N[i].va;const t=fs.readFileSync(C+"/"+a+".md","utf8");if(h&&!t.split("\n").some(l=>/^#+ /.test(l)&&l.replace(/^#+ /,"").startsWith(h)))bad.push("va sin encabezado: "+i)}
-for(const i of I)if(!VA.has(i)&&!fs.existsSync(C+"/"+i+".md")&&!fs.existsSync(C+"/"+i+".html"))console.log("sin archivo:",i);
-console.log(n+" enlaces",bad.length?bad.join("\n"):"OK","a sí misma:",self.join(" "))
+// Revisa enlaces internos, atajos (va), archivos que faltan y las páginas en inglés. Uso: node herramientas/enlaces.js
+// Con --al-dia anota que el inglés ya dice lo mismo que el español de hoy. Desde ahí avisa si el español cambia.
+global.window = {};
+require("../assets/manifest.js");
+require("../assets/en.js");
+const fs = require("fs"), path = require("path"), C = path.join(__dirname, "..", "content"), EN = window.WIKI_EN;
+const N = {}, bad = [], self = [];
+(function walk(l) { l.forEach((n) => { N[n.id] = n; if (n.children) walk(n.children); }); })(window.WIKI.tree);
+const files = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => { const q = path.join(d, e.name); return e.isDirectory() ? files(q) : /\.(md|html)$/.test(q) ? [q] : []; });
+const read = (id) => [".md", ".html"].map((x) => path.join(C, id + x)).filter((q) => fs.existsSync(q)).map((q) => fs.readFileSync(q, "utf8"))[0];
+const slug = (t) => t.replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[*`_]/g, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const heads = (id) => (read(id) || "").split("\n").filter((l) => /^#+ /.test(l)).map((l) => l.replace(/^#+ /, ""));
+let n = 0;
+for (const f of files(C)) {
+  const own = path.relative(C, f).replace(/\\/g, "/").replace(/\.\w+$/, ""), en = own.startsWith("en/"), id = own.replace(/^en\//, "");
+  if (!N[id]) bad.push("sin menú: " + own);
+  if (en && !EN.paginas.includes(id)) bad.push("falta en la lista de assets/en.js: " + id);
+  for (const [, to] of fs.readFileSync(f, "utf8").matchAll(/(?:\]\(|href=")#\/([^)"\s]+)[)"]/g)) {
+    n++;
+    const [page, sec] = to.split(":");
+    if (!N[page]) bad.push(own + " → #/" + to + (/^en\//.test(page) ? " (se escribe sin en/)" : ""));
+    else if (sec && !heads((en && EN.paginas.includes(page) ? "en/" : "") + page).map(slug).includes(sec)) bad.push(own + " → sección que no existe: #/" + to);
+    if (to === id) self.push(own);
+  }
+}
+EN.paginas.forEach((id) => { if (!read("en/" + id)) bad.push("está en la lista de assets/en.js y no tiene archivo: " + id); });
+for (const id in N) {
+  if (!EN.titulos[id]) bad.push("sin título en inglés: " + id);
+  if (N[id].va) { const [to, head] = N[id].va; if (head && !heads(to).some((h) => h.startsWith(head))) bad.push("va sin encabezado: " + id); }
+  else if (!read(id)) console.log("sin archivo:", id);
+}
+const NOTA = path.join(__dirname, "ingles.json"), huella = (t) => require("crypto").createHash("sha1").update(t.trim()).digest("hex").slice(0, 10);
+const hoy = Object.fromEntries(EN.paginas.map((id) => [id, huella(read(id) || "")]));
+if (process.argv.includes("--al-dia")) fs.writeFileSync(NOTA, JSON.stringify(hoy, null, 2) + "\n");
+else {
+  const antes = fs.existsSync(NOTA) ? JSON.parse(fs.readFileSync(NOTA, "utf8")) : {}, atras = EN.paginas.filter((id) => antes[id] !== hoy[id]);
+  if (atras.length) console.log("el español cambió y falta pasarlo a content/en/: " + atras.join(", ") + "\n  cuando esté, corre node herramientas/enlaces.js --al-dia");
+}
+console.log(n + " enlaces", bad.length ? bad.join("\n") : "OK", self.length ? "a sí misma: " + self.join(" ") : "");

@@ -66,15 +66,15 @@
 <circle cx="79" cy="406" r="25" fill="#cf677d" stroke="#1a0101" stroke-width="2"/>
 <text x="140" y="400" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Rojo</text>
 <text x="140" y="421" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">2 o menos pasan</text>
-<text x="140" y="439" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">No build</text>
+<text x="140" y="439" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">descartar</text>
 <circle cx="79" cy="490" r="25" fill="#d78b15" stroke="#1a0101" stroke-width="2"/>
 <text x="140" y="484" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Ámbar</text>
 <text x="140" y="505" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">3 o 4 pasan</text>
-<text x="140" y="523" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Pivot acotado</text>
+<text x="140" y="523" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">cambio acotado</text>
 <circle cx="79" cy="574" r="25" fill="#7fa86a" stroke="#1a0101" stroke-width="2"/>
 <text x="140" y="568" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Verde</text>
 <text x="140" y="589" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">5 o más pasan</text>
-<text x="140" y="607" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Build</text>
+<text x="140" y="607" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">construir</text>
 <text x="176" y="650" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Los umbrales se escriben antes de ver los</text>
 <text x="176" y="668" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">datos. Estos son un ejemplo.</text>
 </g>

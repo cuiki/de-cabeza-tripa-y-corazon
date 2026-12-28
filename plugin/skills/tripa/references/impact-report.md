@@ -1,47 +1,47 @@
 <!-- Copia de content/plantillas/impact-report.md. Se genera con herramientas/skills.js: los cambios van en el wiki. -->
 
-# Impact Report
+# Reporte de Impacto
 
 *Plantilla de Growth / Data · fase D5*
 
-## ¿Qué es el Impact Report?
+## ¿Qué es el Reporte de Impacto?
 
-Es el documento que cierra el ciclo de una iniciativa. Lanzar no es terminar: en el [Marco de Desarrollo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo), una iniciativa está "Done" cuando podemos responder con datos si resolvió el problema que la originó y si el Outcome del trimestre se movió hacia donde esperábamos.
+Es el documento que cierra el ciclo de una iniciativa. Lanzar no es terminar: en el [Marco de Desarrollo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo), una iniciativa está "Terminada" cuando podemos responder con datos si resolvió el problema que la originó y si el resultado del trimestre se movió hacia donde esperábamos.
 
-Va en la sub-página D5 del [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) de cada iniciativa y termina con un voto: lo que lanzamos **sigue, se ajusta o se retira**.
+Va en la sub-página D5 de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) de cada iniciativa y termina con un voto: lo que lanzamos **sigue, se ajusta o se retira**.
 
 ## ¿Quién lo produce?
 
 | Rol | Responsabilidad |
 | --- | --- |
-| Data & Analytics | Coordina el proceso, extrae métricas cuantitativas y produce el documento |
+| Data y Analítica | Coordina el proceso, extrae métricas cuantitativas y produce el documento |
 | PM | Evalúa si el impacto justifica la inversión y vota si la solución sigue, se ajusta o se retira |
 | PD | Apoya el análisis si hay datos de experiencia o usabilidad que interpretar |
-| EM | Apoya si hay datos técnicos o de performance relevantes |
-| Customer Success | Aporta feedback cualitativo y satisfacción del administrador |
+| EM | Apoya si hay datos técnicos o de desempeño relevantes |
+| Customer Success | Aporta comentarios cualitativos y satisfacción del administrador |
 
-Un agente puede traer los números, llenar las tablas y escribir el borrador. El análisis del resultado lo revisa Data & Analytics, siguiendo tres conclusiones hasta su dato.
+Un agente puede traer los números, llenar las tablas y escribir el borrador. El análisis del resultado lo revisa Data y Analítica, siguiendo tres conclusiones hasta su dato.
 
 ## ¿Cuándo se hace?
 
-El enfoque de medición **se define en el Opportunity Mapping (D1)** para cada iniciativa y queda registrado en el Initiative Spec desde el inicio, mucho antes del release.
+El enfoque de medición **se define en el Mapeo de Oportunidades (D1)** para cada iniciativa y queda registrado en la Especificación de Iniciativa desde el inicio, mucho antes del lanzamiento.
 
-| Enfoque | Cuándo aplica | Frecuencia de medición | Cuándo produce Data & Analytics el primer reporte |
+| Enfoque | Cuándo aplica | Frecuencia de medición | Cuándo produce Data y Analítica el primer reporte |
 | --- | --- | --- | --- |
-| Continuo | Features con adopción que se puede medir semana a semana | Semanal durante el primer mes, luego mensual | 7 días después del release |
-| Periódico | Features cuyo impacto tarda más en manifestarse | Medición al mes 1 y al mes 3 post-release | 30 días después del release |
+| Continuo | Funciones con adopción que se puede medir semana a semana | Semanal durante el primer mes, luego mensual | 7 días después del lanzamiento |
+| Periódico | Funciones cuyo impacto tarda más en manifestarse | Medición al mes 1 y al mes 3 después del lanzamiento | 30 días después del lanzamiento |
 
-> **Regla para Data & Analytics:** no esperes a que alguien pida el Impact Report. Agenda su fecha desde el Kick-off de D4, al registrar el enfoque de medición en el Initiative Spec.
+> **Regla para Data y Analítica:** no esperes a que alguien pida el Reporte de Impacto. Agenda su fecha desde el arranque de D4, al registrar el enfoque de medición en la Especificación de Iniciativa.
 
-## Estructura del Impact Report
+## Estructura del Reporte de Impacto
 
 ### Metadatos
 
 - Iniciativa:
-- Link al Initiative Spec:
-- Fecha de release:
+- Enlace a la Especificación de Iniciativa:
+- Fecha de lanzamiento:
 - Fecha del reporte:
-- Responsable (Data & Analytics):
+- Responsable (Data y Analítica):
 - Enfoque de medición: Continuo / Periódico
 - Preparó el borrador: [persona o agente]
 
@@ -51,9 +51,9 @@ _Se escribe al final y va al principio: 2 o 3 oraciones con el resultado, qué l
 
 ### Criterios de éxito comprometidos
 
-_Copiar desde el PRD: los criterios de aceptación y los eventos de analytics que se comprometieron medir desde D1. El análisis parte de lo que se prometió, aunque después sea más cómodo medir otra cosa._
+_Copiar desde el PRD: los criterios de aceptación y los eventos de analítica que se comprometieron medir desde D1. El análisis parte de lo que se prometió, aunque después sea más cómodo medir otra cosa._
 
-| Criterio comprometido en el PRD | Métrica asociada | Evento de analytics | Meta | Estado |
+| Criterio comprometido en el PRD | Métrica asociada | Evento de analítica | Meta | Estado |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | [Cumplido / Parcial / No cumplido] |
 
@@ -61,13 +61,13 @@ _Copiar desde el PRD: los criterios de aceptación y los eventos de analytics qu
 
 ### Hipótesis original
 
-_Copiar la hipótesis de valor del PRD e incluir la hipótesis causal documentada en D1: ¿qué esperábamos que pasara como resultado de este feature, y cómo conectaba con el Outcome del trimestre?_
+_Copiar la hipótesis de valor del PRD e incluir la hipótesis causal documentada en D1: ¿qué esperábamos que pasara como resultado de esta función, y cómo conectaba con el resultado del trimestre?_
 
 ### Métrica principal
 
 _La métrica definida en el PRD como indicador de éxito._
 
-| Métrica | Valor antes del release | Valor actual | Variación |
+| Métrica | Valor antes del lanzamiento | Valor actual | Variación |
 | --- | --- | --- | --- |
 | [Nombre de la métrica] |  |  |  |
 
@@ -85,31 +85,31 @@ _Responde estas preguntas con los datos disponibles. Solo las que apliquen a est
 
 - ¿Los datos confirman, refutan o son ambiguos respecto a la hipótesis causal documentada en D1?
 - ¿Hay diferencia entre el comportamiento esperado y el observado? ¿A qué podría atribuirse?
-- ¿Hay segmentos de usuarios que respondieron diferente al promedio? (por antigüedad, tamaño del tianguis, región, etc.)
+- ¿Hay segmentos de usuarios que respondieron diferente al promedio? (por antigüedad, tamaño del mercado, región, etc.)
 - ¿Los datos muestran adopción sostenida o un pico inicial seguido de abandono?
 - Si los datos son insuficientes para concluir, ¿qué información adicional se necesitaría y cómo se obtendría?
 
-### Feedback cualitativo
+### Comentarios cualitativos
 
-_Insights de Customer Success: qué dicen los administradores sobre el feature en sus propias palabras. Busca patrones; un resumen de tickets no alcanza._
+_Aprendizajes de Customer Success: qué dicen los administradores sobre la función en sus propias palabras. Busca patrones; un resumen de tickets no alcanza._
 
 - ¿Qué preguntas o confusiones siguen llegando a soporte después del lanzamiento?
 - ¿Hay alguna fricción específica que los administradores mencionen repetidamente?
-- ¿El feature generó comentarios positivos espontáneos? ¿En qué contextos?
-- ¿Hay algo que los administradores esperaban que el feature hiciera y no hace?
+- ¿La función generó comentarios positivos espontáneos? ¿En qué contextos?
+- ¿Hay algo que los administradores esperaban que la función hiciera y no hace?
 
 ### Conclusiones y recomendaciones
 
 - **¿Se cumplió la hipótesis?** Sí / Parcialmente / No
 - **¿Qué recomienda este reporte?** Que siga / que se ajuste (en qué y cuándo) / que se retire
 - **¿Qué cuesta sostenerlo?** Horas de personas al mes en soporte, arreglos y mantenimiento
-- **¿Genera nuevas oportunidades en el OST?** Si el análisis revela un problema no anticipado o una oportunidad nueva, se agrega como nodo en el [Opportunity Solution Tree](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/opportunity-solution-tree) del trimestre. PM decide si entra al siguiente Opportunity Mapping.
+- **¿Genera nuevas oportunidades en el OST?** Si el análisis revela un problema no anticipado o una oportunidad nueva, se agrega como nodo en el [Árbol de Oportunidades](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/opportunity-solution-tree) del trimestre. PM decide si entra al siguiente Mapeo de Oportunidades.
 - **Aprendizaje clave para futuros PRDs:**
 - **¿Aplica [Post Mortem](post-mortem.md)?** Sí / No. Aplica si una iniciativa de impacto no movió la métrica de éxito del PRD.
 
 ### Aprendizajes sobre el proceso
 
-_Aquí no se habla del feature. Se habla de cómo trabajamos para lanzarlo._
+_Aquí no se habla de la función. Se habla de cómo trabajamos para lanzarlo._
 
 - **Qué funcionó y conviene repetir:**
 - **Qué no funcionó y qué cambiaríamos:**
@@ -128,7 +128,7 @@ _Aquí no se habla del feature. Se habla de cómo trabajamos para lanzarlo._
 
 ## Estándar de calidad
 
-Para que un Impact Report se considere completo:
+Para que un Reporte de Impacto se considere completo:
 
 - **Basado en datos:** cada conclusión tiene una métrica que la respalda.
 - **Anclado en el PRD:** los criterios comprometidos se llenaron antes de ver los datos, y el criterio de éxito no se ajusta después.
@@ -136,33 +136,33 @@ Para que un Impact Report se considere completo:
 - **Accionable:** cada conclusión lleva a una recomendación concreta: que siga, que se ajuste o que se retire.
 - **Compartido:** se distribuye como se explica más abajo.
 
-## ¿Qué hacer si los eventos de analytics no están instrumentados?
+## ¿Qué hacer si los eventos de analítica no están instrumentados?
 
-El [Release Checklist](release-checklist.md) requiere que los eventos de analytics estén instrumentados y validados antes del release. Si esto no sucedió, hay dos escenarios:
+La [Lista de Lanzamiento](release-checklist.md) requiere que los eventos de analítica estén instrumentados y validados antes del lanzamiento. Si esto no sucedió, hay dos escenarios:
 
-**Si se detecta antes del release:**
-El Release Checklist bloquea el deploy hasta que estén instrumentados. EM es responsable de instrumentarlos; Data & Analytics es responsable de validarlos en staging antes de dar el visto bueno.
+**Si se detecta antes del lanzamiento:**
+La Lista de Lanzamiento bloquea el despliegue hasta que estén instrumentados. EM es responsable de instrumentarlos; Data y Analítica es responsable de validarlos en el ambiente de pruebas antes de dar el visto bueno.
 
-**Si se detecta después del release:**
-Data & Analytics documenta qué datos no están disponibles y usa proxies cualitativos (tickets de soporte, feedback de Customer Success) para completar el Impact Report en la medida posible. El reporte se marca como **"Incompleto, sin datos cuantitativos"**. Se abre una tarea en la herramienta de gestión para instrumentar los eventos faltantes en el siguiente Sprint.
+**Si se detecta después del lanzamiento:**
+Data y Analítica documenta qué datos no están disponibles y usa proxies cualitativos (tickets de soporte, comentarios de Customer Success) para completar el Reporte de Impacto en la medida posible. El reporte se marca como **"Incompleto, sin datos cuantitativos"**. Se abre una tarea en la herramienta de gestión para instrumentar los eventos faltantes en el siguiente Sprint.
 
-> Si falta instrumentación, algo falló en el proceso además del release. Anótalo como aprendizaje para el siguiente Opportunity Mapping.
+> Si falta instrumentación, algo falló en el proceso además del lanzamiento. Anótalo como aprendizaje para el siguiente Mapeo de Oportunidades.
 
-## ¿Cómo se comparte el Impact Report?
+## ¿Cómo se comparte el Reporte de Impacto?
 
 ### Resumen · todo el equipo
 
-Data & Analytics publica un resumen en el canal de producto dentro de los 3 días hábiles posteriores a completar la medición. El formato es:
+Data y Analítica publica un resumen en el canal de producto dentro de los 3 días hábiles posteriores a completar la medición. El formato es:
 
-_"Lanzamos [nombre del feature] el [fecha]. [Se cumplió / No se cumplió / Se cumplió parcialmente] la hipótesis. [Una oración con el aprendizaje principal]. [Link al Impact Report completo]."_
+_"Lanzamos [nombre de la función] el [fecha]. [Se cumplió / No se cumplió / Se cumplió parcialmente] la hipótesis. [Una oración con el aprendizaje principal]. [Enlace al Reporte de Impacto completo]."_
 
 ### Análisis completo · (PM + PD)
 
 Si el resultado fue negativo, si se va a retirar algo o si hay ajustes que requieren alineación, PM convoca una reunión de revisión. Si el resultado fue positivo y no hay decisiones pendientes, la entrega es asincrónica.
 
-### Cierre del loop · Opportunity Mapping
+### Cierre del ciclo · Mapeo de Oportunidades
 
-Data & Analytics lleva estos aprendizajes a la siguiente sesión de Opportunity Mapping, como evidencia. Si el análisis reveló nuevas oportunidades, ya estarán registradas en el OST. Si refutó hipótesis que afectan iniciativas en curso, PM evalúa si hay ajustes al plan del trimestre.
+Data y Analítica lleva estos aprendizajes a la siguiente sesión de Mapeo de Oportunidades, como evidencia. Si el análisis reveló nuevas oportunidades, ya estarán registradas en el OST. Si refutó hipótesis que afectan iniciativas en curso, PM evalúa si hay ajustes al plan del trimestre.
 
 ## Ejemplo · Vista de comerciantes con adeudo crítico en el reporte de cobro
 
@@ -173,16 +173,16 @@ _Es un ejemplo inventado, con el reporte completo de una iniciativa hipotética.
 ### Metadatos
 
 - Iniciativa: Vista de comerciantes con adeudo crítico en el reporte de cobro
-- Fecha de release: 2026-04-15
-- Fecha del reporte: 2026-04-22 (7 días post-release, enfoque continuo)
-- Responsable: Data & Analytics
+- Fecha de lanzamiento: 2026-04-15
+- Fecha del reporte: 2026-04-22 (7 días después del lanzamiento, enfoque continuo)
+- Responsable: Data y Analítica
 - Enfoque de medición: Continuo
 
 ---
 
 ### Criterios de éxito comprometidos (del PRD)
 
-| Criterio comprometido | Métrica asociada | Evento de analytics | Meta | Estado |
+| Criterio comprometido | Métrica asociada | Evento de analítica | Meta | Estado |
 | --- | --- | --- | --- | --- |
 | 40% de administradores que usan el reporte acceden a la vista de adeudos en su primera semana | % de usuarios únicos que abren la vista / total que abren el reporte | `delinquent_view_opened` | 40% | Parcial (38%) |
 | Reducción de tickets de "cómo identifico a los comerciantes con adeudo" en un 30% | Volumen de tickets con esa categoría en Customer Success | Reporte manual de Customer Success | -30% | Cumplido (-33%), preliminar |
@@ -191,7 +191,7 @@ _Es un ejemplo inventado, con el reporte completo de una iniciativa hipotética.
 
 ### Hipótesis original
 
-_Si el administrador puede identificar rápidamente a sus comerciantes con adeudo más crítico en una vista dedicada, reducirá el tiempo que dedica a conciliar manualmente y aumentará la probabilidad de que tome acción de cobro, lo que mejora la percepción de valor de la plataforma y reduce el riesgo de churn. Hipótesis causal documentada en D1: este feature contribuye al Outcome del trimestre porque la confianza en los datos de cobro es condición necesaria para que el administrador use la plataforma como herramienta de gestión._
+_Si el administrador puede identificar rápidamente a sus comerciantes con adeudo más crítico en una vista dedicada, reducirá el tiempo que dedica a conciliar manualmente y aumentará la probabilidad de que tome acción de cobro, lo que mejora la percepción de valor de la plataforma y reduce el riesgo de abandono. Hipótesis causal documentada en D1: esta función contribuye al resultado del trimestre porque la confianza en los datos de cobro es condición necesaria para que el administrador use la plataforma como herramienta de gestión._
 
 ---
 
@@ -207,7 +207,7 @@ _Si el administrador puede identificar rápidamente a sus comerciantes con adeud
 
 | Métrica | Valor antes | Valor actual | Variación |
 | --- | --- | --- | --- |
-| Tickets "cómo identifico a los comerciantes con adeudo" | 3 por semana (12 en las últimas 4 semanas) | 2 en los primeros 7 días post-release | -33% (tendencia positiva, necesita más tiempo) |
+| Tickets "cómo identifico a los comerciantes con adeudo" | 3 por semana (12 en las últimas 4 semanas) | 2 en los primeros 7 días después del lanzamiento | -33% (tendencia positiva, necesita más tiempo) |
 | Tiempo promedio en el reporte de cobro | 4.2 min | 3.1 min | -26% |
 
 ---
@@ -216,13 +216,13 @@ _Si el administrador puede identificar rápidamente a sus comerciantes con adeud
 
 La adopción de la vista (38%) está cerca del 40% comprometido. Con solo 7 días es una buena señal, pero hay que volver a medir a los 30 para confirmar retención. El tiempo en el reporte bajó 26%, lo que sugiere que los administradores encuentran lo que buscan más rápido.
 
-El segmento que más adoptó la vista son los tianguis con más de 50 puestos: la abrió el 61% de esos administradores, contra 22% en los tianguis con menos de 20 puestos. Parece que la vista le sirve más a quien maneja más adeudos. Era de esperarse, y ahora hay datos.
+El segmento que más adoptó la vista son los mercados con más de 50 puestos: la abrió el 61% de esos administradores, contra 22% en los mercados con menos de 20 puestos. Parece que la vista le sirve más a quien maneja más adeudos. Era de esperarse, y ahora hay datos.
 
 ---
 
-### Feedback cualitativo
+### Comentarios cualitativos
 
-Customer Success reporta que los tickets sobre "cómo identificar a los comerciantes con adeudo" bajaron, pero aparecieron preguntas nuevas sobre cómo exportar la lista de adeudos a Excel. Esto no era parte del feature inicial. Tres administradores comentaron espontáneamente que "por fin pueden preparar el reporte para la asamblea más rápido".
+Customer Success reporta que los tickets sobre "cómo identificar a los comerciantes con adeudo" bajaron, pero aparecieron preguntas nuevas sobre cómo exportar la lista de adeudos a Excel. Esto no era parte de la función inicial. Tres administradores comentaron espontáneamente que "por fin pueden preparar el reporte para la asamblea más rápido".
 
 ---
 

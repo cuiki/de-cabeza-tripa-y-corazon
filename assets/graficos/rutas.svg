@@ -85,9 +85,9 @@
 <path fill="#1a0101" d="M106 25q-2 13 9 12-13 1-15 13 1-11-10-11 13-1 16-14ZM157 44q4-19 9-15 4 4-9 15ZM155 72q29-12 29-6-1 6-29 6ZM50 68q6-8 8-4 5 4-8 4ZM8 86q-5-6-1-8 5-2 6 8Z"/>
 <path fill="#cf677d" d="M176 27Q171 52 197 50q-25 5-32 28 3-22-21-21 24-4 32-30ZM99 112q1 16 17 15-18 2-22 19 0-15-17-15 16-1 22-19Z"/>
 <path fill="#d78b15" d="M182 89q3-5 6-1t-6 1ZM55 129q33-16 26-8ZM187 91q-1 4-25-5 25-1 25 5Z"/></g>
-<text x="677" y="165" text-anchor="middle" fill="#1a0101" style="font:400 20px Bungee,sans-serif;letter-spacing:-.01em">Discovery completo</text>
-<text x="677" y="190.4" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Brief, research y Design Spec antes de</text>
-<text x="677" y="208.4" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">construir.</text>
+<text x="677" y="165" text-anchor="middle" fill="#1a0101" style="font:400 20px Bungee,sans-serif;letter-spacing:-.01em">Exploración completa</text>
+<text x="677" y="190.4" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Resumen, investigación y especificación</text>
+<text x="677" y="208.4" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">antes de construir.</text>
 <path d="M221 255L214 262L212 466L504 464L511 457L219 459Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M221 255L508 254L511 457L219 459Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
 <g transform="translate(299 266) scale(0.66)"><path fill="#d78b15" d="M11 73 41 45l-13 2 41-16-11 9 38-13L40 65l7-13zM109 114l40-28-12 15 36-16-48 34 9-13-30 21z"/>
@@ -149,8 +149,8 @@
 <path fill="#6089b8" d="M108 110q-1 17 17 15-21 3-24 22 1-16-19-16 19-2 26-21Z"/>
 <path fill="#f6dfae" d="M190 110q-3 7-6 1t6-1ZM35 13q15-13 14-6Z"/></g>
 <text x="677" y="391" text-anchor="middle" fill="#1a0101" style="font:400 20px Bungee,sans-serif;letter-spacing:-.01em">D2 ligero</text>
-<text x="677" y="416.4" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">RFC y Design Spec aprobados en el</text>
-<text x="677" y="434.4" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Kick-off.</text>
+<text x="677" y="416.4" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">RFC y Especificación de Diseño</text>
+<text x="677" y="434.4" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">aprobados en el arranque.</text>
 <text x="365" y="16" text-anchor="middle" fill="#1a0101" style="font:400 14.5px Bungee,sans-serif;letter-spacing:-.01em">Fácil de arreglar</text>
 <text x="677" y="16" text-anchor="middle" fill="#1a0101" style="font:400 14.5px Bungee,sans-serif;letter-spacing:-.01em">Cuesta caro</text>
 <path d="M46 28H196V458H46Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
@@ -172,7 +172,7 @@
 <path fill="#cf677d" d="M55 63q-1 12 12 12-12 1-15 15 0-12-13-11 12-3 16-16ZM96 140q20-4 43-17l-9 10 14-6q-11 13-48 13Z"/></g>
 <text x="121" y="264" text-anchor="middle" fill="#1a0101" style="font:400 20px Bungee,sans-serif;letter-spacing:-.01em">No entra</text>
 <text x="121" y="288" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">No mueve el</text>
-<text x="121" y="306" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Outcome o no hay</text>
+<text x="121" y="306" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">resultado o no hay</text>
 <text x="121" y="324" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">evidencia.</text>
 <path d="M26 482Q24.5 248.0 26 14M19 24L26 14L33 24" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M26 482Q431.0 483.5 836 482M826 475L836 482L826 489" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>

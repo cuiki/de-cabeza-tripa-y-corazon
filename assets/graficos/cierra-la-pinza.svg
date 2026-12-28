@@ -10,8 +10,8 @@
 <g class="fl" style="--i:1">
 <path d="M484 110L546 110Q556 110 556 120L556 368" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M551 362L556 368L561 362" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="546" y="268" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">lo que se</text>
-<text x="546" y="286" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">decidió</text>
+<text x="532" y="268" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">lo que se</text>
+<text x="532" y="286" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">decidió</text>
 </g>
 <g class="pz" style="--i:2">
 <path d="M362 386L353 395L354 598L621 600L630 591L363 589Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
@@ -58,8 +58,8 @@
 <g class="fl" style="--i:5">
 <path d="M84 370L84 120Q84 110 94 110L156 110" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M150 105L156 110L150 115" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="96" y="268" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">lo que se</text>
-<text x="96" y="286" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">aprendió</text>
+<text x="108" y="268" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">lo que se</text>
+<text x="108" y="286" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">aprendió</text>
 </g>
 <g class="viaja" style="offset-path:path('M470 110H556V384L470 487H362L278 487H170L84 384V110H170');offset-rotate:0deg">
 <path d="M-17 -22H17V20L11 15L5 20L-1 15L-7 20L-13 15L-17 20Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>

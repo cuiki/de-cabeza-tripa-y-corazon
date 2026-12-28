@@ -1,4 +1,4 @@
-"""Dibuja las portadas de las guías y de los recursos de craft, en assets/portadas/ (SVG).
+"""Dibuja las portadas de las guías y de la especialidad, en assets/portadas/ (SVG).
 
 Uso:  python3 herramientas/portadas.py
 
@@ -129,7 +129,7 @@ def ui():                                                        # una curva de 
     g = Portada(); g.tabla(36, 40, 136, 126, B, 6, 3); g.trazo("M54 148V58M54 148H156", 2.8); g.trazo("M54 148C70 70 84 62 152 60", 5, AZ); g.bola(54, 148, 6, AM, 2.6); g.bola(152, 60, 6, AM, 2.6)
     g.talla(236, 118, "Aa", 62, AMC, 5); g.tabla(110, 190, 134, 44, AM, 7, 3); g.trazo("M132 212h62", 5); g.d("M222 206L258 226L242 230L252 248L243 253L233 235L222 246Z", B, stroke=T, stroke_width=3, stroke_linejoin="round"); g.guarda("ui-motion-microcopy")
 
-# ---------------------------------------------------------------- Métodos de research
+# ---------------------------------------------------------------- Métodos de investigación
 def cara(g, x, y, r, c=B, ojos=1, boca="s"):
     """Una persona de frente: cabeza y hombros. x, y es el centro de la cabeza."""
     g.d(f"M{x - r * 1.7:g} {y + r * 3.1:g}Q{x - r * 1.7:g} {y + r * 1.15:g} {x:g} {y + r * 1.15:g}Q{x + r * 1.7:g} {y + r * 1.15:g} {x + r * 1.7:g} {y + r * 3.1:g}Z", c, stroke=T, stroke_width=3, stroke_linejoin="round"); g.bola(x, y, r, B)

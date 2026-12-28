@@ -1,21 +1,21 @@
-# La Cadencia: Sprint + Cooldown
+# La cadencia: Sprint y semana de cierre
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
 Cada trimestre se divide en **3 ciclos mensuales**. Cada ciclo tiene dos etapas:
 
-![Un trimestre tiene tres ciclos de tres semanas de Sprint y una de Cooldown. Discovery y Delivery corren en paralelo y todo el equipo tiene standup diario. El Opportunity Mapping del siguiente trimestre ocurre en el segundo Cooldown, y el checkpoint, al inicio del tercer ciclo.](assets/graficos/cadencia.svg)
+![Un trimestre tiene tres ciclos de tres semanas de Sprint y una de cierre. Exploración y construcción corren en paralelo y todo el equipo tiene junta diaria. El Mapeo de Oportunidades del siguiente trimestre ocurre en la segunda semana de cierre, y el punto de control, al inicio del tercer ciclo.](assets/graficos/cadencia.svg)
 
 | Etapa | Foco | Duración |
 | --- | --- | --- |
 | Sprint | Diseño, construcción y refinamiento de soluciones de producto | 3 semanas |
-| Cooldown | Retrospectiva, auditoría, mantenimiento, deuda técnica y preparación del siguiente ciclo | 1 semana |
+| Semana de cierre (*cooldown*) | Retrospectiva, auditoría, mantenimiento, deuda técnica y preparación del siguiente ciclo | 1 semana |
 
 Este es el ritmo de las personas: cuándo deciden juntas, cuándo se concentran y cuándo revisan. Los agentes trabajan adentro de él. Uno puede terminar su parte un martes a medianoche, y la decisión de qué sigue espera a que alguien se despierte.
 
-## El standup diario
+## La junta diaria
 
-Todos los días, a la misma hora y durante 15 minutos, se reúne el equipo de producto: PM, PD, EM, Data & Analytics y Customer Success. Si un día ya hay una reunión de toda la empresa, esa reunión ocupa su lugar.
+La junta diaria (*standup*) es todos los días, a la misma hora, y dura 15 minutos. Va el equipo de producto: PM, PD, EM, Data y Analítica y Customer Success. Si un día ya hay una reunión de toda la empresa, esa reunión ocupa su lugar.
 
 Se ven tres cosas, en este orden:
 
@@ -29,31 +29,31 @@ Si trabajas en solitario, son cinco minutos con tu lista de votos en espera.
 
 ## Lo que corre todo el ciclo
 
-Hay dos cosas que se hacen cuando aparecen, sin esperar al Cooldown:
+Hay dos cosas que se hacen cuando aparecen, sin esperar a la semana de cierre:
 
 - **El plan de investigación.** Se escribe cuando aparece la duda, en cualquier semana. Un agente puede tener el borrador ese mismo día; PM y PD lo firman antes de reclutar.
-- **La deuda chica.** Se paga en el momento si cabe en los límites que EM (la técnica) y PD (la de diseño) dejaron escritos en [La mesa](#/plantillas/la-mesa): qué partes se pueden tocar, de qué tamaño y con qué prueba. Lo que se sale de ahí espera al Cooldown.
+- **La deuda chica.** Se paga en el momento si cabe en los límites que EM (la técnica) y PD (la de diseño) dejaron escritos en [La mesa](#/plantillas/la-mesa): qué partes se pueden tocar, de qué tamaño y con qué prueba. Lo que se sale de ahí espera a la semana de cierre.
 
-## El Cooldown tiene dos carriles
+## La semana de cierre tiene dos carriles
 
-En el Cooldown se trabaja, pero en otra cosa. Cada track tiene su foco:
+En la semana de cierre se trabaja, pero en otra cosa. Cada carril tiene su foco:
 
-- **Delivery Track (Engineering):** la deuda técnica que no cupo en el Sprint, bugs no críticos, investigación, mantenimiento de infraestructura y refactorización.
-- **Discovery Track (PD, Data & Analytics, Customer Success):** investigación, insights, actualización de iniciativas y preparación del siguiente Sprint.
+- **Carril de construcción (Ingeniería):** la deuda técnica que no cupo en el Sprint, errores no críticos, investigación, mantenimiento de infraestructura y refactorización.
+- **Carril de exploración (PD, Data y Analítica, Customer Success):** investigación, aprendizajes, actualización de iniciativas y preparación del siguiente Sprint.
 
-PM y Data & Analytics revisan el estado de las iniciativas activas y, si empieza un trimestre, preparan el Opportunity Mapping.
+PM y Data y Analítica revisan el estado de las iniciativas activas y, si empieza un trimestre, preparan el Mapeo de Oportunidades.
 
 Por área queda así:
 
 | Área / Rol | Foco |
 | --- | --- |
-| EM + Engineering | Deuda técnica, bugs no críticos, investigación, mantenimiento de infraestructura, refactorización y auditoría de lo que los agentes construyeron solos |
-| PD | Revisión de deuda de diseño, actualización de componentes y de sus reglas, preparación de insumos visuales para próximas iniciativas, recolección de nueva evidencia y entrega de insights a Data & Analytics |
-| Data & Analytics | Análisis de métricas del Sprint anterior, actualización del OST, preparación de insumos para el Opportunity Mapping |
-| Customer Success | Consolidación de feedback de usuarios del Sprint anterior, entrega de insights a Data & Analytics y participación en las dos retrospectivas |
-| PM | Revisión del estado de iniciativas activas, decisiones de qué sigue, se ajusta o se retira, y preparación del Opportunity Mapping si aplica al inicio de trimestre |
+| EM + Ingeniería | Deuda técnica, errores no críticos, investigación, mantenimiento de infraestructura, refactorización y auditoría de lo que los agentes construyeron solos |
+| PD | Revisión de deuda de diseño, actualización de componentes y de sus reglas, preparación de insumos visuales para próximas iniciativas, recolección de nueva evidencia y entrega de aprendizajes a Data y Analítica |
+| Data y Analítica | Análisis de métricas del Sprint anterior, actualización del OST, preparación de insumos para el Mapeo de Oportunidades |
+| Customer Success | Consolidación de comentarios de usuarios del Sprint anterior, entrega de aprendizajes a Data y Analítica y participación en las dos retrospectivas |
+| PM | Revisión del estado de iniciativas activas, decisiones de qué sigue, se ajusta o se retira, y preparación del Mapeo de Oportunidades si aplica al inicio de trimestre |
 
-## Lo que se cierra en cada Cooldown
+## Lo que se cierra en cada semana de cierre
 
 Con agentes trabajando, hay entregas que nadie vio durante el Sprint. Esta semana es para ponerse al día, y por eso no se abren votos nuevos:
 
@@ -66,9 +66,9 @@ Con agentes trabajando, hay entregas que nadie vio durante el Sprint. Esta seman
 
 El resultado se escribe en el [Cierre de ciclo](#/plantillas/cierre-de-ciclo), que pone lo planeado junto a lo que pasó.
 
-## La Retrospectiva del Cooldown
+## La Retrospectiva de la semana de cierre
 
-El Cooldown incluye dos retrospectivas, y las dos son obligatorias. Participa todo el equipo de producto: PM, PD, EM, Data & Analytics y Customer Success.
+La semana de cierre incluye dos retrospectivas, y las dos son obligatorias. Participa todo el equipo de producto: PM, PD, EM, Data y Analítica y Customer Success.
 
 ### Sesión 1: Retrospectiva de Proceso
 
@@ -82,7 +82,7 @@ Preguntas guía:
 - ¿Qué generó fricción o nos frenó?
 - ¿Qué trabajo esperó un voto, y cuánto?
 - ¿Qué le corregimos a un agente más de una vez?
-- ¿Hay algo del framework que no estamos aplicando bien?
+- ¿Hay algo del sistema que no estamos aplicando bien?
 - ¿Qué cambiaríamos para el siguiente Sprint?
 
 > **Regla:** se habla de procesos y sistemas. Aquí no se evalúa a nadie.
@@ -91,10 +91,10 @@ Preguntas guía:
 
 Dura 45 minutos y la facilita el PM.
 
-Se revisa el avance de las iniciativas activas y el backlog del siguiente Sprint. Todos llegan con el borrador del [Cierre de ciclo](#/plantillas/cierre-de-ciclo) leído.
+Se revisa el avance de las iniciativas activas y los pendientes (*backlog*) del siguiente Sprint. Todos llegan con el borrador del [Cierre de ciclo](#/plantillas/cierre-de-ciclo) leído.
 
 Agenda:
 
 - Lo planeado y lo que pasó en cada iniciativa activa (¿en qué D está? ¿qué se movió y por qué?)
 - ¿Qué entra al siguiente Sprint?
-- ¿Hay ajustes al Opportunity Mapping vigente?
+- ¿Hay ajustes al Mapeo de Oportunidades vigente?

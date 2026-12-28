@@ -42,7 +42,7 @@
 <path d="M222 0L218 4L217 81L616 78L620 74L221 77Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M222 0L619 2L620 74L221 77Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <text x="420" y="33.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Motor de Evidencia</text>
-<text x="420" y="51.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">research continuo</text>
+<text x="420" y="51.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">investigación continua</text>
 <g transform="translate(92 -6) scale(0.56)"><path fill="#d78b15" d="M10 81 5 59l18 8-12-30 24 15L30 8l23 24 17-21 9 66-24 28-53 8 20-21ZM128 31l35-26-6 19 28-5-48 30ZM75 120l23-14 2 20 12-15 18 27-30-5-22 11 8-17Z"/>
 <path fill="#1a0101" d="M28 136q24-11 45-13l-12 5 10 2Z"/>
 <path fill="#cf677d" d="M8 21q2-6 8 0l11 21-16-14ZM5 130q-2-5 32-12l-23 12q-8 3-9 0ZM135 11q4-8 8-6 4 2-17 17Z"/>
@@ -69,15 +69,15 @@
 <path d="M645 140L650 146L655 140" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M98 152L94 156L95 219L276 221L280 217L99 215Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M98 152L283 150L280 217L99 215Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="190" y="178.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">D1 · Discover</text>
+<text x="190" y="178.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">D1 · Descubrir</text>
 <text x="190" y="196.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">el problema</text>
 <path d="M329 151L325 155L323 221L509 219L513 215L327 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M329 151L510 150L513 215L327 217Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="420" y="178.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">D2 · Design</text>
+<text x="420" y="178.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">D2 · Diseñar</text>
 <text x="420" y="196.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">la solución</text>
 <path d="M559 150L555 154L556 219L737 220L741 216L560 215Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M559 150L742 151L741 216L560 215Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="650" y="178.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">D5 · Deliver</text>
+<text x="650" y="178.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">D5 · Demostrar</text>
 <text x="650" y="196.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">lo que cambió</text>
 </g>
 </svg>

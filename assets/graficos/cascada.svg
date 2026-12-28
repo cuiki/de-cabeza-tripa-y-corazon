@@ -57,115 +57,118 @@
 <text x="88.952" y="18" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Liderazgo</text>
 <text x="40" y="56" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Objetivos de la compañía</text>
 <text x="341.688" y="56" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Liderazgo · cada trimestre</text>
-<text x="80" y="94" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Outcome del trimestre</text>
-<text x="350.624" y="94" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">PM, PD y EM, con Data &amp; Analytics</text>
+<text x="80" y="94" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Resultado del trimestre</text>
+<text x="374.16" y="94" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">PM, PD y EM, con Data y Analítica</text>
 <path d="M12 28L12 40Q12 50 22 50L32 50" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M26 45L32 50L26 55" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M52 66L52 78Q52 88 62 88L72 88" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M66 83L72 88L66 93" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M130 152L685 152L682 158.8L679 165.6L686 172.4L684 179.2L680 186L682 192.8L686 199.6L686 206.4L681 213.2L680 220L685 226.8L686 233.6L679 240.4L681 247.2L684 254L685 260.8L682 267.6L679 274.4L686 281.2L686 288L130 288L137 281.2L135 274.4L132 267.6L131 260.8L134 254L137 247.2L130 240.4L132 233.6L136 226.8L134 220L130 213.2L130 206.4L135 199.6L136 192.8L131 186L130 179.2L137 172.4L135 165.6L132 158.8Z" fill="#c9d8e7"/>
 <path d="M130 392L685 392L682 398.8L679 405.6L686 412.4L684 419.2L680 426L682 432.8L686 439.6L686 446.4L681 453.2L680 460L685 466.8L686 473.6L679 480.4L681 487.2L684 494L685 500.8L682 507.6L679 514.4L686 521.2L686 528L130 528L137 521.2L135 514.4L132 507.6L131 500.8L134 494L137 487.2L130 480.4L132 473.6L136 466.8L134 460L130 453.2L130 446.4L135 439.6L136 432.8L131 426L130 419.2L137 412.4L135 405.6L132 398.8Z" fill="#f3d9a4"/>
-<text x="282" y="184" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Discovery</text>
-<text x="410.255" y="183" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">D2 · Design</text>
-<text x="282" y="424" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Delivery</text>
-<text x="397.793" y="423" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">D3 · Develop</text>
-<path d="M148 204L144 208L143 275L254 272L258 268L147 271Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M148 204L257 206L258 268L147 271Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="202" y="223.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Discovery</text>
-<text x="202" y="241.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">board</text>
-<text x="202" y="259.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">por validar</text>
-<path d="M282 206L278 210L279 273L388 275L392 271L283 269Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M282 206L395 204L392 271L283 269Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="338" y="232.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Design Brief</text>
-<text x="338" y="250.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">apuestas</text>
-<path d="M419 205L415 209L413 275L527 273L531 269L417 271Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M419 205L528 204L531 269L417 271Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="474" y="232.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Research</text>
-<text x="474" y="250.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">evidencia</text>
-<path d="M555 204L551 208L552 273L661 274L665 270L556 269Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M555 204L666 205L665 270L556 269Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="610" y="232.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Design Spec</text>
-<text x="610" y="250.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">y RFC</text>
-<path d="M148 444L144 448L143 515L254 512L258 508L147 511Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M148 444L257 446L258 508L147 511Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="202" y="472.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Delivery board</text>
-<text x="202" y="490.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">por construir</text>
-<path d="M282 446L278 450L279 513L388 515L392 511L283 509Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M282 446L395 444L392 511L283 509Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="338" y="463.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Delivery</text>
-<text x="338" y="481.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Planning</text>
-<text x="338" y="499.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">plan</text>
-<path d="M419 445L415 449L413 515L527 513L531 509L417 511Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M419 445L528 444L531 509L417 511Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="474" y="463.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Product Jam</text>
-<text x="474" y="481.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">primera</text>
-<text x="474" y="499.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">versión</text>
-<path d="M555 444L551 448L552 513L661 514L665 510L556 509Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M555 444L666 445L665 510L556 509Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="610" y="472.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Dev Cycle</text>
-<text x="610" y="490.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">construcción</text>
-<path d="M261 237L274 237" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M268 232L274 237L268 242" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M397 237L410 237" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M404 232L410 237L404 242" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M533 237L546 237" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M540 232L546 237L540 242" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M261 477L274 477" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M268 472L274 477L268 482" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M397 477L410 477" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M404 472L410 477L404 482" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M533 477L546 477" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M540 472L546 477L540 482" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="282" y="184" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Exploración</text>
+<text x="439.322" y="183" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">D2 · Diseñar</text>
+<text x="282" y="424" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Construcción</text>
+<text x="449.521" y="423" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">D3 · Desarrollar</text>
+<path d="M148 204L144 208L143 275L262 272L266 268L147 271Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M148 204L265 206L266 268L147 271Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="206" y="232.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Tablero</text>
+<text x="206" y="250.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">por validar</text>
+<path d="M282 206L278 210L279 273L396 275L400 271L283 269Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M282 206L403 204L400 271L283 269Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="342" y="223.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Resumen de</text>
+<text x="342" y="241.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Diseño</text>
+<text x="342" y="259.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">apuestas</text>
+<path d="M419 205L415 209L413 275L535 273L539 269L417 271Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M419 205L536 204L539 269L417 271Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="478" y="232.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Investigación</text>
+<text x="478" y="250.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">evidencia</text>
+<path d="M555 204L551 208L552 273L669 274L673 270L556 269Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M555 204L674 205L673 270L556 269Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="614" y="223.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Especificación</text>
+<text x="614" y="241.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">de Diseño</text>
+<text x="614" y="259.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">y RFC</text>
+<path d="M148 444L144 448L143 515L262 512L266 508L147 511Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M148 444L265 446L266 508L147 511Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="206" y="472.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Tablero</text>
+<text x="206" y="490.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">por construir</text>
+<path d="M282 446L278 450L279 513L396 515L400 511L283 509Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M282 446L403 444L400 511L283 509Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="342" y="463.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Planeación</text>
+<text x="342" y="481.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">de la</text>
+<text x="342" y="499.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">construcción</text>
+<path d="M419 445L415 449L413 515L535 513L539 509L417 511Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M419 445L536 444L539 509L417 511Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="478" y="463.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Taller de</text>
+<text x="478" y="481.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Producto</text>
+<text x="478" y="499.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">primera versión</text>
+<path d="M555 444L551 448L552 513L669 514L673 510L556 509Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M555 444L674 445L673 510L556 509Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="614" y="463.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Ciclo de</text>
+<text x="614" y="481.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">desarrollo</text>
+<text x="614" y="499.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">construcción</text>
+<path d="M269 237L279 237" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M273 232L279 237L273 242" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M405 237L415 237" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M409 232L415 237L409 242" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M541 237L551 237" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M545 232L551 237L545 242" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M269 477L279 477" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M273 472L279 477L273 482" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M405 477L415 477" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M409 472L415 477L409 482" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M541 477L551 477" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M545 472L551 477L545 482" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M92 104L92 114Q92 124 82 124L60 124Q50 124 50 134L50 256" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M45 250L50 256L55 250" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="0" y="276" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">D1 · Discover</text>
-<path d="M6 288L2 292L1 347L100 344L104 340L5 343Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M6 288L103 290L104 340L5 343Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="54" y="310.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Opportunity</text>
-<text x="54" y="328.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Mapping</text>
-<path d="M104 306L111 306Q118 306 118 299L118 247Q118 237 128 237L138 237" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="276" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">D1 · Descubrir</text>
+<path d="M3 288L-1 292L-2 347L112 344L116 340L2 343Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M3 288L115 290L116 340L2 343Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="58.5" y="310.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Mapeo de</text>
+<text x="58.5" y="328.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Oportunidades</text>
+<path d="M118 306L121.5 306Q125 306 125 302.5L125 243.5Q125 237 131.5 237L138 237" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M132 232L138 237L132 242" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="128" y="317" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Alta incertidumbre</text>
+<text x="134" y="317" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Alta incertidumbre</text>
 <path d="M54 347L54 439" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M49 433L54 439L59 433" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="66" y="366" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Baja</text>
 <text x="66" y="384" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">incertidumbre</text>
-<path d="M4 446L0 450L1 513L98 515L102 511L5 509Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M4 446L105 444L102 511L5 509Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="54" y="472.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Design Spec</text>
-<text x="54" y="490.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">y RFC</text>
+<path d="M1 446L-3 450L-2 513L110 515L114 511L2 509Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M1 446L117 444L114 511L2 509Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="58.5" y="472.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Especificación</text>
+<text x="58.5" y="490.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">y RFC</text>
 <text x="52" y="532" text-anchor="middle" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">D2 ligero</text>
-<path d="M107 477L138 477" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120 477L138 477" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M132 472L138 477L132 482" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M610 276L610 334Q610 344 600 344L212 344Q202 344 202 354L202 439" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
-<path d="M197 433L202 439L207 433" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="339.099" y="334" width="201.802" height="20" fill="#f2efe8"/>
-<text x="440" y="348.8" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Kick-off · solución validada</text>
-<path d="M669 477L698 477" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M614 276L614 334Q614 344 604 344L216 344Q206 344 206 354L206 439" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<path d="M201 433L206 439L211 433" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="333.791" y="334" width="212.419" height="20" fill="#f2efe8"/>
+<text x="440" y="348.8" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Arranque · solución validada</text>
+<path d="M677 477L698 477" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M692 472L698 477L692 482" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M707 445L703 449L701 515L823 513L827 509L705 511Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M707 445L824 444L827 509L705 511Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="766" y="472.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Release</text>
+<text x="766" y="472.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Lanzamiento</text>
 <text x="766" y="490.6" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">por pasos</text>
-<text x="766" y="532" text-anchor="middle" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">D4 · Deploy</text>
-<path d="M766 440L766 279" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M761 285L766 279L771 285" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M707 204L703 208L704 273L821 274L825 270L708 269Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M707 204L826 205L825 270L708 269Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="766" y="223.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Medir y</text>
-<text x="766" y="241.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">aprender</text>
-<text x="766" y="259.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Impact Report</text>
-<text x="766" y="194" text-anchor="middle" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">D5 · Deliver</text>
-<path d="M788 176L788 98Q788 88 778 88L598.437 88" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
-<path d="M604.437 83L598.437 88L604.437 93" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="620.222" y="78" width="145.994" height="20" fill="#f2efe8"/>
-<text x="693.219" y="92.8" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Valida la estrategia</text>
-<path d="M748 176L748 136Q748 126 738 126L212 126Q202 126 202 136L202 199" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
-<path d="M197 193L202 199L207 193" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="766" y="532" text-anchor="middle" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">D4 · Desplegar</text>
+<path d="M766 440L766 287" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M761 293L766 287L771 293" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M707 196L703 200L704 281L821 282L825 278L708 277Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M707 196L826 197L825 278L708 277Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="766" y="214.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Medir y</text>
+<text x="766" y="232.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">aprender</text>
+<text x="766" y="250.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Reporte de</text>
+<text x="766" y="268.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Impacto</text>
+<text x="766" y="186" text-anchor="middle" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">D5 · Demostrar</text>
+<path d="M788 170L788 98Q788 88 778 88L617.292 88" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<path d="M623.292 83L617.292 88L623.292 93" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="629.649" y="78" width="145.994" height="20" fill="#f2efe8"/>
+<text x="702.646" y="92.8" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Valida la estrategia</text>
+<path d="M748 170L748 136Q748 126 738 126L216 126Q206 126 206 136L206 199" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<path d="M201 193L206 199L211 193" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="403.305" y="116" width="133.389" height="20" fill="#f2efe8"/>
 <text x="470" y="130.8" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Nuevos hallazgos</text>
-<path d="M829 237L834 237Q839 237 839 242L839 550Q839 560 829 560L212 560Q202 560 202 550L202 519" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
-<path d="M197 525L202 519L207 525" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M829 237L834 237Q839 237 839 242L839 550Q839 560 829 560L216 560Q206 560 206 550L206 519" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<path d="M201 525L206 519L211 525" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="406.077" y="550" width="127.847" height="20" fill="#f2efe8"/>
 <text x="470" y="564.8" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Mejora continua</text>
 </g>

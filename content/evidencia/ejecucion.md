@@ -2,13 +2,13 @@
 
 *Sección de [Motor de Evidencia](#/evidencia)*
 
-## Pre-flight check
+## Revisión previa
 
 Antes de cada sesión:
 
 - [ ] Prototipo cargado y funcionando en la herramienta correcta.
 - [ ] Grabación habilitada y probada (audio y pantalla).
-- [ ] Guion de la sesión revisado, con preguntas críticas marcadas. → [Research Brief](#/plantillas/research-brief)
+- [ ] Guion de la sesión revisado, con preguntas críticas marcadas. → [Ficha de Prueba](#/plantillas/research-brief)
 - [ ] Plantilla de notas abierta y compartida con el observador. → [Notas de Sesión](#/plantillas/notas-de-sesion)
 - [ ] Consentimiento del participante confirmado por escrito, incluido el uso de IA si la hay.
 - [ ] Backup de invitación enviado al participante 24h y 1h antes.
@@ -18,7 +18,7 @@ Antes de cada sesión:
 ### Roles obligatorios
 
 - **Facilitador:** conduce la sesión, sigue el guion, hace las preguntas, regula el tiempo.
-- **Observador silente:** toma notas, marca timestamps, registra reacciones no verbales. **No interviene.** Es la mejor defensa contra el sesgo de moderación.
+- **Observador silente:** toma notas, anota la hora, registra reacciones no verbales. **No interviene.** Es la mejor defensa contra el sesgo de moderación.
 
 ### Dónde ayuda un agente
 
@@ -43,7 +43,7 @@ Al empezar, dile al participante que hay una herramienta tomando notas y pregún
 Cuando quien facilita también diseñó la solución, hay sesgo de confirmación. Es un riesgo conocido y se mitiga de tres formas:
 
 1. **Observador silente:** codifica notas en paralelo sin ver las del facilitador.
-2. **[Análisis a ciegas](#/guias/analisis-ciegas):** el observador (o un tercero, como Data & Analytics) etiqueta los datos sin ver lo que etiquetó el facilitador. Un agente puede ser ese tercero, con [estas condiciones](#/evidencia/analisis:analisis-a-ciegas). Después se comparan los taggings. Donde coinciden, el código es confiable. Donde difieren, la observación es ambigua y se trata como tal.
+2. **[Análisis a ciegas](#/guias/analisis-ciegas):** el observador (o un tercero, como Data y Analítica) etiqueta los datos sin ver lo que etiquetó el facilitador. Un agente puede ser ese tercero, con [estas condiciones](#/evidencia/analisis:analisis-a-ciegas). Después se comparan los taggings. Donde coinciden, el código es confiable. Donde difieren, la observación es ambigua y se trata como tal.
 3. **Revisión cruzada:** un par (otro PD, el PM, o el EM) revisa el reporte antes de la presentación al equipo.
 
 Las tres son obligatorias cuando el facilitador es el dueño de la solución. Sin ellas, el estudio acaba validando sus prejuicios.

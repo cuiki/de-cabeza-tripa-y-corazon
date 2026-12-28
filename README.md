@@ -1,6 +1,8 @@
 # Cabeza, Tripa y Corazón
 
-Un marco para que personas y agentes construyan producto en la misma mesa: qué se lanza, qué se investiga antes, qué se queda fuera y quién lo decide. Está publicado como wiki: <https://cuiki.github.io/de-cabeza-tripa-y-corazon/>
+Un sistema para que personas y agentes construyan producto en la misma mesa: qué se lanza, qué se investiga antes, qué se queda fuera y quién lo decide. Está publicado como wiki: <https://cuiki.github.io/de-cabeza-tripa-y-corazon/>
+
+*In English it's called [Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en). The home page and the pages that explain the system are translated; the rest is on its way.*
 
 ## Llévalo a tus agentes
 
@@ -16,7 +18,7 @@ Son cuatro skills con las mismas reglas y plantillas del wiki: `mesa`, `cabeza`,
 
 - **Codex, Grok Build (antes Cursor) y otros:** `npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g`
 
-El marco hace equipo con [Fiel](https://github.com/cuiki/fiel), que guarda las decisiones y el contexto de cada proyecto.
+Hace equipo con [Fiel](https://github.com/cuiki/fiel), que guarda las decisiones y el contexto de cada proyecto.
 
 ## El sitio
 
@@ -61,18 +63,21 @@ Editar el wiki.command  abre el editor con doble clic
 assets/
   manifest.js           el mapa del sitio: menú de arriba, menú lateral, estados y contacto
   app.js                navegación, buscador, copiar plantilla, diagramas
+  en.js                 qué páginas ya están en inglés, sus nombres y los textos de la interfaz
   styles.css            espacio, estructura y movimiento
   rotulo.css            el estilo rótulo: color, letreros y botones, claro y oscuro
   tipo.css              tipografía exportada de Tipo; no se edita a mano
   marked.min.js         convierte el Markdown en HTML
   iconos.css, fonts/    íconos y fuentes, con sus licencias
-  graficos/             los gráficos del marco, en SVG
+  graficos/             los gráficos, en SVG
   logo.svg              el logo; index.html lleva el mismo dibujo en la barra
   logos/                los logos de las herramientas, y de dónde salió cada uno
   personas/             las fotos, con permiso de quien sale en ellas
-  portadas/             los dibujos de las tarjetas de Guías y Craft, en SVG
+  portadas/             los dibujos de las tarjetas de Guías y Especialidad, en SVG
+  escenas/              la mesa y la barra vistas desde arriba, en SVG
   brocha/               el color pintado sobre el nombre de la portada
 content/                una página por archivo .md; la portada es inicio.html
+content/en/             las páginas que ya están en inglés, con la misma ruta
 plugin/                 el plugin con las cuatro skills
   skills/*/SKILL.md     se escriben a mano
   skills/*/references/  se generan desde content/; no se editan aquí
@@ -81,11 +86,14 @@ dist/                   los ZIP para subir a Claude
 herramientas/
   skills.js             arma las referencias de las skills y los ZIP
   graficos.py           genera los gráficos
-  graficos_marco.py     los del marco; los corre graficos.py
+  graficos_marco.py     los de cada página; los corre graficos.py
+  graficos_en.py        los mismos gráficos, en inglés
+  escenas.py            genera las escenas vistas desde arriba
   portadas.py           genera los dibujos de las tarjetas
   iconos.py             genera la fuente de íconos
   editor/               el editor del wiki; solo corre en tu computadora
-  enlaces.js            revisa enlaces y archivos
+  enlaces.js            revisa enlaces y archivos, y avisa qué páginas en inglés quedaron atrás
+  ingles.json           cómo estaba el español cuando se tradujo; lo escribe enlaces.js
   estilo.js             marca las muletillas que evita la guía de contenido
 ```
 
@@ -93,10 +101,11 @@ Mermaid es lo único que viene de fuera (jsDelivr) y solo se carga si una págin
 
 ## Cambiar algo
 
-- **Un texto:** usa el editor o cambia su `.md` en `content/`. La forma de escribir está en [CONTENT-GUIDE.md](CONTENT-GUIDE.md).
+- **Un texto:** usa el editor o cambia su `.md` en `content/`. Si la página ya está en inglés, cambia también la de `content/en/`. La forma de escribir está en [CONTENT-GUIDE.md](CONTENT-GUIDE.md).
 - **Una regla o una plantilla que usan las skills:** cámbiala en `content/` y corre `node herramientas/skills.js`. Sube la versión en `plugin/.claude-plugin/plugin.json`.
 - **La portada:** edita `content/inicio.html`. El texto va entre las etiquetas. Lo que se mueve con el scroll está en `scrollScenes`, en `assets/app.js`. Los testimonios que digan "Testimonio pendiente" solo se ven en tu computadora.
 - **El menú de arriba, el botón de GitHub y la palabra junto al nombre:** `menu`, `repo` y `complemento`, en `assets/manifest.js`.
+- **Una página en inglés:** los pasos y las palabras están en [CONTENT-GUIDE.md](CONTENT-GUIDE.md), en "El sitio en inglés". Los textos de la interfaz están en `assets/en.js`.
 - **Una página nueva:** agrega su nodo en `assets/manifest.js` y crea `content/<id>.md`. El menú y la navegación se actualizan solos.
 - **La tipografía:** exporta de nuevo desde Tipo, reemplaza `assets/tipo.css` y quítale la línea `@import`. `app.js` le pone a cada elemento su clase `.style-*`. Si cambian las fuentes, cámbialas también en `herramientas/graficos.py` y vuelve a generar los gráficos.
 - **Los colores:** son variables al inicio de `assets/rotulo.css`.

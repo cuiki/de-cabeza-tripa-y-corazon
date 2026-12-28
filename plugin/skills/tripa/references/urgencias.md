@@ -2,11 +2,11 @@
 
 # Protocolo de Urgencias
 
-Toda iniciativa entra por el Opportunity Mapping. Las urgencias son la excepción y se atienden de inmediato. Los ajustes chicos que caben en la [ruta Directo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/la-bifurcacion-discovery-vs-delivery) tampoco pasan por ahí, porque no llegan a ser una iniciativa.
+Toda iniciativa entra por el Mapeo de Oportunidades. Las urgencias son la excepción y se atienden de inmediato. Los ajustes chicos que caben en la [ruta Directo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/la-bifurcacion-discovery-vs-delivery) tampoco pasan por ahí, porque no llegan a ser una iniciativa.
 
 ## ¿Qué califica como urgencia?
 
-*Gráfico: Una lista de cuatro criterios. Si cumple al menos uno, es urgencia: EM evalúa, PM autoriza, EM ejecuta y se hace un post-mortem de 30 minutos. Si no cumple ninguno, entra al siguiente Opportunity Mapping.*
+*Gráfico: Una lista de cuatro criterios. Si cumple al menos uno, es urgencia: EM evalúa, PM autoriza, EM ejecuta y se hace un Post Mortem de 30 minutos. Si no cumple ninguno, entra al siguiente Mapeo de Oportunidades.*
 
 Es urgencia si cumple al menos uno de estos criterios:
 
@@ -18,15 +18,15 @@ Es urgencia si cumple al menos uno de estos criterios:
 ## ¿Qué no califica?
 
 - Solicitudes de clientes o áreas que no cumplen los criterios anteriores, sin importar la presión comercial
-- Features que "idealmente" deberían estar antes de una fecha
-- Bugs de baja criticidad que no bloquean la operación del administrador
+- Funciones que "idealmente" deberían estar antes de una fecha
+- Errores de baja criticidad que no bloquean la operación del administrador
 
 ## Proceso de excepción
 
 1. **EM evalúa** el impacto técnico y confirma si aplica alguno de los criterios de urgencia
 2. **PM autoriza** la excepción. Es el único que puede declarar una urgencia; si no está disponible, autoriza Liderazgo. Nadie más.
 3. **EM ejecuta** la solución con el nivel mínimo de documentación posible (al menos un registro del problema y la solución en la herramienta de gestión)
-4. **[Post-mortem breve](post-mortem.md)** (30 min) una vez resuelta la urgencia, para documentar la causa raíz y que no se repita
+4. **[Post Mortem breve](post-mortem.md)** (30 min) una vez resuelta la urgencia, para documentar la causa raíz y que no se repita
 
 ## Qué puede hacer un agente en una urgencia
 
@@ -34,8 +34,8 @@ Un agente que vigila el sistema suele enterarse antes que nadie. Puede hacer tre
 
 - **Avisar** a EM y a PM, con lo que ve y desde cuándo.
 - **Regresar a la versión anterior**, si ese regreso está escrito en [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/la-mesa) como algo que hace solo.
-- **Juntar la evidencia** para el Post-mortem mientras el equipo resuelve.
+- **Juntar la evidencia** para el Post Mortem mientras el equipo resuelve.
 
 Declarar la urgencia, tocar datos y avisarle a los usuarios le toca a una persona.
 
-> **Regla:** si el problema no pone en riesgo la operación, los datos o la seguridad, entra al proceso normal en el siguiente Opportunity Mapping.
+> **Regla:** si el problema no pone en riesgo la operación, los datos o la seguridad, entra al proceso normal en el siguiente Mapeo de Oportunidades.

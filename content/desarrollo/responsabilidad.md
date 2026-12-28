@@ -4,19 +4,19 @@
 
 A cada iniciativa la lideran tres roles, el trío. Cada uno responde una pregunta del producto:
 
-![PM, PD y EM en una mesa, cada quien con su pregunta: si tiene sentido para el negocio, si la gente lo necesita y si se puede construir. En los extremos de la misma mesa, Data & Analytics y Customer Success.](assets/graficos/el-trio.svg)
+![PM, PD y EM en una mesa, cada quien con su pregunta: si tiene sentido para el negocio, si la gente lo necesita y si se puede construir. En los extremos de la misma mesa, Data y Analítica y Customer Success.](assets/graficos/el-trio.svg)
 
 | Rol | Perspectiva | Función |
 | --- | --- | --- |
-| Product Manager (PM) | ¿Tiene sentido de negocio y se alinea con la estrategia? | Business Value |
-| Product Designer (PD) | ¿Los usuarios necesitan o quieren esta solución? | Desirability |
-| Engineering Manager (EM) | ¿Podemos construirlo de forma escalable? | Technical Viability |
+| Product Manager (PM) | ¿Tiene sentido de negocio y se alinea con la estrategia? | Valor para el negocio |
+| Product Designer (PD) | ¿Los usuarios necesitan o quieren esta solución? | Deseabilidad |
+| Engineering Manager (EM) | ¿Podemos construirlo de forma escalable? | Viabilidad técnica |
 
-Data & Analytics (Growth) aporta la lectura cuantitativa que sostiene las tres respuestas. En un equipo pequeño, una persona puede cubrir más de una por un tiempo, siempre que las tres estén en cada decisión.
+Data y Analítica (Growth) aporta la lectura cuantitativa que sostiene las tres respuestas. En un equipo pequeño, una persona puede cubrir más de una por un tiempo, siempre que las tres estén en cada decisión.
 
 ## El equipo de producto
 
-Es el trío más Data & Analytics y Customer Success. El trío lidera cada iniciativa, y el equipo completo comparte el standup diario, el Opportunity Mapping y las dos retrospectivas del Cooldown. Customer Success está adentro del equipo desde el principio, sin esperar a que le entreguen el resultado.
+Es el trío más Data y Analítica y Customer Success. El trío lidera cada iniciativa, y el equipo completo comparte la junta diaria (*standup*), el Mapeo de Oportunidades y las dos retrospectivas de la semana de cierre. Customer Success está adentro del equipo desde el principio, sin esperar a que le entreguen el resultado.
 
 ## Los agentes del equipo
 

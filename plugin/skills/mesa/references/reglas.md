@@ -2,7 +2,7 @@
 
 # Personas y agentes
 
-Ya puedes tener a varios agentes investigando, diseñando y construyendo al mismo tiempo. Esta página dice qué les toca a ellos, qué te toca a ti y cómo revisas su trabajo sin leerlo todo. Aplica a todo el marco: si otra página dice algo distinto, vale lo de aquí.
+Ya puedes tener a varios agentes investigando, diseñando y construyendo al mismo tiempo. Esta página dice qué les toca a ellos, qué te toca a ti y cómo revisas su trabajo sin leerlo todo. Aplica a todo el sistema: si otra página dice algo distinto, vale lo de aquí.
 
 ## Quién se sienta a la mesa y quién vota
 
@@ -12,7 +12,7 @@ Votar es decidir algo con tu nombre: qué problema se atiende, qué se lanza, a 
 
 La razón es práctica. Cuando una decisión sale mal, alguien le da la cara al usuario, paga el arreglo y cambia el rumbo. Quien carga con eso tiene que ser quien decidió.
 
-También cambió qué cuesta trabajo. Los marcos de producto se pensaron cuando lo caro era construir, y por eso casi todo pasaba por una junta antes de empezar. Con agentes, lo primero que se acaba es la atención de quien decide. Si todo espera tu visto bueno, el trabajo se atora contigo y terminas aprobando sin leer. Por eso aquí se piden menos votos, y a cada voto se le pide más.
+También cambió qué cuesta trabajo. Las formas de hacer producto se pensaron cuando lo caro era construir, y por eso casi todo pasaba por una junta antes de empezar. Con agentes, lo primero que se acaba es la atención de quien decide. Si todo espera tu visto bueno, el trabajo se atora contigo y terminas aprobando sin leer. Por eso aquí se piden menos votos, y a cada voto se le pide más.
 
 ### Qué lleva un voto completo
 
@@ -86,11 +86,11 @@ Los números son un punto de partida: cinco votos en espera por persona, una ses
 
 | Fase | El agente va solo | El agente prepara y una persona vota | Le toca a una persona |
 | --- | --- | --- | --- |
-| D1 · Discover | Junta y clasifica tickets, métricas y entrevistas. Busca lo que se contradice | Qué oportunidad entra y por qué ruta (PM) | Hablar con usuarios. Escoger el Outcome |
-| D2 · Design | Hace prototipos para aprender, variantes y borradores del Brief, el RFC y el Spec. Los cruza entre sí | Las apuestas con su umbral, y Build / Pivot / No build (lo discute el equipo y firma PM) | Moderar las sesiones con usuarios. Decidir qué apuesta vale la pena probar |
-| D3 · Develop | Construye, prueba, documenta y revisa contra las reglas escritas | Cambios de alcance (PM). Arquitectura y datos (EM). Lo que el diseño no tenía previsto (PD) | Usar la primera versión en el Product Jam |
-| D4 · Deploy | Abre el release al primer grupo chico cuando cumple la regla 4. Junta la evidencia del checklist | Abrirlo a todos (PM, con la confirmación de EM) | Avisarle a la gente a la que le cambia algo |
-| D5 · Deliver | Mide, compara contra la meta y arma el borrador del Impact Report | Si sigue, se ajusta o se retira (PM) | Oír a quien ya lo usa |
+| D1 · Descubrir | Junta y clasifica tickets, métricas y entrevistas. Busca lo que se contradice | Qué oportunidad entra y por qué ruta (PM) | Hablar con usuarios. Escoger el resultado |
+| D2 · Diseñar | Hace prototipos para aprender, variantes y borradores del Resumen, el RFC y la Especificación. Los cruza entre sí | Las apuestas con su umbral, y construir / cambiar / descartar (lo discute el equipo y firma PM) | Moderar las sesiones con usuarios. Decidir qué apuesta vale la pena probar |
+| D3 · Desarrollar | Construye, prueba, documenta y revisa contra las reglas escritas | Cambios de alcance (PM). Arquitectura y datos (EM). Lo que el diseño no tenía previsto (PD) | Usar la primera versión en el Taller de Producto |
+| D4 · Desplegar | Abre el lanzamiento al primer grupo chico cuando cumple la regla 4. Junta la evidencia de la Lista de Lanzamiento | Abrirlo a todos (PM, con la confirmación de EM) | Avisarle a la gente a la que le cambia algo |
+| D5 · Demostrar | Mide, compara contra la meta y arma el borrador del Reporte de Impacto | Si sigue, se ajusta o se retira (PM) | Oír a quien ya lo usa |
 
 Escribir en paralelo está bien. Los votos conservan su orden: primero el problema, luego las apuestas, después la solución.
 
@@ -98,7 +98,7 @@ Escribir en paralelo está bien. Los votos conservan su orden: primero el proble
 
 ### Trabajas en solitario, o son dos o tres
 
-Llevas por tu cuenta la app con la que los administradores cobran las cuotas del tianguis. Son las nueve y tienes tres agentes trabajando:
+Llevas por tu cuenta la app con la que los administradores cobran las cuotas del mercado. Son las nueve y tienes tres agentes trabajando:
 
 - **Uno clasifica los tickets del mes.** Se puede rehacer, nadie de afuera lo ve y las categorías ya están escritas. Va solo.
 - **Otro prepara dos formas de ver los adeudos.** Va solo hasta el prototipo. Enseñárselo a cinco administradores te toca a ti.
@@ -120,24 +120,24 @@ Cada agente trabaja para alguien, y su límite es el de esa persona. El de Dise�
 
 Un agente no estuvo en la junta de ayer. Antes de darle trabajo, asegúrate de que pueda leer cuatro cosas:
 
-1. **A dónde van.** El Outcome del trimestre y la oportunidad que está atendiendo.
+1. **A dónde van.** El resultado del trimestre y la oportunidad que está atendiendo.
 2. **Qué ya se decidió.** Con su porqué, para que no lo vuelva a abrir.
 3. **Cuál es su límite.** Qué hace solo, qué lleva voto y de quién.
 4. **Dónde deja registro.** Qué hizo, qué decidió sin preguntar y qué dejó fuera.
 
-Las dos primeras están en el [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) y las otras dos en [La mesa](la-mesa.md). Si varias personas o varios agentes trabajan en lo mismo, que uno solo escriba los registros compartidos y los demás le propongan los cambios. Así no se pisan.
+Las dos primeras están en la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) y las otras dos en [La mesa](la-mesa.md). Si varias personas o varios agentes trabajan en lo mismo, que uno solo escriba los registros compartidos y los demás le propongan los cambios. Así no se pisan.
 
-Para que todo eso llegue a cada conversación y a cada herramienta sirve [Fiel](https://github.com/cuiki/fiel). Cómo se acompañan está en [El sistema](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/sistema).
+Para que todo eso llegue a cada conversación y a cada herramienta sirve [Fiel](https://github.com/cuiki/fiel). Cómo se acompañan está en el [Panorama](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/sistema).
 
 ## Cómo empezar
 
 1. **Llena [La mesa](la-mesa.md).** Quién vota qué, cuáles son los límites y dónde queda el registro. En un equipo chico sale en una sentada.
-2. **[Llévate el marco a tus agentes](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/agentes).** Son cuatro skills que traen estas reglas y las plantillas.
+2. **[Llévate el sistema a tus agentes](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/agentes).** Son cuatro skills que traen estas reglas y las plantillas.
 3. **Dale una sola tarea para que la haga solo.** Audítala completa las primeras veces. Cuando ya no encuentres nada, pasa a revisar una muestra y dale la siguiente.
 
 ## Qué tan probado está y de dónde sale
 
-La base del marco viene de equipos reales que trabajaron sin agentes. El reparto de esta página es nuevo: todavía no hay un equipo que lo haya corrido completo y no hay resultados que enseñar. Si lo pruebas, [cuéntame](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/acerca) qué te funcionó y qué no.
+La parte más vieja del sistema viene de equipos reales que trabajaron sin agentes. El reparto de esta página es nuevo: todavía no hay un equipo que lo haya corrido completo y no hay resultados que enseñar. Si lo pruebas, [cuéntame](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/acerca) qué te funcionó y qué no.
 
 Esto es lo que otros ya encontraron, y dónde pesa aquí:
 

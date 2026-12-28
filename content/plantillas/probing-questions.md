@@ -1,11 +1,11 @@
-# Probing Questions
+# Preguntas para Profundizar
 
-*Plantilla de Research (práctica del [Motor de Evidencia](#/evidencia)) · transversal*
+*Plantilla de investigación (práctica del [Motor de Evidencia](#/evidencia)) · transversal*
 
 | Campo | Valor |
 | --- | --- |
-| Fase del [Marco de Desarrollo](#/desarrollo) | Cualquier fase que involucre entrevistas: D1 (Discovery), D2 (validación de prototipo), D5 (post-launch). |
-| Quién facilita | El facilitador de la entrevista: casi siempre PD, a veces Data & Analytics o Customer Success. |
+| Fase del [Marco de Desarrollo](#/desarrollo) | Cualquier fase que involucre entrevistas: D1 (exploración), D2 (validación de prototipo), D5 (después del lanzamiento). |
+| Quién facilita | El facilitador de la entrevista: casi siempre PD, a veces Data y Analítica o Customer Success. |
 | Cómo se usa | Tenla a un lado durante la entrevista. Cuando una respuesta quede corta, ambigua o superficial, saca una pregunta de la categoría que corresponda. No hay que seguirla en orden. |
 | Regla | Si la persona ya está incómoda, no aprietes. Haz una pausa, agradece y sigue. |
 
@@ -65,7 +65,7 @@
 
 ## Variación
 
-**Cuándo:** la persona te dio ejemplos específicos de escenarios, dolores o procesos; quieres explorar edge cases.
+**Cuándo:** la persona te dio ejemplos específicos de escenarios, dolores o procesos; quieres explorar casos límite.
 - Mencionaste X, Y y Z. ¿Hay algo más que hagas cuando…?
 - ¿Siempre lo haces así?
 - ¿Qué otros escenarios / tareas / retos te encuentras?
@@ -81,7 +81,7 @@
 - ¿Te acuerdas qué asociaste para llegar de [tema original] a esto?
 - Aterricemos esto un momento. Quiero asegurarme de cubrir [tema] antes del cierre.
 
-> _Tip: No interrumpas en seco. Espera a una pausa natural, valida ("eso suena interesante"), y redirige._
+> _Consejo: No interrumpas en seco. Espera a una pausa natural, valida ("eso suena interesante"), y redirige._
 
 ## Reconocer emociones fuertes
 
@@ -89,7 +89,7 @@
 - ¿Quieres compartir algo sobre por qué este tema generó tanta emoción?
 - Si no te molesta compartirlo, ¿qué de este tema te conectó tan fuerte?
 
-> _Regla: en research con administradores, los temas de cobro de cuotas, adeudos y conflictos con comerciantes pueden detonar reacciones fuertes (es su trabajo y su credibilidad). Reconócelo. Nunca minimices._
+> _Regla: en investigación con administradores, los temas de cobro de cuotas, adeudos y conflictos con comerciantes pueden detonar reacciones fuertes (es su trabajo y su credibilidad). Reconócelo. Nunca minimices._
 
 <!-- /plantilla -->
 
@@ -98,6 +98,6 @@
 - **Preguntas de sí o no.** En vez de "¿Te frustró?", di _"¿Cómo te sentiste con eso?"_
 - **Sugerir la respuesta.** En vez de "Imagino que te ha de haber molestado, ¿no?", di _"¿Cómo lo viviste?"_
 - **Encadenar 3 sondeos sin dejar respirar.** Sondea, escucha, sondea una vez más si hace falta y sigue.
-- **Interpretar en voz alta.** Eso se guarda para el debrief.
+- **Interpretar en voz alta.** Eso se guarda para el repaso.
 
 Acompaña a la [Guía de Discusión](#/plantillas/guia-de-discusion). Tenla impresa o en una segunda pantalla durante la sesión.

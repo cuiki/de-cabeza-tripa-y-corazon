@@ -1,6 +1,6 @@
 ---
 name: tripa
-description: Lleva una iniciativa de producto de principio a fin con agentes. Dice en qué fase está, qué falta para avanzar, qué puede adelantar un agente y qué necesita una firma. Prepara el Initiative Spec, el Kick-off, el Product Jam, RFC, ADR, el release por pasos, el Impact Report, el Post Mortem y el cierre de ciclo que compara lo planeado con lo que pasó. Úsala cuando pregunten "¿qué sigue?", "¿ya podemos lanzar?", "¿qué falta para el kick-off?" o "¿esto sigue o se retira?", al arrancar o retomar una iniciativa, al preparar un standup, un release o una retrospectiva, cuando haya una urgencia en producción y al cerrar un sprint o un ciclo. Parte del marco Cabeza, Tripa y Corazón.
+description: Lleva una iniciativa de producto de principio a fin con agentes. Dice en qué fase está, qué falta para avanzar, qué puede adelantar un agente y qué necesita una firma. Prepara la Especificación de Iniciativa (Initiative Spec), el arranque (kick-off), el Taller de Producto, RFC, ADR, el lanzamiento por pasos (release), el Reporte de Impacto, el Post Mortem y el cierre de ciclo que compara lo planeado con lo que pasó. Úsala cuando pregunten "¿qué sigue?", "¿ya podemos lanzar?", "¿qué falta para el kick-off?" o "¿esto sigue o se retira?", al arrancar o retomar una iniciativa, al preparar un standup, un lanzamiento o una retrospectiva, cuando haya una urgencia en producción y al cerrar un sprint o un ciclo. Parte del sistema Cabeza, Tripa y Corazón.
 ---
 
 # Tripa: llevarlo hasta el final
@@ -11,9 +11,9 @@ Quién vota y qué puedes hacer solo está en `references/reglas.md`. Si el equi
 
 ## 1. Ubica la iniciativa
 
-Busca su Initiative Spec, o lo que el equipo use en su lugar. Contesta en tres renglones antes de proponer nada:
+Busca su Especificación de Iniciativa (*Initiative Spec*), o lo que el equipo use en su lugar. Contesta en tres renglones antes de proponer nada:
 
-- **Fase:** D1 Discover, D2 Design, D3 Develop, D4 Deploy o D5 Deliver.
+- **Fase:** D1 Descubrir, D2 Diseñar, D3 Desarrollar, D4 Desplegar o D5 Demostrar.
 - **Qué está firmado,** por quién y cuándo. Un documento sin firma es un borrador, aunque esté completo.
 - **Qué la detiene:** un voto, un dato, una persona o nada.
 
@@ -24,12 +24,12 @@ Si no hay documento, no reconstruyas la historia de memoria. Ofrece abrir uno co
 | Para pasar a | Tiene que existir | Firma |
 | --- | --- | --- |
 | D2 | PRD con problema, evidencia de dos fuentes independientes, criterios de éxito y ruta | PM |
-| D3, por Discovery completo | Brief firmado, Reporte de Hallazgos, RFC y Design Spec | PM en el Kick-off, con PD y EM |
-| D3, por D2 ligero | RFC y Design Spec | PM en el Kick-off, con PD y EM |
+| D3, por exploración completa | Resumen firmado, Reporte de Hallazgos, RFC y Especificación de Diseño | PM en el arranque, con PD y EM |
+| D3, por D2 ligero | RFC y Especificación de Diseño | PM en el arranque, con PD y EM |
 | Abrir un experimento | Grupo, umbral, fecha de cierre y regreso probado | PM |
-| D4 | Los dos Design Reviews, pruebas, eventos instrumentados y regreso probado | PD y EM |
-| Abrir a todos | Release Checklist con evidencia, responsable y fecha de revisión | PM, con EM y Data & Analytics |
-| Cerrar D5 | Impact Report con los criterios que se escribieron en D1 | PM: sigue, se ajusta o se retira |
+| D4 | Las dos revisiones de diseño, pruebas, eventos instrumentados y regreso probado | PD y EM |
+| Abrir a todos | Lista de Lanzamiento con evidencia, responsable y fecha de revisión | PM, con EM y Data y Analítica |
+| Cerrar D5 | Reporte de Impacto con los criterios que se escribieron en D1 | PM: sigue, se ajusta o se retira |
 
 El detalle está en `references/controles.md`. Si falta algo, di qué falta y prepara lo que puedas. No bajes el control para que pase.
 
@@ -38,13 +38,13 @@ El detalle está en `references/controles.md`. Si falta algo, di qué falta y pr
 Puedes escribir borradores de varias fases al mismo tiempo, cruzarlos entre sí y probar si una idea técnica funciona. Las firmas conservan su orden: problema, apuestas, solución, lanzamiento, cierre.
 
 - Marca cada borrador con quién lo preparó y qué falta por confirmar.
-- Antes del Kick-off, cruza el RFC contra el Design Spec y deja la lista de contradicciones. Es de lo que más ayuda.
+- Antes del arranque, cruza el RFC contra la Especificación de Diseño y deja la lista de contradicciones. Es de lo que más ayuda.
 - No amplíes el alcance. Si encuentras algo que convendría sumar, anótalo como propuesta y sigue con lo acordado.
 - Lo que va por la ruta Directo no lleva nada de esto: se hace, se anota en una línea y se audita una muestra.
 
 ## 4. Lanza por pasos
 
-1. **Al equipo, en staging.** Lo puedes abrir tú cuando la sección técnica está completa.
+1. **Al equipo, en el ambiente de pruebas.** Lo puedes abrir tú cuando la sección técnica está completa.
 2. **A un grupo chico que aceptó probar.** Lo puedes abrir tú solo si se deshace hoy y no toca dinero, datos personales ni algo legal. Si toca, lo aprueban PM y EM.
 3. **A todos.** Lo firma PM.
 
@@ -54,7 +54,7 @@ Entre un paso y otro, junta lo que se vio: quién completó la tarea, qué fall�
 
 Nada se queda en producción sin responsable ni fecha para volver a verlo.
 
-- **Impact Report** (`references/impact-report.md`): copia los criterios del PRD antes de abrir los datos. Si el resultado es negativo, dilo con la misma claridad que si fuera positivo. Termina en un voto: sigue, se ajusta o se retira.
+- **Reporte de Impacto** (`references/impact-report.md`): copia los criterios del PRD antes de abrir los datos. Si el resultado es negativo, dilo con la misma claridad que si fuera positivo. Termina en un voto: sigue, se ajusta o se retira.
 - **Post Mortem** (`references/post-mortem.md`): si participó un agente, busca qué regla, qué dato o qué límite le faltó.
 - **Cierre de ciclo** (`references/cierre-de-ciclo.md`): copia "Lo planeado" de lo que se escribió al abrir el ciclo. Si no se escribió, pon "No se escribió". Lo que alguien decidió mover es un cambio de rumbo y lleva su nombre; lo que nadie decidió es deriva. Describe las dos sin calificar a nadie.
 
@@ -65,13 +65,13 @@ Si el proyecto lleva sus decisiones con Fiel (`DECISIONS.md`, `PROJECT-STATE.md`
 | Te piden | Qué haces |
 | --- | --- |
 | "¿Qué sigue?" | Pasos 1 y 2, y una sola recomendación con su responsable |
-| Preparar el standup | Tres listas cortas: votos en espera (con días), cambios de rumbo, choques. Lo que hizo cada quien se queda en el registro |
-| Preparar el Kick-off | Lo que está listo, las contradicciones abiertas, las decisiones que se van a tomar ahí y qué podrá hacer un agente solo después. Con `references/controles.md` |
+| Preparar la junta diaria (*standup*) | Tres listas cortas: votos en espera (con días), cambios de rumbo, choques. Lo que hizo cada quien se queda en el registro |
+| Preparar el arranque | Lo que está listo, las contradicciones abiertas, las decisiones que se van a tomar ahí y qué podrá hacer un agente solo después. Con `references/controles.md` |
 | Escribir un RFC o un ADR | `references/rfc.md`, `references/adr.md`. Señala lo que no se puede deshacer |
-| Escribir un Brief o un Design Spec | `references/product-design-brief.md`, `references/product-design-spec.md`. Las apuestas las escoge PD |
+| Escribir un Resumen o una Especificación de Diseño | `references/product-design-brief.md`, `references/product-design-spec.md`. Las apuestas las escoge PD |
 | Hay una urgencia | Avisa a EM y PM, regresa a la versión anterior solo si la mesa te lo permite y junta la evidencia. Declararla le toca a PM. `references/urgencias.md` |
 | Planear el ciclo | Qué se espera al cerrar, quién vota y qué señal haría cambiar de rumbo. Eso es lo que se va a comparar en el cierre |
 
 ## De dónde sale
 
-[Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. Las fases y los controles vienen de equipos reales. Las cuatro rutas, el release por pasos y el trabajo con agentes son nuevos y todavía no tienen resultados.
+[Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. Las fases y los controles vienen de equipos reales. Las cuatro rutas, el lanzamiento por pasos y el trabajo con agentes son nuevos y todavía no tienen resultados.

@@ -7,7 +7,7 @@ Lleva el registro del día a día: qué observaste, qué crees que pasa y qué d
 ```markdown
 ### <fecha> · <problema/tarea>
 - Síntoma / objetivo:
-- Qué observé (datos, logs):
+- Qué observé (datos, registros):
 - Hipótesis actual (una oración):
 - Decisión tomada y por qué:
 - Situación extraña / a revisar después:

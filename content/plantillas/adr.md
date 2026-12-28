@@ -2,17 +2,17 @@
 
 *Plantilla de Ingeniería · fase D3*
 
-El ADR (Architecture Decision Record) guarda una decisión de arquitectura y su porqué, para que quien llegue después no tenga que adivinarlo. Eso incluye al agente que mañana va a proponer lo que hoy descartaste. Lo escribe EM y va en la sub-página D3 del [Initiative Spec](#/plantillas/initiative-spec).
+El ADR (Architecture Decision Record, o registro de decisión de arquitectura) guarda una decisión de arquitectura y su porqué, para que quien llegue después no tenga que adivinarlo. Eso incluye al agente que mañana va a proponer lo que hoy descartaste. Lo escribe EM y va en la sub-página D3 de la [Especificación de Iniciativa](#/plantillas/initiative-spec).
 
 ## ¿Aplica?
 
 Es obligatorio si se cumple al menos uno:
 
-- [ ] Cambia el esquema de datos core
+- [ ] Cambia el esquema de datos central
 - [ ] Se adopta una tecnología nueva
 - [ ] Cambia la arquitectura de comunicación entre servicios
 
-Si ninguno se cumple, se marca "No aplica" en el Initiative Spec. El criterio completo está en [Protocolos de Memoria Técnica](#/desarrollo/protocolos-de-memoria-tecnica).
+Si ninguno se cumple, se marca "No aplica" en la Especificación de Iniciativa. El criterio completo está en [Protocolos de Memoria Técnica](#/desarrollo/protocolos-de-memoria-tecnica).
 
 <!-- plantilla -->
 

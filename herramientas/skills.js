@@ -25,7 +25,7 @@ const SKILLS = {
     "rutas.md": "desarrollo/la-bifurcacion-discovery-vs-delivery",
     "evidencia.md": { titulo: "Evidencia: qué cuenta y qué tan firme es", partes: [
       ["evidencia/fundamentos", ["## Principio rector: justo la investigación necesaria", "## Lo que genera una IA no es evidencia"]],
-      ["evidencia/analisis", ["## La pirámide Datos → Hallazgos → Insights", "## Anatomía de un insight bien formado", "## Análisis a ciegas", "## Qué tan firme es lo que sabemos"]],
+      ["evidencia/analisis", ["## La pirámide Datos → Hallazgos → Aprendizajes", "## Anatomía de un aprendizaje bien formado", "## Análisis a ciegas", "## Qué tan firme es lo que sabemos"]],
       ["evidencia/estandares-de-calidad", ["## Estándares de planeación", "## Estándares de análisis", "## Tamaños de muestra"]],
       ["evidencia/anti-patrones-y-red-flags", ["## Anti-patrones en la planeación", "## Anti-patrones en el análisis y reporte"]],
     ] },
@@ -40,7 +40,7 @@ const SKILLS = {
     ...REGLAS,
     "controles.md": { titulo: "Fases, controles y cadencia", partes: [
       ["desarrollo/el-ciclo-de-las-5ds", null], ["desarrollo/mecanismos-de-validacion-y-control", null],
-      ["desarrollo/la-cadencia-sprint-cooldown", ["## El standup diario", "## Lo que corre", "## Lo que se cierra", "## La Retrospectiva"]],
+      ["desarrollo/la-cadencia-sprint-cooldown", ["## La junta diaria", "## Lo que corre", "## Lo que se cierra", "## La Retrospectiva"]],
     ] },
     "urgencias.md": "desarrollo/protocolo-de-urgencias",
     "initiative-spec.md": "plantillas/initiative-spec",
@@ -56,8 +56,14 @@ const SKILLS = {
     ...REGLAS,
     "auditar-a-un-agente.md": "guias/auditar-a-un-agente",
     "design-review.md": "guias/design-review",
-    "design-system.md": { titulo: "Reglas de diseño que una IA puede leer", partes: [["disciplinas/diseno/agentic-design-system", ["## La idea: primero la decisión, después el componente", "## Qué necesita la IA para entender el sistema", "## Auditar, reportar, componer", "## El papel de Diseño", "## Por dónde empezar"]]] },
-    "rubricas.md": { titulo: "Rúbricas de Diseño de Producto", partes: [["disciplinas/diseno/escalera-de-carrera-y-rubricas", ["## Los cuatro niveles IC", "## Las seis dimensiones de competencia", "## Rúbricas detalladas", "## Planes de Desarrollo Individual (PDPs)", "## Crecer cuando un agente puede hacer la tarea"]]] },
+    "design-system.md": { titulo: "Reglas de diseño que una IA puede leer", partes: [
+      ["sistema-de-diseno", ["## Qué quiere decir agéntico", "## En qué caso estás", "## Lo que vale en los tres casos"]],
+      ["sistema-de-diseno/como-se-escribe-una-decision", ["## Primero, el porqué completo", "## Las cuatro partes de una regla", "## De la frase suelta a la regla", "## Para copiar"]],
+      ["sistema-de-diseno/las-cuatro-capas", ["## Qué hace un script"]],
+      ["sistema-de-diseno/revisar-y-corregir", null],
+      ["sistema-de-diseno/quien-hace-que", ["## El reparto por tema"]],
+    ] },
+    "rubricas.md": { titulo: "Rúbricas de Diseño de Producto", partes: [["disciplinas/diseno/escalera-de-carrera-y-rubricas", ["## Los cuatro niveles IC", "## Las seis dimensiones de competencia", "## Rúbricas detalladas", "## Planes de Desarrollo Individual (PDP)", "## Crecer cuando un agente puede hacer la tarea"]]] },
   },
 };
 

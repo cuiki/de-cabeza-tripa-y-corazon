@@ -41,51 +41,51 @@
 <text x="0" y="18" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Ciclo 1</text>
 <path transform="translate(6 39) scale(1)" d="M3 -11L-7 2L-1 1L-4 11L7 -3L1 -2Z" fill="#d78b15" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
 <text x="18" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sprint · 3 semanas</text>
-<text x="264" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cooldown</text>
-<text x="0" y="75" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Discovery</text>
-<path d="M6 84L2 88L1 137L248 134L252 130L5 133Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M6 84L251 86L252 130L5 133Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="128" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Validar qué construir</text>
-<path d="M266 86L262 90L263 135L344 137L348 133L267 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M266 86L351 84L348 133L267 131Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="308" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Insights</text>
-<text x="0" y="161" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Delivery</text>
-<path d="M5 171L1 175L-1 223L249 221L253 217L3 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M5 171L250 170L253 217L3 219Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="128" y="198.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Construir bien</text>
-<path d="M267 170L263 174L264 221L345 222L349 218L268 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M267 170L350 171L349 218L268 217Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="308" y="189.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deuda</text>
-<text x="308" y="207.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">técnica</text>
+<text x="248" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cierre</text>
+<text x="0" y="75" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Exploración</text>
+<path d="M6 84L2 88L1 137L232 134L236 130L5 133Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M6 84L235 86L236 130L5 133Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="120" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Validar qué construir</text>
+<path d="M250 86L246 90L247 135L344 137L348 133L251 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M250 86L351 84L348 133L251 131Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="300" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Aprendizajes</text>
+<text x="0" y="161" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Construcción</text>
+<path d="M5 171L1 175L-1 223L233 221L237 217L3 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M5 171L234 170L237 217L3 219Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="120" y="198.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Construir bien</text>
+<path d="M251 170L247 174L248 221L345 222L349 218L252 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M251 170L350 171L349 218L252 217Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="300" y="189.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deuda</text>
+<text x="300" y="207.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">técnica</text>
 <text x="0" y="247" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Todo el equipo</text>
-<path d="M6 256L2 260L1 309L248 306L252 302L5 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M6 256L251 258L252 302L5 305Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="128" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Standup diario</text>
-<path d="M266 258L262 262L263 307L344 309L348 305L267 303Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M266 258L351 256L348 305L267 303Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="308" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">+ 2 retros</text>
-<path transform="translate(308 11) scale(1)" d="M0 0L0.0 -9.0M-2.6 -6.0L0.0 -4.0L2.6 -6.0M0 0L7.8 -4.5M3.9 -5.3L3.5 -2.0L6.5 -0.7M0 0L7.8 4.5M6.5 0.7L3.5 2.0L3.9 5.3M0 0L0.0 9.0M2.6 6.0L0.0 4.0L-2.6 6.0M0 0L-7.8 4.5M-3.9 5.3L-3.5 2.0L-6.5 0.7M0 0L-7.8 -4.5M-6.5 -0.7L-3.5 -2.0L-3.9 -5.3" fill="none" stroke="#2f5a8c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 256L2 260L1 309L232 306L236 302L5 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M6 256L235 258L236 302L5 305Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="120" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Junta diaria</text>
+<path d="M250 258L246 262L247 307L344 309L348 305L251 303Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M250 258L351 256L348 305L251 303Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="300" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">+ 2 retros</text>
+<path transform="translate(300 11) scale(1)" d="M0 0L0.0 -9.0M-2.6 -6.0L0.0 -4.0L2.6 -6.0M0 0L7.8 -4.5M3.9 -5.3L3.5 -2.0L6.5 -0.7M0 0L7.8 4.5M6.5 0.7L3.5 2.0L3.9 5.3M0 0L0.0 9.0M2.6 6.0L0.0 4.0L-2.6 6.0M0 0L-7.8 4.5M-3.9 5.3L-3.5 2.0L-6.5 0.7M0 0L-7.8 -4.5M-6.5 -0.7L-3.5 -2.0L-3.9 -5.3" fill="none" stroke="#2f5a8c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="0" y="360" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Ciclo 2</text>
-<path d="M5 375L1 379L-1 419L249 417L253 413L3 415Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M5 375L250 374L253 413L3 415Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="128" y="398.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Sprint</text>
-<path d="M267 374L263 378L264 417L345 418L349 414L268 413Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M267 374L350 375L349 414L268 413Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="308" y="398.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cooldown</text>
+<path d="M5 375L1 379L-1 419L233 417L237 413L3 415Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M5 375L234 374L237 413L3 415Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="120" y="398.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Sprint</text>
+<path d="M251 374L247 378L248 417L345 418L349 414L252 413Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M251 374L350 375L349 414L252 413Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="300" y="398.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cierre</text>
 <path d="M308 444L308 424" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M303 430L308 424L313 430" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="350" y="464" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Opportunity Mapping</text>
+<text x="350" y="464" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Mapeo de Oportunidades</text>
 <text x="350" y="482" text-anchor="end" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">del siguiente trimestre</text>
 <text x="0" y="530" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Ciclo 3</text>
-<path d="M6 544L2 548L1 589L248 586L252 582L5 585Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M6 544L251 546L252 582L5 585Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="128" y="568.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Sprint</text>
-<path d="M266 546L262 550L263 587L344 589L348 585L267 583Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M266 546L351 544L348 585L267 583Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="308" y="568.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cooldown</text>
+<path d="M6 544L2 548L1 589L232 586L236 582L5 585Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M6 544L235 546L236 582L5 585Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="120" y="568.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Sprint</text>
+<path d="M250 546L246 550L247 587L344 589L348 585L251 583Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M250 546L351 544L348 585L251 583Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="300" y="568.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cierre</text>
 <path d="M18 614L18 594" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M13 600L18 594L23 600" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="0" y="634" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Checkpoint</text>
+<text x="0" y="634" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Punto de control</text>
 <text x="0" y="652" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">¿Las apuestas siguen siendo válidas?</text>
 </g>
 </svg>

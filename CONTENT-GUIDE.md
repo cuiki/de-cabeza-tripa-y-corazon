@@ -6,7 +6,7 @@ Cómo se escribe y se edita una página del wiki. Sirve para una persona y para 
 
 1. **No inventes contenido.** Ni datos, ni cifras, ni citas, ni ejemplos presentados como reales. Si falta algo, dilo en la página o pregunta.
 2. **Al editar, conserva la información.** Reglas, cifras, plazos, responsables, citas y enlaces se quedan. Lo que cambia es la redacción.
-3. **Los ejemplos son del tianguis** (administrador, comerciante, mesa directiva). No uses clientes ni empresas reales.
+3. **Los ejemplos son de un mercado** (administrador, comerciante, mesa directiva). No uses clientes ni empresas reales.
 4. **Nada confidencial.** El repositorio es público: ni nombres de clientes, ni de sus personas, ni sus números.
 5. **Un archivo por página**, en `content/`, con la misma ruta que su `id` en `assets/manifest.js`.
 6. **El valor está en el juicio.** Producir con IA ya es rápido y barato, así que describe cómo decidir qué merece hacerse. No prometas velocidad.
@@ -14,15 +14,24 @@ Cómo se escribe y se edita una página del wiki. Sirve para una persona y para 
 
 Si transcribes un documento que ya existe, respeta su texto. Pulirlo es otro paso y se hace aparte.
 
-## Cómo se llaman las tres piezas
+## Cómo se llama cada parte
 
-| En el menú y al vuelo | Nombre completo | De dónde viene |
+| Nivel | Nombre completo | En el menú y al vuelo |
 | --- | --- | --- |
-| Evidencia | Motor de Evidencia | La cabeza |
-| Desarrollo | Marco de Desarrollo | La tripa |
-| Disciplinas | Playbooks de Disciplina | El corazón |
+| Todo | Sistema Cabeza, Tripa y Corazón | El sistema |
+| La cabeza | Motor de Evidencia | Evidencia |
+| La tripa | Marco de Desarrollo | Desarrollo |
+| El corazón | Manuales de Oficio | Disciplinas |
+| La tortilla | Base compartida: Personas y agentes, La mesa y Sistema de diseño | Base compartida |
+| La barra | Recursos: plantillas, guías, especialidad y skills | Recursos |
 
-El marco se llama "Cabeza, Tripa y Corazón", completo y con esas mayúsculas. "Producto" no es parte del nombre: es un complemento que puede ir antes, más chico o en otro tono, y algún día cambiarse por otra área. La relación con las tres piezas se cuenta en la portada, en El sistema y en Acerca, y en ningún otro lado. Las skills (`mesa`, `cabeza`, `tripa`, `corazon`) son la excepción: así se llaman.
+Tres reglas para que no se mezclen:
+
+- "Marco" solo se usa con apellido: Marco de Desarrollo. El conjunto nunca es "el marco".
+- "Sistema", sin apellido, es el conjunto. "Sistema de diseño" siempre va completo.
+- Cabeza, Tripa y Corazón son tres **partes**. "Pieza" se guarda para las tres que cierran la pinza: el sistema, Fiel y Ephemeris.
+
+El nombre se escribe "Cabeza, Tripa y Corazón", completo y con esas mayúsculas. "Producto" no es parte del nombre: es un complemento que puede ir antes, más chico o en otro tono, y algún día cambiarse por otra área. De dónde viene cada parte se cuenta en la portada, en el Panorama y en Acerca, y en ningún otro lado. Las skills (`mesa`, `cabeza`, `tripa`, `corazon`) son la excepción: así se llaman.
 
 ## Palabras que se usan siempre igual
 
@@ -30,7 +39,7 @@ El marco se llama "Cabeza, Tripa y Corazón", completo y con esas mayúsculas. "
 | --- | --- |
 | Voto | Una decisión que alguien toma con su nombre. En la matriz RACI es la A |
 | Solo · con voto · tuyo | Las tres formas en que trabaja un agente |
-| Ruta | Directo, D2 ligero, Lanzar para aprender o Discovery completo |
+| Ruta | Directo, D2 ligero, Lanzar para aprender o Exploración completa |
 | Muestra | Los trabajos que se auditan de lo que un agente hizo solo |
 | Cambio de rumbo | Lo que se movió del plan porque alguien lo decidió |
 | Deriva | Lo que se movió del plan sin que nadie lo decidiera |
@@ -42,7 +51,8 @@ Como Cuiki explicándole a un colega: directo, en español de México, de tú y 
 
 - Empieza por lo que la persona necesita saber. Sin calentamiento.
 - Una frase, una idea. Palabras comunes.
-- Los términos del oficio se quedan en inglés cuando así se usan en los equipos (research, discovery, scope).
+- En español. Se quedan en inglés solo los nombres que así se usan en todos lados: Growth, Data, Product Manager, Customer Success, Sprint, software, app, prompt, token, skill, A/B test, Pull Request, Post Mortem y las siglas. Cómo se dice cada palabra está en la última parte del [Glosario Operativo](content/desarrollo/glosario-operativo.md).
+- Tres palabras llevan su nombre en inglés entre paréntesis y en cursivas, la primera vez que salen en una página: junta diaria (*standup*), pendientes (*backlog*) y plan (*roadmap*), cuando es el plan del producto. Las demás, solo en la página donde se definen. En títulos y en el menú, nunca.
 - Explica el porqué de una regla cuando ayude a cumplirla.
 - Las comillas son "estas". Si es algo que dijo alguien, va además en *cursivas*.
 - Primero di qué es algo y luego cómo se llama. Un término del sistema (La mesa, La Bifurcación, D1) no abre una explicación.
@@ -63,7 +73,7 @@ Lo que delata un texto hecho con IA, y aquí no va:
 
 Las instrucciones se quedan aunque lleven un "no": *"critica la idea, no a la persona"* le dice a alguien qué hacer.
 
-Prueba rápida: si la frase le quedaría igual a cualquier otro marco de producto, sobra o le falta algo concreto.
+Prueba rápida: si la frase le quedaría igual a cualquier otro sistema de producto, sobra o le falta algo concreto.
 
 ## Cómo se arma una página
 
@@ -88,6 +98,7 @@ Uno o dos párrafos: qué es y para qué sirve.
 - A otra página: `[Marco de Desarrollo](#/desarrollo)`. El `id` tiene que existir en `assets/manifest.js`.
 - A una sección, el título en minúsculas, sin acentos y con guiones, después de dos puntos: `[análisis a ciegas](#/evidencia/analisis:analisis-a-ciegas)`. Si cambias ese título, cambia los enlaces: `node herramientas/enlaces.js` dice cuáles quedaron rotos.
 - Un recurso que es una sección de otra página no lleva archivo propio. Se declara en el manifest con `va: ["id", "inicio del encabezado"]` y el menú lleva ahí. Si cambias ese encabezado, cambia también el `va`.
+- Si una página cambia de dirección, anota la de antes en `mudanzas`, en el manifest. Así un enlace viejo sigue llegando.
 
 ## Plantillas que se copian
 
@@ -109,11 +120,11 @@ Una tabla de tres columnas con la marca `<!-- herramientas -->` arriba se ve com
 | [Nombre](https://su-sitio.com) | Qué hace, en una o dos frases | Explorar · Refinar |
 ```
 
-- Los usos van separados con " · " y se llaman igual que los trabajos de "Lo que tu stack tiene que resolver", en [Stack de herramientas](content/disciplinas/diseno/stack-de-herramientas.md). Cada nombre distinto crea un filtro.
+- Los usos van separados con " · " y se llaman igual que los trabajos de "Lo que tus herramientas tienen que resolver", en [Herramientas](content/disciplinas/diseno/stack-de-herramientas.md). Cada nombre distinto crea un filtro.
 - El logo se une por el nombre, en `logos`, dentro de `assets/manifest.js`. El archivo va en `assets/logos/` tal como lo publica la marca, sin redibujarlo, y se anota de dónde salió en `assets/logos/LEEME.md`. Sin logo, la tarjeta lleva la inicial.
 - Una herramienta entra con su sitio oficial y algo reciente que muestre que gente de diseño o de producto la usa. La página dice cuándo se revisó la lista.
 
-## Catálogos: Plantillas, Guías y Craft
+## Catálogos: Plantillas, Guías y Especialidad
 
 En `content/plantillas.md`, las dos tablas que van después de `<!-- catalogo -->` se ven como tarjetas. La primera lleva una plantilla por fila y dice su fase, su nombre y para qué sirve. La segunda dice de qué disciplina es cada una.
 
@@ -147,7 +158,7 @@ Lo demás: la tabla, los pasos, los ejemplos.
 - Si todo cabe en el primer párrafo, la tarjeta no se abre: se lee completa ahí mismo, como los siete principios de Diseño.
 - Sirve para comparar y escoger. Si las partes se leen en orden, si son textos cortos o si es una plantilla para copiar, van normales.
 
-## Workflows de diseño
+## Flujos de trabajo de diseño con IA
 
 En `content/craft/workflows-de-diseno.md` cada entrada lleva el nombre de la persona, qué hace, el mes y el año, un enlace a donde ella lo contó, los pasos que sigue y todas las herramientas que nombra. Van de quien trabaja por su cuenta a quien está en un equipo grande.
 
@@ -158,6 +169,40 @@ Para poner una foto, guárdala cuadrada en `assets/personas/` y agrega `![Foto d
 En cualquier otra página, una foto de `assets/personas/` se ve prendida con una tachuela junto al texto. Va vertical (4 a 5), sola en su renglón, y si le sigue algo en cursivas sale abajo, escrito a mano: `![Qué se ve en la foto](assets/personas/nombre.webp) *Nombre*`.
 
 Lee la fuente completa antes de escribir: el artículo o la transcripción. La descripción de un episodio no alcanza, y sin pasos la entrada no entra. Resume con tus palabras. Si la fuente no dice algo, no lo supongas.
+
+## El sitio en inglés
+
+En inglés se llama **Head, Guts & Heart**. Cada página traducida es un archivo aparte, con la misma ruta dentro de `content/en/`: la de `content/sistema.md` es `content/en/sistema.md`. Su dirección lleva `en/`: `#/en/sistema`. Mientras una página no esté traducida, en el sitio en inglés se lee en español, con un aviso.
+
+Para traducir una:
+
+1. Copia el archivo a `content/en/` y tradúcelo completo. Deja los mismos títulos, en el mismo orden: el botón de idioma lleva a la misma sección.
+2. Los enlaces se quedan igual, sin `en/`: `[Evidence Engine](#/evidencia)`. La app les pone el idioma. Si llevan a una sección, usa el título en inglés cuando esa página ya esté traducida.
+3. Si trae gráficos, suma su función y sus textos a `herramientas/graficos_en.py`, córrelo y enlaza el de `assets/graficos/en/`.
+4. Agrega su `id` a `paginas`, en `assets/en.js`. Su nombre ya está en `titulos`.
+5. Corre `node herramientas/enlaces.js --al-dia`. Revisa los enlaces y anota que el inglés ya dice lo mismo que el español.
+
+El inglés no cambia solo. Si después corriges una de esas páginas en español, pasa el cambio a la de `content/en/`. Si se te olvida, `node herramientas/enlaces.js` te dice cuáles quedaron atrás.
+
+Falta un paso antes de traducir Plantillas, Guías, Especialidad y Herramientas: `app.js` lee en sus tablas palabras en español, como "Todas", "Transversal" o "Por escribirse", y hay que enseñarle las de inglés.
+
+| En español | En inglés |
+| --- | --- |
+| El sistema · Motor de Evidencia · Marco de Desarrollo · Manuales de Oficio | The system · Evidence Engine · Development Framework · Craft Playbooks |
+| Base compartida, la tortilla · La barra · Especialidad | Shared foundation, the tortilla · The salsa bar · Specialties |
+| La mesa: quién decide qué | The table: who decides what |
+| Voto, votar · con voto | A call, to make the call · needs a call |
+| Solo · tuyo · muestra | Solo · yours · sample |
+| Cambio de rumbo · deriva | Change of course · drift |
+| Sigue, se ajusta o se retira | Stays, gets adjusted or gets retired |
+| Descubrir, Diseñar, Desarrollar, Desplegar, Demostrar | Discover, Design, Develop, Deploy, Demonstrate |
+| La Bifurcación · Exploración · resultado · apuesta · umbral | The Fork · Discovery · outcome · bet · threshold |
+| Arranque · Taller de Producto · semana de cierre · junta diaria | Kick-off · Product Jam · cooldown week · standup |
+| Resumen de Diseño · Especificación de Diseño · Especificación de Iniciativa · Ficha de Prueba | Design Brief · Design Spec · Initiative Spec · Research Brief |
+| Construir, cambiar o descartar | Build, pivot or no build |
+| Administrador · comerciante · puesto · cuota | Manager · vendor · stall · fee |
+
+Suena igual que en español: directo, con contracciones, en inglés de Estados Unidos. Las reglas de "Cómo suena" también aplican, incluidas las rayas y el "no es X, es Y". Se traduce la idea, y un chiste que no pasa se cambia por otro.
 
 ## Estado de una página
 
@@ -176,10 +221,10 @@ Marca como probado solo lo que de verdad se usó con un equipo. Si a una página
 
 ## Gráficos y diagramas
 
-- Los gráficos grandes son SVG en `assets/graficos/`. No se editan a mano: se cambian en `herramientas/graficos.py`, que explica cómo generarlos. Los del marco (los de cada página de Evidencia, Desarrollo y Disciplinas) están en `herramientas/graficos_marco.py`, y se generan con el mismo comando.
+- Los gráficos grandes son SVG en `assets/graficos/`. No se editan a mano: se cambian en `herramientas/graficos.py`, que explica cómo generarlos. Los de cada página de Evidencia, Desarrollo y Disciplinas están en `herramientas/graficos_marco.py`, y se generan con el mismo comando.
 - Se insertan con un texto alternativo que cuente lo que se ve: `![Qué muestra](assets/graficos/cascada.svg)`. En pantallas angostas la app pone sola la versión vertical.
 - Son letreros pintados a mano, con dirección de rotulismo popular mexicano. Los dibujos sueltos están en `herramientas/ilustraciones/`.
-- Un color significa lo mismo en todos: azul, Discovery; ámbar, Delivery; rosa, el Outcome y las oportunidades; línea rosa punteada, lo que regresa; caja punteada, lo descartado o lo que queda fuera.
+- Un color significa lo mismo en todos: azul, exploración; ámbar, construcción; rosa, el resultado y las oportunidades; línea rosa punteada, lo que regresa; caja punteada, lo descartado o lo que queda fuera.
 - Los diagramas chicos también son letreros. Un bloque `mermaid` se ve, pero en el estilo anterior: sirve de borrador mientras se dibuja.
 
 ## Antes de guardar

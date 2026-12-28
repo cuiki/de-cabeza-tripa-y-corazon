@@ -1,8 +1,8 @@
-# Product Design Brief
+# Resumen de Diseño
 
 *Plantilla de Diseño · fase D2*
 
-Abre la fase D2. Aquí Diseño dice cómo va a abordar el problema del [PRD](#/plantillas/prd) y qué apuestas tiene que validar el research. Lo escribe PD y lo firma PM.
+Abre la fase D2. Aquí Diseño dice cómo va a abordar el problema del [PRD](#/plantillas/prd) y qué apuestas tiene que validar la investigación. Lo escribe PD y lo firma PM.
 
 <!-- plantilla -->
 
@@ -13,12 +13,12 @@ Abre la fase D2. Aquí Diseño dice cómo va a abordar el problema del [PRD](#/p
 | Autor | [PD · Nombre] |
 | Preparó el borrador | [Persona o agente] |
 | Revisión metodológica | [Consultor de método · Nombre] |
-| Sign-off | PM (R/A) |
+| Visto bueno | PM (R/A) |
 | Fecha | [Mes Año] |
 | Versión | [1.0] |
-| Estado | [Draft · Aprobado] |
-| Basado en | [PRD · sub-página D1] (link al documento) |
-| Audiencia | Diseño, PM, EM, Data & Analytics |
+| Estado | [Borrador · Aprobado] |
+| Basado en | [PRD · sub-página D1] (enlace al documento) |
+| Audiencia | Diseño, PM, EM, Data y Analítica |
 
 ### Contexto en una página
 
@@ -26,7 +26,7 @@ Abre la fase D2. Aquí Diseño dice cómo va a abordar el problema del [PRD](#/p
 
 ### Aristas del problema
 
-[Las 3 a 5 aristas core del problema, en lenguaje de diseño. Cada arista nombra una fricción concreta del usuario. Si nombra una funcionalidad, no es una arista.]
+[Las 3 a 5 aristas centrales del problema, en lenguaje de diseño. Cada arista nombra una fricción concreta del usuario. Si nombra una funcionalidad, no es una arista.]
 
 | # | Arista | Manifestación en el usuario |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Abre la fase D2. Aquí Diseño dice cómo va a abordar el problema del [PRD](#/p
 
 ### Objetivos UX
 
-[Qué cambio de comportamiento queremos provocar. El Outcome del OST es de negocio; estos son de uso. Máximo 3.]
+[Qué cambio de comportamiento queremos provocar. El resultado del OST es de negocio; estos son de uso. Máximo 3.]
 
 | # | Objetivo UX | Cómo lo observamos |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ _Es más específica que la hipótesis de valor del PRD. Se conecta con las apue
 
 ### Apuestas de diseño
 
-[Es la sección más importante del Brief. Cada apuesta es una postura sobre cómo el diseño puede atacar una arista del problema. Describe el mecanismo, todavía sin solución. Mínimo 3, máximo 7.]
+[Es la sección más importante del Resumen. Cada apuesta es una postura sobre cómo el diseño puede atacar una arista del problema. Describe el mecanismo, todavía sin solución. Mínimo 3, máximo 7.]
 
 | Código | Apuesta | Arista que ataca | Hipótesis verificable |
 | --- | --- | --- | --- |
@@ -61,18 +61,18 @@ _Es más específica que la hipótesis de valor del PRD. Se conecta con las apue
 | A3 | [...] | [...] | [...] |
 
 > **Regla de oro.**
-> Una apuesta dice **qué** se busca lograr. El **cómo** se ve en pantalla viene después. "Handoff sin app de staff" es una apuesta. "QR que abre vista web" es una solución.
+> Una apuesta dice **qué** se busca lograr. El **cómo** se ve en pantalla viene después. "Entrega sin app de personal" es una apuesta. "QR que abre vista web" es una solución.
 
 ### Principios de diseño
 
-[Reglas de decisión que el diseñador aplicará durante D2. Cada principio se traduce en decisiones concretas en el Spec. Máximo 7.]
+[Reglas de decisión que el diseñador aplicará durante D2. Cada principio se traduce en decisiones concretas en la Especificación. Máximo 7.]
 
 | # | Principio | Cómo se aplicará |
 | --- | --- | --- |
 | P1 | [Nombre] | [Decisión concreta que dispara] |
 | P2 | [...] | [...] |
 
-### Tensiones y trade-offs conocidos
+### Tensiones y costos y beneficios conocidos
 
 [Tensiones entre apuestas, principios o restricciones del PRD. Decisiones que el diseñador va a tener que tomar.]
 
@@ -83,31 +83,31 @@ _Es más específica que la hipótesis de valor del PRD. Se conecta con las apue
 
 ### Riesgos UX
 
-[Qué podría salir mal con el enfoque, antes de probarlo. Por cada riesgo, plan B si el research lo confirma.]
+[Qué podría salir mal con el enfoque, antes de probarlo. Por cada riesgo, plan B si la investigación lo confirma.]
 
 | Riesgo | Plan B si se materializa |
 | --- | --- |
 | [Riesgo 1] | [Acción concreta] |
 | [Riesgo 2] | [...] |
 
-### Insights de research previo
+### Aprendizajes de investigación previa
 
 [Qué sabemos ya: hallazgos de D1, tickets de Customer Success, entrevistas previas. Sin esto, las apuestas son adivinanzas.]
 
-- [Insight 1] · [fuente] · [confirmado / respaldado / direccional]
-- [Insight 2] · [fuente] · [...]
-- [Insight 3] · [fuente] · [...]
+- [Aprendizaje 1] · [fuente] · [confirmado / respaldado / direccional]
+- [Aprendizaje 2] · [fuente] · [...]
+- [Aprendizaje 3] · [fuente] · [...]
 
 ### Restricciones de diseño
 
-[Las que el Spec tendrá que respetar y que salen del diseño: componentes existentes, accesibilidad mínima, plataformas soportadas. Las del PRD ya están en el PRD.]
+[Las que la Especificación tendrá que respetar y que salen del diseño: componentes existentes, accesibilidad mínima, plataformas soportadas. Las del PRD ya están en el PRD.]
 
 - [Restricción 1]
 - [Restricción 2]
 
 ### Criterios de éxito desde UX
 
-[Cómo sabremos en research que el diseño funciona. Conectado a las apuestas: umbrales y observables. El detalle metodológico va en el Plan.]
+[Cómo sabremos en investigación que el diseño funciona. Conectado a las apuestas: umbrales y observables. El detalle metodológico va en el Plan.]
 
 | Apuesta | Umbral de éxito | Observable |
 | --- | --- | --- |
@@ -116,7 +116,7 @@ _Es más específica que la hipótesis de valor del PRD. Se conecta con las apue
 
 ### Decisiones abiertas
 
-[Lo que el Brief deja sin decidir. Se cierra en el Spec o en el research.]
+[Lo que el Resumen deja sin decidir. Se cierra en la Especificación o en la investigación.]
 
 - [Decisión abierta 1]: se cierra cuando [evento]
 - [Decisión abierta 2]: se cierra cuando [evento]
@@ -127,11 +127,11 @@ _Es más específica que la hipótesis de valor del PRD. Se conecta con las apue
 
 <!-- /plantilla -->
 
-### Notas de uso del Brief
+### Notas de uso del Resumen
 
-- **Máximo 2 páginas.** Si no cabe, el problema no está bien acotado o el Brief se está comiendo el Spec.
-- **Máximo 7 apuestas.** Si salen más, están escritas como features. Sube el nivel de abstracción.
-- **Sin wireframes, mockups ni entidades de datos.** Todo eso va en el Spec.
-- **Apuestas escritas como hipótesis verificables.** Con la forma "creemos que X porque Y. Lo sabremos si Z". Si no, el research no las puede probar.
-- **En orden.** El Brief firmado dispara el [Plan de Investigación](#/plantillas/plan-de-investigacion), y el [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) dispara el Spec.
+- **Máximo 2 páginas.** Si no cabe, el problema no está bien acotado o el Resumen se está comiendo la Especificación.
+- **Máximo 7 apuestas.** Si salen más, están escritas como funciones. Sube el nivel de abstracción.
+- **Sin bocetos, maquetas ni entidades de datos.** Todo eso va en la Especificación.
+- **Apuestas escritas como hipótesis verificables.** Con la forma "creemos que X porque Y. Lo sabremos si Z". Si no, la investigación no las puede probar.
+- **En orden.** El Resumen firmado dispara el [Plan de Investigación](#/plantillas/plan-de-investigacion), y el [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) dispara la Especificación.
 - **Las apuestas las escoge PD.** Un agente te puede proponer veinte en un minuto. El trabajo está en quedarse con las cinco que, si salen mal, cambian la decisión.

@@ -1,6 +1,6 @@
 ---
 name: cabeza
-description: Ayuda a decidir qué vale la pena construir y con qué evidencia. Separa el problema de la solicitud, revisa fuentes, propone la ruta (hacerlo directo, D2 ligero, lanzar para aprender o discovery completo), prioriza con RICE y prepara PRD, árbol de oportunidades, planes de investigación, análisis y reportes de hallazgos. Úsala cuando alguien traiga una idea, un feature request o "el cliente pidió…", pregunte "¿vale la pena hacer esto?", "¿qué hacemos primero?", "¿hay que investigarlo?" o "¿esto está validado?", pida un PRD, un OST o un plan de research, quiera analizar entrevistas o tickets, o proponga usar usuarios sintéticos. Úsala también antes de construir algo grande que nadie ha justificado. Parte del marco Cabeza, Tripa y Corazón.
+description: Ayuda a decidir qué vale la pena construir y con qué evidencia. Separa el problema de la solicitud, revisa fuentes, propone la ruta (hacerlo directo, D2 ligero, lanzar para aprender o exploración completa), prioriza con RICE y prepara PRD, árbol de oportunidades, planes de investigación, análisis y reportes de hallazgos. Úsala cuando alguien traiga una idea, un feature request o "el cliente pidió…", pregunte "¿vale la pena hacer esto?", "¿qué hacemos primero?", "¿hay que investigarlo?" o "¿esto está validado?", pida un PRD, un OST o un plan de research, quiera analizar entrevistas o tickets, o proponga usar usuarios sintéticos. Úsala también antes de construir algo grande que nadie ha justificado. Parte del sistema Cabeza, Tripa y Corazón.
 ---
 
 # Cabeza: decidir con evidencia
@@ -15,9 +15,9 @@ Quién vota y qué puedes hacer solo está en `references/reglas.md`. Si el equi
 
 - **Quién** lo vive y en qué momento.
 - **Qué intenta lograr** y qué hace hoy para resolverlo.
-- **Qué mueve** del Outcome del trimestre, y por qué. Si no hay Outcome, dilo: sin él no se puede priorizar.
+- **Qué mueve** del resultado (*outcome*) del trimestre, y por qué. Si no hay uno, dilo: sin él no se puede priorizar.
 
-Si no hay respuesta con evidencia para las tres, sigue siendo una solicitud. Va al backlog de exploración, y lo dices sin rodeos.
+Si no hay respuesta con evidencia para las tres, sigue siendo una solicitud. Va a los pendientes (*backlog*) de exploración, y lo dices sin rodeos.
 
 ## 2. Revisa la evidencia
 
@@ -25,7 +25,7 @@ Haz la tabla y ponle a cada dato qué tan firme es:
 
 | Fuente | Dato concreto | Fecha | Firmeza |
 | --- | --- | --- | --- |
-| [persona, registro o medición, con link] | [sin conclusiones] | [...] | [Confirmado / Respaldado / Direccional / Supuesto] |
+| [persona, registro o medición, con enlace] | [sin conclusiones] | [...] | [Confirmado / Respaldado / Direccional / Supuesto] |
 
 - **Lo que genera una IA no es una fuente.** Tampoco lo que tú sabes en general sobre el tema, ni un usuario sintético, ni dos modelos que coinciden. Si alguien lo trae como evidencia, sácalo del conteo y explica por qué en una línea.
 - Un patrón cuenta como hallazgo desde tres fuentes independientes. Con una o dos, dilo así: "un administrador comentó…".
@@ -44,10 +44,10 @@ Dos preguntas:
 
 | | Fácil de arreglar | Cuesta caro |
 | --- | --- | --- |
-| **Sabemos poco** | Lanzar para aprender: versión chica, grupo chico, umbral y fecha de cierre escritos antes | Discovery completo: Brief, research y Design Spec |
-| **Sabemos bastante** | Directo: se hace, se anota y se audita una muestra | D2 ligero: RFC y Design Spec aprobados en el Kick-off |
+| **Sabemos poco** | Lanzar para aprender: versión chica, grupo chico, umbral y fecha de cierre escritos antes | Exploración completa: Resumen, investigación y Especificación de Diseño |
+| **Sabemos bastante** | Directo: se hace, se anota y se audita una muestra | D2 ligero: RFC y Especificación de Diseño aprobados en el arranque |
 
-Lo que no mueve el Outcome o no tiene evidencia no entra a ninguna. El detalle y las condiciones están en `references/rutas.md`.
+Lo que no mueve el resultado o no tiene evidencia no entra a ninguna. El detalle y las condiciones están en `references/rutas.md`.
 
 Que se pueda construir en una tarde no baja la incertidumbre. Si alguien usa ese argumento, separa las dos cosas: es barato probarlo, y todavía no sabemos si sirve.
 
@@ -70,7 +70,7 @@ Si recomiendas dejarlo fuera, di qué tendría que aparecer para volver a verlo.
 | --- | --- | --- |
 | Un PRD | Llénalo sin soluciones de interfaz ni de tecnología. Marca qué escribiste tú | `references/prd.md` |
 | Decidir qué va primero | RICE con esfuerzo medido en tiempo de personas, desde la primera decisión hasta sostenerlo un trimestre. Las horas de agentes no cuentan. El puntaje ayuda y PM decide | `references/opportunity-solution-tree.md` |
-| Un árbol de oportunidades | Un Outcome, oportunidades con hipótesis causal, dos soluciones mínimo por oportunidad | `references/opportunity-solution-tree.md` |
+| Un árbol de oportunidades | Un resultado, oportunidades con hipótesis causal, dos soluciones mínimo por oportunidad | `references/opportunity-solution-tree.md` |
 | Un plan de investigación | Empieza por la decisión que se va a tomar. Pídele a la persona esa respuesta con sus palabras. Umbral antes de ver datos | `references/plan-de-investigacion.md`, `references/metodos.md` |
 | Analizar entrevistas o tickets | Etiqueta con código de participante y minuto. Reporta también lo que contradice la hipótesis. Ofrece tres hallazgos al azar con su cita para que los revisen | `references/estrategia-de-analisis.md` |
 | Un reporte | Veredicto por apuesta y recomendación. La decisión la discute el equipo y la firma PM | `references/reporte-de-hallazgos.md` |

@@ -1,10 +1,10 @@
-"""Dibuja los gráficos del marco en assets/graficos/ (SVG), como rótulos pintados a mano.
+"""Dibuja los gráficos del sistema en assets/graficos/ (SVG), como rótulos pintados a mano.
 
 Uso:  pip install fonttools brotli pillow  &&  python3 herramientas/graficos.py
 
 Cada gráfico sale en dos versiones: <nombre>.svg (horizontal) y <nombre>-vertical.svg
 (para celular). Un rótulo es un letrero de papel: conserva sus colores en claro y en
-oscuro. El azul es Discovery; el ámbar, Delivery; el rosa, el Outcome y lo que se aprende.
+oscuro. El azul es exploración; el ámbar, construcción; el rosa, el resultado y lo que se aprende.
 Los dibujos sueltos están en herramientas/ilustraciones/ y aquí se les cambia el color.
 En el Markdown se usan como imagen: ![Qué muestra](assets/graficos/<nombre>.svg)
 """
@@ -35,16 +35,21 @@ CUADRADOS = ("brujula", "foco", "matraz", "objetivo", "sirena")      # los demá
 
 T, P, M, B = "#1a0101", "#f2efe8", "#574640", "#fffdf8"             # tinta, papel, texto secundario, blanco de la pintura
 AZ, AZC, AM, AMC, RO, ROC, ROT = "#6089b8", "#c9d8e7", "#d78b15", "#f3d9a4", "#cf677d", "#f0cfd5", "#a23450"
-TIPO = {"n": B, "p": B, "d": AZ, "v": AM, "e": AZC, "o": RO, "q": ROC}   # neutro, sobre una franja, Discovery, Delivery, experimento, Outcome, oportunidad
+TIPO = {"n": B, "p": B, "d": AZ, "v": AM, "e": AZC, "o": RO, "q": ROC}   # neutro, sobre una franja, exploración, construcción, experimento, resultado, oportunidad
 CLASE = {"g-t": T, "g-m": M, "g-a": ROT, "r": ROT}
 
+EN, SALE, FALTA = {}, {"carpeta": "graficos"}, set()                 # en inglés: qué dice cada texto y a dónde va. Lo llena graficos_en.py
+def tr(s):
+    if not EN or s in EN: return EN.get(s, s)
+    if re.search("[a-zA-Z]", s) and not any(s.replace("\n", " ") in v.replace("\n", " ") for v in EN.values()): FALTA.add(s)
+    return s
 def ancho(s, e="caption"):
-    f, px, ls, _ = EST[e]
+    s = tr(s); f, px, ls, _ = EST[e]
     return f.getlength(s) / f.size * px + ls * px * len(s)
-def largo(s, px, ls=-.01): return LETRA.getlength(s) / 200 * px + ls * px * len(s)
+def largo(s, px, ls=-.01): s = tr(s); return LETRA.getlength(s) / 200 * px + ls * px * len(s)
 
 def partir(s, w, e="caption"):
-    out = []
+    s = tr(s); out = []
     for parrafo in s.split("\n"):
         l = ""
         for p in parrafo.split(" "):
@@ -63,7 +68,7 @@ class Lienzo:
     def d(s, d, c, **k): s.o.append(f'<path d="{d}" fill="{c}"' + "".join(f' {a.replace("_", "-")}="{v}"' for a, v in k.items()) + "/>")
     def trazo(s, d, w=2.6, c=T, **k): s.d(d, "none", stroke=c, stroke_width=w, stroke_linecap="round", stroke_linejoin="round", **k)
     def letra(s, x, y, txt, px, c=T, a="middle", extra=""):
-        s.o.append(f'<text x="{x:g}" y="{y:g}" text-anchor="{a}" fill="{c}" style="font:400 {px:g}px Bungee,sans-serif;letter-spacing:-.01em"{extra}>{escape(txt)}</text>')
+        s.o.append(f'<text x="{x:g}" y="{y:g}" text-anchor="{a}" fill="{c}" style="font:400 {px:g}px Bungee,sans-serif;letter-spacing:-.01em"{extra}>{escape(tr(txt))}</text>')
     def talla(s, x, y, txt, px, c, hondo=5, giro=0):
         """Letra pintada con su sombra tallada, hacia abajo y a la izquierda."""
         b = f' stroke="{T}" stroke-width="{px * .07:.1f}" stroke-linejoin="round"'
@@ -112,7 +117,7 @@ class Lienzo:
     # ---- piezas de un diagrama
     def t(s, x, y, txt, e="caption", c="g-t", a="start", w=None):
         """Texto; y es la línea base de la primera línea. Devuelve la base de la última."""
-        _, px, ls, lh = EST[e]; c = CLASE.get(c, c)
+        txt = tr(txt); _, px, ls, lh = EST[e]; c = CLASE.get(c, c)
         lineas = partir(txt, w, e) if w else txt.split("\n")
         for i, l in enumerate(lineas):
             if e in ("heading-xs", "etiqueta"): est = f'style="font:400 {px}px Bungee,sans-serif;letter-spacing:{ls}em"'
@@ -165,7 +170,7 @@ class Lienzo:
     # ---- marco y título
     def guarda(s, nombre, titulo, dibujo=None, color=AM, px=None):
         ancha = s.w > 500; m = 28 if ancha else 20; W = s.w + 2 * m; px = px or (46 if ancha else 30); r = 24 if ancha else 17
-        filas = titulo.split("\n"); alto = (74 if ancha else 0) + (len(filas) - 1) * px; arriba = [] ; g = Lienzo(s.w); cx = W / 2
+        filas = tr(titulo).split("\n"); alto = (74 if ancha else 0) + (len(filas) - 1) * px; arriba = [] ; g = Lienzo(s.w); cx = W / 2
         if ancha:
             l = max(largo(f, px) for f in filas); dw = 0 if not dibujo else 70 if dibujo == "letrero" else 74 if dibujo in CUADRADOS else 96; x0 = (W - l - dw - (14 if dw else 0)) / 2; cx = x0 + dw + (14 if dw else 0) + l / 2; y0 = 74
             if dibujo == "letrero": g.letrero(x0 + 34, 26, .74)
@@ -184,7 +189,7 @@ class Lienzo:
         f.d(f"M0 0H{W}V{H}H0Z", P); f.trazo(orilla(0, r), 4 if ancha else 3); f.trazo(orilla(6 if ancha else 5, r - 1), 1.3)
         for x, y, a in ((7, 7, 135), (W - 7, 7, 225), (W - 7, H - 7, 315), (7, H - 7, 45)):
             for i, c in ((-44, AZ), (-22, AM), (0, RO), (22, AM), (44, AZ)): f.petalo(x, y, a + i, r * .92, 3.6, c)
-        with open(os.path.join(RAIZ, "graficos", nombre + ".svg"), "w", encoding="utf8") as arch:
+        with open(os.path.join(RAIZ, SALE["carpeta"], nombre + ".svg"), "w", encoding="utf8") as arch:
             arch.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}">\n' + "\n".join(f.o + g.o) + f'\n<g transform="translate({m} {y1:g})">\n' + "\n".join(s.o) + "\n</g>\n</svg>\n")
 
 
@@ -192,59 +197,59 @@ class Lienzo:
 def cascada():
     g = Lienzo(840)
     g.par(0, 18, "Visión", "Liderazgo"); g.par(40, 56, "Objetivos de la compañía", "Liderazgo · cada trimestre")
-    fin = g.par(80, 94, "Outcome del trimestre", "PM, PD y EM, con Data & Analytics") + 12
+    fin = g.par(80, 94, "Resultado del trimestre", "PM, PD y EM, con Data y Analítica") + 12
     g.linea([(12, 28), (12, 50), (32, 50)]); g.linea([(52, 66), (52, 88), (72, 88)])
     g.franja(130, 152, 556, 136, AZC); g.franja(130, 392, 556, 136, AMC)
-    W = 112; X = [146, 282, 418, 554]; E = X[0] + W / 2; S = X[3] + W / 2; yd, yv, h = 204, 444, 66; cd, cv = yd + h / 2, yv + h / 2
-    g.par(X[1], 184, "Discovery", "D2 · Design", "etiqueta"); g.par(X[1], 424, "Delivery", "D3 · Develop", "etiqueta")
-    for x, (a, b) in zip(X, [("Discovery board", "por validar"), ("Design Brief", "apuestas"), ("Research", "evidencia"), ("Design Spec", "y RFC")]): g.nodo(x, yd, W, h, "d", a, b)
-    for x, (a, b) in zip(X, [("Delivery board", "por construir"), ("Delivery Planning", "plan"), ("Product Jam", "primera versión"), ("Dev Cycle", "construcción")]): g.nodo(x, yv, W, h, "v", a, b)
+    W = 120; X = [146, 282, 418, 554]; E = X[0] + W / 2; S = X[3] + W / 2; yd, yv, h = 204, 444, 66; cd, cv = yd + h / 2, yv + h / 2
+    g.par(X[1], 184, "Exploración", "D2 · Diseñar", "etiqueta"); g.par(X[1], 424, "Construcción", "D3 · Desarrollar", "etiqueta")
+    for x, (a, b) in zip(X, [("Tablero", "por validar"), ("Resumen de Diseño", "apuestas"), ("Investigación", "evidencia"), ("Especificación de Diseño", "y RFC")]): g.nodo(x, yd, W, h, "d", a, b)
+    for x, (a, b) in zip(X, [("Tablero", "por construir"), ("Planeación", "de la construcción"), ("Taller de Producto", "primera versión"), ("Ciclo de desarrollo", "construcción")]): g.nodo(x, yv, W, h, "v", a, b)
     for y in (cd, cv):
-        for x in X[:3]: g.linea([(x + W + 3, y), (x + W + 16, y)])
+        for x in X[:3]: g.linea([(x + W + 3, y), (x + W + 13, y)], r=0)
     # D1 y sus dos salidas
     g.linea([(92, 104), (92, 124), (50, 124), (50, 256)])
-    g.t(0, 276, "D1 · Discover", "etiqueta", "g-m"); g.nodo(4, 288, 100, 54, "o", "Opportunity Mapping")
-    g.linea([(104, 306), (118, 306), (118, cd), (X[0] - 8, cd)]); g.t(128, 317, "Alta incertidumbre", "fuerte")
+    g.t(0, 276, "D1 · Descubrir", "etiqueta", "g-m"); g.nodo(1, 288, 115, 54, "o", "Mapeo de Oportunidades")
+    g.linea([(118, 306), (125, 306), (125, cd), (X[0] - 8, cd)]); g.t(134, 317, "Alta incertidumbre", "fuerte")
     g.linea([(54, 347), (54, yv - 5)]); g.t(66, 366, "Baja\nincertidumbre", "fuerte")
-    g.nodo(4, yv, 100, h, "v", "Design Spec", "y RFC"); g.t(52, yv + h + 22, "D2 ligero", "etiqueta", "g-m", "middle")
-    g.linea([(107, cv), (X[0] - 8, cv)])
-    # Discovery entrega a Delivery
-    g.linea([(S, yd + h + 6), (S, 344), (E, 344), (E, yv - 5)], dash=True); g.sobre(440, 344, "Kick-off · solución validada")
+    g.nodo(1, yv, 115, h, "v", "Especificación", "y RFC"); g.t(52, yv + h + 22, "D2 ligero", "etiqueta", "g-m", "middle")
+    g.linea([(120, cv), (X[0] - 8, cv)])
+    # exploración entrega a construcción
+    g.linea([(S, yd + h + 6), (S, 344), (E, 344), (E, yv - 5)], dash=True); g.sobre(440, 344, "Arranque · solución validada")
     # D4, D5 y lo que regresa
     x4 = 706; c4 = x4 + 60
     g.linea([(X[3] + W + 3, cv), (x4 - 8, cv)])
-    g.nodo(x4, yv, 120, h, "n", "Release", "por pasos"); g.t(c4, yv + h + 22, "D4 · Deploy", "etiqueta", "g-m", "middle")
-    g.linea([(c4, yv - 4), (c4, yd + h + 9)])
-    g.nodo(x4, yd, 120, h, "o", "Medir y aprender", "Impact Report"); g.t(c4, yd - 10, "D5 · Deliver", "etiqueta", "g-m", "middle")
-    g.linea([(c4 + 22, 176), (c4 + 22, 88), (fin, 88)], dash=True); g.sobre((c4 + 22 + fin) / 2, 88, "Valida la estrategia")
-    g.linea([(c4 - 18, 176), (c4 - 18, 126), (E, 126), (E, yd - 5)], dash=True); g.sobre(470, 126, "Nuevos hallazgos")
+    g.nodo(x4, yv, 120, h, "n", "Lanzamiento", "por pasos"); g.t(c4, yv + h + 22, "D4 · Desplegar", "etiqueta", "g-m", "middle")
+    g.linea([(c4, yv - 4), (c4, yd + h + 17)])
+    g.nodo(x4, yd - 8, 120, h + 16, "o", "Medir y aprender", "Reporte de Impacto"); g.t(c4, yd - 18, "D5 · Demostrar", "etiqueta", "g-m", "middle")
+    g.linea([(c4 + 22, 170), (c4 + 22, 88), (fin, 88)], dash=True); g.sobre((c4 + 22 + fin) / 2, 88, "Valida la estrategia")
+    g.linea([(c4 - 18, 170), (c4 - 18, 126), (E, 126), (E, yd - 5)], dash=True); g.sobre(470, 126, "Nuevos hallazgos")
     g.linea([(x4 + 123, cd), (839, cd), (839, 560), (E, 560), (E, yv + h + 9)], dash=True); g.sobre(470, 560, "Mejora continua")
     g.baja(572); g.guarda("cascada", "La gran cascada", "cascada")
 
     g = Lienzo(350)
     g.par(0, 18, "Visión", "Liderazgo")
     g.t(34, 56, "Objetivos de la compañía", "heading-xs"); g.t(34, 75, "Liderazgo · cada trimestre", c="g-m")
-    g.t(68, 114, "Outcome del trimestre", "heading-xs"); g.t(68, 133, "PM, PD y EM, con Data & Analytics", c="g-m")
+    g.letra(68, 114, "Resultado del trimestre", 17.4, a="start"); g.t(68, 133, "PM, PD y EM, con Data y Analítica", c="g-m")
     g.linea([(12, 28), (12, 50), (28, 50)]); g.linea([(46, 84), (46, 108), (62, 108)])
     g.linea([(84, 143), (84, 160), (175, 160), (175, 176)])
-    g.t(175, 196, "D1 · Discover", "etiqueta", "g-m", "middle"); g.nodo(92, 206, 166, 44, "o", "Opportunity Mapping")
+    g.t(175, 196, "D1 · Descubrir", "etiqueta", "g-m", "middle"); g.nodo(92, 206, 166, 44, "o", "Mapeo de Oportunidades")
     g.linea([(86, 228), (76, 228), (76, 272)], punta=False); g.linea([(260, 228), (276, 228), (276, 272)], punta=False)
     g.t(76, 290, "Alta incertidumbre", "fuerte", a="middle"); g.t(276, 290, "Baja incertidumbre", "fuerte", a="middle")
-    g.linea([(76, 298), (76, 316)]); g.linea([(276, 298), (276, 573)])
-    g.franja(0, 320, 168, 334, AZC); g.t(14, 346, "Discovery", "heading-xs"); g.t(14, 364, "D2 · Design", "etiqueta", "g-m")
-    for i, (a, b) in enumerate([("Discovery board", "por validar"), ("Design Brief", "apuestas"), ("Research", "evidencia"), ("Design Spec y RFC", "solución")]):
-        y = 376 + i * 68; g.nodo(14, y, 142, 48, "d", a, b)
+    g.linea([(76, 298), (76, 316)]); g.linea([(276, 298), (276, 565)])
+    g.franja(0, 320, 168, 334, AZC); g.t(14, 346, "Exploración", "heading-xs"); g.t(14, 364, "D2 · Diseñar", "etiqueta", "g-m")
+    for i, (a, b) in enumerate([("Tablero", "por validar"), ("Resumen de Diseño", "apuestas"), ("Investigación", "evidencia"), ("Especificación", "y RFC")]):
+        y = 376 + i * 68; g.nodo(11, y, 146, 48, "d", a, b)
         if i: g.linea([(84, y - 13), (84, y - 4)], r=4)
-    g.nodo(204, 580, 142, 48, "v", "Design Spec y RFC", "D2 ligero")
-    g.linea([(84, 656), (84, 694), (175, 694), (175, 720)]); g.linea([(276, 635), (276, 694), (175, 694)], punta=False); g.sobre(175, 672, "Kick-off")
-    g.franja(0, 726, 350, 196, AMC); g.par(14, 754, "Delivery", "D3 · Develop", "etiqueta")
-    D = [("Delivery board", "por construir"), ("Delivery Planning", "plan"), ("Product Jam", "primera versión"), ("Dev Cycle", "construcción")]
+    g.nodo(202, 572, 146, 60, "v", "Especificación y RFC", "D2 ligero")
+    g.linea([(84, 656), (84, 694), (175, 694), (175, 720)]); g.linea([(276, 640), (276, 694), (175, 694)], punta=False); g.sobre(175, 672, "Arranque")
+    g.franja(0, 726, 350, 196, AMC); g.par(14, 754, "Construcción", "D3 · Desarrollar", "etiqueta")
+    D = [("Tablero", "por construir"), ("Planeación", "de la construcción"), ("Taller de Producto", "primera versión"), ("Ciclo de desarrollo", "construcción")]
     for (x, y), (a, b) in zip([(16, 768), (194, 768), (16, 850), (194, 850)], D): g.nodo(x, y, 144, 52, "v", a, b)
     g.linea([(163, 794), (184, 794)]); g.linea([(266, 827), (266, 836), (88, 836), (88, 846)], r=4); g.linea([(163, 876), (184, 876)])
-    g.linea([(175, 926), (175, 942)]); g.nodo(92, 948, 166, 50, "n", "Release por pasos", "D4 · Deploy"); g.linea([(175, 1005), (175, 1022)])
-    g.nodo(92, 1028, 166, 50, "o", "Medir y aprender", "D5 · Deliver"); g.linea([(175, 1085), (175, 1102)], dash=True)
+    g.linea([(175, 926), (175, 942)]); g.nodo(92, 948, 166, 50, "n", "Lanzamiento por pasos", "D4 · Desplegar"); g.linea([(175, 1005), (175, 1022)])
+    g.nodo(92, 1028, 166, 50, "o", "Medir y aprender", "D5 · Demostrar"); g.linea([(175, 1085), (175, 1102)], dash=True)
     g.t(175, 1122, "Lo aprendido regresa", "fuerte", "r", "middle")
-    for i, (a, b) in enumerate([("Al Outcome", "valida la estrategia"), ("A Discovery", "nuevos hallazgos"), ("A Delivery", "mejora continua")]): g.nodo(i * 120, 1136, 110, 64, "x", a, b)
+    for i, (a, b) in enumerate([("Al resultado", "valida la estrategia"), ("A explorar", "nuevos hallazgos"), ("A construir", "mejora continua")]): g.nodo(i * 120, 1136, 110, 64, "x", a, b)
     g.guarda("cascada-vertical", "La gran cascada", "cascada")
 
 
@@ -253,34 +258,34 @@ def cadencia():
     def ciclo(g, x, y, sp, cd, n):
         xc = x + sp + 14
         g.t(x, y + 18, f"Ciclo {n}", "heading-xs")
-        g.rayo(x + 6, y + 39); g.t(x + 18, y + 44, "Sprint · 3 semanas", c="g-m"); g.t(xc - 2, y + 44, "Cooldown", c="g-m")
+        g.rayo(x + 6, y + 39); g.t(x + 18, y + 44, "Sprint · 3 semanas", c="g-m"); g.t(xc - 2, y + 44, "Cierre", c="g-m")
         yy = y + 84
-        for tit, tipo, a, b in (("Discovery", "d", "Validar qué construir", "Insights"), ("Delivery", "v", "Construir bien", "Deuda técnica"), ("Todo el equipo", "n", "Standup diario", "+ 2 retros")):
+        for tit, tipo, a, b in (("Exploración", "d", "Validar qué construir", "Aprendizajes"), ("Construcción", "v", "Construir bien", "Deuda técnica"), ("Todo el equipo", "n", "Junta diaria", "+ 2 retros")):
             if n == 1: g.t(x, yy - 9, tit, "etiqueta", "g-m")
             g.nodo(x + 4, yy, sp - 4, 48, tipo, a); g.nodo(xc, yy, cd, 48, "e" if tipo == "d" else "n", b); yy += 86
         return yy - 34
     g = Lienzo(840)
-    for n in (1, 2, 3): fin = ciclo(g, (n - 1) * 286, 0, 176, 78, n)
-    x2, x3 = 286 + 190 + 39, 572 + 16
+    for n in (1, 2, 3): fin = ciclo(g, (n - 1) * 286, 0, 154, 100, n)
+    x2, x3 = 286 + 168 + 50, 572 + 16
     for x in (277, 563): g.raya(x, 4, x, fin + 2)
-    g.linea([(x2, fin + 34), (x2, fin + 10)]); g.t(x2 + 38, fin + 54, "Opportunity Mapping", "fuerte", a="end"); g.t(x2 + 38, fin + 72, "del siguiente trimestre", c="g-m", a="end")
-    g.linea([(x3, fin + 34), (x3, fin + 10)]); g.t(576, fin + 54, "Checkpoint", "fuerte"); g.t(576, fin + 72, "¿Las apuestas siguen siendo válidas?", c="g-m", w=262)
+    g.linea([(x2, fin + 34), (x2, fin + 10)]); g.t(x2 + 38, fin + 54, "Mapeo de Oportunidades", "fuerte", a="end"); g.t(x2 + 38, fin + 72, "del siguiente trimestre", c="g-m", a="end")
+    g.linea([(x3, fin + 34), (x3, fin + 10)]); g.t(576, fin + 54, "Punto de control", "fuerte"); g.t(576, fin + 72, "¿Las apuestas siguen siendo válidas?", c="g-m", w=262)
     g.copo(794, 11); g.copo(222, 11); g.copo(508, 11); g.guarda("cadencia", "Ciclos del trimestre")
-    g = Lienzo(350); y = ciclo(g, 0, 0, 252, 84, 1) + 34; g.copo(308, 11)
+    g = Lienzo(350); y = ciclo(g, 0, 0, 236, 100, 1) + 34; g.copo(300, 11)
     for n in (2, 3):
-        g.t(0, y + 18, f"Ciclo {n}", "heading-xs"); g.nodo(4, y + 32, 248, 40, "n", "Sprint"); g.nodo(266, y + 32, 84, 40, "e", "Cooldown")
-        if n == 2: g.linea([(308, y + 102), (308, y + 82)]); g.t(350, y + 122, "Opportunity Mapping", "fuerte", a="end"); g.t(350, y + 140, "del siguiente trimestre", c="g-m", a="end")
-        else: g.linea([(18, y + 102), (18, y + 82)]); g.t(0, y + 122, "Checkpoint", "fuerte"); g.t(0, y + 140, "¿Las apuestas siguen siendo válidas?", c="g-m")
+        g.t(0, y + 18, f"Ciclo {n}", "heading-xs"); g.nodo(4, y + 32, 232, 40, "n", "Sprint"); g.nodo(250, y + 32, 100, 40, "e", "Cierre")
+        if n == 2: g.linea([(308, y + 102), (308, y + 82)]); g.t(350, y + 122, "Mapeo de Oportunidades", "fuerte", a="end"); g.t(350, y + 140, "del siguiente trimestre", c="g-m", a="end")
+        else: g.linea([(18, y + 102), (18, y + 82)]); g.t(0, y + 122, "Punto de control", "fuerte"); g.t(0, y + 140, "¿Las apuestas siguen siendo válidas?", c="g-m")
         y += 170
     g.guarda("cadencia-vertical", "Ciclos del\ntrimestre")
 
 
 # ------------------------------------------------------------ 3 · Anatomía del árbol
-NIV = [("North Star Metric", "Es contexto, no un nivel del árbol. Mide a toda la compañía y confirma tarde.", "brujula"),
-       ("Outcome", "Cambio de comportamiento que Producto se compromete a mover. Uno por trimestre.", "objetivo"),
-       ("Oportunidades", "Problemas del usuario que, si se resuelven, mueven el Outcome.", "sirena"),
-       ("Soluciones", "Mínimo dos por oportunidad. En azul van a Discovery; en ámbar, a Delivery.", "foco"),
-       ("Experimentos", "La prueba más chica que valida una solución de Discovery. Uno a la vez.", "matraz")]
+NIV = [("Métrica Norte", "Es contexto, no un nivel del árbol. Mide a toda la compañía y confirma tarde.", "brujula"),
+       ("Resultado", "Cambio de comportamiento que Producto se compromete a mover. Uno por trimestre.", "objetivo"),
+       ("Oportunidades", "Problemas del usuario que, si se resuelven, mueven el resultado.", "sirena"),
+       ("Soluciones", "Mínimo dos por oportunidad. En azul van a exploración; en ámbar, a construcción.", "foco"),
+       ("Experimentos", "La prueba más chica que valida una solución en exploración. Uno a la vez.", "matraz")]
 SOL = [("d", "A", "a probar"), ("x", "B", "no elegida"), ("v", "C", "a construir"), ("x", "D", "no elegida"), ("d", "E", "a probar"), ("x", "F", "no elegida")]
 def dib(g, n, x, y, alto):
     """Un dibujo por su alto, centrado en x."""
@@ -292,12 +297,12 @@ def anatomia():
     for i, (a, b, d) in enumerate(NIV):
         y = i * H
         if i: g.raya(0, y, 840, y)
-        dib(g, d, 30, y + 12, 44); g.t(66, y + 41, a, "heading-xs", w=170) if i else (g.t(66, y + 31, "North Star\nMetric", "heading-xs"))
+        dib(g, d, 30, y + 12, 44); g.t(66, y + 41, a, "heading-xs", w=170) if i else (g.t(66, y + 31, "Métrica\nNorte", "heading-xs"))
         g.t(0, y + 74, b, c="g-m", w=236 if i < 4 else 222)
     n = lambda i: i * H + 34
     g.nodo(469, n(0), 152, 54, "v", "Cuentas activas", "indicador rezagado")
     g.linea([(545, n(1) - 4), (545, n(0) + 62)], dash=True)
-    g.nodo(469, n(1), 152, 54, "o", "Outcome", "indicador adelantado")
+    g.nodo(469, n(1), 152, 54, "o", "Resultado", "indicador adelantado")
     O = [350, 546, 742]; g.rama([545] + O[:1] + [545] + O[2:], n(1) + 58, n(2)); O[1] = 545
     for i, x in enumerate(O): g.nodo(x - 68, n(2), 136, 54, "q", f"Oportunidad {i + 1}", "+ hipótesis causal")
     for i, x in enumerate(O):
@@ -311,7 +316,7 @@ def anatomia():
     for i, (a, b, d) in enumerate(NIV):
         if i: g.raya(0, y, 350, y)
         dib(g, d, 28, y + 10, 40); g.t(62, y + 36, a, "heading-xs"); f = g.t(0, y + 70, b, c="g-m", w=345); Y.append(f + 22); y = f + 22 + (114 if i == 3 else 54) + 24
-    g.nodo(99, Y[0], 152, 54, "v", "Cuentas activas", "indicador rezagado"); g.nodo(99, Y[1], 152, 54, "o", "Outcome", "indicador adelantado")
+    g.nodo(99, Y[0], 152, 54, "v", "Cuentas activas", "indicador rezagado"); g.nodo(99, Y[1], 152, 54, "o", "Resultado", "indicador adelantado")
     for i, x in enumerate((86, 264)): g.nodo(x - 76, Y[2], 152, 54, "q", f"Oportunidad {i + 1}", "+ hipótesis causal")
     for i in range(4): t, l, e = SOL[i]; g.nodo((10, 188)[i // 2], Y[3] + i % 2 * 64, 152, 50, t, "Solución " + l, e)      # cada columna es una oportunidad
     g.nodo(4, Y[4], 124, 54, "e", "Experimento 1", "hipótesis y meta")
@@ -325,12 +330,12 @@ def solicitud():
     def col(g, x, w, y, tit, tipo, L, abajo, color, ver, det):
         c = x + w / 2; n = (w - 32) / 3; X = [x + 4 + n / 2 + i * (n + 14) for i in range(3)]; H = 118
         (g.tache if tipo == "x" else g.palomita)(x + 14, y + 13, 1.05); g.t(x + 36, y + 20, tit, "heading-xs")
-        g.nodo(c - 82, y + 42, 164, 40, "o", "Outcome del trimestre"); g.rama([c] + X, y + 86, y + 122)
+        g.nodo(c - 98, y + 42, 196, 40, "o", "Resultado del trimestre"); g.rama([c] + X, y + 86, y + 122)
         for q, (a, b) in zip(X, L):
             g.nodo(q - n / 2, y + 122, n, H, tipo, a, b); g.linea([(q, y + 126 + H), (q, y + 146 + H)])
             g.t(q, y + 168 + H, abajo, "heading-xs" if tipo == "x" else "fuerte", "r" if tipo == "x" else "g-t", "middle")
         yy = y + 188 + H; g.tabla(x + 4, yy, w - 4, 88, color); g.t(x + 20, yy + 27, "¿Qué experimento lo valida?"); g.t(x + 20, yy + 47, ver, "fuerte"); g.t(x + 20, yy + 67, det)
-    A = ("Solicitudes de feature", "x", L, "¿?", ROC, "No se puede definir.", "No hay problema ni hipótesis que probar.")
+    A = ("Solicitudes", "x", L, "¿?", ROC, "No se puede definir.", "No hay problema ni hipótesis que probar.")
     Z = ("Problemas del usuario", "q", R, "Soluciones", AZC, "Se define fácil.", "Hay un problema y una hipótesis causal.")
     g = Lienzo(840); col(g, 0, 404, 0, *A); col(g, 436, 404, 0, *Z); g.raya(421, 4, 421, 392); g.guarda("solicitud-o-problema", "¿Qué es una oportunidad?", px=42)
     g = Lienzo(350); col(g, 0, 350, 0, *A); g.raya(4, 418, 346, 418); col(g, 0, 350, 444, *Z); g.guarda("solicitud-o-problema-vertical", "¿Qué es una\noportunidad?")
@@ -338,10 +343,10 @@ def solicitud():
 
 # ------------------------------------------------------------ 5 · Los pasos de la sesión
 def pasos():
-    PRE = [("PM define el Outcome", "con Liderazgo"), ("Cada rol prepara", "sus oportunidades, con evidencia")]
-    SES = [("PM presenta el Outcome", "Solo se hacen preguntas para aclararlo."), ("El equipo mapea oportunidades", "Sin filtro inicial: se trata de abrir el espacio."),
-           ("PM prioriza las oportunidades", "Por su impacto en el Outcome y su evidencia."), ("El equipo propone soluciones", "Mínimo dos por oportunidad."),
-           ("PM define la bifurcación", "Alta incertidumbre, a Discovery. Baja, a Delivery.")]
+    PRE = [("PM define el resultado", "con Liderazgo"), ("Cada rol prepara", "sus oportunidades, con evidencia")]
+    SES = [("PM presenta el resultado", "Solo se hacen preguntas para aclararlo."), ("El equipo mapea oportunidades", "Sin filtro inicial: se trata de abrir el espacio."),
+           ("PM prioriza las oportunidades", "Por su impacto en el resultado y su evidencia."), ("El equipo propone soluciones", "Mínimo dos por oportunidad."),
+           ("PM define la bifurcación", "Alta incertidumbre, a exploración. Baja, a construcción.")]
     POS = [("El árbol del trimestre", ""), ("La lista de iniciativas", ""), ("Un resumen de las apuestas", "para todo el equipo")]
     def lista(g, x, y, w, L):
         for a, b in L:
@@ -371,8 +376,8 @@ def pasos():
 
 
 # ------------------------------------------------------------ 6 · La Bifurcación
-RUTAS = [("Lanzar para aprender", "Versión chica, grupo chico, umbral y fecha de cierre.", "matraz", AZC, AM, RO), ("Discovery completo", "Brief, research y Design Spec antes de construir.", "lupa", AZ, AM, RO),
-         ("Directo", "Se hace, se anota y se audita una muestra.", "cohete", AMC, AM, RO), ("D2 ligero", "RFC y Design Spec aprobados en el Kick-off.", "herramientas", AM, "#f6dfae", AZ)]
+RUTAS = [("Lanzar para aprender", "Versión chica, grupo chico, umbral y fecha de cierre.", "matraz", AZC, AM, RO), ("Exploración completa", "Resumen, investigación y especificación antes de construir.", "lupa", AZ, AM, RO),
+         ("Directo", "Se hace, se anota y se audita una muestra.", "cohete", AMC, AM, RO), ("D2 ligero", "RFC y Especificación de Diseño aprobados en el arranque.", "herramientas", AM, "#f6dfae", AZ)]
 def rutas():
     """Qué tanto sabemos contra qué pasa si nos equivocamos: cuatro rutas en dos carriles."""
     def celda(g, x, y, w, h, i, px, dw):
@@ -389,7 +394,7 @@ def rutas():
         g.trazo(f"M{x0} {y1}Q{x0 - 1.5} {(y0 + y1) / 2} {x0} {y0}M{x0 - 7} {y0 + 10}L{x0} {y0}L{x0 + 7} {y0 + 10}", 4)
         g.trazo(f"M{x0} {y1}Q{(x0 + x1) / 2} {y1 + 1.5} {x1} {y1}M{x1 - 10} {y1 - 7}L{x1} {y1}L{x1 - 10} {y1 + 7}", 4)
     def vertical(g, x, y, px): g.o.append(f'<g transform="translate({x} {y:g}) rotate(-90)">'); g.letra(0, 0, "Incertidumbre", px); g.o.append("</g>")
-    no = "No mueve el Outcome o no hay evidencia."
+    no = "No mueve el resultado o no hay evidencia."
     g = Lienzo(840); x, y, w, h, s = 220, 28, 290, 204, 22
     for i in range(4): celda(g, x + i % 2 * (w + s), y + i // 2 * (h + s), w, h, i, 20, 132)
     for i, t in enumerate(("Fácil de arreglar", "Cuesta caro")): g.letra(x + i * (w + s) + w / 2, y - 12, t, 14.5)
@@ -404,7 +409,7 @@ def rutas():
     g.guarda("rutas-vertical", "La Bifurcación", "letrero")
 
 
-# ------------------------------------------------------------ 7 · El marco, Fiel y Ephemeris
+# ------------------------------------------------------------ 7 · El sistema, Fiel y Ephemeris
 def pinza():
     Q = [("Cabeza, Tripa y Corazón", "Cómo se decide y quién vota.", AM), ("Fiel", "Qué se decidió, quién y por qué.", AZ), ("Ephemeris", "Qué pasó, junto a lo que se había planeado.", RO)]
     F = ["el plan y el voto", "el contexto para todos"]
@@ -428,11 +433,11 @@ def pinza():
 def ejemplo():
     OUT = "Del 40 % al 60 % de administradores nuevos generan su primer reporte en 14 días"
     R = [dict(op="Activación incompleta", de="El administrador nuevo no termina de configurar sin ayuda.", sub=[("Pasos poco claros", None), ("Se bloquea en la estructura", "sin soluciones aún")],
-              sol=[("v", "Checklist de onboarding"), ("d", "Guía interactiva")], exp=[None, "70 % de quienes la ven completan el paso (hoy, 55 %)"]),
+              sol=[("v", "Lista de primeros pasos"), ("d", "Guía interactiva")], exp=[None, "70 % de quienes la ven completan el paso (hoy, 55 %)"]),
          dict(op="Desconfianza en los datos", de="No entiende cómo se calcula su reporte de cobro.", sub=[("Pendiente vs. vencido", None), ("La gráfica engaña", "sin soluciones aún")],
-              sol=[("v", "Tooltips en cada campo"), ("v", "“¿Cómo se calcula esto?”")], exp=[None, None]),
+              sol=[("v", "Globos de ayuda en cada campo"), ("v", "“¿Cómo se calcula esto?”")], exp=[None, None]),
          dict(op="Baja adopción de módulos", de="Lleva más de 6 meses y no usa módulos que le ahorrarían tiempo.", sub=None,
-              sol=[("d", "Campaña de re-engagement"), ("d", "Feature highlights")], exp=["30 % abre el módulo en una semana", "25 % hace clic en 7 días"])]
+              sol=[("d", "Campaña de reactivación"), ("d", "Avisos de funciones")], exp=["30 % abre el módulo en una semana", "25 % hace clic en 7 días"])]
     alto = lambda a, b, w: (len(partir(a, w - 10, "fuerte")) + (len(partir(b, w - 10)) if b else 0)) * 18 + 16
     lado = lambda w: (w - 18) / 2
     def medidas(L, w):
@@ -456,10 +461,10 @@ def ejemplo():
                 g.linea([(q, y0 + 1), (q, y - 4)]); g.tabla(q - m / 2, y, m, A["exp"], AZC); n = len(partir(e, m - 10)); g.t(q, y + (A["exp"] - n * 18) / 2 + 13.6, e, a="middle", w=m - 10)
         return y + (A["exp"] + 4 if any(r["exp"]) else 14 - S)
     g = Lienzo(840); w = 268
-    g.nodo(220, 0, 400, 66, "o", "Outcome del Q2 2026", OUT); g.rama([420, 2 + w / 2, 420, 840 - w / 2 + 2], 70, 110)
+    g.nodo(220, 0, 400, 66, "o", "Resultado del Q2 2026", OUT); g.rama([420, 2 + w / 2, 420, 840 - w / 2 + 2], 70, 110)
     for i, r in enumerate(R): bloque(g, i * 286, 110, w, r, medidas(R, w))
     g.guarda("ejemplo-del-arbol", "Activación en 14 días", "objetivo", px=42)
-    g = Lienzo(350); g.nodo(4, 0, 346, 68, "o", "Outcome del Q2 2026", OUT); y = 72
+    g = Lienzo(350); g.nodo(4, 0, 346, 68, "o", "Resultado del Q2 2026", OUT); y = 72
     for i, r in enumerate(R):
         if i: g.raya(4, y + 20, 346, y + 20); y += 40
         else: g.linea([(177, 73), (177, 94)]); y = 100
@@ -470,12 +475,12 @@ def ejemplo():
 # ------------------------------------------------------------ 9 · La célula fractal
 def celula():
     DIS = ["Producto", "Diseño", "Ingeniería"]
-    CEL = [("Célula A", "mueve el Outcome 1"), ("Célula B", "mueve el Outcome 2"), ("Otra célula", "mismo sistema, otro Outcome")]
+    CEL = [("Célula A", "mueve el resultado 1"), ("Célula B", "mueve el resultado 2"), ("Otra célula", "mismo sistema, otro resultado")]
     def dibuja(W, ancha, nombre, titulo):
         g = Lienzo(W); gap = 12 if ancha else 8; izq = 230 if ancha else 10
         n = (W - izq - (12 if ancha else 10) - 2 * gap) / 3; X = [izq + i * (n + gap) for i in range(3)]
         g.tabla(4, 0, W - 4, 116, AMC); g.t(20, 32, "Lo que comparten todas", "heading-xs"); m = (W - 40 - 14) / 2
-        for i, (a, b, t) in enumerate([("Evidencia", "lo que sabemos", "d"), ("Estrategia", "NSM y Outcomes", "v")]): g.nodo(22 + i * (m + 14), 48, m, 50, t, a, b)
+        for i, (a, b, t) in enumerate([("Evidencia", "lo que sabemos", "d"), ("Estrategia", "NSM y resultados", "v")]): g.nodo(22 + i * (m + 14), 48, m, 50, t, a, b)
         g.linea([(W / 2, 122), (W / 2, 143)])
         y0 = 150; alto = 84 if ancha else 118; paso = alto + 16; fin = y0 + 3 * paso - 16
         for x, d in zip(X, DIS):                                 # los gremios cruzan las células
@@ -488,7 +493,7 @@ def celula():
             else: g.trazo(f"M3 {y + 1:g}L{W - 3} {y:g}L{W - 2} {y + alto - 1:g}L2 {y + alto:g}Z", 2.4)
             c = "g-m" if otra else "g-t"
             if ancha: g.t(18, y + 38, a, "heading-xs", c); g.t(18, y + 60, b, c="g-m")
-            else: g.o.append(f'<rect x="5" y="{y + 4:g}" width="{W - 10}" height="40" fill="{P}"/>'); g.t(12, y + 30, a, "heading-xs", c); g.t(W - 10, y + 30, b if not otra else "otro Outcome", c="g-m", a="end")
+            else: g.o.append(f'<rect x="5" y="{y + 4:g}" width="{W - 10}" height="40" fill="{P}"/>'); g.t(12, y + 30, a, "heading-xs", c); g.t(W - 10, y + 30, b if not otra else "otro resultado", c="g-m", a="end")
             for x, d in zip(X, DIS):
                 yy = y + (alto - 48) / 2 if ancha else y + 56; q = 12 if ancha else 6
                 if otra: g.punteada(x + q, yy, n - 2 * q, 48)
@@ -499,7 +504,7 @@ def celula():
 
 # ------------------------------------------------------------ 10 · La jerarquía de métricas
 def jerarquia():
-    N = [("v", "North Star Metric", "resultado de negocio", "brujula"), ("o", "Outcome del trimestre", "comportamiento del usuario", "objetivo")]
+    N = [("v", "Métrica Norte", "resultado de negocio", "brujula"), ("o", "Resultado del trimestre", "comportamiento del usuario", "objetivo")]
     def dibuja(W, w, xs, h, nombre, titulo):
         g = Lienzo(W); c = W / 2
         for i, (t, a, b, d) in enumerate(N):
@@ -513,12 +518,12 @@ def jerarquia():
 
 
 # ------------------------------------------------------------ 11 · El ciclo de las 5Ds
-CINCO = [("D1", "Discover", "el problema, con evidencia", "lupa", AZC), ("D2", "Design", "las apuestas y la solución", "foco", AZ), ("D3", "Develop", "construir con poco riesgo", "herramientas", AMC),
-         ("D4", "Deploy", "lanzar por pasos", "cohete", AM), ("D5", "Deliver", "medir qué cambió", "objetivo", RO)]
+CINCO = [("D1", "Descubrir", "el problema, con evidencia", "lupa", AZC), ("D2", "Diseñar", "las apuestas y la solución", "foco", AZ), ("D3", "Desarrollar", "construir con poco riesgo", "herramientas", AMC),
+         ("D4", "Desplegar", "lanzar por pasos", "cohete", AM), ("D5", "Demostrar", "medir qué cambió", "objetivo", RO)]
 def ciclo5():
     g = Lienzo(840); w = 144
     for i, (n, a, b, d, c) in enumerate(CINCO):
-        x = 6 + i * 173; g.tabla(x, 0, w, 176, c, 6, 2.5); g.talla(x + 32, 38, n, 24, B, 3); dib(g, d, x + w / 2, 46, 58); g.t(x + w / 2, 130, a, "heading-xs", a="middle"); g.t(x + w / 2, 150, b, a="middle", w=w - 14)
+        x = 6 + i * 173; g.tabla(x, 0, w, 176, c, 6, 2.5); g.talla(x + 32, 38, n, 24, B, 3); dib(g, d, x + w / 2, 46, 58); g.letra(x + w / 2, 130, a, 17); g.t(x + w / 2, 150, b, a="middle", w=w - 14)
         if i < 4: g.linea([(x + w + 4, 88), (x + 164, 88)])
     x0, x4 = 6 + w / 2, 6 + 4 * 173 + w / 2
     g.linea([(x4, 188), (x4, 216), (x0, 216), (x0, 190)], dash=True); g.sobre(420, 216, "lo aprendido regresa"); g.baja(228); g.guarda("ciclo-5ds", "El ciclo de las 5Ds")
@@ -531,12 +536,12 @@ def ciclo5():
 
 # ------------------------------------------------------------ 12 · Evidencia y las 5D
 def evidencia():
-    D = [("D1 · Discover", "el problema"), ("D2 · Design", "la solución"), ("D5 · Deliver", "lo que cambió")]
-    g = Lienzo(840); g.nodo(220, 0, 400, 76, "d", "Motor de Evidencia", "research continuo"); g.dibujo("lupa", 92, -6, 112); g.rama([420, 190, 420, 650], 81, 150)
+    D = [("D1 · Descubrir", "el problema"), ("D2 · Diseñar", "la solución"), ("D5 · Demostrar", "lo que cambió")]
+    g = Lienzo(840); g.nodo(220, 0, 400, 76, "d", "Motor de Evidencia", "investigación continua"); g.dibujo("lupa", 92, -6, 112); g.rama([420, 190, 420, 650], 81, 150)
     for x, (a, b) in zip((190, 420, 650), D): g.nodo(x - 92, 150, 184, 66, "e", a, b)
     g.guarda("evidencia-y-fases", "Evidencia todo el tiempo", px=40)
-    g = Lienzo(350); g.nodo(4, 0, 344, 66, "d", "Motor de Evidencia", "research continuo"); g.rama([175, 58, 175, 292], 71, 134)
-    for x, (a, b) in zip((58, 175, 292), D): g.nodo(x - 54, 134, 106, 84, "e", a, b)
+    g = Lienzo(350); g.nodo(4, 0, 344, 66, "d", "Motor de Evidencia", "investigación continua"); g.rama([175, 58, 175, 292], 71, 134)
+    for x, (a, b) in zip((58, 175, 292), D): g.nodo(x - 54, 134, 106, 84, "e", a.replace(" · ", "\n"), b)
     g.guarda("evidencia-y-fases-vertical", "Evidencia\ntodo el tiempo", "lupa")
 
 
@@ -546,17 +551,17 @@ def tipos():
     def hoja(g, x, y, w, a, b, c, d, col): g.tabla(x, y, w, 176, col, 7, 2.5); dib(g, d, x + w / 2, y + 14, 66); g.t(x + w / 2, y + 108, a, "heading-xs", a="middle"); g.t(x + w / 2, y + 130, b, a="middle"); g.t(x + w / 2, y + 152, c, "fuerte", a="middle")
     g = Lienzo(840); g.nodo(280, 0, 280, 54, "n", "¿Qué necesito saber?"); g.rama([420, 212, 628], 59, 118)
     for x, q in zip((52, 468), R): hoja(g, x, 118, 320, *q)
-    g.guarda("tipos-de-research", "Dos tipos de research")
+    g.guarda("tipos-de-research", "Dos tipos de investigación")
     g = Lienzo(350); g.nodo(65, 0, 220, 50, "n", "¿Qué necesito saber?"); g.linea([(175, 55), (175, 76)])
     for i, q in enumerate(R): hoja(g, 24, 82 + i * 200, 306, *q)
-    g.guarda("tipos-de-research-vertical", "Dos tipos\nde research")
+    g.guarda("tipos-de-research-vertical", "Dos tipos de\ninvestigación")
 
 
-# ------------------------------------------------------------ 14 · De datos a insights
+# ------------------------------------------------------------ 14 · De datos a aprendizajes
 def piramide():
-    Q = [("Insights", "implicación que permite decidir", RO), ("Hallazgos", "patrones con N≥3", AM), ("Datos", "observaciones crudas: citas, métricas", AZ)]
+    Q = [("Aprendizajes", "implicación que permite decidir", RO), ("Hallazgos", "patrones con N≥3", AM), ("Datos", "observaciones crudas: citas, métricas", AZ)]
     def dibuja(W, cx, base, alto, nombre, titulo, lado):
-        g = Lienzo(W); n = 3; tope = base * .3
+        g = Lienzo(W); n = 3; tope = base * (.36 if lado else .54)
         for i, (a, b, c) in enumerate(Q):
             y = i * (alto + 14); f = lambda q: tope + (base - tope) * q / (3 * alto + 28); w0, w1 = f(y), f(y + alto)
             d = f"M{cx - w0 / 2:g} {y}H{cx + w0 / 2:g}L{cx + w1 / 2:g} {y + alto}H{cx - w1 / 2:g}Z"
@@ -565,9 +570,9 @@ def piramide():
             if lado: g.trazo(f"M{cx + (w0 + w1) / 4 + 8:g} {y + alto / 2}H{lado - 12}", 2, M, stroke_dasharray="1 6"); g.t(lado, y + alto / 2 + 5, b, "fuerte")
             else: g.t(cx, m + 9, b, a="middle", w=(w0 + w1) / 2 - 26)
         return g, nombre, titulo
-    g, n, t = dibuja(840, 270, 480, 82, "datos-a-insights", "De datos a insights", 560)
+    g, n, t = dibuja(840, 270, 480, 82, "datos-a-insights", "De datos a aprendizajes", 560)
     g.guarda(n, t)
-    g, n, t = dibuja(350, 178, 334, 104, "datos-a-insights-vertical", "De datos\na insights", 0); g.guarda(n, t)
+    g, n, t = dibuja(350, 178, 334, 104, "datos-a-insights-vertical", "De datos a\naprendizajes", 0); g.guarda(n, t)
 
 
 # ------------------------------------------------------------ 15 · Growth y Data, y la voz del cliente
@@ -588,13 +593,13 @@ def fila(nombre, titulo, pasos, alimenta=False):
         y += 62 + q
     g.guarda(nombre + "-vertical", titulo.replace(" al ", "\nal ").replace(" del ", "\ndel "))
 def disciplinas():
-    fila("metrica-al-arbol", "De la métrica al árbol", [("v", "NSM", None), ("o", "Outcome del trimestre", None), ("e", "Métricas y experimentos", None), ("d", "Impact Report", None), ("q", "Árbol de oportunidades", None)], alimenta=True)
+    fila("metrica-al-arbol", "De la métrica al árbol", [("v", "NSM", None), ("o", "Resultado del trimestre", None), ("e", "Métricas y experimentos", None), ("d", "Reporte de Impacto", None), ("q", "Árbol de oportunidades", None)], alimenta=True)
     fila("voz-del-cliente", "La voz del cliente", [("n", "Tickets y conversaciones", None), ("q", "Categorización etnográfica", None), ("e", "Evidencia cualitativa", None), ("d", "Motor de Evidencia", None)])
 
 
-# ------------------------------------------------------------ 16 · Las plantillas de research
+# ------------------------------------------------------------ 16 · Las plantillas de investigación
 def papeles():
-    H = [("e", "Research Brief", "uno por test individual"), ("e", "Estrategia de Análisis", "cómo se procesa el dato"), ("o", "Reporte de Hallazgos", "se anexa al Initiative Spec")]
+    H = [("e", "Ficha de Prueba", "una por cada prueba"), ("e", "Estrategia de Análisis", "cómo se procesa el dato"), ("o", "Reporte de Hallazgos", "se anexa a la iniciativa")]
     g = Lienzo(840); g.nodo(250, 0, 340, 66, "d", "Plan de Investigación", "documento padre, por iniciativa"); X = [142, 420, 698]; g.rama([420] + X, 71, 130)
     for x, (t, a, b) in zip(X, H): g.nodo(x - 118, 130, 236, 64, t, a, b)
     g.linea([(142, 199), (142, 226)]); g.nodo(24, 232, 236, 64, "n", "Notas de Sesión", "una por sesión moderada"); g.guarda("plantillas-de-research", "Un plan y sus anexos")
@@ -607,4 +612,4 @@ if __name__ == "__main__":
     for f in (cascada, cadencia, anatomia, solicitud, pasos, rutas, pinza, ejemplo, celula, jerarquia, ciclo5, evidencia, tipos, piramide, disciplinas, papeles): f()
     sys.path.insert(0, AQUI); import graficos_marco                  # los 26 que siguen usan estas mismas piezas y las portadas
     for f in graficos_marco.TODOS: f()
-    print(len(os.listdir(os.path.join(RAIZ, "graficos"))), "archivos en assets/graficos")
+    print(sum(n.endswith(".svg") for n in os.listdir(os.path.join(RAIZ, "graficos"))), "archivos en assets/graficos")

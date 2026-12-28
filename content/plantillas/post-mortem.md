@@ -2,7 +2,7 @@
 
 *Plantilla de todo el equipo · fase D5*
 
-El Post Mortem busca la causa raíz de algo que salió mal, para que no se repita. Aquí no se buscan culpables. Lo lidera EM, aporta todo el equipo y va en la sub-página D5 del [Initiative Spec](#/plantillas/initiative-spec).
+El Post Mortem busca la causa raíz de algo que salió mal, para que no se repita. Aquí no se buscan culpables. Lo lidera EM, aporta todo el equipo y va en la sub-página D5 de la [Especificación de Iniciativa](#/plantillas/initiative-spec).
 
 ## ¿Aplica?
 
@@ -15,14 +15,14 @@ Es obligatorio si se cumple al menos uno:
 - [ ] Un agente hizo algo que llevaba voto y no lo pidió
 - [ ] Se ejecutó una urgencia: basta la versión breve
 
-Si ninguno se cumple, se marca "No aplica" en el Initiative Spec.
+Si ninguno se cumple, se marca "No aplica" en la Especificación de Iniciativa.
 
 > **Versión breve (30 min).** Después de una urgencia bastan el resumen, la causa raíz y las acciones. Cuándo algo es una urgencia está en el [Protocolo de Urgencias](#/desarrollo/protocolo-de-urgencias).
 
 ## Antes de empezar
 
 - Se habla de procesos y sistemas, no de personas.
-- La cronología se arma con registros (logs, mensajes, tickets). La memoria engaña. Un agente la puede armar; las personas que estuvieron ahí la corrigen.
+- La cronología se arma con registros (registros, mensajes, tickets). La memoria engaña. Un agente la puede armar; las personas que estuvieron ahí la corrigen.
 - Si la causa todavía no se conoce, se escribe así. Una causa inventada es peor que una pendiente.
 
 <!-- plantilla -->
@@ -49,7 +49,7 @@ Si ninguno se cumple, se marca "No aplica" en el Initiative Spec.
 
 | Fecha y hora | Qué pasó | Quién lo notó o actuó | Fuente |
 | --- | --- | --- | --- |
-| [AAAA-MM-DD hh:mm] | [Empieza el problema] | [Rol] | [Log, ticket o mensaje] |
+| [AAAA-MM-DD hh:mm] | [Empieza el problema] | [Rol] | [Registro, ticket o mensaje] |
 | [...] | [Se detecta] | [...] | [...] |
 | [...] | [Se resuelve] | [...] | [...] |
 
@@ -75,12 +75,12 @@ _Si la respuesta es "el agente se equivocó", falta otro "¿por qué?". Busca qu
 
 ### Si la iniciativa no movió la métrica
 
-_Usa los datos del [Impact Report](#/plantillas/impact-report) y ubica dónde se rompió la cadena._
+_Usa los datos del [Reporte de Impacto](#/plantillas/impact-report) y ubica dónde se rompió la cadena._
 
 | ¿Dónde se rompió? | Pregunta | Respuesta |
 | --- | --- | --- |
 | Problema | ¿El problema existía y le importaba a suficientes usuarios? | [...] |
-| Hipótesis causal | ¿Resolverlo mueve el Outcome? | [...] |
+| Hipótesis causal | ¿Resolverlo mueve el resultado? | [...] |
 | Solución | ¿Lo que construimos resuelve el problema? | [...] |
 | Adopción | ¿Los usuarios la encontraron y la usaron? | [...] |
 | Medición | ¿Medimos bien y durante suficiente tiempo? | [...] |
@@ -97,11 +97,11 @@ _Usa los datos del [Impact Report](#/plantillas/impact-report) y ubica dónde se
 | --- | --- | --- | --- | --- |
 | [Acción concreta y verificable] | [Prevenir / Detectar antes / Reducir el daño] | [Nombre] | [AAAA-MM-DD] | [ ] |
 
-_Cada acción entra al backlog con su responsable. Un Post Mortem sin acciones asignadas no está terminado._
+_Cada acción entra a los pendientes (*backlog*) con su responsable. Un Post Mortem sin acciones asignadas no está terminado._
 
 ## Cierre
 
 - [ ] Todo el equipo leyó el documento y pudo corregirlo
-- [ ] Las acciones están en el backlog, con responsable y fecha
-- [ ] Lo aprendido llegó a donde sirve: árbol de oportunidades, [Red Flags](#/desarrollo/red-flags), plantillas, monitoreo o las reglas de [La mesa](#/plantillas/la-mesa)
+- [ ] Las acciones están en los pendientes, con responsable y fecha
+- [ ] Lo aprendido llegó a donde sirve: árbol de oportunidades, [señales de alerta](#/desarrollo/red-flags), plantillas, monitoreo o las reglas de [La mesa](#/plantillas/la-mesa)
 - [ ] Se agendó la fecha para revisar que las acciones se cumplieron

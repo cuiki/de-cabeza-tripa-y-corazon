@@ -2,14 +2,14 @@
 
 *Plantilla de Producto · fase D1*
 
-El PRD (Product Requirements Document) define **el problema y qué debe lograr la solución**. Es la sub-página D1 del [Initiative Spec](#/plantillas/initiative-spec). Sin PRD aprobado no se compromete ningún diseño.
+El PRD (Product Requirements Document, o documento de requerimientos de producto) define **el problema y qué debe lograr la solución**. Es la sub-página D1 de la [Especificación de Iniciativa](#/plantillas/initiative-spec). Sin PRD aprobado no se compromete ningún diseño.
 
 | | |
 | --- | --- |
 | Quién lo aprueba | PM, que también es su autor principal |
-| Quién aporta | Data & Analytics ayuda a redactarlo · PD y Customer Success llevan evidencia · EM informa límites técnicos · un agente puede preparar el borrador |
-| Cuándo se escribe | Al aprobarse la iniciativa en el [Opportunity Mapping](#/plantillas/opportunity-solution-tree) |
-| Qué dispara | El [Product Design Brief](#/plantillas/product-design-brief), o el [RFC](#/plantillas/rfc) y el [Design Spec](#/plantillas/product-design-spec) si la incertidumbre es baja |
+| Quién aporta | Data y Analítica ayuda a redactarlo · PD y Customer Success llevan evidencia · EM informa límites técnicos · un agente puede preparar el borrador |
+| Cuándo se escribe | Al aprobarse la iniciativa en el [Mapeo de Oportunidades](#/plantillas/opportunity-solution-tree) |
+| Qué dispara | El [Resumen de Diseño](#/plantillas/product-design-brief), o el [RFC](#/plantillas/rfc) y la [Especificación de Diseño](#/plantillas/product-design-spec) si la incertidumbre es baja |
 
 > **Regla:** el PRD describe el problema, y la solución se queda fuera. Si menciona componentes de UI, pantallas o tecnologías, está invadiendo el dominio de PD o de EM. Revísalo con más cuidado si lo escribió un agente, que suele llegar a la solución en el segundo párrafo.
 
@@ -36,7 +36,7 @@ _Cada fuente es una persona, un registro o una medición. Lo que genera una IA n
 
 | Fuente | Tipo | Dato concreto | Fecha | Firmeza |
 | --- | --- | --- | --- | --- |
-| [De dónde sale, con link] | [Cuantitativa / Cualitativa] | [El dato, sin conclusiones] | [AAAA-MM-DD] | [Confirmado / Respaldado / Direccional / Supuesto] |
+| [De dónde sale, con enlace] | [Cuantitativa / Cualitativa] | [El dato, sin conclusiones] | [AAAA-MM-DD] | [Confirmado / Respaldado / Direccional / Supuesto] |
 
 **A quién oímos:** [quién del equipo habló con alguien que vive este problema, y cuándo.]
 
@@ -48,9 +48,9 @@ Si [el usuario puede hacer algo que hoy no puede], entonces [qué cambia para é
 
 ## Hipótesis causal
 
-_Conecta el problema con el Outcome del trimestre. Sin ella, la iniciativa no entra al árbol._
+_Conecta el problema con el resultado del trimestre. Sin ella, la iniciativa no entra al árbol._
 
-"Creemos que [problema del usuario] impide [comportamiento que el Outcome busca mover] porque [evidencia concreta]. Si resolvemos este problema, [comportamiento] mejorará, lo que moverá el Outcome del trimestre."
+"Creemos que [problema del usuario] impide [comportamiento que el resultado busca mover] porque [evidencia concreta]. Si resolvemos este problema, [comportamiento] mejorará, lo que moverá el resultado del trimestre."
 
 ## Requerimientos de producto
 
@@ -71,7 +71,7 @@ _Qué debe hacer el sistema, nunca cómo se ve ni cómo se construye. Las seis c
 
 **Fuera:** [lo que alguien podría esperar y no se hará, con su razón.]
 
-_Después del Kick-off, todo cambio de alcance pasa por el Scope Creep Log del [Initiative Spec](#/plantillas/initiative-spec)._
+_Después del arranque, todo cambio de alcance pasa por el Registro de cambios de alcance de la [Especificación de Iniciativa](#/plantillas/initiative-spec)._
 
 ## Supuestos críticos
 
@@ -83,18 +83,18 @@ _Lo que damos por cierto sin haberlo comprobado. Es crítico si, al ser falso, t
 
 ## Criterios de éxito comprometidos
 
-| Criterio | Métrica asociada | Evento de analytics | Línea base | Meta |
+| Criterio | Métrica asociada | Evento de analítica | Línea base | Meta |
 | --- | --- | --- | --- | --- |
 | [Qué tiene que pasar] | [Cómo se mide] | `[nombre_del_evento]` | [Valor y fecha] | [Valor y fecha] |
 
-> **Regla:** estos criterios se copian tal cual al [Impact Report](#/plantillas/impact-report). No se redefinen después de ver los datos.
+> **Regla:** estos criterios se copian tal cual al [Reporte de Impacto](#/plantillas/impact-report). No se redefinen después de ver los datos.
 
 ### Contramétrica
 
 _Lo que no debe empeorar mientras mejora lo demás._
 
 - **Métrica:** [qué vigilamos y su valor de hoy]
-- **Evento de analytics:** `[nombre_del_evento]`
+- **Evento de analítica:** `[nombre_del_evento]`
 - **Umbral de alerta:** [valor en el que nos detenemos a revisar]
 
 ### Enfoque de medición
@@ -104,17 +104,17 @@ _Lo que no debe empeorar mientras mejora lo demás._
 
 **Justificación:** [por qué este enfoque.]
 
-## Definition of Ready · gate D1 → D2
+## Definición de listo · compuerta D1 → D2
 
-- [ ] Hipótesis causal redactada y anclada al Outcome del trimestre
+- [ ] Hipótesis causal redactada y anclada al resultado del trimestre
 - [ ] Evidencia confirmada con al menos dos fuentes independientes, y ninguna es la respuesta de una IA
 - [ ] Quien aprueba ya oyó a alguien que vive el problema
 - [ ] JTBD escrito
 - [ ] Requerimientos de producto y alcance definidos
 - [ ] Supuestos críticos identificados, con su forma de validarlos
-- [ ] Criterios de éxito con línea base, meta y evento de analytics
+- [ ] Criterios de éxito con línea base, meta y evento de analítica
 - [ ] Contramétrica y enfoque de medición definidos
-- [ ] RICE Score calculado en la página raíz del Initiative Spec
+- [ ] Puntaje RICE calculado en la página raíz de la Especificación de Iniciativa
 - [ ] PM define el carril y la ruta, y aprueba el paso a D2
 
 ---

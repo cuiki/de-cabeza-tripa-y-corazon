@@ -1,14 +1,14 @@
-# Playbooks de Disciplina
+# Manuales de Oficio
 
 Aquí está el oficio de cada disciplina que hace producto: Diseño, Ingeniería, Customer Success, Growth y Data, y Producto.
 
 ## Qué son
 
-El [Motor de Evidencia](#/evidencia) (qué construir) y el [Marco de Desarrollo](#/desarrollo) (cómo construimos juntos) son prácticas compartidas. Ahí se juntan todas las áreas. En los playbooks cada disciplina va por separado, con su oficio, sus principios y su forma de operar y de crecer.
+El [Motor de Evidencia](#/evidencia) (qué construir) y el [Marco de Desarrollo](#/desarrollo) (cómo construimos juntos) son prácticas compartidas. Ahí se juntan todas las áreas. En los manuales cada disciplina va por separado, con su oficio, sus principios y su forma de operar y de crecer.
 
-Por eso hay un playbook por disciplina. Todos responden las mismas preguntas: ¿en qué creemos?, ¿cómo trabajamos?, ¿qué método llevamos a la mesa?, ¿con qué herramientas?, ¿cómo crecemos?, ¿a quién sumamos?
+Por eso hay un manual por disciplina. Todos responden las mismas preguntas: ¿en qué creemos?, ¿cómo trabajamos?, ¿qué método llevamos a la mesa?, ¿con qué herramientas?, ¿cómo crecemos?, ¿a quién sumamos?
 
-| Playbook | Estado | Qué falta |
+| Manual | Estado | Qué falta |
 | --- | --- | --- |
 | [Diseño de Producto](#/disciplinas/diseno) | Completo | Nada |
 | [Ingeniería](#/disciplinas/ingenieria) | Tiene el índice | Todo el detalle |
@@ -16,7 +16,7 @@ Por eso hay un playbook por disciplina. Todos responden las mismas preguntas: ¿
 | [Growth y Data](#/disciplinas/growth-data) | Tiene el núcleo | Operación, herramientas, crecimiento y reclutamiento |
 | [Producto](#/disciplinas/producto) | Tiene el núcleo | Operación, herramientas, crecimiento y reclutamiento |
 
-## Las seis secciones de un playbook
+## Las seis secciones de un manual
 
 Todos comparten la misma estructura. Así sabes dónde buscar sin importar la disciplina, y puedes ver qué tan madura está cada área.
 
@@ -29,13 +29,13 @@ Todos comparten la misma estructura. Así sabes dónde buscar sin importar la di
 
 El **núcleo** es la filosofía y el método que aporta. Con esas dos, una disciplina ya puede sentarse a la mesa. Las otras cuatro se llenan conforme el área madura.
 
-Por eso unos playbooks están llenos y otros no. Diseño e Ingeniería ya tienen métodos maduros. Los demás pueden empezar con el núcleo y crecer después. Ver cuáles están a medias también sirve: dice hacia dónde madurar.
+Por eso unos manuales están llenos y otros no. Diseño e Ingeniería ya tienen métodos maduros. Los demás pueden empezar con el núcleo y crecer después. Ver cuáles están a medias también sirve: dice hacia dónde madurar.
 
 ## Una disciplina es una función
 
-Aquí, una disciplina es un oficio que alguien practica, aunque no exista como área en el organigrama. El Playbook de Ingeniería le sirve igual a un área de veinte personas que a alguien que se pone el sombrero de ingeniería dos horas al día.
+Aquí, una disciplina es un oficio que alguien practica, aunque no exista como área en el organigrama. El manual de Ingeniería le sirve igual a un área de veinte personas que a alguien que se pone el sombrero de ingeniería dos horas al día.
 
-Los managers y las líneas de reporte quedan **fuera** del sistema. Cada organización pone los suyos según su tamaño, y por eso el mismo playbook le sirve a un equipo formado y a quien trabaja en solitario.
+Los líderes y las líneas de reporte quedan **fuera** del sistema. Cada organización pone los suyos según su tamaño, y por eso el mismo manual le sirve a un equipo formado y a quien trabaja en solitario.
 
 ## Cómo se conectan con Evidencia y Desarrollo
 
@@ -43,10 +43,10 @@ Cada disciplina lleva su método a las dos mesas compartidas:
 
 | Disciplina | Aporta a [Evidencia](#/evidencia) | Aporta a [Desarrollo](#/desarrollo) |
 | --- | --- | --- |
-| [Diseño](#/disciplinas/diseno) | Facilita el research, sintetiza insights | Definición de función y forma, design specs |
-| [Ingeniería](#/disciplinas/ingenieria) | Evidencia de viabilidad técnica | X-Workflow: specs, prototipos, capa operativa |
-| [Customer Success](#/disciplinas/soporte) | Voz del cliente, etnografía de tickets | Materiales de autonomía, feedback continuo |
-| [Growth y Data](#/disciplinas/growth-data) | Datos cuantitativos, triangulación | Medición, experimentos, Impact Report |
+| [Diseño](#/disciplinas/diseno) | Facilita la investigación, sintetiza aprendizajes | Definición de función y forma, Especificaciones de Diseño |
+| [Ingeniería](#/disciplinas/ingenieria) | Evidencia de viabilidad técnica | X-Workflow: especificaciones, prototipos, capa operativa |
+| [Customer Success](#/disciplinas/soporte) | Voz del cliente, etnografía de tickets | Materiales de autonomía, comentarios continuos |
+| [Growth y Data](#/disciplinas/growth-data) | Datos cuantitativos, triangulación | Medición, experimentos, Reporte de Impacto |
 | [Producto](#/disciplinas/producto) | Prioridad estratégica de qué investigar | Convoca la mesa, cuida el alcance, decide |
 
 ## Qué cambia cuando hay agentes
@@ -65,9 +65,9 @@ Las reglas comunes están en [Personas y agentes](#/personas-y-agentes). Qué su
 
 ## Dónde están las plantillas y las guías
 
-El método de cada disciplina (cómo se diseña, cómo se ejecuta X-Workflow) está en su playbook. Los moldes que se llenan, como el Product Design Brief, el Spec de Ingeniería o el Design Review Deck, y las guías de proceso están en [Plantillas, Guías y Craft](#/plantillas), y los playbooks los enlazan. Así cada cosa se escribe una sola vez.
+El método de cada disciplina (cómo se diseña, cómo se ejecuta X-Workflow) está en su manual. Los moldes que se llenan, como el Resumen de Diseño, la Especificación de Ingeniería o la Presentación de Revisión de Diseño, y las guías de proceso están en [Recursos](#/recursos), y los manuales los enlazan. Así cada cosa se escribe una sola vez.
 
-## Cómo crear un playbook nuevo
+## Cómo crear un manual nuevo
 
 - Copia el esqueleto de seis secciones.
 - Llena primero el núcleo: en qué cree tu disciplina y qué lleva a Evidencia y a Desarrollo.

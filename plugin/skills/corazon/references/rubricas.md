@@ -4,13 +4,13 @@
 
 ## Los cuatro niveles IC
 
-Hay **cuatro niveles en el track de Individual Contributor (IC)**. El track de Manager se activa cuando haya 3+ ICs en el equipo.
+Hay **cuatro niveles en el carril de colaborador individual (IC)**. El carril de líder se activa cuando haya 3+ diseñadores en el equipo.
 
-*Gráfico: Cuatro escalones, cada uno más alto que el anterior. PD I alcanza su feature; PD II, su área del producto; Senior PD, el producto completo, y Lead PD, el negocio completo.*
+*Gráfico: Cuatro escalones, cada uno más alto que el anterior. PD I alcanza una función del producto; PD II, su área del producto; Senior PD, el producto completo, y Lead PD, el negocio completo.*
 
 | Nivel | Foco principal | Impacto |
 | --- | --- | --- |
-| PD I | Aprende el oficio. Ejecuta bajo supervisión. Construye craft. | En su feature |
+| PD I | Aprende el oficio. Ejecuta bajo supervisión. Agarra práctica. | En una función del producto |
 | PD II | Ejecuta autónomo. Toma decisiones de diseño con criterio. | En su área del producto |
 | Senior PD | Influye sin autoridad. Sus decisiones cambian decisiones del equipo. | En el producto completo |
 | Lead PD | Define estrategia de la función. Construye músculo en otros. | En el negocio completo |
@@ -19,16 +19,16 @@ Hay **cuatro niveles en el track de Individual Contributor (IC)**. El track de M
 
 - Con más, parece que subes más rápido, pero se inflan los títulos y se discute sin fin si alguien es "Lead PD o Staff". Con 1 a 4 diseñadores, tanto detalle cuesta más de lo que aporta.
 - Con menos (2 o 3), el salto entre niveles es tan grande que la gente pasa años sin sentir que avanza.
-- 4 es lo que Designer Fund recomienda para startups en growth-stage temprana.
+- 4 es lo que Designer Fund recomienda para startups en etapa temprana de crecimiento.
 
 ### Niveles que se activan después
 
-- **Staff Product Designer (nivel IC futuro):** se activa cuando exista al menos un Lead PD maduro y haga falta un IC con scope multi-producto.
-- **Design Manager (track manager):** se activa cuando haya 3+ ICs reportando. Si llegan los 3 diseñadores y todavía no hay un Lead PD listo para promover, se contrata un M1 externo o un Lead.
+- **Staff Product Designer (nivel IC futuro):** se activa cuando exista al menos un Lead PD maduro y haga falta un IC con alcance en varios productos.
+- **Design Manager (carril de liderazgo):** se activa cuando haya 3+ diseñadores reportando. Si llegan los 3 diseñadores y todavía no hay un Lead PD listo para promover, se contrata un M1 externo o un Lead.
 
-### Un Lead puede pasar a manager
+### Un Lead puede pasar a líder
 
-Un Lead con interés y aptitud para gestionar personas puede pasar al track de manager sin un título nuevo. Ya da mentoría, ya influye en decisiones de la organización y ya conoce el negocio. El cambio lo decide la persona.
+Un Lead con interés y aptitud para gestionar personas puede pasar al carril de liderazgo sin un título nuevo. Ya da mentoría, ya influye en decisiones de la organización y ya conoce el negocio. El cambio lo decide la persona.
 
 ## Las seis dimensiones de competencia
 
@@ -36,119 +36,119 @@ Las rúbricas evalúan cada nivel en estas seis dimensiones. Una persona puede s
 
 | Dimensión | Qué mide |
 | --- | --- |
-| Product Thinking | User understanding · business understanding · product strategy |
-| Craft & Execution | Interaction design · visual design · prototyping · design systems |
-| Research & Evidence | Capacidad de aplicar el Motor de Evidencia: hacer las preguntas correctas, escoger método, conducir con rigor, traducir hallazgos en decisiones. Especial atención a remoción de sesgos. |
-| Collaboration & Influence | Cross-functional collaboration · communication · influence without authority · feedback culture |
-| AI Fluency & Systems Thinking | AI tooling fluency · systems thinking · design system contribution · encoding decisions |
-| Drive & Self-Awareness | Ownership · learning velocity · self-awareness · resilience |
+| Pensamiento de Producto | Entender al usuario · entender el negocio · estrategia de producto |
+| Oficio y Ejecución | Diseño de interacción · diseño visual · prototipado · sistemas de diseño |
+| Investigación y Evidencia | Capacidad de aplicar el Motor de Evidencia: hacer las preguntas correctas, escoger método, conducir con rigor, traducir hallazgos en decisiones. Especial atención a remoción de sesgos. |
+| Colaboración e Influencia | Colaboración entre disciplinas · comunicación · influir sin autoridad · cultura de comentarios |
+| IA y Pensamiento de Sistemas | Manejo de herramientas de IA · pensar en sistemas · aportar al sistema de diseño · volver reglas las decisiones |
+| Empuje y Autoconocimiento | Responsabilidad · velocidad para aprender · autoconocimiento · resiliencia |
 
-> **Por qué Research va aparte.** Donde el research todavía no es una práctica establecida, esconderlo dentro de "product thinking" hace que se siga relegando. Como dimensión propia, se puede evaluar.
+> **Por qué investigación va aparte.** Donde la investigación todavía no es una práctica establecida, esconderla dentro de "pensamiento de producto" hace que se siga relegando. Como dimensión propia, se puede evaluar.
 
 ## Rúbricas detalladas
 
-Cada celda describe lo que se espera *observar* en un diseñador de ese nivel. Si un diseñador en PD II no demuestra el comportamiento de la celda PD II en Product Thinking, hay un gap concreto que entra a su PDP.
+Cada celda describe lo que se espera *observar* en un diseñador de ese nivel. Si un diseñador en PD II no demuestra el comportamiento de la celda PD II en Pensamiento de Producto, hay un hueco concreto que entra a su PDP.
 
 ### Cómo leerlas
 
 - Cada nivel asume que se cumplen todas las celdas del nivel anterior.
-- Si una persona cumple algunas celdas de un nivel superior pero no todas, está "in transit". Eso sirve para el PDP, pero no alcanza para una promoción.
+- Si una persona cumple algunas celdas de un nivel superior pero no todas, está "en transición". Eso sirve para el PDP, pero no alcanza para una promoción.
 - Promoción a un nivel requiere demostrar consistentemente todas las celdas de ese nivel durante al menos 2 trimestres consecutivos.
 
-### Product Thinking
+### Pensamiento de Producto
 
-Entender el problema de negocio y de usuario, convertirlo en estrategia de producto y conectar las decisiones de diseño con métricas del negocio. Subcategorías: *user understanding*, *business understanding*, *product strategy*.
-
-| Nivel | Comportamientos esperados |
-| --- | --- |
-| PD I | Entiende a los usuarios de su feature en términos básicos: quiénes son, qué tareas realizan, qué problemas tienen. Conoce las metas del producto a alto nivel. Hace decisiones de diseño que respetan esas metas pero no las cuestiona. Pregunta "por qué" cuando algo no encaja y no inventa la respuesta. |
-| PD II | Entiende sólidamente a los usuarios de su área del producto y puede explicar sus necesidades sin recurrir a estereotipos. Conoce las métricas clave del producto y puede conectar el trabajo de diseño con al menos una métrica de negocio. Contribuye al roadmap táctico con propuestas basadas en lo que ve en el producto. |
-| Senior PD | Es la persona del equipo que mejor entiende a los usuarios del módulo del que es responsable. Identifica oportunidades que el resto del equipo no ve. Influye en el roadmap estratégico con propuestas respaldadas por evidencia. Puede defender una decisión de producto frente a stakeholders senior con lenguaje de negocio (retención, conversión, costo, ingreso). |
-| Lead PD | Identifica oportunidades en todo el negocio, más allá del producto. Influye en la estrategia de la compañía además del roadmap del trimestre. Puede sentarse en una conversación con liderazgo ejecutivo o con el board y articular cómo el diseño contribuye al crecimiento. Identifica gaps de producto que ni el PM había visto. |
-
-### Craft & Execution
-
-Habilidad técnica para diseñar interfaces que resuelven el problema de forma usable, accesible y visualmente coherente. Incluye dominio del Design System y capacidad de prototipado. Subcategorías: *interaction design*, *visual design*, *prototyping*, *design systems*.
+Entender el problema de negocio y de usuario, convertirlo en estrategia de producto y conectar las decisiones de diseño con métricas del negocio. Subcategorías: *entender al usuario*, *entender el negocio*, *estrategia de producto*.
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
-| PD I | Aplica correctamente patrones básicos de UX (jerarquía visual, navegación, formularios, feedback al usuario). Usa los componentes del Design System tal cual existen. Produce wireframes y mockups limpios, con o sin IA. Sus prototipos son estáticos o de click-through básico. Reconoce cuando algo "no se ve bien" pero no siempre puede articular por qué. Antes de delegar un tipo de pieza, ya la hizo al menos una vez a mano. |
-| PD II | Domina los patrones comunes de UX para web/mobile. Sabe cuándo divergir del Design System y lo justifica con razonamiento sólido. Sus prototipos son navegables y permiten test de usabilidad. Su craft visual es consistentemente sólido: tipografía, color, espaciado, microinteracciones. Sus diseños incluyen estados (loading, empty, error) sin necesidad de que se le pidan. Revisa lo que produce un agente y encuentra lo que la regla no marca: que se ve correcto y nadie lo va a entender. |
-| Senior PD | Es el referente de craft del equipo. Diseña interacciones complejas (multi-step, condicionales, async) con elegancia. Contribuye componentes nuevos al Design System con metadata completa. Sus prototipos son funcionales con datos reales. Identifica deuda visual que nadie más ve y la prioriza. Escribe las reglas contra las que se revisa el trabajo de personas y agentes. Su trabajo eleva el estándar del equipo. |
-| Lead PD | Define la dirección visual y de interacción del producto completo. Innova en patrones que nadie más en la categoría ha resuelto. Es citado por otros como referencia de craft. Su trabajo tiene "huella" reconocible. Construye prototipos con código cuando hace falta. Forma a otros diseñadores en craft a través de critique y mentoría directa. Cuida que el producto siga teniendo carácter cuando casi todo se puede generar. |
+| PD I | Entiende a los usuarios de la función que diseña en términos básicos: quiénes son, qué tareas realizan, qué problemas tienen. Conoce las metas del producto a alto nivel. Hace decisiones de diseño que respetan esas metas pero no las cuestiona. Pregunta "por qué" cuando algo no encaja y no inventa la respuesta. |
+| PD II | Entiende sólidamente a los usuarios de su área del producto y puede explicar sus necesidades sin recurrir a estereotipos. Conoce las métricas clave del producto y puede conectar el trabajo de diseño con al menos una métrica de negocio. Contribuye al plan táctico (*roadmap*) con propuestas basadas en lo que ve en el producto. |
+| Senior PD | Es la persona del equipo que mejor entiende a los usuarios del módulo del que es responsable. Identifica oportunidades que el resto del equipo no ve. Influye en el plan estratégico con propuestas respaldadas por evidencia. Puede defender una decisión de producto frente a involucrados senior con lenguaje de negocio (retención, conversión, costo, ingreso). |
+| Lead PD | Identifica oportunidades en todo el negocio, más allá del producto. Influye en la estrategia de la compañía además del plan del trimestre. Puede sentarse en una conversación con liderazgo ejecutivo o con el consejo y articular cómo el diseño contribuye al crecimiento. Identifica huecos de producto que ni el PM había visto. |
 
-### Research & Evidence
+### Oficio y Ejecución
 
-Hacer las preguntas correctas, escoger el método adecuado, conducir la investigación con rigor y convertir los hallazgos en decisiones que cambien el producto, con mucho cuidado de quitar sesgos. Subcategorías: *research methods*, *insights synthesis*, *bias removal*, *evidence-based decision making*.
+Habilidad técnica para diseñar interfaces que resuelven el problema de forma usable, accesible y visualmente coherente. Incluye dominio del sistema de diseño y capacidad de prototipado. Subcategorías: *diseño de interacción*, *diseño visual*, *prototipado*, *sistemas de diseño*.
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
-| PD I | Asiste a sesiones de research que otros conducen. Toma notas útiles. Lee reportes de research previos y los aplica a su trabajo. Pregunta por evidencia cuando va a tomar una decisión importante. Reconoce cuando una decisión se está tomando por opinión, y distingue una fuente de algo que contestó una IA. |
-| PD II | Conduce entrevistas de usuarios y tests de usabilidad bajo guía mínima. Sabe diseñar un test de Maze que produce señal útil. Sintetiza hallazgos en 3 a 5 insights accionables. Distingue entre "el usuario dijo X" y "el usuario necesita Y". Detecta su propio sesgo de confirmación cuando alguien se lo señala. Usa agentes para ordenar y etiquetar, y sigue al menos tres hallazgos hasta la cita original antes de presentarlos. |
-| Senior PD | Diseña estudios completos: define la pregunta, escoge el método, recluta participantes, conduce, sintetiza. Usa al menos tres métodos distintos con criterio (cuándo entrevista, cuándo test no moderado, cuándo análisis de comportamiento en producto). Detecta sesgos en su propia investigación antes de presentarla. Sabe usar un agente como segundo codificador sin contarle qué espera encontrar. Sus reportes de research cambian decisiones del equipo de forma trazable. |
-| Lead PD | Define la estrategia de research del producto: qué se investiga, cuándo, cómo y quién participa. Construye el músculo de research del equipo, incluyendo el de personas no-diseñadoras (Data & Analytics, Customer Success). Identifica cuando la organización está tomando decisiones sin evidencia y la confronta constructivamente. Conecta hallazgos de research con decisiones de negocio que mueven métricas. Define qué tan firme tiene que ser la evidencia para cada tipo de decisión. |
+| PD I | Aplica correctamente patrones básicos de UX (jerarquía visual, navegación, formularios, comentarios al usuario). Usa los componentes del sistema de diseño tal cual existen. Produce bocetos y maquetas limpios, con o sin IA. Sus prototipos son estáticos o de navegación básica. Reconoce cuando algo "no se ve bien" pero no siempre puede articular por qué. Antes de delegar un tipo de pieza, ya la hizo al menos una vez a mano. |
+| PD II | Domina los patrones comunes de UX para web y celular. Sabe cuándo divergir del sistema de diseño y lo justifica con razonamiento sólido. Sus prototipos son navegables y permiten prueba de usabilidad. Su oficio visual es consistentemente sólido: tipografía, color, espaciado, microinteracciones. Sus diseños incluyen estados (cargando, vacío, error) sin necesidad de que se le pidan. Revisa lo que produce un agente y encuentra lo que la regla no marca: que se ve correcto y nadie lo va a entender. |
+| Senior PD | Es el referente de oficio del equipo. Diseña interacciones complejas (de varios pasos, condicionales, asíncronas) con elegancia. Contribuye componentes nuevos al sistema de diseño con metadata completa. Sus prototipos son funcionales con datos reales. Identifica deuda visual que nadie más ve y la prioriza. Escribe las reglas contra las que se revisa el trabajo de personas y agentes. Su trabajo eleva el estándar del equipo. |
+| Lead PD | Define la dirección visual y de interacción del producto completo. Innova en patrones que nadie más en la categoría ha resuelto. Es citado por otros como referencia de oficio. Su trabajo tiene "huella" reconocible. Construye prototipos con código cuando hace falta. Forma a otros diseñadores en oficio a través de crítica y mentoría directa. Cuida que el producto siga teniendo carácter cuando casi todo se puede generar. |
+
+### Investigación y Evidencia
+
+Hacer las preguntas correctas, escoger el método adecuado, conducir la investigación con rigor y convertir los hallazgos en decisiones que cambien el producto, con mucho cuidado de quitar sesgos. Subcategorías: *métodos de investigación*, *síntesis de aprendizajes*, *quitar sesgos*, *decidir con evidencia*.
+
+| Nivel | Comportamientos esperados |
+| --- | --- |
+| PD I | Asiste a sesiones de investigación que otros conducen. Toma notas útiles. Lee reportes de investigación previos y los aplica a su trabajo. Pregunta por evidencia cuando va a tomar una decisión importante. Reconoce cuando una decisión se está tomando por opinión, y distingue una fuente de algo que contestó una IA. |
+| PD II | Conduce entrevistas de usuarios y pruebas de usabilidad bajo guía mínima. Sabe diseñar una prueba de Maze que produce señal útil. Sintetiza hallazgos en 3 a 5 aprendizajes accionables. Distingue entre "el usuario dijo X" y "el usuario necesita Y". Detecta su propio sesgo de confirmación cuando alguien se lo señala. Usa agentes para ordenar y etiquetar, y sigue al menos tres hallazgos hasta la cita original antes de presentarlos. |
+| Senior PD | Diseña estudios completos: define la pregunta, escoge el método, recluta participantes, conduce, sintetiza. Usa al menos tres métodos distintos con criterio (cuándo entrevista, cuándo prueba no moderada, cuándo análisis de comportamiento en producto). Detecta sesgos en su propia investigación antes de presentarla. Sabe usar un agente como segundo codificador sin contarle qué espera encontrar. Sus reportes de investigación cambian decisiones del equipo de forma trazable. |
+| Lead PD | Define la estrategia de investigación del producto: qué se investiga, cuándo, cómo y quién participa. Construye el músculo de investigación del equipo, incluyendo el de personas no-diseñadoras (Data y Analítica, Customer Success). Identifica cuando la organización está tomando decisiones sin evidencia y la confronta constructivamente. Conecta hallazgos de investigación con decisiones de negocio que mueven métricas. Define qué tan firme tiene que ser la evidencia para cada tipo de decisión. |
 
 Qué método usar, cómo mitigar el sesgo y cómo analizar a ciegas está en el Motor de Evidencia: [métodos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/metodos-disponibles), [mitigación de sesgo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/ejecucion) y [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/analisis-ciegas).
 
-### Collaboration & Influence
+### Colaboración e Influencia
 
-Cómo se trabaja con el resto del equipo: dar y recibir feedback, manejar desacuerdos, construir relaciones, comunicar trade-offs, manejar stakeholders sin pasarse de los límites del rol. Subcategorías: *cross-functional collaboration*, *communication*, *influence without authority*, *feedback culture*.
-
-| Nivel | Comportamientos esperados |
-| --- | --- |
-| PD I | Trabaja bien con su equipo inmediato. Pide feedback regularmente. Es fácil de gestionar. No se brinca autoridad: si tiene una idea que afecta a otro equipo, la lleva primero a su líder. Reconoce cuando no entiende algo y pregunta sin pena. |
-| PD II | Colabora efectivamente con devs y PMs cross-feature. Comunica decisiones de diseño con claridad y razonamiento. Recibe feedback difícil sin defensividad y lo procesa. Maneja desacuerdos sin escalarlos prematuramente. Da feedback útil a juniors sin imponerse. |
-| Senior PD | Es la persona del equipo con la que todos quieren trabajar. Maneja stakeholders senior sin perder su criterio profesional. Influye en decisiones del producto sin tener autoridad formal. Construye relaciones de confianza con ingeniería: los devs confían en que sus diseños son implementables y bien pensados. Modera tensiones del equipo de forma constructiva. |
-| Lead PD | Influye en la cultura de toda la organización, más allá de su propio equipo. Modela la conversación de feedback que el resto adopta. Representa la función de diseño en conversaciones de leadership sin perder autoridad técnica. Resuelve conflictos cross-funcionales que escalaron porque otros no pudieron. Construye trust suficiente para tener "high-judgement conversations" con fundadores. |
-
-### AI Fluency & Systems Thinking
-
-Es lo que distingue a este playbook. Incluye usar con fluidez herramientas de IA para diseño, dirigir y auditar agentes, codificar decisiones como reglas, contribuir al Agentic Design System y pensar en sistemas. Subcategorías: *AI tooling fluency*, *systems thinking*, *design system contribution*, *encoding decisions*.
+Cómo se trabaja con el resto del equipo: dar y recibir comentarios, manejar desacuerdos, construir relaciones, comunicar costos y beneficios, manejar involucrados sin pasarse de los límites del rol. Subcategorías: *colaboración entre disciplinas*, *comunicación*, *influir sin autoridad*, *cultura de comentarios*.
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
-| PD I | Usa al menos una herramienta de IA en su workflow diario (Claude, ChatGPT, Grok Build, Figma Make). Sabe escribir prompts básicos que producen resultados útiles. Entiende la diferencia entre "preguntarle a una IA" y "darle contexto a una IA". Consume el Design System como usuario, no lo cuestiona. Revisa lo que le entrega un agente antes de compartirlo y puede explicar cada decisión como suya. |
-| PD II | Tiene un workflow con IA integrado: usa IA para investigación previa, exploración de ideas, generación de variantes, redacción de copy, síntesis de notas. Sabe identificar cuándo IA es la herramienta correcta y cuándo no. Construye prototipos con asistencia de IA (Figma Make, Lovable, v0) cuando acelera el aprendizaje. Le da a un agente tareas completas, con su límite y su regla, y audita una muestra. Contribuye al Design System reportando drift y proponiendo componentes nuevos. |
-| Senior PD | Codifica decisiones de diseño en sistemas, además de archivos. Usa Grok Build (antes Cursor) o equivalente para navegar y modificar codebase con asistencia de IA. Entiende cómo funciona el Agentic Design System y puede mantener la metadata de componentes. Dirige a varios agentes a la vez sin que se le acumulen los votos en espera. Lo que corrige dos veces lo vuelve regla. Identifica oportunidades de automatización en el workflow del equipo. Piensa en sistemas: ve patrones donde otros ven instancias aisladas. |
-| Lead PD | Define la estrategia de IA del equipo de diseño: qué herramientas, cómo se evalúan, cómo se integran al workflow. Es el dueño técnico del Agentic Design System: la metadata, las skills, los auditors, los reportes. Construye infraestructura que otros consumen. Decide, con PM y EM, qué puede hacer un agente solo en diseño y cuándo esa lista crece o se encoge. Su pensamiento sistémico cruza el límite entre DesignOps y DevOps de forma fluida. Está al día con la frontera de la disciplina. |
+| PD I | Trabaja bien con su equipo inmediato. Pide comentarios regularmente. Es fácil de gestionar. No se brinca autoridad: si tiene una idea que afecta a otro equipo, la lleva primero a su líder. Reconoce cuando no entiende algo y pregunta sin pena. |
+| PD II | Colabora efectivamente con desarrolladores y PM de otras funciones. Comunica decisiones de diseño con claridad y razonamiento. Recibe comentarios difíciles sin ponerse a la defensiva y los procesa. Maneja desacuerdos sin escalarlos prematuramente. Da comentarios útiles a juniors sin imponerse. |
+| Senior PD | Es la persona del equipo con la que todos quieren trabajar. Maneja involucrados senior sin perder su criterio profesional. Influye en decisiones del producto sin tener autoridad formal. Construye relaciones de confianza con ingeniería: los desarrolladores confían en que sus diseños son implementables y bien pensados. Modera tensiones del equipo de forma constructiva. |
+| Lead PD | Influye en la cultura de toda la organización, más allá de su propio equipo. Modela la conversación de comentarios que el resto adopta. Representa la función de diseño en conversaciones de liderazgo sin perder autoridad técnica. Resuelve conflictos entre áreas que escalaron porque otros no pudieron. Construye la confianza suficiente para tener conversaciones delicadas con fundadores. |
 
-### Drive & Self-Awareness
+### IA y Pensamiento de Sistemas
 
-Cómo el diseñador opera consigo mismo: ownership, capacidad de aprender, manejo de la incertidumbre, conocimiento de sus fortalezas y debilidades, disposición a recibir feedback difícil. Se evalúan comportamientos observables, no la personalidad. Subcategorías: *ownership*, *learning velocity*, *self-awareness*, *resilience*.
+Es lo que distingue a este manual. Incluye usar con fluidez herramientas de IA para diseño, dirigir y auditar agentes, codificar decisiones como reglas, contribuir al sistema de diseño agéntico y pensar en sistemas. Subcategorías: *manejo de herramientas de IA*, *pensar en sistemas*, *aportar al sistema de diseño*, *volver reglas las decisiones*.
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
-| PD I | Toma ownership de su trabajo: si algo se rompe, lo arregla. Es curioso, hace preguntas, lee lo que se le recomienda. Conoce sus áreas de mayor debilidad y trabaja activamente en ellas. Recibe feedback sin tomarlo personalmente. Cumple los compromisos que asume. |
-| PD II | Toma ownership más allá de su tarea: si ve un problema en otro feature, lo levanta. Aprende continuamente: lee, sigue a referentes, prueba herramientas nuevas. Sabe cuándo pedir ayuda y cuándo resolver solo. Es honesto sobre lo que no sabe. Recupera bien de proyectos que no salieron como esperaba. |
-| Senior PD | Es donde los problemas van a morir: cuando algo está atorado, otros recurren a esta persona. Aprende rápido en territorio nuevo. Su autoconocimiento es alto: puede articular sus fortalezas y debilidades sin defensividad ni falsa modestia. Pide feedback proactivamente y actúa sobre él. Mantiene calidad de juicio bajo presión. |
-| Lead PD | Modela el comportamiento que quiere ver en el equipo. Su autoconocimiento le permite ajustar su estilo según la situación y la persona. Toma decisiones difíciles que protegen al equipo aunque cuesten políticamente. Su drive se contagia sin ser agresivo. No se quema porque entiende la diferencia entre urgencia real y urgencia percibida. |
+| PD I | Usa al menos una herramienta de IA en su flujo de trabajo diario (Claude, ChatGPT, Grok Build, Figma Make). Sabe escribir prompts básicos que producen resultados útiles. Entiende la diferencia entre "preguntarle a una IA" y "darle contexto a una IA". Consume el sistema de diseño como usuario, no lo cuestiona. Revisa lo que le entrega un agente antes de compartirlo y puede explicar cada decisión como suya. |
+| PD II | Tiene un flujo de trabajo con IA integrado: usa IA para investigación previa, exploración de ideas, generación de variantes, redacción de textos, síntesis de notas. Sabe identificar cuándo IA es la herramienta correcta y cuándo no. Construye prototipos con asistencia de IA (Figma Make, Lovable, v0) cuando acelera el aprendizaje. Le da a un agente tareas completas, con su límite y su regla, y audita una muestra. Contribuye al sistema de diseño reportando desvíos y proponiendo componentes nuevos. |
+| Senior PD | Codifica decisiones de diseño en sistemas, además de archivos. Usa Grok Build (antes Cursor) o equivalente para navegar y modificar el código con asistencia de IA. Entiende cómo funciona el sistema de diseño agéntico y puede mantener la metadata de componentes. Dirige a varios agentes a la vez sin que se le acumulen los votos en espera. Lo que corrige dos veces lo vuelve regla. Identifica oportunidades de automatización en el flujo de trabajo del equipo. Piensa en sistemas: ve patrones donde otros ven instancias aisladas. |
+| Lead PD | Define la estrategia de IA del equipo de diseño: qué herramientas, cómo se evalúan, cómo se integran al flujo de trabajo. Es el dueño técnico del sistema de diseño agéntico: la metadata, las skills, los auditores, los reportes. Construye infraestructura que otros consumen. Decide, con PM y EM, qué puede hacer un agente solo en diseño y cuándo esa lista crece o se encoge. Su pensamiento sistémico cruza el límite entre DesignOps y DevOps de forma fluida. Está al día con la frontera de la disciplina. |
 
-## Planes de Desarrollo Individual (PDPs)
+### Empuje y Autoconocimiento
 
-Con las rúbricas y las evaluaciones se arma el **Plan de Desarrollo Individual (PDP)** de cada diseñador. Va aparte de este playbook: es un documento privado entre el diseñador y su manager.
+Cómo el diseñador opera consigo mismo: responsabilidad, capacidad de aprender, manejo de la incertidumbre, conocimiento de sus fortalezas y debilidades, disposición a recibir comentarios difíciles. Se evalúan comportamientos observables, no la personalidad. Subcategorías: *responsabilidad*, *velocidad para aprender*, *autoconocimiento*, *resiliencia*.
+
+| Nivel | Comportamientos esperados |
+| --- | --- |
+| PD I | Toma responsabilidad de su trabajo: si algo se rompe, lo arregla. Es curioso, hace preguntas, lee lo que se le recomienda. Conoce sus áreas de mayor debilidad y trabaja activamente en ellas. Recibe comentarios sin tomarlos como algo personal. Cumple los compromisos que asume. |
+| PD II | Toma responsabilidad más allá de su tarea: si ve un problema en otra parte del producto, lo levanta. Aprende continuamente: lee, sigue a referentes, prueba herramientas nuevas. Sabe cuándo pedir ayuda y cuándo resolver solo. Es honesto sobre lo que no sabe. Recupera bien de proyectos que no salieron como esperaba. |
+| Senior PD | Es donde los problemas van a morir: cuando algo está atorado, otros recurren a esta persona. Aprende rápido en territorio nuevo. Su autoconocimiento es alto: puede articular sus fortalezas y debilidades sin ponerse a la defensiva y sin falsa modestia. Pide comentarios proactivamente y actúa sobre ellos. Mantiene calidad de juicio bajo presión. |
+| Lead PD | Modela el comportamiento que quiere ver en el equipo. Su autoconocimiento le permite ajustar su estilo según la situación y la persona. Toma decisiones difíciles que protegen al equipo aunque cuesten políticamente. Su empuje se contagia sin ser agresivo. No se quema porque entiende la diferencia entre urgencia real y urgencia percibida. |
+
+## Planes de Desarrollo Individual (PDP)
+
+Con las rúbricas y las evaluaciones se arma el **Plan de Desarrollo Individual (PDP)** de cada diseñador. Va aparte de este manual: es un documento privado entre el diseñador y su líder.
 
 ### Qué contiene un PDP
 
-- El nivel actual del diseñador y el nivel target.
-- Baseline contra las 6 dimensiones de competencia, en formato semáforo.
-- 2 a 3 focos de desarrollo para el trimestre, alineados con las dimensiones donde existen los gaps más relevantes.
-- Acciones concretas para cada foco ("mejorar comunicación" es vago; "presentar 2 design reviews al equipo de growth en el trimestre con el formato del playbook" es una acción).
+- El nivel actual del diseñador y el nivel meta.
+- Línea base contra las 6 dimensiones de competencia, en formato semáforo.
+- 2 a 3 focos de desarrollo para el trimestre, alineados con las dimensiones donde existen los huecos más relevantes.
+- Acciones concretas para cada foco ("mejorar comunicación" es vago; "presentar 2 revisiones de diseño al equipo de growth en el trimestre con el formato del manual" es una acción).
 - Resultados esperados y cómo se van a observar.
-- Soporte que el diseñador necesita del manager o de la organización para lograrlo.
+- Soporte que el diseñador necesita del líder o de la organización para lograrlo.
 
 ### Cadencia
 
 - Un PDP nuevo cada trimestre, en la primera semana del trimestre, basado en la evaluación del trimestre anterior.
-- Revisión informal mensual durante las 1:1s con el manager.
+- Revisión informal mensual durante los 1:1 con el líder.
 - Cierre formal y nuevo PDP al inicio del siguiente trimestre.
 
 ### Quién facilita el primer PDP
 
-- Para diseñadores que llevan tiempo en la organización, el manager directo facilita el PDP usando este playbook como referencia.
-- Para nuevos hires, el primer PDP se construye en las primeras 2 semanas, basado en lo observado en el proceso de entrevistas y los primeros días en el equipo.
-- Si hay un coach externo, ayuda a que los PDPs sean consistentes con las rúbricas y los principios, y apoya al manager en la calibración.
+- Para diseñadores que llevan tiempo en la organización, el líder directo facilita el PDP usando este manual como referencia.
+- Para quien acaba de entrar, el primer PDP se construye en las primeras 2 semanas, basado en lo observado en el proceso de entrevistas y los primeros días en el equipo.
+- Si hay un mentor externo, ayuda a que los PDP sean consistentes con las rúbricas y los principios, y apoya al líder en la calibración.
 
-Para una evaluación más completa que la trimestral, mira [cómo se arma un scorecard formal](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/disciplinas/diseno/cultura-y-liderazgo:como-se-arma-un-scorecard-formal).
+Para una evaluación más completa que la trimestral, mira [cómo se arma una hoja de evaluación formal](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/disciplinas/diseno/cultura-y-liderazgo:como-se-arma-una-hoja-de-evaluacion-formal).
 
 ## Crecer cuando un agente puede hacer la tarea
 
@@ -169,13 +169,13 @@ Cada vez que alguien aprende a hacer algo nuevo:
 | --- | --- |
 | PD I | Una pantalla completa con todos sus estados. Una entrevista transcrita y etiquetada a mano. Una crítica por escrito del trabajo de alguien más. |
 | PD II | Un estudio completo, de la pregunta al reporte. Una negociación de alcance con Ingeniería. |
-| Senior PD | La definición de un problema que nadie ha escrito. Las primeras reglas del design system de su módulo. |
+| Senior PD | La definición de un problema que nadie ha escrito. Las primeras reglas del sistema de diseño de su módulo. |
 | Lead PD | Las conversaciones difíciles: con liderazgo, con un cliente, con alguien de su equipo. |
 
 ### Un agente que acompaña tu crecimiento
 
-Con estas rúbricas a la mano, un agente te puede ayudar a preparar tu self-assessment. Te pide ejemplos concretos, te hace notar que llevas dos meses sin tocar una dimensión y te recuerda el foco que escogiste en tu PDP. Tiene tres límites:
+Con estas rúbricas a la mano, un agente te puede ayudar a preparar tu autoevaluación. Te pide ejemplos concretos, te hace notar que llevas dos meses sin tocar una dimensión y te recuerda el foco que escogiste en tu PDP. Tiene tres límites:
 
-- **Pregunta y junta ejemplos.** En qué nivel estás lo platican tú y tu manager.
+- **Pregunta y junta ejemplos.** En qué nivel estás lo platican tú y tu líder.
 - **Es tuyo.** Tenlo en un espacio que solo veas tú, y comparte lo que quieras compartir.
 - **No sirve para vigilar.** Nadie lo usa para medir a la gente ni para comparar a una persona con otra.

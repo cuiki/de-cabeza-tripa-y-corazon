@@ -42,84 +42,87 @@
 <text x="0" y="18" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Ciclo 1</text>
 <path transform="translate(6 39) scale(1)" d="M3 -11L-7 2L-1 1L-4 11L7 -3L1 -2Z" fill="#d78b15" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
 <text x="18" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sprint · 3 semanas</text>
-<text x="188" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cooldown</text>
-<text x="0" y="75" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Discovery</text>
-<path d="M6 84L2 88L1 137L172 134L176 130L5 133Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M6 84L175 86L176 130L5 133Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="90" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Validar qué construir</text>
-<path d="M190 86L186 90L187 135L262 137L266 133L191 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M190 86L269 84L266 133L191 131Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="229" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Insights</text>
-<text x="0" y="161" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Delivery</text>
-<path d="M5 171L1 175L-1 223L173 221L177 217L3 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M5 171L174 170L177 217L3 219Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="90" y="198.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Construir bien</text>
-<path d="M191 170L187 174L188 221L263 222L267 218L192 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M191 170L268 171L267 218L192 217Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="229" y="189.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deuda</text>
-<text x="229" y="207.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">técnica</text>
+<text x="166" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cierre</text>
+<text x="0" y="75" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Exploración</text>
+<path d="M6 84L2 88L1 137L150 134L154 130L5 133Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M6 84L153 86L154 130L5 133Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="79" y="103.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Validar qué</text>
+<text x="79" y="121.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">construir</text>
+<path d="M168 86L164 90L165 135L262 137L266 133L169 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M168 86L269 84L266 133L169 131Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="218" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Aprendizajes</text>
+<text x="0" y="161" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Construcción</text>
+<path d="M5 171L1 175L-1 223L151 221L155 217L3 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M5 171L152 170L155 217L3 219Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="79" y="198.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Construir bien</text>
+<path d="M169 170L165 174L166 221L263 222L267 218L170 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M169 170L268 171L267 218L170 217Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="218" y="189.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deuda</text>
+<text x="218" y="207.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">técnica</text>
 <text x="0" y="247" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Todo el equipo</text>
-<path d="M6 256L2 260L1 309L172 306L176 302L5 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M6 256L175 258L176 302L5 305Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="90" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Standup diario</text>
-<path d="M190 258L186 262L187 307L262 309L266 305L191 303Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M190 258L269 256L266 305L191 303Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="229" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">+ 2 retros</text>
+<path d="M6 256L2 260L1 309L150 306L154 302L5 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M6 256L153 258L154 302L5 305Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="79" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Junta diaria</text>
+<path d="M168 258L164 262L165 307L262 309L266 305L169 303Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M168 258L269 256L266 305L169 303Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="218" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">+ 2 retros</text>
 <text x="286" y="18" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Ciclo 2</text>
 <path transform="translate(292 39) scale(1)" d="M3 -11L-7 2L-1 1L-4 11L7 -3L1 -2Z" fill="#d78b15" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
 <text x="304" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sprint · 3 semanas</text>
-<text x="474" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cooldown</text>
-<path d="M291 85L287 89L285 137L459 135L463 131L289 133Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M291 85L460 84L463 131L289 133Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="376" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Validar qué construir</text>
-<path d="M477 84L473 88L474 135L549 136L553 132L478 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M477 84L554 85L553 132L478 131Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="515" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Insights</text>
-<path d="M292 170L288 174L287 223L458 220L462 216L291 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M292 170L461 172L462 216L291 219Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="376" y="198.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Construir bien</text>
-<path d="M476 172L472 176L473 221L548 223L552 219L477 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M476 172L555 170L552 219L477 217Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="515" y="189.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deuda</text>
-<text x="515" y="207.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">técnica</text>
-<path d="M291 257L287 261L285 309L459 307L463 303L289 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M291 257L460 256L463 303L289 305Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="376" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Standup diario</text>
-<path d="M477 256L473 260L474 307L549 308L553 304L478 303Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M477 256L554 257L553 304L478 303Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="515" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">+ 2 retros</text>
+<text x="452" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cierre</text>
+<path d="M291 85L287 89L285 137L437 135L441 131L289 133Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M291 85L438 84L441 131L289 133Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="365" y="103.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Validar qué</text>
+<text x="365" y="121.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">construir</text>
+<path d="M455 84L451 88L452 135L549 136L553 132L456 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M455 84L554 85L553 132L456 131Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="504" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Aprendizajes</text>
+<path d="M292 170L288 174L287 223L436 220L440 216L291 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M292 170L439 172L440 216L291 219Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="365" y="198.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Construir bien</text>
+<path d="M454 172L450 176L451 221L548 223L552 219L455 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M454 172L555 170L552 219L455 217Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="504" y="189.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deuda</text>
+<text x="504" y="207.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">técnica</text>
+<path d="M291 257L287 261L285 309L437 307L441 303L289 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M291 257L438 256L441 303L289 305Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="365" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Junta diaria</text>
+<path d="M455 256L451 260L452 307L549 308L553 304L456 303Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M455 256L554 257L553 304L456 303Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="504" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">+ 2 retros</text>
 <text x="572" y="18" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Ciclo 3</text>
 <path transform="translate(578 39) scale(1)" d="M3 -11L-7 2L-1 1L-4 11L7 -3L1 -2Z" fill="#d78b15" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
 <text x="590" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sprint · 3 semanas</text>
-<text x="760" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cooldown</text>
-<path d="M578 84L574 88L573 137L744 134L748 130L577 133Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M578 84L747 86L748 130L577 133Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="662" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Validar qué construir</text>
-<path d="M762 86L758 90L759 135L834 137L838 133L763 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M762 86L841 84L838 133L763 131Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="801" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Insights</text>
-<path d="M577 171L573 175L571 223L745 221L749 217L575 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M577 171L746 170L749 217L575 219Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="662" y="198.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Construir bien</text>
-<path d="M763 170L759 174L760 221L835 222L839 218L764 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M763 170L840 171L839 218L764 217Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="801" y="189.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deuda</text>
-<text x="801" y="207.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">técnica</text>
-<path d="M578 256L574 260L573 309L744 306L748 302L577 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M578 256L747 258L748 302L577 305Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="662" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Standup diario</text>
-<path d="M762 258L758 262L759 307L834 309L838 305L763 303Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M762 258L841 256L838 305L763 303Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="801" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">+ 2 retros</text>
+<text x="738" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cierre</text>
+<path d="M578 84L574 88L573 137L722 134L726 130L577 133Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M578 84L725 86L726 130L577 133Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="651" y="103.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Validar qué</text>
+<text x="651" y="121.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">construir</text>
+<path d="M740 86L736 90L737 135L834 137L838 133L741 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M740 86L841 84L838 133L741 131Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="790" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Aprendizajes</text>
+<path d="M577 171L573 175L571 223L723 221L727 217L575 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M577 171L724 170L727 217L575 219Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="651" y="198.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Construir bien</text>
+<path d="M741 170L737 174L738 221L835 222L839 218L742 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M741 170L840 171L839 218L742 217Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="790" y="189.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deuda</text>
+<text x="790" y="207.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">técnica</text>
+<path d="M578 256L574 260L573 309L722 306L726 302L577 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M578 256L725 258L726 302L577 305Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="651" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Junta diaria</text>
+<path d="M740 258L736 262L737 307L834 309L838 305L741 303Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M740 258L841 256L838 305L741 303Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="790" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">+ 2 retros</text>
 <path d="M277 4L277 310" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
 <path d="M563 4L563 310" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
-<path d="M515 342L515 318" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M510 324L515 318L520 324" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="553" y="362" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Opportunity Mapping</text>
-<text x="553" y="380" text-anchor="end" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">del siguiente trimestre</text>
+<path d="M504 342L504 318" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M499 324L504 318L509 324" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="542" y="362" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Mapeo de Oportunidades</text>
+<text x="542" y="380" text-anchor="end" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">del siguiente trimestre</text>
 <path d="M588 342L588 318" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M583 324L588 318L593 324" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="576" y="362" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Checkpoint</text>
+<text x="576" y="362" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Punto de control</text>
 <text x="576" y="380" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">¿Las apuestas siguen siendo válidas?</text>
 <path transform="translate(794 11) scale(1)" d="M0 0L0.0 -9.0M-2.6 -6.0L0.0 -4.0L2.6 -6.0M0 0L7.8 -4.5M3.9 -5.3L3.5 -2.0L6.5 -0.7M0 0L7.8 4.5M6.5 0.7L3.5 2.0L3.9 5.3M0 0L0.0 9.0M2.6 6.0L0.0 4.0L-2.6 6.0M0 0L-7.8 4.5M-3.9 5.3L-3.5 2.0L-6.5 0.7M0 0L-7.8 -4.5M-6.5 -0.7L-3.5 -2.0L-3.9 -5.3" fill="none" stroke="#2f5a8c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
 <path transform="translate(222 11) scale(1)" d="M0 0L0.0 -9.0M-2.6 -6.0L0.0 -4.0L2.6 -6.0M0 0L7.8 -4.5M3.9 -5.3L3.5 -2.0L6.5 -0.7M0 0L7.8 4.5M6.5 0.7L3.5 2.0L3.9 5.3M0 0L0.0 9.0M2.6 6.0L0.0 4.0L-2.6 6.0M0 0L-7.8 4.5M-3.9 5.3L-3.5 2.0L-6.5 0.7M0 0L-7.8 -4.5M-6.5 -0.7L-3.5 -2.0L-3.9 -5.3" fill="none" stroke="#2f5a8c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>

@@ -2,15 +2,15 @@
 
 # Cómo auditar el trabajo de un agente
 
-*Guía de proceso del repositorio [Plantillas, Guías y Craft](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas) · todas las disciplinas · transversal*
+*Guía de todo el equipo · transversal*
 
-Un agente entrega más de lo que alcanzas a leer. Auditar es escoger una muestra y revisarla a fondo, como hace el administrador del tianguis cuando cuenta la caja de tres puestos al azar. Con esta guía sabes qué preguntar, cuántos trabajos abrir y qué hacer con lo que encuentres.
+Un agente entrega más de lo que alcanzas a leer. Auditar es escoger una muestra y revisarla a fondo, como hace el administrador del mercado cuando cuenta la caja de tres puestos al azar. Con esta guía sabes qué preguntar, cuántos trabajos abrir y qué hacer con lo que encuentres.
 
 Aplica las reglas 6, 7 y 8 de [Personas y agentes](reglas.md).
 
 ## Cuándo
 
-- **Lo que salió solo:** una muestra cada semana, y el repaso completo en el Cooldown.
+- **Lo que salió solo:** una muestra cada semana, y el repaso completo en la semana de cierre.
 - **Lo que lleva voto:** antes de votar. Aquí la muestra es de uno: ese trabajo.
 - **Después de un susto:** en cuanto algo falle frente a un usuario, todo lo que ese agente hizo de ese tipo en el ciclo.
 
@@ -60,7 +60,7 @@ Son números para arrancar. Si en un mes no encuentras nada, abre menos. Si cada
 
 ## Dónde se anota
 
-Una línea por auditoría en la bitácora del [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/initiative-spec), o en la hoja de [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/la-mesa) si el trabajo no es de una iniciativa:
+Una línea por auditoría en la bitácora de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/initiative-spec), o en la hoja de [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/la-mesa) si el trabajo no es de una iniciativa:
 
 > [Fecha] · [trabajo] · [quién auditó] · [pasa / pasa con ajuste / no pasa] · [qué se encontró] · [regla nueva, si hubo]
 
