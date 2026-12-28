@@ -9,7 +9,7 @@ La plantilla de esta etapa es el [Reporte de Hallazgos](#/plantillas/reporte-de-
 Cada estudio produce dos documentos al cierre:
 
 - **Reporte de hallazgos:** es el que lee el equipo. Tiene la narrativa, los aprendizajes y las recomendaciones, y se anexa a la Especificación de Iniciativa D2 de la iniciativa.
-- **Repositorio de evidencia:** carpeta con grabaciones, transcripciones, notas y datos crudos. Con ella, cualquiera del equipo puede volver a verificar un hallazgo o reusar la data en otro estudio.
+- **Repositorio de evidencia:** carpeta con grabaciones, transcripciones, notas y datos crudos. Con ella, cualquiera del equipo puede volver a verificar un hallazgo o reusar los datos en otro estudio.
 
 ## Estructura del reporte
 

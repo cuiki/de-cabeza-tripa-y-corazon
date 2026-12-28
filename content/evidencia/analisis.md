@@ -37,7 +37,7 @@ Sin hallazgo, es una opinión. Sin interpretación, se queda en hallazgo. Sin im
 
 **Ejemplo:**
 
-> *Hallazgo:* Los administradores (5 de 6) eligen presets a la primera configuración por reducción de trabajo. *Interpretación:* Esto valida que el patrón "incorporación guiada" funciona para esta audiencia y que los administradores están dispuestos a confiar en sugerencias del sistema cuando son específicas a su contexto. *Implicación:* Invertir en cobertura del catálogo de presets es high-ROI, y se puede aplicar el mismo patrón a otras configuraciones iniciales.
+> *Hallazgo:* Los administradores (5 de 6) eligen presets a la primera configuración por reducción de trabajo. *Interpretación:* Esto valida que el patrón "incorporación guiada" funciona para esta audiencia y que los administradores están dispuestos a confiar en sugerencias del sistema cuando son específicas a su contexto. *Implicación:* Invertir en cobertura del catálogo de presets tiene un retorno alto, y se puede aplicar el mismo patrón a otras configuraciones iniciales.
 
 ## Análisis a ciegas
 
@@ -46,7 +46,7 @@ Sin hallazgo, es una opinión. Sin interpretación, se queda en hallazgo. Sin im
 Procedimiento:
 
 1. Facilitador y observador (o tercero) codifican las mismas transcripciones de manera independiente, sin ver el etiquetado del otro.
-2. Se comparan los taggings.
+2. Se comparan las etiquetas.
 3. **Coincidencias** → código confiable. Pasa al hallazgo.
 4. **Diferencias** → observación ambigua. Se reporta como tal o se descarta del veredicto.
 
@@ -125,7 +125,7 @@ Estas técnicas se aplican durante los cuatro pasos, sobre todo al encontrar tem
 
 ![](assets/portadas/tecnica-afinidad.svg)
 
-**Qué es.** Agrupar observaciones sueltas por afinidad, sin categorías previas. Es la técnica más simple para encontrar estructura en data dispersa.
+**Qué es.** Agrupar observaciones sueltas por afinidad, sin categorías previas. Es la técnica más simple para encontrar estructura en datos dispersos.
 
 **Cuándo aplica.** Cuando tienes muchas observaciones (50+) y no sabes cómo organizarlas. Funciona bien en sesiones con el equipo.
 
@@ -163,7 +163,7 @@ Estas técnicas se aplican durante los cuatro pasos, sobre todo al encontrar tem
 
 **Qué es.** Cruzar los hallazgos con el OST trimestral o con un FODA de la iniciativa, para ver si tienen sentido estratégico. Traduce aprendizajes a decisiones de portafolio.
 
-**Cuándo aplica.** Al cierre del estudio, antes de la sesión de presentación, cuando la decisión construir / cambiar / descartar implica costos y beneficios estratégicos (capacidad de Ingeniería, alcance del trimestre, prioridades cross-equipo).
+**Cuándo aplica.** Al cierre del estudio, antes de la sesión de presentación, cuando la decisión construir / cambiar / descartar implica costos y beneficios estratégicos (capacidad de Ingeniería, alcance del trimestre, prioridades entre equipos).
 
 **Cómo se aplica.**
 1. Listar los hallazgos principales (3 a 5).

@@ -139,7 +139,7 @@ The remedy is to build on what we know: research, design, test and start over. S
 
 | Discipline | Brings to [Evidence](#/evidencia) | Brings to [Development](#/desarrollo) |
 | --- | --- | --- |
-| [Design](#/disciplinas/diseno) | Facilitates research, synthesizes learnings | Definition of function and form, Design Specs |
+| [Design](#/disciplinas/diseno) | Facilitates research, draws the insights | Definition of function and form, Design Specs |
 | [Engineering](#/disciplinas/ingenieria) | Evidence of technical feasibility | X-Workflow: specs, prototypes, operations |
 | [Support](#/disciplinas/soporte) | Voice of the customer, ticket ethnography | Self-service materials, ongoing feedback |
 | [Growth and Data](#/disciplinas/growth-data) | Quantitative data, triangulation | Measurement, experiments, Impact Report |

@@ -11,7 +11,7 @@ Antes de cada sesión:
 - [ ] Guion de la sesión revisado, con preguntas críticas marcadas. → [Ficha de Prueba](#/plantillas/research-brief)
 - [ ] Plantilla de notas abierta y compartida con el observador. → [Notas de Sesión](#/plantillas/notas-de-sesion)
 - [ ] Consentimiento del participante confirmado por escrito, incluido el uso de IA si la hay.
-- [ ] Backup de invitación enviado al participante 24h y 1h antes.
+- [ ] Recordatorio enviado al participante 24h y 1h antes.
 
 ## Conducción de la sesión
 
@@ -43,7 +43,7 @@ Al empezar, dile al participante que hay una herramienta tomando notas y pregún
 Cuando quien facilita también diseñó la solución, hay sesgo de confirmación. Es un riesgo conocido y se mitiga de tres formas:
 
 1. **Observador silente:** codifica notas en paralelo sin ver las del facilitador.
-2. **[Análisis a ciegas](#/guias/analisis-ciegas):** el observador (o un tercero, como Data y Analítica) etiqueta los datos sin ver lo que etiquetó el facilitador. Un agente puede ser ese tercero, con [estas condiciones](#/evidencia/analisis:analisis-a-ciegas). Después se comparan los taggings. Donde coinciden, el código es confiable. Donde difieren, la observación es ambigua y se trata como tal.
+2. **[Análisis a ciegas](#/guias/analisis-ciegas):** el observador (o un tercero, como Data y Analítica) etiqueta los datos sin ver lo que etiquetó el facilitador. Un agente puede ser ese tercero, con [estas condiciones](#/evidencia/analisis:analisis-a-ciegas). Después se comparan las etiquetas. Donde coinciden, el código es confiable. Donde difieren, la observación es ambigua y se trata como tal.
 3. **Revisión cruzada:** un par (otro PD, el PM, o el EM) revisa el reporte antes de la presentación al equipo.
 
 Las tres son obligatorias cuando el facilitador es el dueño de la solución. Sin ellas, el estudio acaba validando sus prejuicios.

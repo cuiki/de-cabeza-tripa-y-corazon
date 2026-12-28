@@ -73,7 +73,7 @@ Anexo del Plan. Define cómo se ejecutan los 4 pasos del análisis (Revisar → 
 
 | Campo | Detalle |
 | --- | --- |
-| Cuándo se usa | En Comunicación (preparación) · apenas se cierra la ejecución, antes de tagear. |
+| Cuándo se usa | En Comunicación (preparación) · apenas se cierra la ejecución, antes de etiquetar. |
 | Fase | Misma que el Plan. |
 | Quién la usa | Responsable: PD (redacta y ejecuta). Co-facilita: observador (análisis a ciegas). Revisor: par (revisión cruzada del reporte). |
 | Cómo se relaciona | Anexo del Plan. Su entregable alimenta el Reporte de Hallazgos. |

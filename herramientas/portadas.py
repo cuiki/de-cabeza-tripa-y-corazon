@@ -201,10 +201,11 @@ def _(g):                                                        # tres fuentes 
     g.flecha([(92, 90), (128, 118)]); g.flecha([(228, 90), (192, 118)]); g.flecha([(160, 212), (160, 188)]); g.pon(160, 142, "diana", .92, 0, 0); g.burbuja(104, 60, "yema", 1, 16, 68, 52, 2); g.tabla(202, 20, 98, 72, "papel", 8)
     for x, h, c in ((222, 24, "azul"), (250, 42, "ambar"), (278, 32, "rosa")): g.pon(x, 82, "barra", 1, 0, 18, h, c)
     g.tabla(100, 216, 120, 50, "azul-c", 8); g.linea("M124 234H196M124 250H168", punta="round")
-@portada("tecnica-foda-okr")
-def _(g):
-    for i, (l, c) in enumerate(zip("FODA", ("azul", "ambar", "rosa", "yema"))): x, y = 58 + i % 2 * 92, 94 + i // 2 * 92; g.tabla(x - 42, y - 42, 84, 84, c, 9); g.letrota(l, 56, x, y + 20)
+def siglas(g, letras):
+    for i, (l, c) in enumerate(zip(letras, ("azul", "ambar", "rosa", "yema"))): x, y = 58 + i % 2 * 92, 94 + i // 2 * 92; g.tabla(x - 42, y - 42, 84, 84, c, 9); g.letrota(l, 56, x, y + 20)
     g.flecha([(200, 140), (222, 140)]); g.pon(258, 144, "diana", .74)
+PORTADAS["tecnica-foda-okr"] = lambda g: siglas(g, "FODA")
+PORTADAS["tecnica-swot-okr"] = lambda g: siglas(g, "SWOT")              # la misma, para el sitio en inglés
 
 # ---------------------------------------------------------------- Las seis dimensiones
 @portada("dimension-product-thinking")

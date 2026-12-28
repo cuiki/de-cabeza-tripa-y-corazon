@@ -56,7 +56,7 @@ It also adds what was missing. All of this was written for people, and today an 
 | [Teresa Torres](https://www.linkedin.com/in/teresatorres/) | The [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) and continuous discovery |
 | [37signals](https://37signals.com/06) | Shape Up, one of the references for the [Development Framework](#/desarrollo) |
 | [Dr. Nick Fine](https://www.linkedin.com/in/drnickfine/) | Design as a scientific practice, the base of the whole [system](#/sistema) |
-| [Adrián Solca](https://www.linkedin.com/in/adriansolca/) | The research vocabulary of the [Evidence Engine](#/evidencia), the path from data to findings and learnings, and the labels that say [how solid a piece of data is](#/evidencia/analisis) |
+| [Adrián Solca](https://www.linkedin.com/in/adriansolca/) | The research vocabulary of the [Evidence Engine](#/evidencia), the path from data to findings to insights, and the labels that say [how solid a piece of data is](#/evidencia/analisis) |
 | [Cristian Morales Achiardi](https://www.linkedin.com/in/cristian-morales-achiardi/) | The base of the [design system](#/sistema-de-diseno): decisions written as rules an agent can read |
 | [Fernando Trasviña](https://www.linkedin.com/in/azendal/) | X-Workflow, the method in the [Engineering playbook](#/disciplinas/ingenieria), which was born at Freshout |
 

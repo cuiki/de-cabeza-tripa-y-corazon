@@ -388,7 +388,7 @@ def rutas():
         n, txt, di, c, m, a = RUTAS[i]; g.tabla(x, y, w, h, c, 7, 2.5)
         alto = dw * .75; g.dibujo(di, x + w / 2 - alto / 2, y + 12, alto)
         ls, l = [], ""
-        for p in n.split():
+        for p in tr(n).split():
             if l and largo(l + " " + p, px) > w - 18: ls.append(l); l = p
             else: l = (l + " " + p).strip()
         yy = y + 12 + alto + px + 6

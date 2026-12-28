@@ -8,7 +8,11 @@
    Cómo se dice cada palabra del sistema está en CONTENT-GUIDE.md.
    =========================================================================== */
 window.WIKI_EN = {
-  paginas: ["inicio", "sistema", "base-compartida", "personas-y-agentes", "plantillas/la-mesa", "recursos", "acerca"],
+  paginas: [
+    "inicio", "sistema", "base-compartida", "personas-y-agentes", "plantillas/la-mesa", "recursos", "acerca",
+    "evidencia", "evidencia/fundamentos", "evidencia/tipos-de-research", "evidencia/anatomia-del-plan-de-investigacion", "evidencia/metodos-disponibles", "evidencia/ejecucion", "evidencia/analisis", "evidencia/comunicacion", "evidencia/estandares-de-calidad", "evidencia/anti-patrones-y-red-flags", "evidencia/stack-de-herramientas", "evidencia/conexion-con-el-marco-de-desarrollo", "evidencia/plantillas", "evidencia/recursos-y-referencias", "evidencia/glosario",
+    "desarrollo", "desarrollo/el-mindset-dual-track-agile", "desarrollo/la-jerarquia-de-metricas", "desarrollo/la-cadencia-sprint-cooldown", "desarrollo/el-ciclo-de-las-5ds", "desarrollo/la-bifurcacion-discovery-vs-delivery", "desarrollo/el-initiative-spec", "desarrollo/tipos-de-requerimientos-y-separacion-de-dominios", "desarrollo/matriz-de-responsabilidades-raci-por-fase", "desarrollo/mecanismos-de-validacion-y-control", "desarrollo/responsabilidad", "desarrollo/protocolos-de-memoria-tecnica", "desarrollo/red-flags", "desarrollo/protocolo-de-urgencias", "desarrollo/glosario-operativo",
+  ],
   titulos: {
     "inicio": "Home",
     "sistema": ["The system at a glance", "Overview"],
@@ -34,7 +38,7 @@ window.WIKI_EN = {
     "desarrollo/el-ciclo-de-las-5ds": "The 5Ds cycle",
     "desarrollo/la-bifurcacion-discovery-vs-delivery": "The Fork: discovery and delivery",
     "desarrollo/el-initiative-spec": "The Initiative Spec",
-    "desarrollo/tipos-de-requerimientos-y-separacion-de-dominios": "Types of requests and separation of domains",
+    "desarrollo/tipos-de-requerimientos-y-separacion-de-dominios": "Types of requirements and separation of domains",
     "desarrollo/matriz-de-responsabilidades-raci-por-fase": "Responsibility matrix (RACI) by phase",
     "desarrollo/mecanismos-de-validacion-y-control": "Validation and control",
     "desarrollo/responsabilidad": "Accountability",

@@ -178,7 +178,7 @@ Para traducir una:
 
 1. Copia el archivo a `content/en/` y tradúcelo completo. Deja los mismos títulos, en el mismo orden: el botón de idioma lleva a la misma sección.
 2. Los enlaces se quedan igual, sin `en/`: `[Evidence Engine](#/evidencia)`. La app les pone el idioma. Si llevan a una sección, usa el título en inglés cuando esa página ya esté traducida.
-3. Si trae gráficos, suma su función y sus textos a `herramientas/graficos_en.py`, córrelo y enlaza el de `assets/graficos/en/`.
+3. Si trae gráficos, suma su función y sus textos a `herramientas/graficos_en.py`, córrelo y enlaza el de `assets/graficos/en/`. Si una portada lleva letras en español, como FODA, dibuja la suya en `herramientas/portadas.py`.
 4. Agrega su `id` a `paginas`, en `assets/en.js`. Su nombre ya está en `titulos`.
 5. Corre `node herramientas/enlaces.js --al-dia`. Revisa los enlaces y anota que el inglés ya dice lo mismo que el español.
 
@@ -200,6 +200,12 @@ Falta un paso antes de traducir Plantillas, Guías, Especialidad y Herramientas:
 | Arranque · Taller de Producto · semana de cierre · junta diaria | Kick-off · Product Jam · cooldown week · standup |
 | Resumen de Diseño · Especificación de Diseño · Especificación de Iniciativa · Ficha de Prueba | Design Brief · Design Spec · Initiative Spec · Research Brief |
 | Construir, cambiar o descartar | Build, pivot or no build |
+| Directo · D2 ligero · Lanzar para aprender · Exploración completa | Direct · Light D2 · Ship to learn · Full discovery |
+| Control D1 → D2 · punto de control · voto de cierre · votos pendientes | D1 → D2 gate · checkpoint · closing call · pending calls |
+| Dato, hallazgo, aprendizaje · regla del salto · análisis a ciegas | Data, finding, insight · no-skip rule · blind analysis |
+| Confirmado, respaldado, direccional, supuesto, simulado | Confirmed, supported, directional, assumed, simulated |
+| PASA / AMBIGUO / NO PASA · Verde / Ámbar / Rojo | PASS / AMBIGUOUS / FAIL · Green / Amber / Red |
+| Revisión previa · observador silencioso · señal de alerta · urgencia | Pre-check · silent observer · red flag · emergency |
 | Administrador · comerciante · puesto · cuota | Manager · vendor · stall · fee |
 
 Suena igual que en español: directo, con contracciones, en inglés de Estados Unidos. Las reglas de "Cómo suena" también aplican, incluidas las rayas y el "no es X, es Y". Se traduce la idea, y un chiste que no pasa se cambia por otro.

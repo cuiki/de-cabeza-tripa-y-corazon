@@ -2,7 +2,7 @@
 
 Un sistema para que personas y agentes construyan producto en la misma mesa: qué se lanza, qué se investiga antes, qué se queda fuera y quién lo decide. Está publicado como wiki: <https://cuiki.github.io/de-cabeza-tripa-y-corazon/>
 
-*In English it's called [Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en). The home page and the pages that explain the system are translated; the rest is on its way.*
+*In English it's called [Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en). The home page, the pages that explain the system, the Evidence Engine and the Development Framework are translated; the rest is on its way.*
 
 ## Llévalo a tus agentes
 

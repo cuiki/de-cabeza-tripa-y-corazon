@@ -51,7 +51,7 @@ Sin hallazgo, es una opinión. Sin interpretación, se queda en hallazgo. Sin im
 
 **Ejemplo:**
 
-> *Hallazgo:* Los administradores (5 de 6) eligen presets a la primera configuración por reducción de trabajo. *Interpretación:* Esto valida que el patrón "incorporación guiada" funciona para esta audiencia y que los administradores están dispuestos a confiar en sugerencias del sistema cuando son específicas a su contexto. *Implicación:* Invertir en cobertura del catálogo de presets es high-ROI, y se puede aplicar el mismo patrón a otras configuraciones iniciales.
+> *Hallazgo:* Los administradores (5 de 6) eligen presets a la primera configuración por reducción de trabajo. *Interpretación:* Esto valida que el patrón "incorporación guiada" funciona para esta audiencia y que los administradores están dispuestos a confiar en sugerencias del sistema cuando son específicas a su contexto. *Implicación:* Invertir en cobertura del catálogo de presets tiene un retorno alto, y se puede aplicar el mismo patrón a otras configuraciones iniciales.
 
 ## Análisis a ciegas
 
@@ -60,7 +60,7 @@ Sin hallazgo, es una opinión. Sin interpretación, se queda en hallazgo. Sin im
 Procedimiento:
 
 1. Facilitador y observador (o tercero) codifican las mismas transcripciones de manera independiente, sin ver el etiquetado del otro.
-2. Se comparan los taggings.
+2. Se comparan las etiquetas.
 3. **Coincidencias** → código confiable. Pasa al hallazgo.
 4. **Diferencias** → observación ambigua. Se reporta como tal o se descarta del veredicto.
 

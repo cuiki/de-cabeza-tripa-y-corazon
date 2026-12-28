@@ -10,7 +10,7 @@ Cada fase del [Marco de Desarrollo](#/desarrollo) pide una investigación distin
 | --- | --- | --- | --- |
 | D1 · Descubrir | PRD | Entrevistas generativas · análisis de comentarios de Customer Success · analítica · puertas falsas | Antes del Mapeo de Oportunidades (continuo, durante la semana de cierre del carril de exploración). |
 | D2 · Diseñar | Especificación de Diseño / RFC | Pruebas de concepto · pruebas de preferencia · clasificación de tarjetas · una versión chica con un grupo chico, en la ruta [Lanzar para aprender](#/desarrollo/la-bifurcacion-discovery-vs-delivery) | Sprint de exploración (3 semanas). |
-| D3 · Desarrollar | ADR / diseño detallado | Pruebas de usabilidad asíncrona (validación de UI a detalle) | Sprint de construcción, con la primera versión que funcione y antes del punto de control 2. |
+| D3 · Desarrollar | ADR / diseño detallado | Pruebas de usabilidad asíncronas (validación de UI a detalle) | Sprint de construcción, con la primera versión que funcione y antes del punto de control 2. |
 | D4 · Desplegar | [Lista de Lanzamiento](#/plantillas/release-checklist) | Validación con usuarios beta · lanzamiento discreto | Antes del lanzamiento general. |
 | D5 · Demostrar | [Reporte de Impacto](#/plantillas/impact-report) | Análisis de cohortes después del lanzamiento · encuesta de satisfacción · A/B test | 30 días después del lanzamiento (continuo) o mes 1 + mes 3 (periódico). |
 

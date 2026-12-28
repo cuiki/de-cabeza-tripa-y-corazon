@@ -65,7 +65,7 @@ Se le presenta al usuario un prototipo o artefacto que comunica una idea, y se m
 
 | Campo | Detalle |
 | --- | --- |
-| Cuándo aplica | Antes de comprometer Sprints de construcción a una solución. Cuando hay apuestas de diseño que requieren validación antes de pasar a diseño Especificación. |
+| Cuándo aplica | Antes de comprometer Sprints de construcción a una solución. Cuando hay apuestas de diseño que requieren validación antes de pasar a la Especificación de Diseño. |
 | Qué da | Deseabilidad de la idea, modelo mental con que la interpreta el usuario, barreras potenciales, vocabulario espontáneo, valencia emocional (positiva/negativa/neutra) por cada apuesta. |
 | Qué NO da | Usabilidad ni desempeño: para eso está la prueba de usabilidad con la UI lista. Tampoco intención de uso real: para eso, puerta falsa. |
 | Muestra | 5 a 8 participantes con la mezcla cliente/prospecto del Plan. |

@@ -275,7 +275,7 @@
     md.querySelectorAll("td").forEach((td) => {
       const text = td.textContent.trim();
       if (FIGURE.test(text) && !(td.cellIndex === 0 && /^\d+$/.test(text))) td.classList.replace("style-body-m", "style-body-figures");
-      if (/^D\d( a D\d| y D\d)?( · \w+)?$/.test(text)) td.classList.add("short");       // «D1 · Descubrir» no se parte
+      if (/^D\d( (a|y|to|and) D\d)?( · \w+)?$/.test(text) || (text.length < 13 && /^[~≥≤]?\d/.test(text))) td.classList.add("short");       // «D1 · Descubrir» y «12 min» no se parten
     });
 
     // línea de contexto bajo el título; si solo repite la ruta, sobra
@@ -425,7 +425,7 @@
       c.addEventListener("abrir", show);
       c.addEventListener("click", (e) => { if (!c.classList.contains("abierta") && !e.target.closest("a, button, [contenteditable]") && !editing() && !String(getSelection())) show(); });
     });
-    const win = box.appendChild(el("dialog", "ventana", '<div class="ventana-caja"><button class="iconbtn ventana-x" type="button" aria-label="Cerrar" autofocus><i class="ph ph-x" aria-hidden="true"></i></button></div>'));
+    const win = box.appendChild(el("dialog", "ventana", '<div class="ventana-caja"><button class="iconbtn ventana-x" type="button" aria-label="' + txp("Cerrar") + '" autofocus><i class="ph ph-x" aria-hidden="true"></i></button></div>'));
     marks[0].replaceWith(box);
     marks[1].remove();
   }
@@ -630,6 +630,8 @@
       t.style.setProperty("--cols", cols);
       box.classList.toggle("dense", cols >= 6);
       if (cols === 2 && /^(Campo|Elemento|Field|Item|)$/.test(t.rows[0].cells[0].textContent.trim())) t.classList.add("record");
+      const es = READ && t.rows[0] ? [...t.rows[0].cells].findIndex((c) => /^in Spanish$/i.test(c.textContent.trim())) : -1;
+      if (es >= 0) [...t.tBodies[0].rows].forEach((r) => { r.cells[es].lang = "es"; });   // para que un lector de pantalla los diga en español
       t.replaceWith(box);
       box.appendChild(t);
     });
@@ -843,7 +845,7 @@
     applyType(body, id);
     cartel(body, id);
     placeInvite(body, node);
-    if (EN && !READ) (body.querySelector(":scope > .cartel, :scope > h1") || body.firstChild).after(Object.assign(el("p", "aviso-idioma style-body-s", txt("Esta página todavía está en español. En inglés ya están {}.", X.paginas.filter((p) => BY_ID[p] && p !== HOME).map((p) => '<a href="' + url(p) + '">' + esc(soloName(p)) + "</a>").join(", "))), { lang: "en" }));
+    if (EN && !READ) (body.querySelector(":scope > .cartel, :scope > h1") || body.firstChild).after(Object.assign(el("p", "aviso-idioma style-body-s", txt("Esta página todavía está en español. En inglés ya están {}.", X.paginas.filter((p) => BY_ID[p] && p !== HOME && !X.paginas.some((q) => p.startsWith(q + "/"))).map((p) => '<a href="' + url(p) + '">' + esc(soloName(p)) + "</a>").join(", "))), { lang: "en" }));
     main.replaceChildren(page);                            // los diagramas se miden ya dentro del documento
     finish([page], body, postProcess(body));
     $("#crumbbar").appendChild(splitButton(node, md, id.startsWith("plantillas/") ? templateOf(md) : null));
@@ -1338,7 +1340,7 @@
     const heads = [...body.querySelectorAll("h1, h2, h3, h4, h5, h6")];
     const h = p.slug ? heads.find((x) => slug(x.textContent) === p.slug) : p.text ? heads.find((x) => x.textContent.startsWith(p.text)) : heads[p.n];
     if (!h || h === heads[0]) return false;
-    h.closest(".persona")?.dispatchEvent(new Event("abrir"));
+    if (!p.quiet) h.closest(".persona")?.dispatchEvent(new Event("abrir"));
     const go = () => h.scrollIntoView();
     go();
     h.tabIndex = -1;
@@ -1572,7 +1574,7 @@
       const land = $("#content > .land"), spot = land && scrollY > 0 && spotOf(land);
       if (land) { if (spot) pending = { id: HOME, spot }; return; }
       const heads = [...document.querySelectorAll("#content .md :is(h1, h2, h3, h4, h5, h6)")], n = heads.filter((h) => h.getBoundingClientRect().top < 180).length - 1;
-      if (n > 0) pending = { id: routeOf(), n };
+      if (n > 0) pending = { id: routeOf(), n, quiet: true };      // sin abrir la tarjeta que estaba a la vista
     });
   }
 

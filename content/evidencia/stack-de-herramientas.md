@@ -16,9 +16,9 @@
 
 | Herramienta | Función | Costo aprox. | Cuándo activarla |
 | --- | --- | --- | --- |
-| Herramienta de pruebas asíncrona | Pruebas asíncrona (preferencia, usabilidad post-UI, prueba de árbol) con N=15 a 30 | Depende de la herramienta | Cuando hay UI definitiva y se requiere validación cuantitativa asíncrona. |
+| Herramienta de pruebas asíncronas | Pruebas asíncronas (preferencia, usabilidad post-UI, prueba de árbol) con N=15 a 30 | Depende de la herramienta | Cuando hay UI definitiva y se requiere validación cuantitativa asíncrona. |
 | Otter.ai Pro | Transcripción ilimitada con identificación de hablantes | USD 16.99/mes | Cuando el volumen mensual supera el plan gratuito de forma sostenida. |
-| Optimal Workshop | Clasificación de tarjetas y prueba de árbol asíncrona con análisis estadístico | USD 191/mes | Solo para iniciativas de rediseño de IA mayor. No es para empezar. |
+| Optimal Workshop | Clasificación de tarjetas y prueba de árbol asíncrona con análisis estadístico | USD 191/mes | Solo para iniciativas con un rediseño grande de la arquitectura de información. No es para empezar. |
 | Herramienta de encuestas | Encuestas asíncronas cuantitativas | Depende de la herramienta | Para triangulación cuantitativa de hallazgos cualitativos. |
 
 ## Reglas de las herramientas

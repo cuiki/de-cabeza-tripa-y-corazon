@@ -6,7 +6,7 @@ Una iniciativa tiene un solo problema, pero produce tres tipos de requerimientos
 
 ## Los tres tipos y sus responsables
 
-![Tres puestos de mercados, uno por tipo de requerimiento. Producto dice qué debe hacer y decide PM. Diseño dice cómo lo usa la gente y decide PD. Técnico dice cómo se construye y decide EM. Cada uno guía al que sigue, y el que sigue le informa de regreso.](assets/graficos/tres-ventanillas.svg)
+![Tres puestos de mercado, uno por tipo de requerimiento. Producto dice qué debe hacer y decide PM. Diseño dice cómo lo usa la gente y decide PD. Técnico dice cómo se construye y decide EM. Cada uno guía al que sigue, y el que sigue le informa de regreso.](assets/graficos/tres-ventanillas.svg)
 
 | Tipo de requerimiento | Qué define | Dueño con autoridad | Documento |
 | --- | --- | --- | --- |

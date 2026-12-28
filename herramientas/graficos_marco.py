@@ -181,10 +181,11 @@ def g8():
         x += w + 10
     g.guarda("initiative-spec", "El expediente")
     g = L(350); alto = [44 + sum(len(partir(d, 176)) * 18 + 16 for d in D) for _, _, D, _ in FASES]; alto = [max(56, 14 + sum(len(partir(d, 176)) * 18 + 15 for d in D)) for _, _, D, _ in FASES]; H = 130 + sum(alto) + 5 * 12
-    g.forma(f"M4 24H12L20 6H190L200 24H346V{H}H4Z", AMC, 7); g.baja(H + 9); g.t(24, 24, "Especificación", "etiqueta"); caja(g, 16, 40, 318, 72, B, None, ("Página raíz", "fuerte"), "Resumen ejecutivo, bitácora y estado actual"); y = 128
+    g.forma(f"M4 24H12L20 6H190L200 24H346V{H}H4Z", AMC, 7); g.baja(H + 9); g.t(24, 24, "Especificación de Iniciativa" if EN else "Especificación", "etiqueta"); caja(g, 16, 40, 318, 72, B, None, ("Página raíz", "fuerte"), "Resumen ejecutivo, bitácora y estado actual"); y = 128
+    izq = max(112, *(ancho(f[1], "fuerte") + 32 for f in FASES))                                  # deja lugar para el nombre más largo
     for (n, a, D, c), h in zip(FASES, alto):
         g.tabla(16, y, 318, h, c, 5, 2.5); g.talla(44, y + 32, n, 22, B, 3); g.t(24, y + 50, a, "fuerte"); yy = y + (h - sum(len(partir(d, 176)) * 18 + 8 for d in D) - 7 * (len(D) - 1)) / 2
-        for d in D: hh = len(partir(d, 176)) * 18 + 8; g.tabla(112, yy, 210, hh, B, 3, 2); g.t(217, yy + 18, d, a="middle", w=190); yy += hh + 7
+        for d in D: hh = len(partir(d, 176)) * 18 + 8; g.tabla(izq, yy, 322 - izq, hh, B, 3, 2); g.t((izq + 322) / 2, yy + 18, d, a="middle", w=190); yy += hh + 7
         y += h + 12
     g.guarda("initiative-spec-vertical", "El expediente")
 
@@ -215,7 +216,8 @@ def caseta(g, x, y, c):
 def g10():
     K = [("PRD aprobado", "Hay evidencia del problema.", "Vota PM"), ("Arranque", "Resumen, Reporte de Hallazgos, RFC y Especificación publicados.", "Vota PM"), ("Dos revisiones", "Se respetó lo que se diseñó.", "Las conduce PD"), ("Datos de uso", "Lanzar no cierra el proyecto. Los datos dicen si se resolvió.", "Mide Data y Analítica")]
     A = [("D2 ligero", "Al arranque llegan solo el RFC y la Especificación de Diseño.", AMC), ("Lanzar para aprender", "PM firma el plan: grupo, umbral y fecha de cierre.", AZC), ("Directo", "Sin arranque. Se revisa contra su regla y se audita una muestra.", B)]
-    g = L(840); w, s = 92, 95; g.trazo("M10 62H830", 26, T); g.trazo("M10 62H830", 20, "#d9cfbc"); g.o.append(f'<path d="M14 62H826" stroke="{B}" stroke-width="3" stroke-dasharray="12 10" fill="none"/>')
+    w = max(92, *(ancho(c[1], "fuerte") + 14 for c in CINCO)); s = (840 - 5 * w) / 4                 # una palabra larga ensancha las cinco casillas
+    g = L(840); g.trazo("M10 62H830", 26, T); g.trazo("M10 62H830", 20, "#d9cfbc"); g.o.append(f'<path d="M14 62H826" stroke="{B}" stroke-width="3" stroke-dasharray="12 10" fill="none"/>')
     for i, (n, a, _, _, c) in enumerate(CINCO): x = 4 + i * (w + s); g.tabla(x, 22, w - 1, 78, c, 5, 2.5); g.talla(x + w / 2, 58, n, 27, B, 3); g.t(x + w / 2, 84, a, "fuerte", a="middle")
     for i, (a, b, q) in enumerate(K):
         x = 4 + w + s / 2 + i * (w + s); caseta(g, x - 6, 40, AM); g.raya(x, 84, x, 126); caja(g, x - 86, 128, 172, 142, B, a, b, (q, "fuerte", "r"), m=9)
@@ -225,7 +227,7 @@ def g10():
     g.guarda("controles", "Los controles del camino", px=40)
     g = L(350); y = 0; g.trazo("M52 20V790", 26, T); g.trazo("M52 20V790", 20, "#d9cfbc"); g.o.append(f'<path d="M52 24V786" stroke="{B}" stroke-width="3" stroke-dasharray="12 10" fill="none"/>')
     for i, (n, a, _, _, c) in enumerate(CINCO):
-        g.tabla(6, y, 92, 66, c, 5, 2.5); g.talla(52, y + 32, n, 25, B, 3); g.t(52, y + 55, a, "fuerte", a="middle")
+        g.tabla(52 - w / 2, y, w, 66, c, 5, 2.5); g.talla(52, y + 32, n, 25, B, 3); g.t(52, y + 55, a, "fuerte", a="middle")
         if i < 4: q = K[i]; h = 118 if i in (1, 3) else 100; caseta(g, 44, y + 104, AM); caja(g, 118, y + 62, 228, h, B, q[0], q[1], (q[2], "fuerte", "r"), m=9)
         y += 187
     caja(g, 118, 748, 228, 66, RO, None, ("Voto de cierre de PM:", "fuerte"), "sigue, se ajusta o se retira"); g.t(176, 862, "Las rutas cortas", "heading-xs", a="middle")
