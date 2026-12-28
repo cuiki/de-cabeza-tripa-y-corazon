@@ -9,6 +9,8 @@ Cuando producir es fácil, el cuidado se nota en lo que se revisa, en lo que se 
 
 Quién vota y qué puedes hacer solo está en `references/reglas.md`. Si el equipo tiene una mesa (`MESA.md`), vale lo que diga.
 
+Si el proyecto usa Fiel (tiene `PROJECT-STATE.md` y `ANSWERS.md`), cambian dos cosas. Lo interno que la persona ya pidió o aprobó se hace y se deja por confirmar en `PROJECT-STATE.md`, aunque no haya una regla escrita. Publicar, borrar o abrirle algo a un usuario espera siempre su sí, aunque aquí diga que puedes solo. El detalle está en la skill `mesa`, paso 3.
+
 ## 1. Auditar un trabajo
 
 Primero, algo que te toca decir: **si ese trabajo lo hiciste tú, en esta sesión o en otra, no lo puedes auditar.** Ofrece preparar el material para que lo revise una persona u otro agente.

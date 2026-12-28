@@ -73,8 +73,8 @@ Son archivos de texto. Ábrelos antes de instalarlos, estos y los de cualquiera.
 
 ## Si usas Fiel
 
-[Fiel](https://github.com/cuiki/fiel) guarda las decisiones y el contexto de un proyecto para que los lea cualquier sesión. Si ya lo tienes, estas skills lo reconocen: los votos se anotan en su registro de decisiones y no se abre otra bitácora. Cómo se acompañan está en el [Panorama](#/sistema).
+[Fiel](https://github.com/cuiki/fiel) guarda las decisiones y el contexto de un proyecto para que los lea cualquier sesión. Si ya lo tienes, estas skills lo reconocen: los votos se anotan en su registro de decisiones y no se abre otra bitácora. Si decides tú solo, tampoco te piden armar la mesa. Lo interno que ya les pediste lo hacen y tú lo confirmas después. Cómo se acompañan está en el [Panorama](#/sistema).
 
 ## Qué tan probado está
 
-Es la versión 0.1. El contenido está completo y le falta lo más importante, que un equipo lo use y cuente qué pasó. Si lo instalas, [escríbeme](#/acerca) qué te sirvió, qué te estorbó y en qué momento lo desinstalaste.
+Es la versión 0.3. El contenido está completo y le falta lo más importante, que un equipo lo use y cuente qué pasó. Si lo instalas, [escríbeme](#/acerca) qué te sirvió, qué te estorbó y en qué momento lo desinstalaste.

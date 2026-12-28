@@ -9,6 +9,8 @@ Construir ya es barato, así que lo que más ayuda es no construir lo que no hac
 
 Quién vota y qué puedes hacer solo está en `references/reglas.md`. Si el equipo tiene una mesa (`MESA.md`), vale lo que diga.
 
+Si el proyecto usa Fiel (tiene `PROJECT-STATE.md` y `ANSWERS.md`), cambian dos cosas. Lo interno que la persona ya pidió o aprobó se hace y se deja por confirmar en `PROJECT-STATE.md`, aunque no haya una regla escrita. Publicar, borrar o abrirle algo a un usuario espera siempre su sí, aunque aquí diga que puedes solo. El detalle está en la skill `mesa`, paso 3.
+
 ## 1. Encuentra el problema detrás del pedido
 
 "Agreguen un botón de exportar" es una solicitud. El problema puede ser que el administrador no sabe cómo enseñarle las cuentas a su mesa directiva. Antes de avanzar, escribe:

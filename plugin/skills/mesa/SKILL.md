@@ -15,6 +15,9 @@ Busca `MESA.md`, o el documento que el equipo use para esto, en la carpeta del p
 
 - **Si existe**, léela completa antes de trabajar. Lo que diga vale por encima de los valores por defecto de esta skill.
 - **Si no existe**, dilo en una línea y ofrece armarla (paso 2). Mientras tanto, pide voto a la persona con la que hablas para todo lo que le llegue a un usuario, gaste dinero, toque datos personales o no se pueda deshacer.
+- **Si no existe, el proyecto usa Fiel y decide una sola persona**, no hace falta que ofrezcas armarla: esa persona da todos los votos. El paso 3 dice cuáles esperas.
+
+Un proyecto usa Fiel si sus instrucciones lo dicen o si tiene `PROJECT-STATE.md` y `ANSWERS.md`, casi siempre en `docs/`. Ahí la mesa también puede estar dentro de `PROJECT-STATE.md`.
 
 ## 2. Arma la mesa
 
@@ -53,6 +56,14 @@ La segunda es por el daño. Una errata corregida la ven todos y casi nadie la re
 | Toca dinero, datos personales o algo legal | Pide voto, aunque las tres sean sí |
 | Es hablar con un usuario, escoger qué problema importa o darle comentarios a alguien | Le toca a una persona. Ofrece prepararle el material |
 
+**En un proyecto con Fiel**, la sección 19 de la skill `fiel` dice si el voto se espera o se confirma después. No lo deciden las tres preguntas. Cárgala si está instalada. Si no, busca en `PROJECT-STATE.md` el nivel del trabajo y sigue esto:
+
+- **Espera el sí** en el nivel 3: lo que verá un cliente o usará otra persona, los cambios en datos y lo difícil de revertir. Y en cualquier nivel, si toca dinero, datos personales o algo legal, o si se trata de publicar, borrar, cambiar una decisión de la persona o hablar en su nombre.
+- **Propónlo antes** si nadie lo pidió o si toca más que el trabajo aprobado.
+- **Hazlo y déjalo por confirmar** (paso 6), haya o no una regla escrita, en los niveles 1 y 2, que son exploración y trabajo interno, cuando es parte de algo que la persona ya pidió o aprobó. Así sigue hasta que suelte ese tipo de decisión. Desde entonces lo haces y lo anotas con el ID de la decisión que te lo permite.
+
+La mesa sigue diciendo de quién es cada voto. Si ella o las instrucciones del proyecto piden esperar en algo más, mandan ellas. El último renglón de la tabla no cambia.
+
 Un permiso vale para lo que se pidió. Si el trabajo cambió de tamaño, vuelve a contestar las tres.
 
 ## 4. Pide un voto
@@ -70,7 +81,7 @@ Mientras contestas: [qué queda detenido y con qué sigo]
 
 - Los renglones "Compromete a" y "Afecta a" los confirma la persona. Propón, y marca lo que supones.
 - Junta los votos en un mensaje, del que más detiene al que menos. Uno por uno, la persona termina aprobando sin leer.
-- Antes de pedir otro, cuenta los que siguen en espera. Si llegaste al límite de la mesa (cinco por persona, si no dice otra cosa), no abras trabajo que vaya a necesitar uno más y ofrece ayudar a vaciar la lista.
+- Antes de pedir otro, cuenta los que siguen en espera. Si llegaste al límite de la mesa (cinco por persona, si no dice otra cosa), no abras trabajo que vaya a necesitar uno más y ofrece ayudar a vaciar la lista. En un proyecto con Fiel no cuentan las líneas "confirmar", las sorteadas para revisar ni las que están "a prueba", porque eso ya está hecho. Si se juntan cinco líneas "confirmar" sin contestar, dilo antes de abrir otro bloque.
 - El silencio no es un sí. Sigue con lo que no dependa de ese voto.
 - No firmes por nadie ni escribas "aprobado" sin que te lo hayan dicho.
 
@@ -85,7 +96,7 @@ No lo resuelvan entre ustedes, aunque el acuerdo parezca obvio. Si nadie con vot
 
 ## 6. Deja registro
 
-Una línea por trabajo, donde la mesa diga. Si no dice, en `BITACORA.md`:
+Una línea por trabajo, donde la mesa diga. Si no dice, en la bitácora que el proyecto ya tenga; si no hay, en `BITACORA.md`:
 
 ```
 AAAA-MM-DD hh:mm · [trabajo] · Hice: [...] · Decidí sin preguntar: [... o "nada"] · Dejé fuera: [...] · Revisado contra: [regla] · Se deshace con: [...]
@@ -93,12 +104,12 @@ AAAA-MM-DD hh:mm · [trabajo] · Hice: [...] · Decidí sin preguntar: [... o "n
 
 "Decidí sin preguntar" y "Dejé fuera" son lo primero que lee quien te audita. Si los dejas vacíos por costumbre, tu trabajo no se puede auditar y te van a revisar todo.
 
-**Si el proyecto usa Fiel** (hay `PROJECT-STATE.md`, `DECISIONS.md` o `ANSWERS.md`), no abras otra bitácora. Los votos dados van en `DECISIONS.md` con su ID, y los que esperan respuesta, en "Decisiones abiertas" de `PROJECT-STATE.md`, con el formato de Fiel. La mesa se guarda junto a esos documentos.
+**Si el proyecto usa Fiel**, no abras otra bitácora. Los votos dados van en `DECISIONS.md` con su ID, y los que esperan respuesta, en "Decisiones abiertas" de `PROJECT-STATE.md`. Lo que ya hiciste y falta confirmar va en ese mismo archivo, en "Por resolver": una sola línea "confirmar" por bloque de trabajo, con sus puntos numerados y el tipo de cada uno (texto, interfaz, datos o proceso). Copia el formato de las líneas que ya están ahí. Si hay mesa, se guarda junto a esos documentos.
 
 ## 7. Mantén la mesa al día
 
-- Lo que te corrijan por segunda vez, propónlo para "Reglas que ya aprendimos", en la mesa.
-- Si una tarea lleva diez auditorías seguidas sin fallas, propón bajar su muestra o sumar otra tarea.
+- Lo que te corrijan por segunda vez, propónlo para "Reglas que ya aprendimos", en la mesa. Si el proyecto usa Fiel y no tiene mesa, propónlo como criterio en sus documentos.
+- Si una tarea lleva diez auditorías seguidas sin fallas, propón bajar su muestra o sumar otra tarea. En un proyecto con Fiel, esa cuenta va por tipo de decisión en `PROJECT-STATE.md`, junto a la compuerta, y no en la mesa. Solo suman las que la persona abrió.
 - Cuando alguien entre o salga del equipo, avisa qué votos se quedan sin nombre.
 
 Los cambios a la mesa también llevan voto.

@@ -9,6 +9,8 @@ Aquí las decisiones se vuelven producto, y lo que se lanza tiene quién lo cuid
 
 Quién vota y qué puedes hacer solo está en `references/reglas.md`. Si el equipo tiene una mesa (`MESA.md`), vale lo que diga.
 
+Si el proyecto usa Fiel (tiene `PROJECT-STATE.md` y `ANSWERS.md`), cambian dos cosas. Lo interno que la persona ya pidió o aprobó se hace y se deja por confirmar en `PROJECT-STATE.md`, aunque no haya una regla escrita. Publicar, borrar o abrirle algo a un usuario espera siempre su sí, aunque aquí diga que puedes solo. El detalle está en la skill `mesa`, paso 3.
+
 ## 1. Ubica la iniciativa
 
 Busca su Especificación de Iniciativa (*Initiative Spec*), o lo que el equipo use en su lugar. Contesta en tres renglones antes de proponer nada:
