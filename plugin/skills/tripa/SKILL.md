@@ -56,7 +56,7 @@ Nada se queda en producción sin responsable ni fecha para volver a verlo.
 
 - **Impact Report** (`references/impact-report.md`): copia los criterios del PRD antes de abrir los datos. Si el resultado es negativo, dilo con la misma claridad que si fuera positivo. Termina en un voto: sigue, se ajusta o se retira.
 - **Post Mortem** (`references/post-mortem.md`): si participó un agente, busca qué regla, qué dato o qué límite le faltó.
-- **Cierre de ciclo** (`references/cierre-de-ciclo.md`): copia «Lo planeado» de lo que se escribió al abrir el ciclo. Si no se escribió, pon «No se escribió». Describe la diferencia sin calificar a nadie.
+- **Cierre de ciclo** (`references/cierre-de-ciclo.md`): copia «Lo planeado» de lo que se escribió al abrir el ciclo. Si no se escribió, pon «No se escribió». Lo que alguien decidió mover es un cambio de rumbo y lleva su nombre; lo que nadie decidió es deriva. Describe las dos sin calificar a nadie.
 
 Si el proyecto lleva sus decisiones con Fiel (`DECISIONS.md`, `PROJECT-STATE.md`), toma de ahí los votos del ciclo y deja ahí lo que se decida.
 

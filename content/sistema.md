@@ -141,7 +141,7 @@ Con varias células aparecen dos capas de coordinación:
 Un marco escrito dice cómo decidir. Hay dos cosas que no puede hacer solo: acordarse de lo que ya se decidió y ver qué pasó en realidad. Para eso estoy construyendo otras dos piezas.
 
 - **[Fiel](https://github.com/cuiki/fiel) es la memoria.** Guarda cada decisión con quién la tomó, en qué se apoya y hasta cuándo vale, para que la lea cualquier persona o agente que llegue al proyecto. Ya se puede usar.
-- **Ephemeris es el espejo.** Pone lo planeado junto a lo que pasó y mide qué tanto se separaron. A esa diferencia le digo **deriva**. Está en construcción.
+- **Ephemeris es el espejo.** Pone lo planeado junto a lo que pasó. Con el registro de Fiel a la mano se ve qué se movió porque alguien lo decidió, que es un **cambio de rumbo**, y qué se movió sin que nadie lo decidiera, que es **deriva**. Está en construcción.
 
 ![El ciclo de las tres piezas. Cabeza, Tripa y Corazón dice cómo se decide y quién vota. El plan y el voto pasan a Fiel, que guarda qué se decidió, quién y por qué, y lleva ese contexto a cada persona y agente. Ephemeris muestra qué pasó junto a lo que se había planeado, y la deriva regresa al marco como evidencia.](assets/graficos/tres-piezas.svg)
 
@@ -151,9 +151,9 @@ Las tres se pasan lo mismo de mano en mano: el plan, la decisión y la deriva.
 | --- | --- | --- | --- |
 | **El plan** | Que se escribe antes: el Outcome, las apuestas y su umbral | Cuál es la versión vigente y quién la aprobó | El plan del ciclo junto a lo que va pasando |
 | **La decisión** | Quién vota y qué lleva un voto completo | El voto con su porqué, para cada sesión y cada agente | En qué momento cambió el rumbo |
-| **La deriva** | Cuándo se revisa y quién decide qué hacer con ella | Lo que enseñó, para no repetirlo | Qué tanto se separó lo hecho de lo planeado |
+| **La deriva** | Cuándo se revisa y quién decide qué hacer con ella | Lo que enseñó, para no repetirlo | Qué se movió sin que nadie lo decidiera |
 
-La deriva es información. Un plan que cambió porque llegó evidencia nueva cambió bien, y nadie sale calificado por eso. Regresa como evidencia al siguiente Opportunity Mapping y el ciclo vuelve a empezar.
+Un plan que cambió porque llegó evidencia nueva cambió bien. Ese es un cambio de rumbo, y trae su voto. La deriva también es información: te dice qué se movió sin que nadie lo decidiera, y nadie sale calificado por ella. Las dos regresan como evidencia al siguiente Opportunity Mapping y el ciclo vuelve a empezar.
 
 El marco se puede usar sin las otras dos. Mientras Ephemeris está listo, la plantilla de [Cierre de ciclo](#/plantillas/cierre-de-ciclo) hace esa comparación a mano.
 

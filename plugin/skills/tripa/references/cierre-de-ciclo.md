@@ -4,7 +4,7 @@
 
 *Plantilla de todo el equipo · se llena en cada Cooldown*
 
-Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. La diferencia se llama **deriva**, y sirve para decidir mejor el siguiente ciclo. Nadie sale calificado por ella: un plan que cambió porque llegó evidencia nueva cambió bien.
+Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. Lo que alguien decidió mover es un **cambio de rumbo**. Lo que se movió sin que nadie lo decidiera es **deriva**. Las dos sirven para decidir mejor el siguiente ciclo y nadie sale calificado por ellas. Un plan que cambió porque llegó evidencia nueva cambió bien.
 
 | | |
 | --- | --- |
@@ -23,16 +23,18 @@ Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. La diferencia s
 
 ### Lo planeado y lo que pasó
 
-| Iniciativa | Lo planeado | Lo que pasó | Deriva | Por qué |
-| --- | --- | --- | --- | --- |
-| [Nombre] | [Fase o resultado esperado] | [Fase o resultado real] | [Ninguna / Se movió la fecha / Cambió el alcance / Cambió el rumbo / No se hizo / Sin datos] | [Una línea, con link a la decisión si la hay] |
+| Iniciativa | Lo planeado | Lo que pasó | Qué se movió | Quién lo decidió | Por qué |
+| --- | --- | --- | --- | --- | --- |
+| [Nombre] | [Fase o resultado esperado] | [Fase o resultado real] | [Nada / La fecha / El alcance / El resultado esperado / No se hizo / Sin datos] | [Nombre, con link al voto / Nadie] | [Una línea] |
 
-**Lo que entró sin estar en el plan:** [lista con quién lo decidió, o «Nada»]
+_Con un nombre es un cambio de rumbo. Con «Nadie» es deriva._
 
-### Qué nos dice la deriva
+**Lo que entró sin estar en el plan:** [cada cosa, con quién la decidió o «Nadie». Si no entró nada, «Nada»]
 
-- **Cambió porque aprendimos algo:** [qué, y dónde está la evidencia]
-- **Cambió sin que nadie lo decidiera:** [qué, y quién debió votarlo]
+### Qué nos dice
+
+- **Cambios de rumbo:** [qué, y dónde está la evidencia]
+- **Deriva:** [qué, y a qué tema de La mesa le toca]
 - **Lo que haríamos distinto al planear:** [una cosa]
 
 ### Votos
@@ -71,7 +73,7 @@ _Escríbelo ahora. Es lo que vas a copiar en la columna «Lo planeado» del pró
 | --- | --- | --- | --- |
 | [Nombre] | [Fase o resultado] | [Nombre] | [Señal concreta] |
 
-## Cómo leer la deriva
+## Cómo leer el cierre
 
 | Lo que ves | Lo que suele haber detrás | Qué preguntar |
 | --- | --- | --- |

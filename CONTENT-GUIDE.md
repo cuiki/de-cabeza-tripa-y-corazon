@@ -32,7 +32,8 @@ El marco se llama «Cabeza, Tripa y Corazón», completo y con esas mayúsculas.
 | Solo · con voto · tuyo | Las tres formas en que trabaja un agente |
 | Ruta | Directo, D2 ligero, Lanzar para aprender o Discovery completo |
 | Muestra | Los trabajos que se auditan de lo que un agente hizo solo |
-| Deriva | La diferencia entre lo planeado y lo que pasó |
+| Cambio de rumbo | Lo que se movió del plan porque alguien lo decidió |
+| Deriva | Lo que se movió del plan sin que nadie lo decidiera |
 | Sigue, se ajusta o se retira | Los tres resultados del voto de cierre |
 
 ## Cómo suena

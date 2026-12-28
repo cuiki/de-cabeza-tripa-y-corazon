@@ -100,9 +100,13 @@ Una IA que recibe un objetivo, hace varios pasos por su cuenta y entrega un resu
 
 El camino que toma una iniciativa según lo que sabemos y lo que cuesta equivocarse. Son cuatro: Directo y D2 ligero (carril Delivery), Lanzar para aprender y Discovery completo (carril Discovery). Están en [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
 
+## Cambio de rumbo
+
+Lo que se movió del plan porque alguien lo decidió. Trae su voto: quién, en qué se apoyó y desde cuándo. Se registra en el [Cierre de ciclo](#/plantillas/cierre-de-ciclo).
+
 ## Deriva
 
-La diferencia entre lo planeado y lo que pasó. Se registra en el [Cierre de ciclo](#/plantillas/cierre-de-ciclo) para entenderla. Una deriva con una buena razón es aprendizaje, y una que nadie decidió es una alerta.
+Lo que se movió del plan sin que nadie lo decidiera. Se registra en el [Cierre de ciclo](#/plantillas/cierre-de-ciclo) para preguntar qué pasó. Nadie sale calificado por ella.
 
 ## Retirar
 
