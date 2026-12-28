@@ -67,6 +67,9 @@ assets/
   marked.min.js         convierte el Markdown en HTML
   iconos.css, fonts/    íconos y fuentes, con sus licencias
   graficos/             los gráficos del marco, en SVG
+  logo.svg              el logo; index.html lleva el mismo dibujo en la barra
+  logos/                los logos de las herramientas, y de dónde salió cada uno
+  personas/             las fotos, con permiso de quien sale en ellas
   portadas/             los dibujos de las tarjetas de Guías y Craft, en SVG
   brocha/               el color pintado sobre el nombre de la portada
 content/                una página por archivo .md; la portada es inicio.html
@@ -78,7 +81,8 @@ dist/                   los ZIP para subir a Claude
 herramientas/
   skills.js             arma las referencias de las skills y los ZIP
   graficos.py           genera los gráficos
-  portadas.py           genera los dibujos de las tarjetas de Guías y Craft
+  graficos_marco.py     los del marco; los corre graficos.py
+  portadas.py           genera los dibujos de las tarjetas
   iconos.py             genera la fuente de íconos
   editor/               el editor del wiki; solo corre en tu computadora
   enlaces.js            revisa enlaces y archivos
@@ -92,7 +96,7 @@ Mermaid es lo único que viene de fuera (jsDelivr) y solo se carga si una págin
 - **Un texto:** usa el editor o cambia su `.md` en `content/`. La forma de escribir está en [CONTENT-GUIDE.md](CONTENT-GUIDE.md).
 - **Una regla o una plantilla que usan las skills:** cámbiala en `content/` y corre `node herramientas/skills.js`. Sube la versión en `plugin/.claude-plugin/plugin.json`.
 - **La portada:** edita `content/inicio.html`. El texto va entre las etiquetas. Lo que se mueve con el scroll está en `scrollScenes`, en `assets/app.js`. Los testimonios que digan «Testimonio pendiente» solo se ven en tu computadora.
-- **El menú de arriba y la palabra junto al nombre:** `menu` y `complemento`, en `assets/manifest.js`.
+- **El menú de arriba, el botón de GitHub y la palabra junto al nombre:** `menu`, `repo` y `complemento`, en `assets/manifest.js`.
 - **Una página nueva:** agrega su nodo en `assets/manifest.js` y crea `content/<id>.md`. El menú y la navegación se actualizan solos.
 - **La tipografía:** exporta de nuevo desde Tipo, reemplaza `assets/tipo.css` y quítale la línea `@import`. `app.js` le pone a cada elemento su clase `.style-*`. Si cambian las fuentes, cámbialas también en `herramientas/graficos.py` y vuelve a generar los gráficos.
 - **Los colores:** son variables al inicio de `assets/rotulo.css`.

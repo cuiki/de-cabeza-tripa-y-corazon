@@ -12,11 +12,11 @@ La página completa está en revisión con su autor. Mientras tanto ya puedes us
 
 ## Qué va a tener
 
-1. Filosofía y principios
-2. El método: el ciclo de X-Workflow etapa por etapa, el Spec a fondo y la capa operativa (Git, feature branches, rebase, Pull Requests, CHANGELOG y SemVer)
-3. Qué método aporta a Evidencia y a Desarrollo
-4. Herramientas
-5. Crecimiento profesional
-6. Reclutamiento
+- Filosofía y principios
+- El método: el ciclo de X-Workflow etapa por etapa, el Spec a fondo y la capa operativa (Git, feature branches, rebase, Pull Requests, CHANGELOG y SemVer)
+- Qué método aporta a Evidencia y a Desarrollo
+- Herramientas
+- Crecimiento profesional
+- Reclutamiento
 
 También lleva cuatro apéndices: cómo adaptar X-Workflow a una agencia, glosario, plantillas y referencias.

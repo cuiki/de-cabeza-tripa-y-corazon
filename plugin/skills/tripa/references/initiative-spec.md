@@ -27,7 +27,7 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 
 [2 o 3 párrafos: qué pasa hoy, por qué importa y qué propone esta iniciativa. Quien no estuvo en ninguna reunión debe entenderla con esto.]
 
-### 1 · Metadatos
+### Metadatos
 
 | Campo | Valor |
 | --- | --- |
@@ -44,14 +44,14 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 | Responsable después del release | [Nombre de quien lo sostiene] |
 | Fecha para decidir si sigue, se ajusta o se retira | [AAAA-MM-DD, desde el Kick-off de D4] |
 
-### 2 · Anclaje estratégico
+### Anclaje estratégico
 
 - **NSM:** [métrica]
 - **Outcome del trimestre:** [de línea base a meta, con fecha]
 - **Oportunidad que resuelve:** [el problema, en palabras del usuario]
 - **Hipótesis causal resumida:** [una oración; la versión completa va en el PRD]
 
-### 3 · RICE Score
+### RICE Score
 
 | Reach (1 a 10) | Impact (1 a 10) | Confidence (0.5 / 1.0 / 2.0) | Effort (1 a 5) | Score |
 | --- | --- | --- | --- | --- |
@@ -61,21 +61,21 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 
 _Las escalas de cada variable están en el [Opportunity Solution Tree](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/opportunity-solution-tree), en la parte del RICE Score._
 
-### 4 · Bitácora y decisiones tomadas
+### Bitácora y decisiones tomadas
 
 _Registro cronológico, lo más reciente arriba. Aquí van las decisiones, los cambios de alcance aprobados y los hechos que después expliquen un resultado._
 
 - **[AAAA-MM-DD] · [Qué se decidió].** Se apoya en: [evidencia y qué tan firme es]. Compromete a: [qué se hace, qué se deja de hacer, cómo se regresa]. Afecta a: [quién lo va a notar y quién habló con ellos]. **Votó:** [Nombre]. Preparó: [persona o agente].
 - **[AAAA-MM-DD] · [Qué pasó].** [Un hecho que sirva para entender un resultado después.]
 
-### 5 · Estado actual y próximos pasos
+### Estado actual y próximos pasos
 
 - **Fase:** [D1 / D2 / D3 / D4 / D5]
 - **Estado:** [qué está listo y qué falta]
 - **Siguiente paso:** [acción, responsable y fecha]
 - **Votos en espera:** [qué, quién vota y desde cuándo, o «Ninguno»]
 
-### 6 · Para el agente que llega hoy
+### Para el agente que llega hoy
 
 _Lo que necesita saber alguien que no estuvo en ninguna junta._
 
@@ -96,7 +96,7 @@ El contenido es el [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/pla
 
 _Los borradores se pueden escribir al mismo tiempo. Las firmas van en orden: Brief, Reporte de Hallazgos, y después RFC y Design Spec._
 
-### 1 · Documentos de la fase
+### Documentos de la fase
 
 | Documento | Discovery completo | Lanzar para aprender | D2 ligero |
 | --- | --- | --- | --- |
@@ -108,7 +108,7 @@ _Los borradores se pueden escribir al mismo tiempo. Las firmas van en orden: Bri
 
 > Si durante el D2 ligero aparece incertidumbre significativa, la iniciativa vuelve a Discovery.
 
-### 2 · Revisión cruzada asíncrona (EM ↔ PD)
+### Revisión cruzada asíncrona (EM ↔ PD)
 
 _Un agente puede hacer la primera pasada y llenar las observaciones. EM y PD las contestan._
 
@@ -118,7 +118,7 @@ _Un agente puede hacer la primera pasada y llenar las observaciones. EM y PD las
 | EM revisa el Design Spec | [¿Es viable técnicamente?] | [ ] | [Abierta / Resuelta] |
 | PD revisa el RFC | [¿Respeta los estándares de usabilidad?] | [ ] | [Abierta / Resuelta] |
 
-### 3 · Pre-mortem
+### Pre-mortem
 
 _Imaginen que la iniciativa ya salió y fracasó. ¿Qué la hizo fallar?_
 
@@ -126,14 +126,14 @@ _Imaginen que la iniciativa ya salió y fracasó. ¿Qué la hizo fallar?_
 | --- | --- | --- |
 | [Razón] | [Alta / Media / Baja] | [Mitigación] |
 
-### 4 · Registro del Kick-off
+### Registro del Kick-off
 
 - **Fecha:** [AAAA-MM-DD]
 - **Asistentes:** [nombres y roles]
 - **Decisiones:** [lista]
 - **Esfuerzo estimado:** [Sprints]
 
-### 5 · Definition of Ready · gate D2 → D3
+### Definition of Ready · gate D2 → D3
 
 - [ ] PRD, RFC y Design Spec aprobados en el Kick-off
 - [ ] En Discovery completo: Brief firmado y Reporte de Hallazgos publicado
@@ -141,7 +141,7 @@ _Imaginen que la iniciativa ya salió y fracasó. ¿Qué la hizo fallar?_
 - [ ] Pre-mortem completado y mitigaciones acordadas
 - [ ] Eventos de analytics listados y validados contra el PRD
 - [ ] Plan de rollback esbozado
-- [ ] Escrito qué puede hacer un agente solo y qué lleva voto (sección 6 de la página raíz)
+- [ ] Escrito qué puede hacer un agente solo y qué lleva voto (en «Para el agente que llega hoy», en la página raíz)
 
 ## D3 · Develop
 
@@ -149,7 +149,7 @@ _Imaginen que la iniciativa ya salió y fracasó. ¿Qué la hizo fallar?_
 
 **Objetivo:** construir la solución minimizando costo y riesgo técnico, y entregar en staging algo que pase los dos Design Reviews.
 
-### 1 · Registro del Product Jam
+### Registro del Product Jam
 
 - **Fecha:** [AAAA-MM-DD]
 - **Asistentes:** [nombres y roles]
@@ -158,12 +158,12 @@ _Imaginen que la iniciativa ya salió y fracasó. ¿Qué la hizo fallar?_
 - **Plan de release confirmado:** [fecha objetivo]
 - **Ajustes de alcance detectados:** [lista o «Ninguno»]
 
-### 2 · ADR
+### ADR
 
 - [ ] Sí aplica: [link al ADR](adr.md)
 - [ ] No aplica: [por qué]
 
-### 3 · Scope Creep Log
+### Scope Creep Log
 
 _Cada cambio de alcance se documenta aquí **antes** de ejecutarse. Solo PM lo aprueba o lo rechaza._
 
@@ -171,14 +171,14 @@ _Cada cambio de alcance se documenta aquí **antes** de ejecutarse. Solo PM lo a
 | --- | --- | --- | --- | --- | --- |
 | [AAAA-MM-DD] | [Qué cambia] | [Nombre y rol] | [Contra el Outcome y la evidencia] | [Aprobado / Rechazado] | [Sprints o días] |
 
-### 4 · Design Review · Checkpoint 1 (en el Product Jam)
+### Design Review · Checkpoint 1 (en el Product Jam)
 
 - **Fecha:** [AAAA-MM-DD]
 - **Revisa (PD):** [Nombre]
 - **Desviaciones y corrección acordada:** [lista]
 - **Resultado:** [Continúa / Corregir antes de seguir]
 
-### 5 · Design Review · Checkpoint 2 (cierre de D3)
+### Design Review · Checkpoint 2 (cierre de D3)
 
 - **Fecha:** [AAAA-MM-DD]
 - **Revisa (PD):** [Nombre]
@@ -188,7 +188,7 @@ _Cada cambio de alcance se documenta aquí **antes** de ejecutarse. Solo PM lo a
 
 _Cómo se conducen: [Cómo llevar un Design Review](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/design-review)._
 
-### 6 · Definition of Ready · gate D3 → D4
+### Definition of Ready · gate D3 → D4
 
 - [ ] Checkpoints 1 y 2 completados y aprobados
 - [ ] Tests automatizados pasando

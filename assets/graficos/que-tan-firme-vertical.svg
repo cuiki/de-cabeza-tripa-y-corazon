@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 600">
+<path d="M0 0H390V600H0Z" fill="#f2efe8"/>
+<path d="M24 7H366Q366 24 383 24V576Q366 576 366 593H24Q24 576 7 576V24Q24 24 24 7Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 12H362Q362 28 378 28V572Q362 572 362 588H28Q28 572 12 572V28Q28 28 28 12Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(181)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(203)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(225)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 7) rotate(247)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(269)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 593) rotate(271)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 593) rotate(293)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 593) rotate(315)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 593) rotate(337)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 593) rotate(359)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 593) rotate(1)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 593) rotate(23)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 593) rotate(45)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 593) rotate(67)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 593) rotate(89)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<g transform="translate(195 62) rotate(-1.2)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">¿Qué tan</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">¿Qué tan</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">¿Qué tan</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">¿Qué tan</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">¿Qué tan</text>
+</g>
+<g transform="translate(195 95.6) rotate(-1.2)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">firme es?</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">firme es?</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">firme es?</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">firme es?</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">firme es?</text>
+</g>
+<path d="M117.541 108.2Q195 102.8 274.459 104.0" fill="none" stroke="#cf677d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(20 133.6)">
+<path d="M8 0L3 5L2 84L341 81L346 76L7 79Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M8 0L345 2L346 76L7 79Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="18" y="34" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Confirmado</text>
+<text x="18" y="58.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Alcanza para comprometerse.</text>
+<path d="M6 92L1 97L2 172L313 174L318 169L7 167Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M6 92L321 90L318 169L7 167Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="18" y="115" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Respaldado</text>
+<text x="18" y="139.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Para comprometerse con algo que se puede</text>
+<text x="18" y="157.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">deshacer.</text>
+<path d="M7 181L2 186L0 264L290 262L295 257L5 259Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M7 181L292 180L295 257L5 259Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="18" y="214" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Direccional</text>
+<text x="18" y="238.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Para decidir qué investigar.</text>
+<path d="M7 270L2 275L3 352L262 353L267 348L8 347Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M7 270L268 271L267 348L8 347Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="18" y="304" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Supuesto</text>
+<text x="18" y="328.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Para avanzar con la duda escrita.</text>
+<path d="M6 360H242V438H6Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<text x="18" y="385" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Simulado</text>
+<text x="18" y="409.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Para ensayar. Nunca se presenta</text>
+<text x="18" y="427.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">como real.</text>
+</g>
+</svg>

@@ -1,4 +1,4 @@
-# 1 · El Mindset: Dual-Track Agile
+# El Mindset: Dual-Track Agile
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 

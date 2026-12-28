@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 534">
+<path d="M0 0H390V534H0Z" fill="#f2efe8"/>
+<path d="M24 7H366Q366 24 383 24V510Q366 510 366 527H24Q24 510 7 510V24Q24 24 24 7Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 12H362Q362 28 378 28V506Q362 506 362 522H28Q28 506 12 506V28Q28 28 28 12Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(181)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(203)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(225)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 7) rotate(247)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(269)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 527) rotate(271)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 527) rotate(293)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 527) rotate(315)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 527) rotate(337)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 527) rotate(359)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 527) rotate(1)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 527) rotate(23)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 527) rotate(45)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 527) rotate(67)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 527) rotate(89)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<g transform="translate(195 62) rotate(-1.2)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Se evalúa</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Se evalúa</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Se evalúa</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Se evalúa</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">Se evalúa</text>
+</g>
+<g transform="translate(195 95.6) rotate(-1.2)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">la decisión</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">la decisión</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">la decisión</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">la decisión</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">la decisión</text>
+</g>
+<path d="M97.3805 108.2Q195 102.8 294.62 104.0" fill="none" stroke="#cf677d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(20 133.6)">
+<path d="M36 30L31 35L30 182L177 179L182 174L35 177Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M36 30L181 32L182 174L35 177Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="108" y="113" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cuenta a su favor:</text>
+<text x="108" y="131" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">decidió bien.</text>
+<path transform="translate(86 64) scale(1.25)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path transform="translate(130 64) scale(1.25)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M196 32L191 37L192 180L337 182L342 177L197 175Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M196 32L345 30L342 177L197 175Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="270" y="95" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">No cuenta en su</text>
+<text x="270" y="113" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">contra: algo</text>
+<text x="270" y="131" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">cambió fuera de su</text>
+<text x="270" y="149" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">control.</text>
+<path transform="translate(248 64) scale(1.25)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path transform="translate(292 64) scale(1.25)" d="M-9 -11Q-2 -5 1 -2Q6 -9 12 -13Q6 -5 4 1Q9 7 11 12Q4 8 0 4Q-5 10 -11 13Q-6 5 -3 0Q-7 -6 -9 -11Z" fill="#a23450" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M35 191L30 196L28 342L178 340L183 335L33 337Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M35 191L180 190L183 335L33 337Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="108" y="273" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Fue suerte. No</text>
+<text x="108" y="291" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">cuenta a su favor.</text>
+<path transform="translate(86 224) scale(1.25)" d="M-9 -11Q-2 -5 1 -2Q6 -9 12 -13Q6 -5 4 1Q9 7 11 12Q4 8 0 4Q-5 10 -11 13Q-6 5 -3 0Q-7 -6 -9 -11Z" fill="#a23450" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path transform="translate(130 224) scale(1.25)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M197 190L192 195L193 340L338 341L343 336L198 335Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M197 190L344 191L343 336L198 335Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="270" y="264" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cuenta cómo</text>
+<text x="270" y="282" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">decidió: ahí hay</text>
+<text x="270" y="300" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">qué mejorar.</text>
+<path transform="translate(248 224) scale(1.25)" d="M-9 -11Q-2 -5 1 -2Q6 -9 12 -13Q6 -5 4 1Q9 7 11 12Q4 8 0 4Q-5 10 -11 13Q-6 5 -3 0Q-7 -6 -9 -11Z" fill="#a23450" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path transform="translate(292 224) scale(1.25)" d="M-9 -11Q-2 -5 1 -2Q6 -9 12 -13Q6 -5 4 1Q9 7 11 12Q4 8 0 4Q-5 10 -11 13Q-6 5 -3 0Q-7 -6 -9 -11Z" fill="#a23450" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="108" y="16" text-anchor="middle" fill="#1a0101" style="font:400 14px Bungee,sans-serif;letter-spacing:-.01em">Salió bien</text>
+<text x="270" y="16" text-anchor="middle" fill="#1a0101" style="font:400 14px Bungee,sans-serif;letter-spacing:-.01em">Salió mal</text>
+<g transform="translate(18 103.0) rotate(-90)">
+<text x="0" y="0" text-anchor="middle" fill="#1a0101" style="font:400 14px Bungee,sans-serif;letter-spacing:-.01em">Decidió bien</text>
+</g>
+<g transform="translate(18 263.0) rotate(-90)">
+<text x="0" y="0" text-anchor="middle" fill="#1a0101" style="font:400 14px Bungee,sans-serif;letter-spacing:-.01em">Decidió mal</text>
+</g>
+<text x="188" y="366" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Lo que se evalúa es la fila. La columna, no.</text>
+</g>
+</svg>

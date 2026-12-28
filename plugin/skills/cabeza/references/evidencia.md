@@ -2,7 +2,7 @@
 
 # Evidencia: qué cuenta y qué tan firme es
 
-## 1.5 · Principio rector: justo la investigación necesaria
+## Principio rector: justo la investigación necesaria
 
 El motor busca **suficiente información para decidir, sin falso sentido de seguridad ni falsa expectativa de certidumbre**. En la práctica:
 
@@ -14,7 +14,7 @@ El motor busca **suficiente información para decidir, sin falso sentido de segu
 
 Por este principio la investigación se asigna por iniciativa, y el motor es una capa del sistema que cruza todos los departamentos.
 
-## 1.7 · Lo que genera una IA no es evidencia
+## Lo que genera una IA no es evidencia
 
 Un agente te ayuda a encontrar evidencia, a ordenarla y a cruzarla. Cuando le preguntas qué opina tu usuario, te contesta con lo que ya traía de otros lados. Tu usuario no estuvo ahí.
 
@@ -29,7 +29,7 @@ Un agente te ayuda a encontrar evidencia, a ordenarla y a cruzarla. Cuando le pr
 
 **Las entrevistas que conduce una IA** se reportan como lo que son: una encuesta con preguntas abiertas. Dan volumen, y no sustituyen las sesiones en las que alguien del equipo estuvo escuchando.
 
-## 6.2 · La pirámide Datos → Hallazgos → Insights
+## La pirámide Datos → Hallazgos → Insights
 
 *Gráfico: Una pirámide de tres pisos. Abajo, los datos: observaciones crudas, como citas y métricas. En medio, los hallazgos: patrones con N mayor o igual a 3. Arriba, los insights: la implicación que permite decidir.*
 
@@ -41,7 +41,7 @@ Un agente te ayuda a encontrar evidencia, a ordenarla y a cruzarla. Cuando le pr
 
 La regla vale igual para lo que escribe un agente, y ahí hace más falta: redacta con la misma seguridad cuando acierta y cuando inventa. Pídele que cada hallazgo lleve el código del participante y el minuto, y abre tres al azar.
 
-## 6.3 · Anatomía de un insight bien formado
+## Anatomía de un insight bien formado
 
 Un insight lleva tres partes, y las tres hacen falta:
 
@@ -53,7 +53,9 @@ Sin hallazgo, es una opinión. Sin interpretación, se queda en hallazgo. Sin im
 
 > *Hallazgo:* Los administradores (5 de 6) eligen presets al primer set-up por reducción de trabajo. *Interpretación:* Esto valida que el patrón "guided onboarding" funciona para esta audiencia y que los administradores están dispuestos a confiar en sugerencias del sistema cuando son específicas a su contexto. *Implicación:* Invertir en cobertura del catálogo de presets es high-ROI, y se puede aplicar el mismo patrón a otras configuraciones iniciales.
 
-## 6.4 · Análisis a ciegas
+## Análisis a ciegas
+
+*Gráfico: El facilitador y un observador etiquetan las mismas transcripciones sin verse. Luego se comparan. Donde coinciden, el código es confiable y pasa al hallazgo. Donde difieren, la observación es ambigua y se reporta así o sale del veredicto.*
 
 Procedimiento:
 
@@ -72,7 +74,9 @@ Es la mejor defensa contra el sesgo de confirmación cuando el investigador tamb
 
 Si coinciden, revisa además una parte tú: los dos pueden estar equivocados igual. Con una apuesta grande, que el segundo codificador sea una persona.
 
-## 6.7 · Qué tan firme es lo que sabemos
+## Qué tan firme es lo que sabemos
+
+*Gráfico: Cinco muros, del más alto al más bajo: confirmado, respaldado, direccional, supuesto y simulado. Mientras más tabiques, más firme es el dato y a más alcanza. El simulado es solo un contorno: sirve para ensayar.*
 
 Cada dato que entra a un PRD, a un reporte o a un voto lleva una de estas cinco etiquetas. Así, quien decide sabe sobre qué está parado, y un agente no trata igual una medición que una corazonada.
 
@@ -88,7 +92,7 @@ Cuando no hay dato, también se dice cuál de estas es: no se midió, no se sabe
 
 *Los nombres de las etiquetas vienen de Adrián Solca, [Arquitectura de Contexto](https://doi.org/10.5281/zenodo.23547546) (2026). Las definiciones están adaptadas al trabajo de producto.*
 
-## 8.1 · Estándares de planeación
+## Estándares de planeación
 
 Antes de ejecutar el Plan, revisa:
 
@@ -99,7 +103,7 @@ Antes de ejecutar el Plan, revisa:
 - **Riesgos documentados.** ¿Los principales riesgos del estudio están listados con mitigación concreta?
 - **Sign-off real.** ¿Hay aprobación escrita de los stakeholders antes del primer participante?
 
-## 8.3 · Estándares de análisis
+## Estándares de análisis
 
 Antes de declarar hallazgos, revisa:
 
@@ -108,10 +112,10 @@ Antes de declarar hallazgos, revisa:
 - **Triangulación documentada.** ¿Cada hallazgo principal tiene al menos una fuente alternativa que lo confirme (Customer Success, analytics, demos previas)?
 - **Regla del salto respetada.** ¿Cada insight se puede reconstruir hacia abajo hasta el dato crudo? Si no se puede, es una opinión.
 - **Hallazgos contradictorios incluidos.** ¿El análisis incluye hallazgos que contradicen las hipótesis iniciales, o solo los que las confirman?
-- **Fuentes de verdad.** ¿Cada fuente es una persona, un registro o una medición? Lo que genera una IA no cuenta (§1.7).
+- **Fuentes de verdad.** ¿Cada fuente es una persona, un registro o una medición? Lo que genera una IA [no cuenta](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/fundamentos:lo-que-genera-una-ia-no-es-evidencia).
 - **Muestra abierta.** Si un agente hizo el análisis, ¿alguien siguió tres hallazgos al azar hasta la cita original?
 
-## 8.6 · Tamaños de muestra
+## Tamaños de muestra
 
 | Método | Mínimo | Recomendado | Saturación |
 | --- | --- | --- | --- |
@@ -125,26 +129,26 @@ Antes de declarar hallazgos, revisa:
 
 Con menos del mínimo, el estudio no se hace. El recomendado es el rango con mejor costo-beneficio. En la saturación, sumar participantes ya no da hallazgos nuevos; sirve saberlo para no reclutar de más.
 
-## 9.1 · Anti-patrones en la planeación
+## Anti-patrones en la planeación
 
 | Anti-patrón | Síntoma | Mitigación |
 | --- | --- | --- |
 | Research solution-first | El plan describe la solución antes que la pregunta. El research "valida" lo ya decidido. | Forzar que la pregunta de investigación se escriba antes de mencionar cualquier diseño. |
 | Objetivo vago | "Queremos saber qué piensan los usuarios." Eso es un deseo. | Aplicar la prueba del objetivo: "…y según lo que descubramos, vamos a decidir si X o Y." |
 | Reclutamiento sesgado | Los participantes son los amigos del equipo o los power users que siempre contestan. | Definir cuotas por nivel de uso y antigüedad como cliente. Reservar ≥30% del cupo a perfiles de uso medio o bajo. |
-| Método antes del objetivo | "Vamos a hacer entrevistas" antes de saber qué se quiere averiguar. | El método se elige al final de la planeación, después de las cuatro preguntas de §3.1. |
+| Método antes del objetivo | "Vamos a hacer entrevistas" antes de saber qué se quiere averiguar. | El método se elige al final de la planeación, después de las [cuatro preguntas de planeación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/anatomia-del-plan-de-investigacion:las-cuatro-preguntas-de-planeacion). |
 | Saltarse el Plan | Estudio que arranca sin documento aprobado. | Regla de oro: ningún test sin Plan firmado. |
-| El Plan que nadie pensó | Un agente lo escribió completo y se firmó tal cual. Se oye muy bien y no nombra ninguna decisión. | Una persona contesta la cuarta pregunta de §3.1 con sus palabras antes de firmar. |
+| El Plan que nadie pensó | Un agente lo escribió completo y se firmó tal cual. Se oye muy bien y no nombra ninguna decisión. | Una persona contesta la cuarta [pregunta de planeación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/anatomia-del-plan-de-investigacion:las-cuatro-preguntas-de-planeacion) con sus palabras antes de firmar. |
 
-## 9.3 · Anti-patrones en el análisis y reporte
+## Anti-patrones en el análisis y reporte
 
 | Anti-patrón | Síntoma | Mitigación |
 | --- | --- | --- |
-| Cherry-picking de citas | Reportar solo las citas que confirman lo que se quería confirmar. | Reportar también los hallazgos que contradicen las hipótesis iniciales. El análisis a ciegas (§6.4) lo previene. |
+| Cherry-picking de citas | Reportar solo las citas que confirman lo que se quería confirmar. | Reportar también los hallazgos que contradicen las hipótesis iniciales. El [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/analisis:analisis-a-ciegas) lo previene. |
 | Generalizar desde N=1 | "Los usuarios piensan que…" cuando solo un participante lo dijo. | Nunca usar plurales sin ≥3 confirmaciones. Si es observación aislada relevante: "Un participante mencionó…" |
-| Saltarse el hallazgo | Reportar la interpretación como si fuera el dato. | La regla del salto: cada insight se tiene que poder reconstruir hacia abajo hasta el dato crudo (§6.2). |
-| Mandar el reporte sin presentarlo | Mandar el Reporte por Slack y esperar que el equipo lo lea. Nadie lo lee. | Presentación en vivo de 30 min, con discusión y registro de decisiones (§7.4). |
-| Citar a la IA | La fuente de un hallazgo es la respuesta de un modelo, o un usuario sintético. | Solo cuentan personas, registros y mediciones. Lo demás se etiqueta como simulado (§6.7). |
+| Saltarse el hallazgo | Reportar la interpretación como si fuera el dato. | La [regla del salto](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/analisis:la-piramide-datos-hallazgos-insights): cada insight se tiene que poder reconstruir hacia abajo hasta el dato crudo. |
+| Mandar el reporte sin presentarlo | Mandar el Reporte por Slack y esperar que el equipo lo lea. Nadie lo lee. | [Presentación en vivo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/comunicacion:presentacion-en-vivo) de 30 min, con discusión y registro de decisiones. |
+| Citar a la IA | La fuente de un hallazgo es la respuesta de un modelo, o un usuario sintético. | Solo cuentan personas, registros y mediciones. Lo demás [se etiqueta como simulado](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos). |
 | El resumen del resumen | Un agente resumió las sesiones, otro resumió ese resumen, y el matiz que importaba se perdió en el camino. | Todo análisis parte de las transcripciones. Un resumen nunca es la fuente de otro. |
-| No conectar con la decisión | Reporte que describe lo que pasó pero no recomienda qué hacer. | Cada hallazgo termina en "Recomendación: …" explícita. Veredicto por apuesta (§7.3). |
-| Decidir desde la silla del investigador | El investigador concluye Build/Pivot/No build y lo presenta como decisión tomada. | El reporte recomienda, el equipo discute y PM firma (§7.5). |
+| No conectar con la decisión | Reporte que describe lo que pasó pero no recomienda qué hacer. | Cada hallazgo termina en "Recomendación: …" explícita. [Veredicto](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/comunicacion:veredicto-explicito) por apuesta. |
+| Decidir desde la silla del investigador | El investigador concluye Build/Pivot/No build y lo presenta como decisión tomada. | El reporte recomienda, el equipo discute y [PM firma](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/comunicacion:quien-decide). |

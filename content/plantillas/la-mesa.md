@@ -22,14 +22,14 @@ Por qué funciona así está en [Personas y agentes](#/personas-y-agentes).
 - **Outcome del trimestre:** [de línea base a meta, con fecha]
 - **Dónde está lo decidido:** [link a la bitácora o a los Initiative Specs]
 
-### 1 · Quién se sienta
+### Quién se sienta
 
 | Persona o agente | Qué sombreros trae | Para quién trabaja |
 | --- | --- | --- |
 | [Nombre] | [Producto / Diseño / Ingeniería / Data / Soporte] | No aplica |
 | [Agente de…] | [Qué hace] | [Nombre de la persona que responde por él] |
 
-### 2 · Quién vota qué
+### Quién vota qué
 
 | Tema | Vota | Consulta antes a |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Por qué funciona así está en [Personas y agentes](#/personas-y-agentes).
 
 **Si quien vota no está:** [quién lo cubre, o «se espera»].
 
-### 3 · Qué puede hacer un agente solo
+### Qué puede hacer un agente solo
 
 _Se puede deshacer hoy, un error afecta a poca gente y hay regla escrita. Las tres._
 
@@ -57,7 +57,7 @@ _Se puede deshacer hoy, un error afecta a poca gente y hay regla escrita. Las tr
 | [Corregir textos] | [Link a la guía de tono] | [ ] |
 | [Tarea] | [Regla] | [ ] |
 
-### 4 · Qué lleva voto siempre
+### Qué lleva voto siempre
 
 - [ ] Dinero: cobros, precios, reembolsos, facturas
 - [ ] Datos personales: pedirlos, moverlos, borrarlos
@@ -66,20 +66,20 @@ _Se puede deshacer hoy, un error afecta a poca gente y hay regla escrita. Las tr
 - [ ] Borrar algo que no se puede recuperar
 - [ ] [Lo que tu producto necesite sumar]
 
-### 5 · Límites
+### Límites
 
 - **Votos en espera, por persona:** [5]
 - **Trabajos abiertos al mismo tiempo:** [número]
 - **Cada quien oye a un usuario:** [una vez por trimestre o más]
 
-### 6 · Dónde queda el registro
+### Dónde queda el registro
 
 - **Lo que hizo cada agente:** [dónde]
 - **Los votos, con sus tres renglones:** [dónde]
 - **Las auditorías:** [dónde]
 - **Quién escribe los registros compartidos:** [una sola persona o agente]
 
-### 7 · Reglas que ya aprendimos
+### Reglas que ya aprendimos
 
 _Cada vez que corrijas lo mismo por segunda vez, escríbelo aquí._
 

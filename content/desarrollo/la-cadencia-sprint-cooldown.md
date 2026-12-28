@@ -1,4 +1,4 @@
-# 2 · La Cadencia: Sprint + Cooldown
+# La Cadencia: Sprint + Cooldown
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
@@ -56,6 +56,8 @@ Por área queda así:
 ## Lo que se cierra en cada Cooldown
 
 Con agentes trabajando, hay entregas que nadie vio durante el Sprint. Esta semana es para ponerse al día, y por eso no se abren votos nuevos:
+
+![Un pizarrón con cuatro notas: auditen la muestra, vuélvanlo regla, decidan qué se queda y vacíen los votos. Las cuatro llevan al Cierre de ciclo.](assets/graficos/cierre-del-cooldown.svg)
 
 1. **Auditen la muestra.** Quien tiene el voto de cada tema revisa lo suyo con la [guía de auditoría](#/guias/auditar-a-un-agente).
 2. **Vuelvan regla lo que corrigieron dos veces.** Queda escrita donde el agente la lee.

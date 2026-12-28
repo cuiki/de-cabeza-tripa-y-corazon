@@ -1,10 +1,10 @@
-# 4 · Stack de herramientas
+# Stack de herramientas
 
 *Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
 
 Con la IA, las herramientas cambian casi cada semana. Una lista de marcas se vence antes de que el equipo termine de aprendérsela. Por eso aquí va primero el trabajo que tu stack tiene que resolver, y luego qué herramientas sirven hoy para cada uno.
 
-## 4.1 · Lo que tu stack tiene que resolver
+## Lo que tu stack tiene que resolver
 
 Cambia de herramienta las veces que quieras. Solo revisa que ninguno de estos trabajos se quede sin resolver:
 
@@ -17,7 +17,7 @@ Cambia de herramienta las veces que quieras. Solo revisa que ninguno de estos tr
 | **Probar con usuarios.** Saber si le sirve a alguien | Ves a la gente usarlo, y cada hallazgo llega hasta su dato |
 | **Recordar.** Encontrar qué se decidió y por qué | Una persona o un agente da con la decisión sin preguntarle a nadie |
 
-## 4.2 · Herramientas para cada trabajo
+## Herramientas para cada trabajo
 
 Escoge un trabajo y entra a conocerlas. Muchas sirven para más de uno. La lista se revisó en diciembre de 2026: antes de adoptar una, confirma que siga como dice aquí.
 
@@ -48,7 +48,7 @@ Escoge un trabajo y entra a conocerlas. Muchas sirven para más de uno. La lista
 
 [Mira workflows de otras personas](#/craft/workflows-de-diseno) para esto.
 
-## 4.3 · Cómo entra y cómo sale una herramienta
+## Cómo entra y cómo sale una herramienta
 
 Cuatro reglas:
 
@@ -66,7 +66,7 @@ Probar y adoptar se manejan distinto:
 
 Dos cosas conviene dejarlas fuera desde el principio. Una es Adobe Creative Cloud para casos puntuales de ilustración o de marca, porque Affinity alcanza. La otra es tener varias herramientas de gestión de proyectos al mismo tiempo: el equipo usa una sola, alineada con el [Marco de Desarrollo](#/desarrollo).
 
-## 4.4 · Cuánto cuesta
+## Cuánto cuesta
 
 Los precios cambian y dependen de la región, la moneda y cuánta gente la usa, así que aquí no hay una cotización. Cotiza el día que vayas a decidir y arma tres escenarios:
 

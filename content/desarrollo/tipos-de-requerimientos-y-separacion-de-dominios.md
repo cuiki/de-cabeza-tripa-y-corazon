@@ -1,10 +1,12 @@
-# 6 · Tipos de requerimientos y separación de dominios
+# Tipos de requerimientos y separación de dominios
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
 Una iniciativa tiene un solo problema, pero produce tres tipos de requerimientos, cada uno con su dueño. Cuando cualquier rol levanta cualquier requerimiento, el equipo termina implementando bonito pero equivocado.
 
-## 6.1 · Los tres tipos y sus owners
+## Los tres tipos y sus owners
+
+![Tres puestos de tianguis, uno por tipo de requerimiento. Producto dice qué debe hacer y decide PM. Diseño dice cómo lo usa la gente y decide PD. Técnico dice cómo se construye y decide EM. Cada uno guía al que sigue, y el que sigue le informa de regreso.](assets/graficos/tres-ventanillas.svg)
 
 | Tipo de requerimiento | Qué define | Dueño con autoridad | Documento |
 | --- | --- | --- | --- |
@@ -16,7 +18,7 @@ La jerarquía es **Producto → Diseño → Técnico**. Los técnicos sirven a l
 
 > **Regla.** Nadie está subordinado a nadie. Cada dueño tiene la última palabra en su dominio: PD en el diseño, EM en la implementación, PM en el producto. Los demás aportan input para mejorar la decisión, y respetan de quién es.
 
-## 6.2 · Requerimientos de producto: qué levanta el PM
+## Requerimientos de producto: qué levanta el PM
 
 Son seis categorías. Todas salen del problema y del JTBD, nunca de la solución, y tienen su propia sección en el PRD (D1).
 
@@ -29,7 +31,7 @@ Son seis categorías. Todas salen del problema y del JTBD, nunca de la solución
 
 > **Regla.** Si el PM se encuentra escribiendo "la cancelación debe tener un botón rojo con confirmación modal" o "usar React con Tailwind", está invadiendo el dominio de PD o de EM. Su parte es qué debe hacer el sistema; cómo se ve y cómo se construye son de otros.
 
-## 6.3 · Requerimientos de diseño
+## Requerimientos de diseño
 
 PD traduce los requerimientos de producto del D1 a una especificación de experiencia. Van en el Design Spec (D2):
 
@@ -40,7 +42,7 @@ PD traduce los requerimientos de producto del D1 a una especificación de experi
 - Comportamiento por dispositivo (mobile, tablet, desktop)
 - Edge cases de UX (qué se muestra si el endpoint falla, si no hay datos, si la red se cae)
 
-## 6.4 · Requerimientos técnicos
+## Requerimientos técnicos
 
 EM traduce los requerimientos de producto (D1) y de diseño (D2) a una especificación técnica. Van en el RFC (D2):
 
@@ -51,7 +53,7 @@ EM traduce los requerimientos de producto (D1) y de diseño (D2) a una especific
 - Estrategia de despliegue (feature flag, rollback, fases)
 - Riesgos técnicos y mitigaciones
 
-## 6.5 · Input vs autoridad: la dinámica entre roles
+## Input vs autoridad: la dinámica entre roles
 
 Los demás roles sí aportan, pero su aporte es **input**. La decisión es del dueño.
 
@@ -63,7 +65,7 @@ Los demás roles sí aportan, pero su aporte es **input**. La decisión es del d
 
 Con la información corriendo en las dos direcciones y la autoridad clara, un equipo pequeño avanza rápido sin sacrificar la calidad de cada disciplina.
 
-## 6.6 · Scope creep
+## Scope creep
 
 El scope creep puede venir de cualquiera: PD que agrega polish no acordado, EM que mete refactors, el cliente que pide cambios durante D3, el PM que suma ideas a media iniciativa. También de un agente servicial que, ya que andaba por ahí, agregó algo que nadie pidió.
 
@@ -73,7 +75,7 @@ El scope creep puede venir de cualquiera: PD que agrega polish no acordado, EM q
 2. Si se justifica, el alcance se actualiza formalmente (sección de Alcance explícito del D1) y la decisión se registra en la sub-sección de Decisiones tomadas del Resumen Ejecutivo.
 3. Si no se justifica, queda como Feature Request para el siguiente Opportunity Mapping (ver Glosario Operativo).
 
-## 6.7 · RACI complementario por tipo de requerimiento
+## RACI complementario por tipo de requerimiento
 
 El [RACI por fase](#/desarrollo/matriz-de-responsabilidades-raci-por-fase) dice quién hace qué en cada D. Este lo complementa: dice quién hace qué según el tipo de requerimiento, en cualquier D.
 
@@ -90,7 +92,7 @@ El [RACI por fase](#/desarrollo/matriz-de-responsabilidades-raci-por-fase) dice 
 
 Cada tipo de requerimiento tiene un solo A y un solo R, que pueden ser la misma persona. El input de los C no obliga al A. Customer Success es C en los de producto porque conoce al usuario, e I en los técnicos porque necesita saber las restricciones para dar soporte después del release.
 
-## 6.8 · Anti-patrones
+## Anti-patrones
 
 Estos síntomas dicen que no se está respetando la separación de dominios. Se suman a las [Red Flags](#/desarrollo/red-flags):
 

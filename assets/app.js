@@ -37,8 +37,10 @@
     if (html != null) e.innerHTML = html;
     return e;
   };
+  const slug = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const sectionOf = (hash) => { const i = hash.indexOf(":"); return i < 0 ? "" : hash.slice(i + 1); };      // #/pagina:seccion
   const routeOf = () => {
-    let h = location.hash.replace(/^#\/?/, "").replace(/\/+$/, "").trim();
+    let h = location.hash.replace(/:.*$/, "").replace(/^#\/?/, "").replace(/\/+$/, "").trim();
     try { h = decodeURIComponent(h); } catch (e) { /* dirección mal escrita: se busca tal cual */ }
     h = h.replace(/^(cabeza|tripa|corazon)(?=\/|$)/, (old) => ({ cabeza: "evidencia", tripa: "desarrollo", corazon: "disciplinas" })[old]);   // direcciones de antes
     return h || HOME;
@@ -71,6 +73,7 @@
       W.tree.filter((n) => m.menu ? n.menu === m.menu : n.id === m.va).forEach((n) => list.appendChild(navNode(n)));
     });
     $("#complement").textContent = W.complemento || "";
+    if (W.repo) $("#repo").href = W.repo; else $("#repo").remove();
   }
   function markMenu(id) {
     const on = MENU[id] || id, app = $("#app");
@@ -80,6 +83,7 @@
     document.documentElement.dataset.pieza = /^(evidencia|desarrollo|disciplinas)$/.test(pieza) ? pieza : MENU[id] ? "neutra" : "";
     app.classList.toggle("solo", !MENU[id]);                        // sin menú lateral
     app.classList.toggle("landing", !!(BY_ID[id] && BY_ID[id].portada));
+    app.classList.toggle("sin-nombre", app.classList.contains("landing"));      // en la portada, el nombre grande ya está en la página
   }
 
   function navNode(node, depth = 0) {
@@ -227,9 +231,6 @@
       if (FIGURE.test(text) && !(td.cellIndex === 0 && /^\d+$/.test(text))) td.classList.replace("style-body-m", "style-body-figures");
       if (/^D\d( a D\d| y D\d)?( · \w+)?$/.test(text)) td.classList.add("short");       // «D1 · Discover» no se parte
     });
-    md.querySelectorAll("ul").forEach((ul) => {
-      if ([...ul.children].every((li) => /^\d+(\.\d+)? · /.test(li.textContent.trim()))) ul.classList.add("numbered");
-    });
 
     // línea de contexto bajo el título; si solo repite la ruta, sobra
     let next = md.querySelector("h1")?.nextElementSibling;
@@ -254,6 +255,10 @@
 
   /* ---- Fichas de herramientas: la tabla que va después de <!-- herramientas --> se ve como
      tarjetas y se filtra por la última columna, que lleva sus valores separados con « · » ---- */
+  const logoOf = (name) => {
+    const file = W.logos[name.trim()];
+    return el("span", "logo" + (file ? "" : " letra"), file ? '<img src="assets/logos/' + file + '" alt="" loading="lazy" decoding="async" />' : esc(name.trim()[0]));
+  };
   function placeCards(body) {
     [...body.childNodes].filter((n) => n.nodeType === 8 && n.data.trim() === "herramientas").forEach((mark) => {
       const table = mark.nextElementSibling;
@@ -271,6 +276,8 @@
         const [name, what, uses] = row.cells, tags = uses.textContent.split(" · ").map((x) => x.trim()).filter(Boolean);
         tags.forEach((x) => jobs.includes(x) || jobs.push(x));
         const li = list.appendChild(el("li"));
+        const logo = li.appendChild(logoOf(name.textContent));
+        logo.setAttribute("aria-hidden", "true");
         li.append(part(name, "h3", "style-heading-xs"), part(what, "p"), carry(uses, el("p", "usos style-body-s", tags.map((x) => "<span>" + esc(x) + "</span>").join(" "))));
         return { li, tags };
       });
@@ -289,6 +296,127 @@
       choose("");
       table.replaceWith(box);
     });
+  }
+  /* ---- Personas: cada sección entre <!-- personas --> y <!-- /personas --> es una tarjeta con su foto
+     prendida con una tachuela. Enseña quién es, la cita y los logos de sus herramientas, y se abre completa en
+     una ventana; con el editor prendido se abre ahí mismo, porque la ventana taparía al editor. Su título lleva «Nombre · Qué hace». Si la sección trae una imagen, esa es
+     la foto; si no, van sus iniciales.
+     Entre <!-- tarjetas --> y <!-- /tarjetas --> va lo mismo para lo que no son personas (métodos, técnicas,
+     rúbricas): cada título abre una tarjeta, y su primera imagen de assets/portadas/ es la portada. ---- */
+  const OPEN = new Set();                                           // con el editor: las que siguen abiertas al guardar
+  const placePeople = (body) => ["personas", "tarjetas"].forEach((kind) => {
+    let marks;
+    while ((marks = [...body.childNodes].filter((n) => n.nodeType === 8 && n.data.trim().replace("/", "") === kind)).length > 1) placeSet(body, marks, kind === "personas");
+  });
+  function placeSet(body, marks, people) {
+    const say = people ? "Ver cómo trabaja" : "Ver completo", put = (img, box) => getGraphic(img.getAttribute("src")).then((svg) => { box.innerHTML = svg; box.classList.add("lista"); }, () => {});
+    const box = el("div", "personas" + (people ? "" : " tarjetas")), names = Object.keys(W.logos).sort((a, b) => b.length - a.length).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    const tools = new RegExp("(?<![\\p{L}])(" + names.join("|") + ")(?![\\p{L}])", "gu");
+    let card, more, level, n = 0;
+    for (let x = marks[0].nextSibling, next; x && x !== marks[1]; x = next) {
+      next = x.nextSibling;
+      if (x.nodeType !== 1) continue;
+      if (!level && /^H[2-4]$/.test(x.tagName)) level = x.tagName;    // el primer título dice de qué nivel son las tarjetas
+      if (x.tagName !== level) { if (more) more.appendChild(x); continue; }
+      const i = n++, key = (people ? x.textContent.split(" · ")[0] : x.textContent).trim();
+      card = box.appendChild(el("article", "persona de-" + ["azul", "ambar", "rosa"][i % 3]));
+      card.dataset.n = i;
+      card.appendChild(people ? el("div", "persona-foto", '<div class="polaroid"><svg class="tachuela" viewBox="0 0 40 46"><path d="M22 24L12 43" stroke="#1a0101" stroke-width="4" stroke-linecap="round"/><ellipse cx="23" cy="21" rx="13" ry="9" fill="var(--t)" stroke="#1a0101" stroke-width="2.5"/><path d="M17 7L16 18Q23 23 31 19L30 8Z" fill="var(--t)" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="23.5" cy="7.5" rx="9" ry="5.5" fill="var(--t)" stroke="#1a0101" stroke-width="2.5"/></svg><span class="cara">' + esc(key.split(/\s+/).slice(0, 2).map((w) => w[0]).join("")) + "</span><i>" + esc(key.split(/\s+/)[0]) + "</i></div>") : el("div", "persona-foto con-portada")).setAttribute("aria-hidden", "true");
+      const head = card.appendChild(el("div", "persona-datos"));
+      head.appendChild(x);
+      const cut = people && x.firstChild && x.childNodes.length === 1 && x.firstChild.nodeType === 3 ? x.textContent.indexOf(" · ") : -1;
+      if (cut > 0) x.innerHTML = esc(x.textContent.slice(0, cut)) + '<span class="cargo"><span class="solo-lector"> · </span>' + esc(x.textContent.slice(cut + 3)) + "</span>";
+      more = card.appendChild(el("div", "persona-mas"));
+      more.id = "persona-" + i;
+      const btn = el("button", "persona-abre style-body-s-semibold", '<span></span><i class="ph ph-arrows-out-simple" aria-hidden="true"></i>');
+      btn.type = "button";
+      btn.setAttribute("aria-controls", more.id);
+      Object.assign(card, { head, more, btn, key });
+      head.appendChild(btn);
+    }
+    [...box.children].forEach((c) => {
+      const quote = people && c.more.querySelector(":scope > blockquote"), photo = c.more.querySelector(people ? "img" : 'img[src^="assets/portadas/"]');
+      if (quote) c.btn.before(quote);
+      if (!people) {                                                // la portada, el dato en cursivas y el primer párrafo se quedan a la vista
+        if (photo) { put(photo, c.firstChild); (photo.closest("p") || photo).remove(); }
+        const lead = c.more.firstElementChild, meta = lead?.matches("p") && lead.childNodes.length === 1 && lead.firstChild.tagName === "EM";
+        if (meta) { lead.classList.add("dato"); c.btn.before(lead); }
+        if (c.more.firstElementChild?.matches("p")) c.btn.before(c.more.firstElementChild);
+      } else if (photo) {
+        const p = photo.closest("p");
+        photo.alt = "";
+        c.querySelector(".cara").replaceChildren(photo);
+        c.querySelector(".cara").classList.add("con-foto");
+        if (p && !p.textContent.trim()) p.remove();
+      }
+      const line = people && [...c.more.querySelectorAll(":scope > p")].reverse().find((p) => /^Herramientas:/.test(p.textContent));
+      if (line) {
+        const seen = new Set(), list = el("ul", "logos");
+        list.setAttribute("aria-label", "Herramientas");
+        for (const [t] of line.textContent.matchAll(tools)) {
+          if (seen.has(W.logos[t])) continue;
+          seen.add(W.logos[t]);
+          const li = list.appendChild(el("li"));
+          li.appendChild(logoOf(t)).firstChild.alt = t;
+          li.title = t;
+        }
+        if (seen.size) c.btn.before(list);
+      }
+      const editing = () => document.documentElement.classList.contains("ed-activo");
+      const set = (on) => {
+        c.classList.toggle("abierta", on);
+        if (on) c.more.removeAttribute("hidden"); else c.more.setAttribute("hidden", "until-found");
+        c.btn.firstChild.textContent = on ? "Cerrar" : say;
+        c.btn.setAttribute("aria-label", (on ? "Cerrar: " : say + ": ") + c.key);
+      };
+      const inline = (on) => { set(on); if (on) OPEN.add(c.key); else OPEN.delete(c.key); };
+      if (!editing()) OPEN.clear();
+      set(OPEN.has(c.key));
+      const show = () => { if (!editing()) openPerson(win, c, set); else if (!c.classList.contains("abierta")) inline(true); };
+      c.btn.addEventListener("click", () => c.classList.contains("abierta") ? inline(false) : show());
+      c.more.addEventListener("beforematch", show);                 // buscar en la página con el navegador también la abre
+      c.addEventListener("abrir", show);
+      c.addEventListener("click", (e) => { if (!c.classList.contains("abierta") && !e.target.closest("a, button, [contenteditable]") && !editing() && !String(getSelection())) show(); });
+    });
+    const win = box.appendChild(el("dialog", "ventana", '<div class="ventana-caja"><button class="iconbtn ventana-x" type="button" aria-label="Cerrar" autofocus><i class="ph ph-x" aria-hidden="true"></i></button></div>'));
+    marks[0].replaceWith(box);
+    marks[1].remove();
+  }
+  /* La tarjeta misma pasa a la ventana, y en su lugar se queda una copia para que nada se mueva detrás */
+  function openPerson(win, card, set) {
+    if (win.open) return;
+    const pane = win.firstChild, copy = card.cloneNode(true);
+    copy.inert = true;
+    copy.classList.remove("por-ver", "ver");
+    copy.querySelectorAll("[id]").forEach((n) => n.removeAttribute("id"));
+    card.classList.remove("por-ver", "ver");
+    card.replaceWith(copy);
+    pane.appendChild(card);
+    set(true);
+    card.more.tabIndex = 0;                                         // para bajar con el teclado
+    win.setAttribute("aria-label", card.key);
+    win.showModal();
+    win.scrollTop = card.more.scrollTop = 0;
+    void win.offsetHeight;
+    win.classList.add("is-open");
+    let gone;
+    const leave = (e) => {
+      if (e) e.preventDefault();
+      if (gone) return;
+      gone = true;
+      win.classList.remove("is-open");
+      win.classList.add("is-closing");
+      setTimeout(() => {
+        win.close();
+        win.classList.remove("is-closing");
+        set(false);
+        card.more.removeAttribute("tabindex");
+        copy.replaceWith(card);
+        card.btn.focus({ preventScroll: true });
+      }, wait("--duration-quick"));
+    };
+    win.oncancel = leave;
+    win.onclick = (e) => { if (e.target === win || e.target === pane || e.target.closest(".ventana-x")) leave(); };
   }
   /* ---- Catálogos: lo que va después de <!-- catalogo --> se ve como tarjetas.
      Plantillas lleva dos tablas, Fase | Plantilla | Para qué y Disciplina | Plantillas, y cada tarjeta
@@ -590,6 +718,8 @@
     const reqId = ++currentReq;
     const main = $("#content");
 
+    const sec = sectionOf(location.hash);
+    if (sec && !pending && !(history.state && history.state.y)) pending = { id, slug: sec };
     if (node && node.va) {                       // el recurso vive en una sección de otra página
       pending = { id: node.va[0], text: node.va[1] };
       return location.replace("#/" + node.va[0]);
@@ -657,6 +787,7 @@
     if (id.startsWith("plantillas/")) wrapTemplate(body);
     placeCards(body);
     placeCatalog(body, id);
+    placePeople(body);
     applyType(body, id);
     cartel(body, id);
     placeInvite(body, node);
@@ -680,6 +811,10 @@
     reveal(land, LAND, scrollY);
 
     collage(land.querySelector(".collage"));
+    /* El nombre entra a la barra cuando el grande ya se fue con el scroll, y se guarda cuando regresa */
+    const title = land.querySelector("h1"), bar = $(".topbar").offsetHeight + 12;
+    if (window.IntersectionObserver) new IntersectionObserver((l) => { if (land.isConnected) $("#app").classList.toggle("sin-nombre", l[l.length - 1].isIntersecting); }, { rootMargin: -bar + "px 0px 0px" }).observe(title);
+    else $("#app").classList.remove("sin-nombre");
     scrollScenes(land);
   }
 
@@ -784,7 +919,7 @@
     root.addEventListener("focusin", (e) => { const n = e.target.closest(".por-ver"); if (n) show(n); });
   }
   const LAND = "section:not(.e-hero, .recursos) :is(h2, .l-two > p, .l-lead, .pared, .paso > *, .platillos > li, .l-roles > li, .equipo-t > p, .l-team, .l-quotes > *, .l-faq > div, .l-pair > div, .l-acts)";
-  const PAGE = ".md > :is(h2, h3, p, ul, ol, blockquote, .table-wrap, .grafico, .mermaid, .sheet, pre), .fichas li, .catalogo > ul > li, .page-nav a";
+  const PAGE = ".md > :is(h2, h3, p, ul, ol, blockquote, .table-wrap, .grafico, .mermaid, .sheet, pre), .fichas li, .catalogo > ul > li, .persona, .page-nav a";
 
   /* ---- Pie del sitio, igual en todas las páginas ---- */
   function buildFooter() {
@@ -796,7 +931,7 @@
       col("Recursos", [["Para tus agentes", "#/agentes"], ["Plantillas", "#/plantillas"], ["Guías de proceso", "#/guias"], ["Craft", "#/craft"]]) +
       col("El proyecto", [["Acerca", "#/acerca"], ["Licencia", "#/acerca", "Licencia"], ["Contribuir", "#/acerca", "Escríbeme"]]) +
       col("Escríbeme", [[correo, correo && "mailto:" + correo], ["LinkedIn", linkedin], ["GitHub", github]]) +
-      '</nav><p class="style-body-m">Cabeza, Tripa y Corazón, por <a href="#/acerca">Darío Muñoz</a>. Úsalo y adáptalo <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">dando crédito</a>.</p></div>';
+      '</nav><div class="firma style-body-m"><p>Cabeza, Tripa y Corazón, por <a href="#/acerca">Darío Muñoz</a>. Úsalo y adáptalo <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">dando crédito</a>.</p><p>Última actualización: ' + new Date(document.lastModified).toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" }) + "</p></div></div>";      // la fecha del archivo publicado: cambia sola con cada publicación
     $("#sitefoot").addEventListener("click", (e) => {
       const a = e.target.closest("a[href^='#/']");
       if (!a) return;
@@ -1044,8 +1179,9 @@
     pending = null;
     if (!p || p.id !== routeOf()) return false;
     const heads = [...body.querySelectorAll("h1, h2, h3, h4, h5, h6")];
-    const h = p.text ? heads.find((x) => x.textContent.startsWith(p.text)) : heads[p.n];
+    const h = p.slug ? heads.find((x) => slug(x.textContent) === p.slug) : p.text ? heads.find((x) => x.textContent.startsWith(p.text)) : heads[p.n];
     if (!h || h === heads[0]) return false;
+    h.closest(".persona")?.dispatchEvent(new Event("abrir"));
     const go = () => h.scrollIntoView();
     go();
     h.tabIndex = -1;
@@ -1121,10 +1257,10 @@
       const now = routeOf(), node = BY_ID[now];
       const to = (id) => ({ icon: "ph-file-text", title: esc(BY_ID[id].navLabel || BY_ID[id].title), href: "#/" + id });
       group("Ir a", ["sistema", "personas-y-agentes", "evidencia", "desarrollo", "disciplinas", "plantillas", "guias", "agentes"].filter((id) => BY_ID[id] && id !== now).map(to));
-      const dark = $("#themeToggle").title === "Usar tema claro", copy = $(".crumbbar .split .copy, .md .split .copy");
+      const dark = $("#themeToggle").getAttribute("aria-label") === "Usar tema claro", copy = $(".crumbbar .split .copy, .md .split .copy");
       group("Hacer", [
         copy && node && { icon: "ph-copy", title: copy.textContent.trim(), where: node.navLabel || node.title, act: () => copy.click() },
-        { icon: dark ? "ph-sun" : "ph-moon", title: $("#themeToggle").title, act: () => $("#themeToggle").click() },
+        { icon: dark ? "ph-sun" : "ph-moon", title: $("#themeToggle").getAttribute("aria-label"), act: () => $("#themeToggle").click() },
       ].filter(Boolean));
     };
     const run = async () => {
@@ -1242,11 +1378,12 @@
     const root = document.documentElement;
     const system = matchMedia("(prefers-color-scheme: dark)");
     const isDark = () => root.dataset.tema ? root.dataset.tema === "oscuro" : system.matches;
-    const b = $("#themeToggle");
+    const b = $("#themeToggle"), tip = b.appendChild(el("span", "tip style-body-s"));
+    tip.setAttribute("aria-hidden", "true");
     const paint = () => {
       const label = isDark() ? "Usar tema claro" : "Usar tema oscuro";
       b.firstElementChild.dataset.state = isDark() ? "b" : "a";
-      b.title = label;
+      tip.textContent = label;
       b.setAttribute("aria-label", label);
     };
     b.addEventListener("click", () => {
@@ -1269,6 +1406,13 @@
     wireChrome();
     wireTheme();
     window.addEventListener("hashchange", () => render(routeOf()));
+    $("#content").addEventListener("click", (e) => {         // un enlace a otra sección de esta misma página solo baja hasta ahí
+      const a = e.target.closest("a[href^='#/'][href*=':']");
+      if (!a || a.isContentEditable || a.hash.slice(2).replace(/:.*$/, "") !== routeOf()) return;
+      e.preventDefault();
+      pending = { id: routeOf(), slug: sectionOf(a.hash) };
+      goToHeading($("#content .md"));
+    });
     markMenu(routeOf());                                    // la forma de la página, antes de pedir el contenido
     render(routeOf(), true);
     requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add("ready")));   // la carga inicial no se anima

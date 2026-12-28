@@ -2,9 +2,11 @@
 
 # Rúbricas de Diseño de Producto
 
-## 5.1 · Los cuatro niveles IC
+## Los cuatro niveles IC
 
 Hay **cuatro niveles en el track de Individual Contributor (IC)**. El track de Manager se activa cuando haya 3+ ICs en el equipo.
+
+*Gráfico: Cuatro escalones, cada uno más alto que el anterior. PD I alcanza su feature; PD II, su área del producto; Senior PD, el producto completo, y Lead PD, el negocio completo.*
 
 | Nivel | Foco principal | Impacto |
 | --- | --- | --- |
@@ -28,36 +30,24 @@ Hay **cuatro niveles en el track de Individual Contributor (IC)**. El track de M
 
 Un Lead con interés y aptitud para gestionar personas puede pasar al track de manager sin un título nuevo. Ya da mentoría, ya influye en decisiones de la organización y ya conoce el negocio. El cambio lo decide la persona.
 
-## 5.2 · Las seis dimensiones de competencia
+## Las seis dimensiones de competencia
 
 Las rúbricas evalúan cada nivel en estas seis dimensiones. Una persona puede ser fuerte en unas y débil en otras.
 
-| # | Dimensión | Qué mide |
-| --- | --- | --- |
-| 1 | Product Thinking | User understanding · business understanding · product strategy |
-| 2 | Craft & Execution | Interaction design · visual design · prototyping · design systems |
-| 3 | Research & Evidence | Capacidad de aplicar el Motor de Evidencia: hacer las preguntas correctas, escoger método, conducir con rigor, traducir hallazgos en decisiones. Especial atención a remoción de sesgos. |
-| 4 | Collaboration & Influence | Cross-functional collaboration · communication · influence without authority · feedback culture |
-| 5 | AI Fluency & Systems Thinking | AI tooling fluency · systems thinking · design system contribution · encoding decisions |
-| 6 | Drive & Self-Awareness | Ownership · learning velocity · self-awareness · resilience |
-
-**Dimensión 1 · Product Thinking.** Entender el problema de negocio y de usuario, convertirlo en estrategia de producto y conectar las decisiones de diseño con métricas del negocio. Subcategorías: *user understanding*, *business understanding*, *product strategy*.
-
-**Dimensión 2 · Craft & Execution.** Habilidad técnica para diseñar interfaces que resuelven el problema de forma usable, accesible y visualmente coherente. Incluye dominio del Design System y capacidad de prototipado. Subcategorías: *interaction design*, *visual design*, *prototyping*, *design systems*.
-
-**Dimensión 3 · Research & Evidence.** Hacer las preguntas correctas, escoger el método adecuado, conducir la investigación con rigor y convertir los hallazgos en decisiones que cambien el producto, con mucho cuidado de quitar sesgos. Subcategorías: *research methods*, *insights synthesis*, *bias removal*, *evidence-based decision making*.
-
-**Dimensión 4 · Collaboration & Influence.** Cómo se trabaja con el resto del equipo: dar y recibir feedback, manejar desacuerdos, construir relaciones, comunicar trade-offs, manejar stakeholders sin pasarse de los límites del rol. Subcategorías: *cross-functional collaboration*, *communication*, *influence without authority*, *feedback culture*.
-
-**Dimensión 5 · AI Fluency & Systems Thinking.** Es lo que distingue a este playbook. Incluye usar con fluidez herramientas de IA para diseño, dirigir y auditar agentes, codificar decisiones como reglas, contribuir al Agentic Design System y pensar en sistemas. Subcategorías: *AI tooling fluency*, *systems thinking*, *design system contribution*, *encoding decisions*.
-
-**Dimensión 6 · Drive & Self-Awareness.** Cómo el diseñador opera consigo mismo: ownership, capacidad de aprender, manejo de la incertidumbre, conocimiento de sus fortalezas y debilidades, disposición a recibir feedback difícil. Se evalúan comportamientos observables, no la personalidad. Subcategorías: *ownership*, *learning velocity*, *self-awareness*, *resilience*.
+| Dimensión | Qué mide |
+| --- | --- |
+| Product Thinking | User understanding · business understanding · product strategy |
+| Craft & Execution | Interaction design · visual design · prototyping · design systems |
+| Research & Evidence | Capacidad de aplicar el Motor de Evidencia: hacer las preguntas correctas, escoger método, conducir con rigor, traducir hallazgos en decisiones. Especial atención a remoción de sesgos. |
+| Collaboration & Influence | Cross-functional collaboration · communication · influence without authority · feedback culture |
+| AI Fluency & Systems Thinking | AI tooling fluency · systems thinking · design system contribution · encoding decisions |
+| Drive & Self-Awareness | Ownership · learning velocity · self-awareness · resilience |
 
 > **Por qué Research va aparte.** Donde el research todavía no es una práctica establecida, esconderlo dentro de "product thinking" hace que se siga relegando. Como dimensión propia, se puede evaluar.
 
-## 5.3 · Rúbricas detalladas
+## Rúbricas detalladas
 
-Cada celda describe lo que se espera *observar* en un diseñador de ese nivel. Si un diseñador en PD II no demuestra el comportamiento de la celda PD II / Dimensión 1, hay un gap concreto que entra a su PDP.
+Cada celda describe lo que se espera *observar* en un diseñador de ese nivel. Si un diseñador en PD II no demuestra el comportamiento de la celda PD II en Product Thinking, hay un gap concreto que entra a su PDP.
 
 ### Cómo leerlas
 
@@ -65,7 +55,9 @@ Cada celda describe lo que se espera *observar* en un diseñador de ese nivel. S
 - Si una persona cumple algunas celdas de un nivel superior pero no todas, está "in transit". Eso sirve para el PDP, pero no alcanza para una promoción.
 - Promoción a un nivel requiere demostrar consistentemente todas las celdas de ese nivel durante al menos 2 trimestres consecutivos.
 
-### Dimensión 1 · Product Thinking
+### Product Thinking
+
+Entender el problema de negocio y de usuario, convertirlo en estrategia de producto y conectar las decisiones de diseño con métricas del negocio. Subcategorías: *user understanding*, *business understanding*, *product strategy*.
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
@@ -74,7 +66,9 @@ Cada celda describe lo que se espera *observar* en un diseñador de ese nivel. S
 | Senior PD | Es la persona del equipo que mejor entiende a los usuarios del módulo del que es responsable. Identifica oportunidades que el resto del equipo no ve. Influye en el roadmap estratégico con propuestas respaldadas por evidencia. Puede defender una decisión de producto frente a stakeholders senior con lenguaje de negocio (retención, conversión, costo, ingreso). |
 | Lead PD | Identifica oportunidades en todo el negocio, más allá del producto. Influye en la estrategia de la compañía además del roadmap del trimestre. Puede sentarse en una conversación con liderazgo ejecutivo o con el board y articular cómo el diseño contribuye al crecimiento. Identifica gaps de producto que ni el PM había visto. |
 
-### Dimensión 2 · Craft & Execution
+### Craft & Execution
+
+Habilidad técnica para diseñar interfaces que resuelven el problema de forma usable, accesible y visualmente coherente. Incluye dominio del Design System y capacidad de prototipado. Subcategorías: *interaction design*, *visual design*, *prototyping*, *design systems*.
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
@@ -83,7 +77,9 @@ Cada celda describe lo que se espera *observar* en un diseñador de ese nivel. S
 | Senior PD | Es el referente de craft del equipo. Diseña interacciones complejas (multi-step, condicionales, async) con elegancia. Contribuye componentes nuevos al Design System con metadata completa. Sus prototipos son funcionales con datos reales. Identifica deuda visual que nadie más ve y la prioriza. Escribe las reglas contra las que se revisa el trabajo de personas y agentes. Su trabajo eleva el estándar del equipo. |
 | Lead PD | Define la dirección visual y de interacción del producto completo. Innova en patrones que nadie más en la categoría ha resuelto. Es citado por otros como referencia de craft. Su trabajo tiene "huella" reconocible. Construye prototipos con código cuando hace falta. Forma a otros diseñadores en craft a través de critique y mentoría directa. Cuida que el producto siga teniendo carácter cuando casi todo se puede generar. |
 
-### Dimensión 3 · Research & Evidence
+### Research & Evidence
+
+Hacer las preguntas correctas, escoger el método adecuado, conducir la investigación con rigor y convertir los hallazgos en decisiones que cambien el producto, con mucho cuidado de quitar sesgos. Subcategorías: *research methods*, *insights synthesis*, *bias removal*, *evidence-based decision making*.
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
@@ -94,7 +90,9 @@ Cada celda describe lo que se espera *observar* en un diseñador de ese nivel. S
 
 Qué método usar, cómo mitigar el sesgo y cómo analizar a ciegas está en el Motor de Evidencia: [métodos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/metodos-disponibles), [mitigación de sesgo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/ejecucion) y [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/analisis-ciegas).
 
-### Dimensión 4 · Collaboration & Influence
+### Collaboration & Influence
+
+Cómo se trabaja con el resto del equipo: dar y recibir feedback, manejar desacuerdos, construir relaciones, comunicar trade-offs, manejar stakeholders sin pasarse de los límites del rol. Subcategorías: *cross-functional collaboration*, *communication*, *influence without authority*, *feedback culture*.
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
@@ -103,7 +101,9 @@ Qué método usar, cómo mitigar el sesgo y cómo analizar a ciegas está en el 
 | Senior PD | Es la persona del equipo con la que todos quieren trabajar. Maneja stakeholders senior sin perder su criterio profesional. Influye en decisiones del producto sin tener autoridad formal. Construye relaciones de confianza con ingeniería: los devs confían en que sus diseños son implementables y bien pensados. Modera tensiones del equipo de forma constructiva. |
 | Lead PD | Influye en la cultura de toda la organización, más allá de su propio equipo. Modela la conversación de feedback que el resto adopta. Representa la función de diseño en conversaciones de leadership sin perder autoridad técnica. Resuelve conflictos cross-funcionales que escalaron porque otros no pudieron. Construye trust suficiente para tener "high-judgement conversations" con fundadores. |
 
-### Dimensión 5 · AI Fluency & Systems Thinking
+### AI Fluency & Systems Thinking
+
+Es lo que distingue a este playbook. Incluye usar con fluidez herramientas de IA para diseño, dirigir y auditar agentes, codificar decisiones como reglas, contribuir al Agentic Design System y pensar en sistemas. Subcategorías: *AI tooling fluency*, *systems thinking*, *design system contribution*, *encoding decisions*.
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
@@ -112,7 +112,9 @@ Qué método usar, cómo mitigar el sesgo y cómo analizar a ciegas está en el 
 | Senior PD | Codifica decisiones de diseño en sistemas, además de archivos. Usa Grok Build (antes Cursor) o equivalente para navegar y modificar codebase con asistencia de IA. Entiende cómo funciona el Agentic Design System y puede mantener la metadata de componentes. Dirige a varios agentes a la vez sin que se le acumulen los votos en espera. Lo que corrige dos veces lo vuelve regla. Identifica oportunidades de automatización en el workflow del equipo. Piensa en sistemas: ve patrones donde otros ven instancias aisladas. |
 | Lead PD | Define la estrategia de IA del equipo de diseño: qué herramientas, cómo se evalúan, cómo se integran al workflow. Es el dueño técnico del Agentic Design System: la metadata, las skills, los auditors, los reportes. Construye infraestructura que otros consumen. Decide, con PM y EM, qué puede hacer un agente solo en diseño y cuándo esa lista crece o se encoge. Su pensamiento sistémico cruza el límite entre DesignOps y DevOps de forma fluida. Está al día con la frontera de la disciplina. |
 
-### Dimensión 6 · Drive & Self-Awareness
+### Drive & Self-Awareness
+
+Cómo el diseñador opera consigo mismo: ownership, capacidad de aprender, manejo de la incertidumbre, conocimiento de sus fortalezas y debilidades, disposición a recibir feedback difícil. Se evalúan comportamientos observables, no la personalidad. Subcategorías: *ownership*, *learning velocity*, *self-awareness*, *resilience*.
 
 | Nivel | Comportamientos esperados |
 | --- | --- |
@@ -121,7 +123,7 @@ Qué método usar, cómo mitigar el sesgo y cómo analizar a ciegas está en el 
 | Senior PD | Es donde los problemas van a morir: cuando algo está atorado, otros recurren a esta persona. Aprende rápido en territorio nuevo. Su autoconocimiento es alto: puede articular sus fortalezas y debilidades sin defensividad ni falsa modestia. Pide feedback proactivamente y actúa sobre él. Mantiene calidad de juicio bajo presión. |
 | Lead PD | Modela el comportamiento que quiere ver en el equipo. Su autoconocimiento le permite ajustar su estilo según la situación y la persona. Toma decisiones difíciles que protegen al equipo aunque cuesten políticamente. Su drive se contagia sin ser agresivo. No se quema porque entiende la diferencia entre urgencia real y urgencia percibida. |
 
-## 5.7 · Planes de Desarrollo Individual (PDPs)
+## Planes de Desarrollo Individual (PDPs)
 
 Con las rúbricas y las evaluaciones se arma el **Plan de Desarrollo Individual (PDP)** de cada diseñador. Va aparte de este playbook: es un documento privado entre el diseñador y su manager.
 
@@ -146,9 +148,9 @@ Con las rúbricas y las evaluaciones se arma el **Plan de Desarrollo Individual 
 - Para nuevos hires, el primer PDP se construye en las primeras 2 semanas, basado en lo observado en el proceso de entrevistas y los primeros días en el equipo.
 - Si hay un coach externo, ayuda a que los PDPs sean consistentes con las rúbricas y los principios, y apoya al manager en la calibración.
 
-Para una evaluación más completa que la trimestral, en la sección 6 está [cómo se arma un scorecard formal](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/disciplinas/diseno/cultura-y-liderazgo) (§6.5).
+Para una evaluación más completa que la trimestral, mira [cómo se arma un scorecard formal](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/disciplinas/diseno/cultura-y-liderazgo:como-se-arma-un-scorecard-formal).
 
-## 5.9 · Crecer cuando un agente puede hacer la tarea
+## Crecer cuando un agente puede hacer la tarea
 
 Quien empieza aprendía haciendo el trabajo sencillo: las variantes, los estados vacíos, las notas de una sesión. Hoy ese trabajo lo hace un agente en minutos, y lo que se aprendía haciéndolo se pierde con él.
 

@@ -101,6 +101,8 @@ Las tres piezas salen de la misma raíz:
 
 Todas observan, escriben una hipótesis, la prueban, aprenden y vuelven a empezar. Una hipótesis es una idea escrita de forma que se pueda probar, y ya.
 
+![Un ciclo de cuatro pasos: observar, escribir una hipótesis, probar y aprender. Lo usan el research de Evidencia, el X-Workflow de Ingeniería y el scientific design de Diseño, cada uno para lo suyo.](assets/graficos/metodo-cientifico.svg)
+
 ### Construir sobre conocimiento
 
 La idea de **scientific design** es practicar el diseño y el producto como una ciencia. Parte de que la mayoría de los productos fracasan por construir lo incorrecto, aunque el diseño, la investigación y el código sean buenos. Se construye lo incorrecto cuando llegan malos insumos en el momento equivocado.

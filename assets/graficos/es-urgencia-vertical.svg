@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 729">
+<path d="M0 0H390V729H0Z" fill="#f2efe8"/>
+<path d="M24 7H366Q366 24 383 24V705Q366 705 366 722H24Q24 705 7 705V24Q24 24 24 7Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 12H362Q362 28 378 28V701Q362 701 362 717H28Q28 701 12 701V28Q28 28 28 12Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(181)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(203)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(225)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 7) rotate(247)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(269)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 722) rotate(271)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 722) rotate(293)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 722) rotate(315)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 722) rotate(337)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 722) rotate(359)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 722) rotate(1)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 722) rotate(23)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 722) rotate(45)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 722) rotate(67)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 722) rotate(89)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<g transform="translate(158 18) scale(0.6167)"><path fill="#cf677d" d="M25 53Q3 50 4 45Q5 40 25 53ZM26 45Q1 31 8 26Q12 22 26 45ZM32 37Q12 15 18 13Q23 10 32 37ZM86 30Q96 7 102 11Q106 16 86 30ZM91 37Q111 20 114 25Q118 30 91 37ZM96 45Q116 36 117 41Q118 45 96 45Z"/>
+<path fill="#d78b15" d="M37 27L30 6Q36 1 37 27ZM51 24Q47 2 53 3Q58 3 51 24ZM65 24Q70 1 76 5Q81 8 65 24ZM28 73L9 78L17 69L4 63L27 66ZM96 70L115 56L107 67L117 70L98 75Z"/>
+<path fill="#1a0101" d="M8 114Q42 104 112 97L92 104L117 101Q54 115 8 114Z"/>
+<g transform="rotate(-8 60 67)">
+<path fill="#d78b15" d="M78 34Q92 41 94 58L99 85L105 87L108 100Q71 111 22 104L29 94L89 86Z"/>
+<path fill="#1a0101" d="M23 90L29 54Q32 28 58 27Q84 26 90 53L97 86ZM18 86Q59 78 102 85L107 99Q81 107 15 101Z"/>
+<path fill="#fffdf8" d="M29 84L34 53Q36 33 59 32Q80 32 85 53L91 83Q58 80 29 84Z"/>
+<path fill="#cf677d" d="M31 81L37 51Q41 34 58 35C84 34 82 58 88 80Q57 76 31 81Z"/>
+<path fill="#fffdf8" d="M38 68Q40 42 55 41Q46 47 44 56L42 66ZM37 74L38 71L42 69L41 74ZM62 36Q77 38 78 53Q72 39 62 36Z"/>
+<path fill="#1a0101" d="M43 79L46 73L55 72L57 62L68 59L69 72L78 73L80 78Z"/>
+<path fill="#d78b15" d="M40 62L58 57L62 37L66 56L82 59L66 63L61 74L58 63Z"/>
+<path fill="#fffdf8" d="M49 61L60 59L62 49L64 58L74 59L64 61L61 68L60 62ZM24 88Q57 82 97 87Q52 86 23 93ZM22 97Q54 101 89 97Q50 102 22 99Z"/>
+<path fill="#d78b15" d="M80 90L85 90L82 96L77 96ZM88 89L94 89L91 95L85 96ZM97 89L101 89L99 94L94 95Z"/>
+</g></g>
+<path transform="translate(260.2 48.72) rotate(62)" d="M0 0C3.3600000000000003 -7.3 3.0 -16.6 0 -20.8C-3.0 -16.6 -3.3600000000000003 -7.3 0 0Z" fill="#6089b8"/>
+<path transform="translate(260.2 56) rotate(88)" d="M0 0C3.3600000000000003 -5.6 3.0 -12.8 0 -16.0C-3.0 -12.8 -3.3600000000000003 -5.6 0 0Z" fill="#d78b15"/>
+<path transform="translate(260.2 62.72) rotate(112)" d="M0 0C3.3600000000000003 -3.9 3.0 -9.0 0 -11.2C-3.0 -9.0 -3.3600000000000003 -3.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(129.8 48.72) rotate(-62)" d="M0 0C3.3600000000000003 -7.3 3.0 -16.6 0 -20.8C-3.0 -16.6 -3.3600000000000003 -7.3 0 0Z" fill="#6089b8"/>
+<path transform="translate(129.8 56) rotate(-88)" d="M0 0C3.3600000000000003 -5.6 3.0 -12.8 0 -16.0C-3.0 -12.8 -3.3600000000000003 -5.6 0 0Z" fill="#d78b15"/>
+<path transform="translate(129.8 62.72) rotate(-112)" d="M0 0C3.3600000000000003 -3.9 3.0 -9.0 0 -11.2C-3.0 -9.0 -3.3600000000000003 -3.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(195 124) rotate(-1.2)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">¿Es urgencia?</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">¿Es urgencia?</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">¿Es urgencia?</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">¿Es urgencia?</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">¿Es urgencia?</text>
+</g>
+<path d="M77.0566 136.6Q195 131.2 314.943 132.4" fill="none" stroke="#cf677d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(20 162)">
+<path d="M8 0L2 6L1 219L340 216L346 210L7 213Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M8 0L345 2L346 210L7 213Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="24" y="32" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">¿Cumple al menos uno?</text>
+<path d="M24 48h14v14h-14Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.2"/>
+<text x="50" y="60" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">El sistema falla en algo crítico para</text>
+<text x="50" y="78" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">cuentas activas</text>
+<path d="M24 92h14v14h-14Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.2"/>
+<text x="50" y="104" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Hay riesgo de dinero para los usuarios</text>
+<path d="M24 118h14v14h-14Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.2"/>
+<text x="50" y="130" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Hay riesgo legal o de seguridad de datos</text>
+<path d="M24 144h14v14h-14Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.2"/>
+<text x="50" y="156" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Lleva caído más de 10 minutos</text>
+<path d="M100 222L100 250" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M95 244L100 250L105 244" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="242" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">sí</text>
+<path d="M272 222L272 250" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M267 244L272 250L277 244" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="284" y="242" text-anchor="start" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">no</text>
+<path d="M6 258L2 262L3 315L190 317L194 313L7 311Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M6 258L197 256L194 313L7 311Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="101" y="279.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">1. EM evalúa</text>
+<text x="101" y="297.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">si cumple un criterio</text>
+<path d="M101 319L101 327" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 321L101 327L106 321" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 331L3 335L1 391L193 389L197 385L5 387Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M7 331L194 330L197 385L5 387Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="101" y="353.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">2. PM autoriza</text>
+<text x="101" y="371.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">o Liderazgo, si no está</text>
+<path d="M101 393L101 401" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 395L101 401L106 395" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 404L3 408L4 463L191 464L195 460L8 459Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M7 404L196 405L195 460L8 459Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="101" y="427.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">3. EM ejecuta</text>
+<text x="101" y="445.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">y deja un registro</text>
+<path d="M101 467L101 475" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 469L101 475L106 469" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 478L4 482L3 539L192 536L196 532L7 535Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M8 478L195 480L196 532L7 535Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="101" y="501.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">4. Post-mortem</text>
+<text x="101" y="519.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">de 30 minutos</text>
+<path d="M212 258L207 263L208 538L339 540L344 535L213 533Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M212 258L347 256L344 535L213 533Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="279" y="327.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Entra al</text>
+<text x="279" y="345.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">siguiente</text>
+<text x="279" y="363.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Opportunity</text>
+<text x="279" y="381.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Mapping</text>
+<text x="279" y="404.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Aunque un</text>
+<text x="279" y="422.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">cliente presione,</text>
+<text x="279" y="440.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">o alguien lo</text>
+<text x="279" y="458.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">quiera para una</text>
+<text x="279" y="476.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">fecha.</text>
+</g>
+</svg>

@@ -1,8 +1,8 @@
-# 2 · El método de Diseño de Producto
+# El método de Diseño de Producto
 
 *Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
 
-Cómo se trabaja una pieza de diseño de principio a fin. Está organizado con la misma estructura que X-Workflow, el método de Ingeniería, que sirvió de inspiración. Los principios están en la [sección 1](#/disciplinas/diseno/filosofia-y-principios).
+Cómo se trabaja una pieza de diseño de principio a fin. Está organizado con la misma estructura que X-Workflow, el método de Ingeniería, que sirvió de inspiración. Los principios están en [Filosofía y principios](#/disciplinas/diseno/filosofia-y-principios).
 
 ## El ciclo: cómo se recorre el diseño
 
@@ -13,7 +13,7 @@ La [RACI](#/desarrollo/matriz-de-responsabilidades-raci-por-fase) del Marco de D
 | D1 · Discover | Aporta evidencia directa e insights de usuarios, y se los entrega a Data & Analytics antes del Opportunity Mapping. No decide qué se construye. | R |
 | D2 · Design | Escribe el [Product Design Brief](#/plantillas/product-design-brief) al abrir la fase: define cómo abordar el problema, declara las apuestas de diseño y dispara el research. Conduce el research que las valida. Cuando el Reporte de Hallazgos cierra, escribe el [Product Design Spec](#/plantillas/product-design-spec) junto con EM, que escribe el RFC. Colabora con PM en el Kick-off. | R |
 | D3 · Develop | Conduce los dos Design Reviews obligatorios: el primero en el Product Jam, con la primera versión que funciona, y el segundo al cierre. Si ahí no se respetó el diseño, el feature no entra a Deploy. Decide lo que el diseño no tenía previsto. | R |
-| D4 · Deploy | Verifica que la implementación final respete el estándar de diseño antes del release. Completa la sección 3 (Design Review) del Release Checklist. | R |
+| D4 · Deploy | Verifica que la implementación final respete el estándar de diseño antes del release. Completa el Design Review del Release Checklist. | R |
 | D5 · Deliver | Analiza con datos y entrevistas si la solución necesita iteraciones. Aporta la lectura cualitativa al Impact Report. | R |
 
 En D2 hay tres R, cada uno en lo suyo. PD es autor único del Brief y del Design Spec. PM y Data & Analytics cuidan que las apuestas y la solución cumplan con el JTBD sin scope creep. Los dos documentos se aprueban en el Kick-off, con el Reporte de Hallazgos como evidencia de que las apuestas se validaron.
@@ -29,19 +29,19 @@ En D2 hay tres R, cada uno en lo suyo. PD es autor único del Brief y del Design
 
 Casi todo lo que PD documenta va dentro del [Initiative Spec](#/desarrollo/el-initiative-spec). Hay tres grupos: lo que está en el Initiative Spec, los documentos de research del Motor de Evidencia y las herramientas internas de Diseño.
 
-### (a) Dentro del Initiative Spec
+### Dentro del Initiative Spec
 
-**1. PRD (D1).** PD aporta evidencia, pero no es autor. Sus hallazgos se entregan a Data & Analytics antes del Opportunity Mapping.
+**PRD (D1).** PD aporta evidencia, pero no es autor. Sus hallazgos se entregan a Data & Analytics antes del Opportunity Mapping.
 
-**2. [Product Design Brief](#/plantillas/product-design-brief) (abre D2).** Es el documento estratégico del diseño y se escribe antes que cualquier otro de la fase. Define cómo abordar el problema del PRD, traduce sus aristas a lenguaje de diseño, declara las apuestas que el research debe validar y captura principios, tensiones y riesgos UX. Cuando aparezca una decisión difícil, se vuelve a él. PD es autor único. Sin Brief firmado no se escribe el Plan de Investigación.
+**[Product Design Brief](#/plantillas/product-design-brief) (abre D2).** Es el documento estratégico del diseño y se escribe antes que cualquier otro de la fase. Define cómo abordar el problema del PRD, traduce sus aristas a lenguaje de diseño, declara las apuestas que el research debe validar y captura principios, tensiones y riesgos UX. Cuando aparezca una decisión difícil, se vuelve a él. PD es autor único. Sin Brief firmado no se escribe el Plan de Investigación.
 
-**3. [Product Design Spec](#/plantillas/product-design-spec) (cierra D2).** Es el handoff a Ingeniería y se escribe después del Reporte de Hallazgos. Recoge como decisiones firmes solo las apuestas que pasaron el research; las que no pasaron reabren el Brief. Define entidades, máquina de estados, flujos finales, reglas, edge cases, accesibilidad, componentes y copy.
+**[Product Design Spec](#/plantillas/product-design-spec) (cierra D2).** Es el handoff a Ingeniería y se escribe después del Reporte de Hallazgos. Recoge como decisiones firmes solo las apuestas que pasaron el research; las que no pasaron reabren el Brief. Define entidades, máquina de estados, flujos finales, reglas, edge cases, accesibilidad, componentes y copy.
 
-**4. Sección 3 (Design Review) del [Release Checklist](#/plantillas/release-checklist) (D4).** PD documenta los dos Design Reviews y verifica que la implementación final respete el estándar.
+**Design Review del [Release Checklist](#/plantillas/release-checklist) (D4).** PD documenta los dos Design Reviews y verifica que la implementación final respete el estándar.
 
-**5. Input al [Impact Report](#/plantillas/impact-report) (D5).** PD aporta la lectura cualitativa al reporte que consolida Data & Analytics.
+**Input al [Impact Report](#/plantillas/impact-report) (D5).** PD aporta la lectura cualitativa al reporte que consolida Data & Analytics.
 
-### (b) Documentos de research
+### Documentos de research
 
 El research que PD conduce produce cuatro documentos, y todos pertenecen al [Motor de Evidencia](#/evidencia):
 
@@ -54,7 +54,7 @@ El research que PD conduce produce cuatro documentos, y todos pertenecen al [Mot
 
 Si PD facilitó las sesiones de algo que también diseñó, el [análisis a ciegas](#/guias/analisis-ciegas) es obligatorio.
 
-### (c) Herramientas internas de Diseño
+### Herramientas internas de Diseño
 
 **[Design Review Deck](#/plantillas/design-review-deck) (5 slides).** Para los dos Design Reviews de D3 y los critiques internos. Lleva siempre lo mismo: (1) el problema, (2) los principios aplicados, (3) la solución propuesta, (4) las decisiones difíciles y por qué, y (5) lo que necesito del equipo. Máximo 10 min de presentación y 30 de discusión.
 
@@ -64,7 +64,7 @@ Si PD facilitó las sesiones de algo que también diseñó, el [análisis a cieg
 - **Moodboards.** Consumen tiempo y rara vez ayudan a decidir.
 - **Librerías de inspiración.** Van en Figma o en una nota personal.
 - **"One-pagers de decisión" aparte.** Las decisiones de diseño van en el Design Spec.
-- **"Handoff Checklists" aparte.** El handoff ya está en los Design Reviews y en la sección 3 del Release Checklist.
+- **"Handoff Checklists" aparte.** El handoff ya está en los Design Reviews y en el Release Checklist.
 - **Briefs de research por fuera del Motor de Evidencia.** Ahí van todos los documentos de research.
 
 ## La capa operativa
@@ -115,7 +115,7 @@ Un diseño está listo para handoff cuando:
 - [ ] Considera responsive (mobile, tablet, desktop) según el contexto del producto.
 - [ ] Tiene validada la accesibilidad mínima (contraste, navegación por teclado, jerarquía semántica).
 - [ ] Tiene un prototipo navegable que los devs pueden tocar.
-- [ ] Tiene escritas las reglas para la revisión continua (sección 15 del Spec).
+- [ ] Tiene escritas las reglas para la revisión continua, en el Spec.
 - [ ] Pasó el Kick-off (D2→D3).
 
 Si falta uno, todavía no está listo. En un D2 ligero no aplican el Brief ni el Reporte. Esta lista protege la calidad y a los devs que van a implementar.
@@ -147,7 +147,7 @@ El research valida o invalida las apuestas que hace el diseño. Su práctica com
 
 Las demás áreas aportan evidencia: Customer Success la voz continua del cliente, Data & Analytics los datos cuantitativos y la triangulación, Ingeniería la viabilidad técnica y el PM la defensa del rigor.
 
-**Cómo crece esta competencia.** Es la dimensión 3 (Research & Evidence) de las [rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas):
+**Cómo crece esta competencia.** Es la dimensión Research & Evidence de las [rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas):
 
 - **PD I:** asiste a sesiones que otros conducen y aplica reportes previos.
 - **PD II:** conduce entrevistas y tests con guía mínima, y detecta su propio sesgo cuando alguien se lo señala.
@@ -168,9 +168,9 @@ Cuando el equipo madura, PD puede diseñar Planes para otros equipos y enseñarl
 
 No todas las iniciativas piden research formal en cada fase. Aplica el principio del Motor de Evidencia: *"justo la investigación necesaria"*.
 
-**Cuándo se hace.** El Plan se escribe cuando aparece la duda y se firma antes de reclutar. En el Sprint PD ejecuta los estudios, y en el Cooldown revisa hallazgos acumulados y consolida insights con Data & Analytics. Si el Plan describe la solución antes que la pregunta, es research solution-first ([anti-patrón §9.1](#/evidencia/anti-patrones-y-red-flags)) y se devuelve.
+**Cuándo se hace.** El Plan se escribe cuando aparece la duda y se firma antes de reclutar. En el Sprint PD ejecuta los estudios, y en el Cooldown revisa hallazgos acumulados y consolida insights con Data & Analytics. Si el Plan describe la solución antes que la pregunta, es research solution-first ([anti-patrón de planeación](#/evidencia/anti-patrones-y-red-flags:anti-patrones-en-la-planeacion)) y se devuelve.
 
-**Cuando PD facilita algo que él diseñó** hay sesgo de confirmación. Tres medidas obligatorias lo mitigan ([§5.3](#/evidencia/ejecucion)):
+**Cuando PD facilita algo que él diseñó** hay sesgo de confirmación. Tres medidas obligatorias [lo mitigan](#/evidencia/ejecucion:mitigacion-de-sesgo-del-facilitador):
 
 1. **Observador silente** en cada sesión moderada.
 2. **Análisis a ciegas** entre facilitador y observador, después de las sesiones.

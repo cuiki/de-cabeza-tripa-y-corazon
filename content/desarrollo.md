@@ -24,20 +24,20 @@ De la visión de la compañía a lo que llega a manos del usuario, y de regreso.
 
 El Marco de Desarrollo tiene catorce secciones, cada una en su página:
 
-- 1 · [El Mindset: Dual-Track Agile](#/desarrollo/el-mindset-dual-track-agile)
-- 1.1 · [La jerarquía de métricas](#/desarrollo/la-jerarquia-de-metricas)
-- 2 · [La Cadencia: Sprint + Cooldown](#/desarrollo/la-cadencia-sprint-cooldown)
-- 3 · [El Ciclo de las 5Ds](#/desarrollo/el-ciclo-de-las-5ds)
-- 4 · [La Bifurcación: Discovery vs. Delivery](#/desarrollo/la-bifurcacion-discovery-vs-delivery)
-- 5 · [El Initiative Spec](#/desarrollo/el-initiative-spec)
-- 6 · [Tipos de requerimientos y separación de dominios](#/desarrollo/tipos-de-requerimientos-y-separacion-de-dominios)
-- 7 · [Matriz de Responsabilidades (RACI) por Fase](#/desarrollo/matriz-de-responsabilidades-raci-por-fase)
-- 8 · [Mecanismos de Validación y Control](#/desarrollo/mecanismos-de-validacion-y-control)
-- 9 · [Responsabilidad](#/desarrollo/responsabilidad)
-- 10 · [Protocolos de Memoria Técnica](#/desarrollo/protocolos-de-memoria-tecnica)
-- 11 · [Red Flags](#/desarrollo/red-flags)
-- 12 · [Protocolo de Urgencias](#/desarrollo/protocolo-de-urgencias)
-- 13 · [Glosario Operativo](#/desarrollo/glosario-operativo)
+- [El Mindset: Dual-Track Agile](#/desarrollo/el-mindset-dual-track-agile)
+- [La jerarquía de métricas](#/desarrollo/la-jerarquia-de-metricas)
+- [La Cadencia: Sprint + Cooldown](#/desarrollo/la-cadencia-sprint-cooldown)
+- [El Ciclo de las 5Ds](#/desarrollo/el-ciclo-de-las-5ds)
+- [La Bifurcación: Discovery vs. Delivery](#/desarrollo/la-bifurcacion-discovery-vs-delivery)
+- [El Initiative Spec](#/desarrollo/el-initiative-spec)
+- [Tipos de requerimientos y separación de dominios](#/desarrollo/tipos-de-requerimientos-y-separacion-de-dominios)
+- [Matriz de Responsabilidades (RACI) por Fase](#/desarrollo/matriz-de-responsabilidades-raci-por-fase)
+- [Mecanismos de Validación y Control](#/desarrollo/mecanismos-de-validacion-y-control)
+- [Responsabilidad](#/desarrollo/responsabilidad)
+- [Protocolos de Memoria Técnica](#/desarrollo/protocolos-de-memoria-tecnica)
+- [Red Flags](#/desarrollo/red-flags)
+- [Protocolo de Urgencias](#/desarrollo/protocolo-de-urgencias)
+- [Glosario Operativo](#/desarrollo/glosario-operativo)
 
 Los cambios a este proceso los aprueba el PM.
 

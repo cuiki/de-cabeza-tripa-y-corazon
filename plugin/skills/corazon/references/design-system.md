@@ -2,7 +2,7 @@
 
 # Reglas de diseño que una IA puede leer
 
-## 3.1 · La idea: primero la decisión, después el componente
+## La idea: primero la decisión, después el componente
 
 Una decisión de diseño casi siempre vive en la cabeza de alguien: *"este rojo es solo para acciones que no se pueden deshacer"*. Si esa persona no está en la sala, el equipo adivina. Con IA pasa lo mismo y más rápido, porque la IA repite a gran velocidad lo que encuentra, incluidos los errores.
 
@@ -18,7 +18,9 @@ En un tianguis se vería así:
 
 Para cada regla el equipo escribe tres cosas: qué es correcto, qué es incorrecto y qué cuenta como excepción.
 
-## 3.3 · Qué necesita la IA para entender el sistema
+## Qué necesita la IA para entender el sistema
+
+*Gráfico: A la izquierda, las cuatro capas que lee la IA: valores, intención, mapa e instrucciones. A la derecha, tres escalones de lo que hace: auditar, reportar y componer. El último es un contorno, porque todavía es futuro.*
 
 | Capa | Qué guarda | Pregunta que contesta |
 | --- | --- | --- |
@@ -31,7 +33,7 @@ Cada capa se apoya en la de arriba. Si los valores están desordenados, lo demá
 
 **Más contexto no siempre ayuda.** En una entrevista, Morales cuenta que en algunas de sus pruebas los agentes trabajaron mejor con menos instrucciones. Dale a la IA lo que necesita para la tarea y guarda el resto para cuando lo pida.
 
-## 3.4 · Auditar, reportar, componer
+## Auditar, reportar, componer
 
 Morales ordena la madurez en tres pasos, que llama ARC. Cada uno necesita el anterior.
 
@@ -50,7 +52,7 @@ En los términos del marco, auditar y reportar los puede hacer un agente [solo](
 
 Con la primera pregunta, el auditor de Morales encontró 43 problemas. Cuando le agregó la segunda, encontró 64.
 
-## 3.5 · El papel de Diseño
+## El papel de Diseño
 
 Si el sistema produce algo incorrecto, lo primero es revisar la decisión que se codificó. Por eso el cambio más grande es de responsabilidad: PD responde por las reglas y por lo que sale de ellas.
 
@@ -63,7 +65,7 @@ El ciclo funciona con personas:
 
 Sin ese ciclo, el sistema repite el mismo error con mucha consistencia.
 
-## 3.7 · Por dónde empezar
+## Por dónde empezar
 
 Este orden toma el de Morales y lo ajusta a un equipo chico:
 

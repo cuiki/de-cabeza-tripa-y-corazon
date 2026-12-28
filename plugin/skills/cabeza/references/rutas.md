@@ -1,6 +1,6 @@
 <!-- Copia de content/desarrollo/la-bifurcacion-discovery-vs-delivery.md. Se genera con herramientas/skills.js: los cambios van en el wiki. -->
 
-# 4 · La Bifurcación: Discovery vs. Delivery
+# La Bifurcación: Discovery vs. Delivery
 
 El camino de una iniciativa depende de dos preguntas:
 

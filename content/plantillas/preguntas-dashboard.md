@@ -17,7 +17,7 @@ Están pensadas para el administrador, que es el usuario primario. Al final hay 
 
 <!-- plantilla -->
 
-## 1 · Preguntas sobre objetivos
+## Preguntas sobre objetivos
 
 Un dashboard sirve para una de tres cosas:
 
@@ -57,7 +57,7 @@ _Para el administrador que diagnostica un problema (ej. ¿por qué subió el ade
 - Cuéntame de la última vez que usaste datos para entender un problema.
 - ¿Qué errores u oportunidades perdidas se podrían evitar si tuvieras los datos correctos?
 
-## 2 · Contexto de uso
+## Contexto de uso
 
 #### Contexto general
 
@@ -75,7 +75,7 @@ _Para el administrador que diagnostica un problema (ej. ¿por qué subió el ade
 - Si ves que este número sube / baja / se estanca, ¿qué haces a continuación?
 > _Ejemplo:_ _"Si tu dashboard muestra que el adeudo subió de 8% a 14% en un mes, ¿qué es lo primero que haces? ¿Revisas los cobros pendientes? ¿Mandas un comunicado? ¿Convocas a una asamblea?"_
 
-## 3 · Requisitos de oportunidad e interactividad
+## Requisitos de oportunidad e interactividad
 
 _Muchas veces esto ya salió en las preguntas de contexto. Profundiza solo si hace falta._
 
@@ -92,7 +92,7 @@ _Muchas veces esto ya salió en las preguntas de contexto. Profundiza solo si ha
 - ¿Te ayudaría poder filtrar por pasillo / puesto / proveedor / categoría? ¿Cuál serviría más?
 - ¿Cuándo necesitarías ir del dato resumido al detalle? (ej. del % de adeudo → la lista de quién debe)
 
-## 4 · Familiaridad con datos, métricas y terminología
+## Familiaridad con datos, métricas y terminología
 
 #### Familiaridad con análisis de datos
 

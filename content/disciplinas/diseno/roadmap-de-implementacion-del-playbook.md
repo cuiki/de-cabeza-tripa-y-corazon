@@ -1,8 +1,10 @@
-# 8 · Roadmap de implementación del playbook
+# Roadmap de implementación del playbook
 
 *Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
 
-## 8.1 · El primer trimestre
+## El primer trimestre
+
+![Una línea con tres ciclos: arranque, ritmo y calibración. Cada uno dice qué pasa en el Sprint y qué en el Cooldown. Antes de empezar, todos leen el playbook y se validan principios, niveles, rúbricas y presupuesto.](assets/graficos/primer-trimestre.svg)
 
 ### Antes de empezar · último Cooldown del trimestre anterior
 
@@ -60,7 +62,7 @@
 - Si hay cambios de fondo, sale una **nueva versión del playbook**.
 - Se prepara el **PDP del siguiente trimestre**.
 
-## 8.2 · Disparadores para crecer
+## Disparadores para crecer
 
 El playbook crece cuando pasa algo que lo pide.
 
@@ -70,8 +72,8 @@ El playbook crece cuando pasa algo que lo pide.
 | --- | --- |
 | PD muestra los comportamientos de su nivel target 2 trimestres seguidos | Promoción formal al siguiente nivel |
 | PD no progresa en >50% de los focos de su PDP durante un trimestre | Conversación de fondo: ajustar el PDP, dar más soporte o intervenir |
-| PD muestra nivel PD II de forma consistente en la dimensión 3 (Research & Evidence) | Pasarle, de Data & Analytics, los tests de usabilidad async sin supervisión |
-| PD muestra nivel Senior PD de forma consistente en la dimensión 3 | Pasarle, de Data & Analytics, el liderazgo de estudios cualitativos completos (entrevistas, síntesis, insights) |
+| PD muestra nivel PD II de forma consistente en la dimensión Research & Evidence | Pasarle, de Data & Analytics, los tests de usabilidad async sin supervisión |
+| PD muestra nivel Senior PD de forma consistente en la dimensión Research & Evidence | Pasarle, de Data & Analytics, el liderazgo de estudios cualitativos completos (entrevistas, síntesis, insights) |
 
 ### Crecimiento del equipo
 
@@ -96,7 +98,7 @@ El playbook crece cuando pasa algo que lo pide.
 | El research interno ya no alcanza para las decisiones del OST | Evaluar un UX Researcher dedicado |
 | Una misma persona cubría PM y PD, y la función de Diseño ya es autónoma | Formalizar la separación: contratar un PM dedicado, o que esa persona suelte la parte de PM |
 
-## 8.3 · La regla general
+## La regla general
 
 **Solo crecemos cuando hay una señal real de necesidad.** Así se evitan dos errores:
 

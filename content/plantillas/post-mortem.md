@@ -17,7 +17,7 @@ Es obligatorio si se cumple al menos uno:
 
 Si ninguno se cumple, se marca «No aplica» en el Initiative Spec.
 
-> **Versión breve (30 min).** Después de una urgencia bastan las secciones 1, 4 y 6. Cuándo algo es una urgencia está en el [Protocolo de Urgencias](#/desarrollo/protocolo-de-urgencias).
+> **Versión breve (30 min).** Después de una urgencia bastan el resumen, la causa raíz y las acciones. Cuándo algo es una urgencia está en el [Protocolo de Urgencias](#/desarrollo/protocolo-de-urgencias).
 
 ## Antes de empezar
 
@@ -27,7 +27,7 @@ Si ninguno se cumple, se marca «No aplica» en el Initiative Spec.
 
 <!-- plantilla -->
 
-## 1 · Resumen
+## Resumen
 
 | Campo | Valor |
 | --- | --- |
@@ -38,14 +38,14 @@ Si ninguno se cumple, se marca «No aplica» en el Initiative Spec.
 | Participan | [Nombres y roles] |
 | Estado | [En análisis / Acciones en curso / Cerrado] |
 
-## 2 · Impacto
+## Impacto
 
 - **A quién afectó:** [usuarios o cuentas, con número]
 - **Cómo lo vivieron:** [qué no pudieron hacer]
 - **Efecto en negocio o datos:** [dinero, datos o confianza]
 - **Qué falta por reparar:** [lista o «Nada»]
 
-## 3 · Cronología
+## Cronología
 
 | Fecha y hora | Qué pasó | Quién lo notó o actuó | Fuente |
 | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Si ninguno se cumple, se marca «No aplica» en el Initiative Spec.
 | [...] | [Se detecta] | [...] | [...] |
 | [...] | [Se resuelve] | [...] | [...] |
 
-## 4 · Causa raíz
+## Causa raíz
 
 [Pregunten «¿por qué?» hasta llegar a algo del sistema o del proceso que el equipo pueda cambiar. Si la respuesta es el nombre de una persona, falta otro «¿por qué?».]
 
@@ -85,13 +85,13 @@ _Usa los datos del [Impact Report](#/plantillas/impact-report) y ubica dónde se
 | Adopción | ¿Los usuarios la encontraron y la usaron? | [...] |
 | Medición | ¿Medimos bien y durante suficiente tiempo? | [...] |
 
-## 5 · Qué funcionó y qué no
+## Qué funcionó y qué no
 
 - **Funcionó:** [lo que evitó que fuera peor y conviene repetir]
 - **No funcionó:** [lo que retrasó la detección o la solución]
 - **Tuvimos suerte en:** [lo que salió bien sin que lo hubiéramos previsto]
 
-## 6 · Acciones
+## Acciones
 
 | Acción | Para qué sirve | Responsable | Fecha | Estado |
 | --- | --- | --- | --- | --- |
@@ -99,7 +99,7 @@ _Usa los datos del [Impact Report](#/plantillas/impact-report) y ubica dónde se
 
 _Cada acción entra al backlog con su responsable. Un Post Mortem sin acciones asignadas no está terminado._
 
-## 7 · Cierre
+## Cierre
 
 - [ ] Todo el equipo leyó el documento y pudo corregirlo
 - [ ] Las acciones están en el backlog, con responsable y fecha

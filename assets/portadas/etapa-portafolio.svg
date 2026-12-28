@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
+<path d="M32 78L25 85L24 236L153 233L160 226L31 229Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M32 78L159 80L160 226L31 229Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M160 80L153 87L154 234L281 236L288 229L161 227Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M160 80L291 78L288 229L161 227Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M46 96h98v62h-98Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.6"/>
+<path d="M50 154L78 122L98 142L116 114L140 154" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="112" r="7" fill="#d78b15" stroke="#1a0101" stroke-width="2.4"/>
+<path d="M46 178H142" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M46 192H142" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M46 206H103.6" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178 102H272" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178 117H272" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178 132H272" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178 147H234.4" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178 164h94v44h-94Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.6"/>
+<path transform="translate(-5 5)" d="M188 22H264Q272 22 272 30V54Q272 62 264 62H261L255 80L241 62H188Q180 62 180 54V30Q180 22 188 22Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M188 22H264Q272 22 272 30V54Q272 62 264 62H261L255 80L241 62H188Q180 62 180 54V30Q180 22 188 22Z" fill="#d78b15" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<text x="226" y="52" text-anchor="middle" fill="#1a0101" style="font:400 13.5px Bungee,sans-serif;letter-spacing:-.01em">¿por qué?</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
+<path d="M54 30L46 38L45 251L214 248L222 240L53 243Z" fill="#1a0101" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M54 30L221 32L222 240L53 243Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M72 56h100" fill="none" stroke="#1a0101" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(84 86) scale(0.95)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M106 82h92M106 94h54" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(84 120) scale(0.95)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M106 116h70M106 128h68" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(84 154) scale(0.95)" d="M-9 -11Q-2 -5 1 -2Q6 -9 12 -13Q6 -5 4 1Q9 7 11 12Q4 8 0 4Q-5 10 -11 13Q-6 5 -3 0Q-7 -6 -9 -11Z" fill="#a23450" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M106 150h92M106 162h54" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(84 188) scale(0.95)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M106 184h70M106 196h68" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232 94L227 99L228 224L283 226L288 221L233 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M232 94L291 92L288 221L233 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="261" cy="114" r="15" fill="#cf677d" stroke="#1a0101" stroke-width="2.6"/>
+<circle cx="261" cy="156" r="15" fill="#d78b15" stroke="#1a0101" stroke-width="2.6"/>
+<circle cx="261" cy="198" r="15" fill="#7fa86a" stroke="#1a0101" stroke-width="2.6"/>
+</svg>

@@ -11,7 +11,7 @@
 
 <!-- plantilla -->
 
-## 1 · Cuéntame más
+## Cuéntame más
 
 **Cuándo:** la persona dio una respuesta corta o muy general, y hay detalles interesantes que quieres entender mejor. Casi cualquier pregunta importante puede aceptar este sondeo.
 - ¿Me puedes contar más de eso?
@@ -21,7 +21,7 @@
 - Si yo te estuviera viendo hacerlo, ¿qué vería?
 - Quiero asegurarme de entenderlo bien. ¿Me lo explicas otra vez con más detalle?
 
-## 2 · Aclaración
+## Aclaración
 
 **Cuándo:** la persona usó un término ambiguo o vago; hay varias interpretaciones posibles.
 - ¿A qué te refieres con eso?
@@ -31,7 +31,7 @@
 
 > _Ejemplo:_ un administrador dice "tengo problemas con el cobro de cuotas". Antes de asumir, pregunta: _"¿A qué te refieres con problemas: marchantes que pagan tarde, que no pagan, o que pagan pero no se refleja en el sistema?"_
 
-## 3 · Pensamientos y emociones
+## Pensamientos y emociones
 
 **Cuándo:** la persona enfatiza una necesidad, conducta o problema sin explicar el porqué; quieres entender el peso emocional de un evento.
 - ¿Por qué te resultó importante?
@@ -43,7 +43,7 @@
 
 > _Ejemplo: un administrador dice "ese día me quedé hasta las 11 pm resolviendo lo de la toma de luz del pasillo". Sondeo emocional: "¿Cómo te sentiste al día siguiente cuando la mesa directiva te preguntó qué había pasado?"_
 
-## 4 · Cantidad
+## Cantidad
 
 **Cuándo:** quieres dimensionar la magnitud de un problema.
 - ¿Cuántas veces te pasa esto?
@@ -53,7 +53,7 @@
 
 > _Ejemplo: "Mencionaste que se pierden notificaciones del módulo de Comunicados. ¿Cada cuánto pasa: una por semana, una por mes, una por trimestre?"_
 
-## 5 · Factores externos
+## Factores externos
 
 **Cuándo:** la persona menciona a alguien o algo que afecta su comportamiento, o no lo menciona pero sospechas que existen factores externos.
 - ¿Qué influye en tu manera de pensar sobre esto?
@@ -63,7 +63,7 @@
 
 > _Ejemplo: "Cuando subes una evidencia de mantenimiento, ¿alguien más la revisa? ¿La mesa directiva? ¿Algún marchante activo?"_
 
-## 6 · Variación
+## Variación
 
 **Cuándo:** la persona te dio ejemplos específicos de escenarios, dolores o procesos; quieres explorar edge cases.
 - Mencionaste X, Y y Z. ¿Hay algo más que hagas cuando…?
@@ -74,7 +74,7 @@
 
 > _Ejemplo: un administrador describe cómo cobra un recargo por cuota vencida. Variación: "¿Y si el marchante lo disputa? ¿Y si está por traspasar su puesto? ¿Y si es familiar de un miembro de la mesa directiva?"_
 
-## 7 · Redirigir tangentes
+## Redirigir tangentes
 
 **Cuándo:** la persona se desvió y la conversación se está alejando del tema.
 - ¿Cómo se conecta esto con lo que estábamos viendo al inicio?
@@ -83,7 +83,7 @@
 
 > _Tip: No interrumpas en seco. Espera a una pausa natural, valida ("eso suena interesante"), y redirige._
 
-## 8 · Reconocer emociones fuertes
+## Reconocer emociones fuertes
 
 **Cuándo:** la persona reaccionó con emoción intensa (enojo, llanto, frustración) ante una pregunta. Espera a que se calme y confirma si quiere seguir antes de continuar.
 - ¿Quieres compartir algo sobre por qué este tema generó tanta emoción?

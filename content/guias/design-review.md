@@ -9,7 +9,7 @@
 
 ## Qué se revisa antes de la sesión
 
-Durante todo el Sprint, un agente compara cada cambio contra las reglas escritas: la sección 15 del [Design Spec](#/plantillas/product-design-spec) y las del [design system](#/disciplinas/diseno/agentic-design-system). Deja una lista con lo que se desvió, dónde y contra qué regla.
+Durante todo el Sprint, un agente compara cada cambio contra las reglas escritas: las de revisión del [Design Spec](#/plantillas/product-design-spec) y las del [design system](#/disciplinas/diseno/agentic-design-system). Deja una lista con lo que se desvió, dónde y contra qué regla.
 
 PD llega con esa lista vista y con cada punto ya marcado: se corrige, se acepta como deuda o se discute. En la sesión se habla de lo que ninguna regla alcanza: si se entiende, si se siente bien, si resuelve el problema.
 
@@ -40,7 +40,7 @@ PD llega con esa lista vista y con cada punto ya marcado: se corrige, se acepta 
 - Si las desviaciones son de fondo y comprometen la hipótesis, escalar a Liderazgo y considerar volver a D2.
 
 **Checkpoint 2 (gate formal):**
-- **Aprobado:** el feature pasa a D4 (Deploy). PD completa la Sección 3 del [Release Checklist](#/plantillas/release-checklist).
+- **Aprobado:** el feature pasa a D4 (Deploy). PD completa el Design Review del [Release Checklist](#/plantillas/release-checklist).
 - **No aprobado:** el feature **no entra a Deploy** hasta resolver. Re-Design Review en [N] días.
 
 ## Output del Design Review

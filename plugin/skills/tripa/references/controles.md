@@ -2,7 +2,7 @@
 
 # Fases, controles y cadencia
 
-## 3 · El Ciclo de las 5Ds
+## El Ciclo de las 5Ds
 
 Cada iniciativa pasa por cinco hitos de validación. Las 5Ds le dicen al equipo en qué etapa del pensamiento está, y dentro de cada D hay fases operativas que dicen qué hacer.
 
@@ -22,15 +22,17 @@ El trabajo de dos fases se puede traslapar. Mientras el research de D2 está en 
 
 Las decisiones sí llevan orden: primero qué problema se atiende, luego qué apuestas se prueban, después qué se construye, a quién se le abre y al final si se queda. Cada una tiene su [control](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/mecanismos-de-validacion-y-control) y alguien que la firma.
 
-Qué hace un agente y qué hace una persona en cada fase está en [Personas y agentes](reglas.md), §4.
+Qué hace un agente y qué hace una persona en cada fase está en [Personas y agentes](reglas.md).
 
-## 8 · Mecanismos de Validación y Control
+## Mecanismos de Validación y Control
 
 *Sección de [Marco de Desarrollo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo)*
 
 Entre una D y la siguiente hay un control: el momento en que alguien pone su nombre. Si no se cumple, la iniciativa no avanza.
 
 El control detiene los compromisos: ocupar al equipo, prometerle algo a un usuario, abrirlo a todos. Explorar, prototipar para entender y adelantar borradores se puede hacer en cualquier momento, y con agentes sale barato.
+
+*Gráfico: Un camino de D1 a D5 con una pluma entre fase y fase. De D1 a D2 se pide el PRD aprobado. De D2 a D3, el Kick-off. De D3 a D4, dos Design Reviews. De D4 a D5, datos de uso. Al final, el voto de cierre de PM. Abajo, cómo pasan las rutas cortas: D2 ligero, Lanzar para aprender y Directo.*
 
 - **Control D1 → D2:** no se compromete una solución sin evidencia. La intuición sola no alcanza para gastar recursos de diseño e ingeniería. Un prototipo para entender el problema sí se vale antes de este control, si nadie lo trata como el diseño aprobado.
 - **Control D2 → D3:** no se construye para producción sin haber pasado el Kick-off, que requiere que los cuatro artefactos de D2 estén publicados: Product Design Brief (con apuestas firmadas), Reporte de Hallazgos (del research que validó las apuestas), RFC y Product Design Spec. Los borradores se pueden escribir al mismo tiempo. Las firmas van en orden: el Brief firmado dispara el research, el Reporte publicado dispara el Spec definitivo, y el Spec y el RFC se aprueban en el Kick-off.
@@ -76,6 +78,8 @@ Cada quien intenta completar la tarea principal como si fuera el usuario, con da
 
 Un release se abre poco a poco. Cada paso le llega a más gente, y por eso pide más:
 
+*Gráfico: Tres círculos que crecen. Primero el equipo, en staging, y lo abre EM o un agente. Luego un grupo chico que aceptó probar, y lo abre EM. Al final todos, y lo abre PM con las confirmaciones de EM y Data & Analytics.*
+
 | Paso | A quién le llega | Quién lo abre | Antes de seguir |
 | --- | --- | --- | --- |
 | 1 | Al equipo, en staging | EM, o un agente | La sección técnica del [Release Checklist](release-checklist.md) está completa |
@@ -108,6 +112,8 @@ Hay dos cosas que se hacen cuando aparecen, sin esperar al Cooldown:
 ## Lo que se cierra en cada Cooldown
 
 Con agentes trabajando, hay entregas que nadie vio durante el Sprint. Esta semana es para ponerse al día, y por eso no se abren votos nuevos:
+
+*Gráfico: Un pizarrón con cuatro notas: auditen la muestra, vuélvanlo regla, decidan qué se queda y vacíen los votos. Las cuatro llevan al Cierre de ciclo.*
 
 1. **Auditen la muestra.** Quien tiene el voto de cada tema revisa lo suyo con la [guía de auditoría](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/auditar-a-un-agente).
 2. **Vuelvan regla lo que corrigieron dos veces.** Queda escrita donde el agente la lee.

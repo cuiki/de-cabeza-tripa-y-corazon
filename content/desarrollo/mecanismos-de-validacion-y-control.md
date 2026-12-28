@@ -1,10 +1,12 @@
-# 8 · Mecanismos de Validación y Control
+# Mecanismos de Validación y Control
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
 Entre una D y la siguiente hay un control: el momento en que alguien pone su nombre. Si no se cumple, la iniciativa no avanza.
 
 El control detiene los compromisos: ocupar al equipo, prometerle algo a un usuario, abrirlo a todos. Explorar, prototipar para entender y adelantar borradores se puede hacer en cualquier momento, y con agentes sale barato.
+
+![Un camino de D1 a D5 con una pluma entre fase y fase. De D1 a D2 se pide el PRD aprobado. De D2 a D3, el Kick-off. De D3 a D4, dos Design Reviews. De D4 a D5, datos de uso. Al final, el voto de cierre de PM. Abajo, cómo pasan las rutas cortas: D2 ligero, Lanzar para aprender y Directo.](assets/graficos/controles.svg)
 
 - **Control D1 → D2:** no se compromete una solución sin evidencia. La intuición sola no alcanza para gastar recursos de diseño e ingeniería. Un prototipo para entender el problema sí se vale antes de este control, si nadie lo trata como el diseño aprobado.
 - **Control D2 → D3:** no se construye para producción sin haber pasado el Kick-off, que requiere que los cuatro artefactos de D2 estén publicados: Product Design Brief (con apuestas firmadas), Reporte de Hallazgos (del research que validó las apuestas), RFC y Product Design Spec. Los borradores se pueden escribir al mismo tiempo. Las firmas van en orden: el Brief firmado dispara el research, el Reporte publicado dispara el Spec definitivo, y el Spec y el RFC se aprueban en el Kick-off.
@@ -49,6 +51,8 @@ Cada quien intenta completar la tarea principal como si fuera el usuario, con da
 ## Abrir por pasos (D4)
 
 Un release se abre poco a poco. Cada paso le llega a más gente, y por eso pide más:
+
+![Tres círculos que crecen. Primero el equipo, en staging, y lo abre EM o un agente. Luego un grupo chico que aceptó probar, y lo abre EM. Al final todos, y lo abre PM con las confirmaciones de EM y Data & Analytics.](assets/graficos/abrir-por-pasos.svg)
 
 | Paso | A quién le llega | Quién lo abre | Antes de seguir |
 | --- | --- | --- | --- |

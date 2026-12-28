@@ -1,8 +1,8 @@
-# 13 · Recursos y referencias
+# Recursos y referencias
 
 *Sección de [Motor de Evidencia](#/evidencia)*
 
-## 13.1 · Contexto del Diseño UX
+## Contexto del Diseño UX
 
 - UK Design Council · [What Do We Mean by Design?](https://www.designcouncil.org.uk/our-resources/the-double-diamond/)
 - Don Norman & Jakob Nielsen · [The Definition of User Experience (UX)](https://www.nngroup.com/articles/definition-user-experience/)
@@ -10,13 +10,13 @@
 - Tania Vieira · [A brief history of UX design and its evolution](https://uxdesign.cc/a-brief-history-of-ux-design-and-its-evolution-a513ac5d5a60)
 - Interaction Design Foundation · [The Ultimate Guide to Understanding UX Roles](https://www.interaction-design.org/literature/article/the-ultimate-guide-to-understanding-ux-roles-and-which-one-you-should-go-for)
 
-## 13.2 · Definiciones y diferenciación de la investigación
+## Definiciones y diferenciación de la investigación
 
 - Interaction Design Foundation · [What is User Research?](https://www.interaction-design.org/literature/topics/user-research)
 - Human Factors and Ergonomics Society · [What is Human Factors and Ergonomics?](https://www.hfes.org/About-HFES/What-is-Human-Factors-and-Ergonomics)
 - Adobe · [Human Computer Interaction](https://xd.adobe.com/ideas/principles/human-computer-interaction/)
 
-## 13.3 · Proceso de investigación · Planeación
+## Proceso de investigación · Planeación
 
 - David Sherwin · [A 5-Step Process For Conducting User Research](https://www.smashingmagazine.com/2013/09/5-step-process-conducting-user-research/)
 - NN/g · [UX Research Cheat Sheet](https://www.nngroup.com/articles/ux-research-cheat-sheet/)
@@ -27,7 +27,7 @@
 - An Event Apart · [Just Enough Research by Erika Hall](https://aneventapart.com/news/post/just-enough-research-by-erika-hall-an-event-apart-video)
 - NN/g · [Secondary Research in UX](https://www.nngroup.com/articles/secondary-research-in-ux/)
 
-## 13.4 · Métodos de investigación
+## Métodos de investigación
 
 **Entrevistas:** NN/g · [User Interviews 101](https://www.nngroup.com/articles/user-interviews/) · Adrián Solca · [Métodos de Diseño · Entrevistas](https://www.adriansolca.com/metodos)
 
@@ -41,19 +41,19 @@
 
 **Card Sorting:** NN/g · [Card Sorting](https://www.nngroup.com/articles/card-sorting-definition/) · Adobe · [Card Sorting Best Practices](https://xd.adobe.com/ideas/process/user-research/card-sorting-best-practices/)
 
-## 13.5 · Análisis
+## Análisis
 
 - NN/g · [Thematic Analysis](https://www.nngroup.com/articles/thematic-analysis/)
 - Toptal · [How to Leverage Thematic Analysis for Better UX](https://www.toptal.com/designers/ux/thematic-analysis-ux)
 - IDF · [How to Use Mental Models in UX Design](https://www.interaction-design.org/literature/article/mental-models-and-user-experience-design)
 - Product Plan · [MoSCoW Prioritization](https://www.productplan.com/glossary/moscow-prioritization/)
 
-## 13.6 · Comunicación de hallazgos
+## Comunicación de hallazgos
 
 - NN/g · [How to Present UX Research Findings](https://www.nngroup.com/articles/research-findings/)
 - NN/g · [Reporting User Research Findings: A 5-Step Process](https://www.nngroup.com/articles/research-reports-presentations/)
 
-## 13.7 · Frameworks complementarios al Marco de Desarrollo
+## Frameworks complementarios al Marco de Desarrollo
 
 - Marty Cagan · *Inspired* · [SVPG](https://www.svpg.com/inspired-how-to-create-products-customers-love/) · *Empowered* · [SVPG](https://www.svpg.com/empowered/)
 - Teresa Torres · *Continuous Discovery Habits* · [Product Talk](https://www.producttalk.org/continuous-discovery-habits/)
@@ -61,15 +61,15 @@
 - Wes Bush · *Product-Led Growth* · [ProductLed](https://productled.com/book)
 - Intercom · [RICE Scoring Method](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/)
 
-## 13.8 · Personas y agentes
+## Personas y agentes
 
 - Eduard Kuric, Peter Demcak y Matus Krajcovic · [What Would GPT Click](https://arxiv.org/abs/2605.18302) (preprint, 2026). Qué tanto se parecen los clics de un modelo a los de la gente.
 - Judy Hanwen Shen y Alex Tamkin · [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245) (preprint, 2026). Qué se aprende y qué no cuando la IA hace el trabajo.
 - DORA · [State of AI-assisted Software Development](https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf) (2025).
 - Teresa Torres y Petra Wille · [Delivery Isn't Free](https://www.producttalk.org/delivery-isnt-free-all-things-product-podcast-with-teresa-torres-petra-wille) (podcast, 2026).
-- Adrián Solca · [Arquitectura de Contexto](https://doi.org/10.5281/zenodo.23547546) (preprint, 2026). De ahí salen las etiquetas de §6.7 y la base de [Fiel](https://github.com/cuiki/fiel).
+- Adrián Solca · [Arquitectura de Contexto](https://doi.org/10.5281/zenodo.23547546) (preprint, 2026). De ahí salen las [etiquetas de firmeza](#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos) y la base de [Fiel](https://github.com/cuiki/fiel).
 
-## 13.9 · Libros y autores referenciados
+## Libros y autores referenciados
 
 Si vas a leer poco, empieza por estos.
 
@@ -77,15 +77,15 @@ Si vas a leer poco, empieza por estos.
 - **Steve Portigal** · *Interviewing Users* (Rosenfeld). El manual de entrevistas. Lee los capítulos 4 a 7 antes de tu primera entrevista generativa.
 - **Marty Cagan** · *Inspired* y *Empowered* (Wiley). Origen del Dual-Track Agile que adopta el Marco de Desarrollo.
 - **Teresa Torres** · *Continuous Discovery Habits* (Product Talk). El Opportunity Solution Tree viene de aquí.
-- **Indi Young** · *Mental Models* y *Practical Empathy* (Rosenfeld). Metodología de mental model diagrams (§6.5).
+- **Indi Young** · *Mental Models* y *Practical Empathy* (Rosenfeld). Metodología de [mental model diagrams](#/evidencia/analisis:mental-model-diagrams-indi-young).
 - **Virginia Braun & Victoria Clarke** · *Thematic Analysis: A Practical Guide* (Sage, 2022) · [paper original (2006)](https://www.tandfonline.com/doi/abs/10.1191/1478088706qp063oa).
 - **Donna Spencer** · *Card Sorting: Designing Usable Categories* (Rosenfeld).
 - **Jeff Sauro** · *Quantifying the User Experience* (Morgan Kaufmann).
 
-## 13.10 · Sobre el origen del vocabulario
+## Sobre el origen del vocabulario
 
 Este documento adopta vocabulario y marcos del **Cuaderno de Trabajo: Fundamentos de Investigación de Adrián Solca**. Solca es Arquitecto de Información, Especialista en UX y Estratega Digital con trayectoria desde 2010.
 
-## 13.11 · Mantenimiento de esta sección
+## Mantenimiento de esta sección
 
 Si encuentras un recurso que deba estar aquí, un link roto o algo que ya caducó, avísame por los canales de [Acerca](#/acerca) y dime con qué lo cambiarías.

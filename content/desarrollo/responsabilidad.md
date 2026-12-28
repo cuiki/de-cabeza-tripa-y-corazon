@@ -1,8 +1,10 @@
-# 9 · Responsabilidad
+# Responsabilidad
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
 A cada iniciativa la lideran tres roles, el trío. Cada uno responde una pregunta del producto:
+
+![PM, PD y EM en una mesa, cada quien con su pregunta: si tiene sentido para el negocio, si la gente lo necesita y si se puede construir. En los extremos de la misma mesa, Data & Analytics y Customer Success.](assets/graficos/el-trio.svg)
 
 | Rol | Perspectiva | Función |
 | --- | --- | --- |

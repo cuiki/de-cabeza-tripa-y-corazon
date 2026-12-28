@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 473">
+<path d="M0 0H896V473H0Z" fill="#f2efe8"/>
+<path d="M31 7H865Q865 31 889 31V442Q865 442 865 466H31Q31 442 7 442V31Q31 31 31 7Z" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 13H860Q860 36 883 36V437Q860 437 860 460H36Q36 437 13 437V36Q36 36 36 13Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(181)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(203)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(225)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 7) rotate(247)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(269)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 466) rotate(271)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 466) rotate(293)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 466) rotate(315)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 466) rotate(337)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 466) rotate(359)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 466) rotate(1)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 466) rotate(23)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 466) rotate(45)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 466) rotate(67)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 466) rotate(89)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(692.572 48.9) rotate(62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(692.572 58) rotate(88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(692.572 66.4) rotate(112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(203.428 48.9) rotate(-62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(203.428 58) rotate(-88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(203.428 66.4) rotate(-112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(448 74) rotate(-1.2)">
+<text x="-6" y="6" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">El trío y su mesa</text>
+<text x="-5" y="5" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">El trío y su mesa</text>
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">El trío y su mesa</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">El trío y su mesa</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">El trío y su mesa</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">El trío y su mesa</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke">El trío y su mesa</text>
+</g>
+<path d="M229.428 93.3Q448 85.0 668.572 86.9" fill="none" stroke="#cf677d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(28 120)">
+<path transform="translate(-5 5)" d="M134 20H294Q302 20 302 28V70Q302 78 294 78H182L164 96L162 78H134Q126 78 126 70V28Q126 20 134 20Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M134 20H294Q302 20 302 28V70Q302 78 294 78H182L164 96L162 78H134Q126 78 126 70V28Q126 20 134 20Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<text x="214" y="46" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">¿Tiene sentido para el</text>
+<text x="214" y="64" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">negocio?</text>
+<path d="M167.5 211.5Q167.5 162.75 210 162.75Q252.5 162.75 252.5 211.5Z" fill="#6089b8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="210" cy="134" r="25" fill="#fffdf8" stroke="#1a0101" stroke-width="3"/>
+<circle cx="201" cy="131" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<circle cx="219" cy="131" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<path d="M201.5 143.5Q210 151 218.5 143.5" fill="none" stroke="#1a0101" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(-5 5)" d="M344 20H504Q512 20 512 28V70Q512 78 504 78H392L374 96L372 78H344Q336 78 336 70V28Q336 20 344 20Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M344 20H504Q512 20 512 28V70Q512 78 504 78H392L374 96L372 78H344Q336 78 336 70V28Q336 20 344 20Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<text x="424" y="46" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">¿La gente lo necesita o</text>
+<text x="424" y="64" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">lo quiere?</text>
+<path d="M377.5 211.5Q377.5 162.75 420 162.75Q462.5 162.75 462.5 211.5Z" fill="#cf677d" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="420" cy="134" r="25" fill="#fffdf8" stroke="#1a0101" stroke-width="3"/>
+<circle cx="411" cy="131" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<circle cx="429" cy="131" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<path d="M411.5 143.5Q420 151 428.5 143.5" fill="none" stroke="#1a0101" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(-5 5)" d="M554 20H714Q722 20 722 28V70Q722 78 714 78H602L584 96L582 78H554Q546 78 546 70V28Q546 20 554 20Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M554 20H714Q722 20 722 28V70Q722 78 714 78H602L584 96L582 78H554Q546 78 546 70V28Q546 20 554 20Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<text x="634" y="46" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">¿Podemos construirlo</text>
+<text x="634" y="64" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">y que escale?</text>
+<path d="M587.5 211.5Q587.5 162.75 630 162.75Q672.5 162.75 672.5 211.5Z" fill="#d78b15" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="630" cy="134" r="25" fill="#fffdf8" stroke="#1a0101" stroke-width="3"/>
+<circle cx="621" cy="131" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<circle cx="639" cy="131" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<path d="M621.5 143.5Q630 151 638.5 143.5" fill="none" stroke="#1a0101" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 212Q32 173 66 173Q100 173 100 212Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="66" cy="150" r="20" fill="#fffdf8" stroke="#1a0101" stroke-width="3"/>
+<circle cx="58.8" cy="147.6" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<circle cx="73.2" cy="147.6" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<path d="M59.2 157.6Q66 163.6 72.8 157.6" fill="none" stroke="#1a0101" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740 212Q740 173 774 173Q808 173 808 212Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="774" cy="150" r="20" fill="#fffdf8" stroke="#1a0101" stroke-width="3"/>
+<circle cx="766.8" cy="147.6" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<circle cx="781.2" cy="147.6" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<path d="M767.2 157.6Q774 163.6 780.8 157.6" fill="none" stroke="#1a0101" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 206L-1 215L-2 268L825 265L834 256L7 259Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M8 206L833 208L834 256L7 259Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<text x="210" y="239" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">PM</text>
+<text x="420" y="239" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">PD</text>
+<text x="630" y="239" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">EM</text>
+<text x="6" y="296" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Data &amp; Analytics</text>
+<text x="6" y="317" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">pone los números que sostienen las tres respuestas</text>
+<text x="834" y="296" text-anchor="end" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Customer Success</text>
+<text x="834" y="317" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">está adentro desde el principio, con la voz del cliente</text>
+</g>
+</svg>

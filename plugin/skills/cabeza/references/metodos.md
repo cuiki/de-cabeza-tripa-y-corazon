@@ -2,7 +2,7 @@
 
 # Cómo elegir método
 
-## 4.1 · Matriz de decisión: cómo elegir método
+## Matriz de decisión: cómo elegir método
 
 Esta matriz parte del tipo de incertidumbre que tiene el estudio. Cada fila da un método primario y otros para triangular.
 
@@ -17,16 +17,17 @@ Esta matriz parte del tipo de incertidumbre que tiene el estudio. Cada fila da u
 
 Si la iniciativa toca más de una fila, empieza por la dominante. Para apuestas grandes con mucha incertidumbre, combina dos (por ejemplo, Problema y Deseabilidad).
 
-## 4.2 · Catálogo de métodos
+## Catálogo de métodos
 
 Los métodos van de generativo a evaluativo. De cada uno se dice cuándo aplica, qué información da y cuál no, el tamaño de muestra y la modalidad.
 
 ### Entrevista en profundidad
+
 *Cualitativa · Generativa · Descriptiva*
 
 Conversación con estructura, pero abierta, para entender comportamientos, motivaciones, contexto de uso y modelos mentales. Es el método más versátil y el más fácil de hacer mal.
 
-| Campo | |
+| Campo | Detalle |
 | --- | --- |
 | Cuándo aplica | Cuando no sabemos lo suficiente del problema, del contexto o del usuario. Casi siempre la primera pieza de research que se ejecuta en una iniciativa nueva. |
 | Qué da | Mental models, jobs-to-be-done, friction points, vocabulario que usa el usuario, alternativas actuales, contexto de uso. |
@@ -35,11 +36,12 @@ Conversación con estructura, pero abierta, para entender comportamientos, motiv
 | Modalidad | Moderada por definición. Zoom funciona; presencial es mejor cuando el contexto es relevante. |
 
 ### Etnografía
+
 *Cualitativa · Generativa · Descriptiva*
 
 Observar al usuario en su contexto real. El investigador acompaña sin intervenir.
 
-| Campo | |
+| Campo | Detalle |
 | --- | --- |
 | Cuándo aplica | Cuando el contexto físico o social del uso importa y no se puede reconstruir en sesión moderada. |
 | Qué da | Comportamiento real sin sesgo de ambiente controlado. Información descriptiva del contexto. |
@@ -48,11 +50,12 @@ Observar al usuario en su contexto real. El investigador acompaña sin interveni
 | Modalidad | Presencial preferentemente. Remoto vía screen-recording solo captura el contexto digital. |
 
 ### Prueba de concepto
+
 *Cualitativa · Evaluativa · Descriptiva*
 
 Se le presenta al usuario un prototipo o artefacto que comunica una idea, y se mide deseabilidad y comprensión antes de construir. Es el método principal del Discovery Track.
 
-| Campo | |
+| Campo | Detalle |
 | --- | --- |
 | Cuándo aplica | Antes de comprometer Sprints de Delivery a una solución. Cuando hay apuestas de diseño que requieren validación antes de pasar a Design Spec. |
 | Qué da | Deseabilidad de la idea, mental model con que la interpreta el usuario, barreras potenciales, vocabulario espontáneo, valencia emocional (positiva/negativa/neutra) por cada apuesta. |
@@ -63,11 +66,12 @@ Se le presenta al usuario un prototipo o artefacto que comunica una idea, y se m
 La estructura de la sesión (guion, escenarios scripted, prompts) está en el [Research Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/research-brief).
 
 ### Prueba de usabilidad
+
 *Cuantitativa · Evaluativa · Analítica o descriptiva (según modalidad)*
 
 El usuario usa una solución ya construida, o muy avanzada, y se observa qué hace.
 
-| Campo | |
+| Campo | Detalle |
 | --- | --- |
 | Cuándo aplica | Después de que el concepto pasó. Antes de comprometer release a producción. Típicamente con UI definitiva. |
 | Qué da | Métricas: tiempo en tarea, tasa de éxito, errores, clics, abandono. Lo que el usuario hace cuando intenta completar un flujo. |
@@ -76,11 +80,12 @@ El usuario usa una solución ya construida, o muy avanzada, y se observa qué ha
 | Modalidad | Async es el caso típico. Moderada cuando el flujo es complejo o nuevo. |
 
 ### Test de preferencia
+
 *Cualitativa o cuantitativa · Evaluativa · Descriptiva*
 
 Se le presentan al usuario dos o más alternativas de diseño y se mide cuál prefiere y por qué. Sirve cuando el equipo está dividido entre dos enfoques y los dos lados tienen razones válidas.
 
-| Campo | |
+| Campo | Detalle |
 | --- | --- |
 | Cuándo aplica | Cuando hay 2 a 3 enfoques de diseño candidatos y la decisión interna está estancada. Con 5 variantes el usuario se paraliza. |
 | Qué da | Preferencia (cuál) y razón (por qué). Async con N≥30 da señal cuantitativa de proporción. |
@@ -89,11 +94,12 @@ Se le presentan al usuario dos o más alternativas de diseño y se mide cuál pr
 | Modalidad | Async (forced choice + razón abierta) es el caso típico. |
 
 ### Card sorting y tree testing
+
 *Cualitativa o cuantitativa · Generativa o evaluativa · Analítica*
 
 Card sorting: el usuario agrupa tarjetas (típicamente nombres de funcionalidades) en categorías. Tree testing: el usuario navega una estructura para encontrar algo. Ambos prueban si la arquitectura de información coincide con el modelo mental.
 
-| Campo | |
+| Campo | Detalle |
 | --- | --- |
 | Cuándo aplica | Cuando se está rediseñando navegación, taxonomía o arquitectura de información. Antes de invertir en UI. |
 | Qué da | Cómo agrupa el usuario los conceptos, qué nombres usa, dónde busca cosas, qué espera encontrar dónde. |
@@ -102,11 +108,12 @@ Card sorting: el usuario agrupa tarjetas (típicamente nombres de funcionalidade
 | Modalidad | Async o moderada para card sorting cualitativo. |
 
 ### Encuestas
+
 *Cuantitativa · Generativa o evaluativa · Analítica*
 
 Cuestionarios estructurados para una muestra grande. Sirven para medir intent-to-use, satisfacción y frecuencia de comportamientos, y para triangular hallazgos cualitativos.
 
-| Campo | |
+| Campo | Detalle |
 | --- | --- |
 | Cuándo aplica | Cuando ya hay hipótesis específicas que se quieren cuantificar. Para explorar, entrevistas. |
 | Qué da | Distribuciones, proporciones, correlaciones simples, NPS / CSAT, intent-to-use. |
@@ -115,11 +122,12 @@ Cuestionarios estructurados para una muestra grande. Sirven para medir intent-to
 | Modalidad | Async (herramienta de encuestas). |
 
 ### A/B test
+
 *Cuantitativo · Evaluativo · Analítico*
 
 Dos versiones de una misma cosa (botón, copy, layout) se publican en paralelo y se mide cuál convierte más.
 
-| Campo | |
+| Campo | Detalle |
 | --- | --- |
 | Cuándo aplica | Cuando hay un cambio acotado con métrica clara de conversión y se necesita decidir entre dos opciones. Para validar ideas grandes, concept test. |
 | Qué da | Cuál variante gana en la métrica medida, con magnitud y significancia. |
@@ -128,11 +136,12 @@ Dos versiones de una misma cosa (botón, copy, layout) se publican en paralelo y
 | Modalidad | Async, en producción, sin moderación. El usuario nunca sabe que está en una prueba. |
 
 ### Fake door / Smoke test
+
 *Cuantitativo · Evaluativo · Analítico*
 
 Se publica una entrada (botón, landing, anuncio) que comunica una funcionalidad que aún no existe. Se mide cuántos usuarios la activan.
 
-| Campo | |
+| Campo | Detalle |
 | --- | --- |
 | Cuándo aplica | Para medir intención de uso real (vs declarada) antes de construir. Es la única forma honesta de medir si la gente va a usar algo. |
 | Qué da | Tasa de click/activación. Señal de demanda. |

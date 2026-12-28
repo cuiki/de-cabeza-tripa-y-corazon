@@ -8,7 +8,7 @@ oscuro. El azul es Discovery; el ámbar, Delivery; el rosa, el Outcome y lo que 
 Los dibujos sueltos están en herramientas/ilustraciones/ y aquí se les cambia el color.
 En el Markdown se usan como imagen: ![Qué muestra](assets/graficos/<nombre>.svg)
 """
-import io, math, os, re
+import io, math, os, re, sys
 from html import escape
 from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
@@ -605,4 +605,6 @@ def papeles():
 
 if __name__ == "__main__":
     for f in (cascada, cadencia, anatomia, solicitud, pasos, rutas, pinza, ejemplo, celula, jerarquia, ciclo5, evidencia, tipos, piramide, disciplinas, papeles): f()
+    sys.path.insert(0, AQUI); import graficos_marco                  # los 26 que siguen usan estas mismas piezas y las portadas
+    for f in graficos_marco.TODOS: f()
     print(len(os.listdir(os.path.join(RAIZ, "graficos"))), "archivos en assets/graficos")

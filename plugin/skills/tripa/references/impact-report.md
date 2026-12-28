@@ -20,7 +20,7 @@ Va en la sub-página D5 del [Initiative Spec](https://cuiki.github.io/de-cabeza-
 | EM | Apoya si hay datos técnicos o de performance relevantes |
 | Customer Success | Aporta feedback cualitativo y satisfacción del administrador |
 
-Un agente puede traer los números, llenar las tablas y escribir el borrador. El análisis de la sección 5 lo revisa Data & Analytics, siguiendo tres conclusiones hasta su dato.
+Un agente puede traer los números, llenar las tablas y escribir el borrador. El análisis del resultado lo revisa Data & Analytics, siguiendo tres conclusiones hasta su dato.
 
 ## ¿Cuándo se hace?
 
@@ -49,7 +49,7 @@ El enfoque de medición **se define en el Opportunity Mapping (D1)** para cada i
 
 _Se escribe al final y va al principio: 2 o 3 oraciones con el resultado, qué lo explica y qué sigue._
 
-### 1 · Criterios de éxito comprometidos
+### Criterios de éxito comprometidos
 
 _Copiar desde el PRD: los criterios de aceptación y los eventos de analytics que se comprometieron medir desde D1. El análisis parte de lo que se prometió, aunque después sea más cómodo medir otra cosa._
 
@@ -59,11 +59,11 @@ _Copiar desde el PRD: los criterios de aceptación y los eventos de analytics qu
 
 > Llénala al inicio, antes de ver los datos. Solo la columna Estado se completa al final.
 
-### 2 · Hipótesis original
+### Hipótesis original
 
 _Copiar la hipótesis de valor del PRD e incluir la hipótesis causal documentada en D1: ¿qué esperábamos que pasara como resultado de este feature, y cómo conectaba con el Outcome del trimestre?_
 
-### 3 · Métrica principal
+### Métrica principal
 
 _La métrica definida en el PRD como indicador de éxito._
 
@@ -71,7 +71,7 @@ _La métrica definida en el PRD como indicador de éxito._
 | --- | --- | --- | --- |
 | [Nombre de la métrica] |  |  |  |
 
-### 4 · Métricas complementarias
+### Métricas complementarias
 
 _Métricas secundarias que dan contexto al resultado principal._
 
@@ -79,7 +79,7 @@ _Métricas secundarias que dan contexto al resultado principal._
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-### 5 · Análisis del resultado
+### Análisis del resultado
 
 _Responde estas preguntas con los datos disponibles. Solo las que apliquen a esta iniciativa._
 
@@ -89,7 +89,7 @@ _Responde estas preguntas con los datos disponibles. Solo las que apliquen a est
 - ¿Los datos muestran adopción sostenida o un pico inicial seguido de abandono?
 - Si los datos son insuficientes para concluir, ¿qué información adicional se necesitaría y cómo se obtendría?
 
-### 6 · Feedback cualitativo
+### Feedback cualitativo
 
 _Insights de Customer Success: qué dicen los administradores sobre el feature en sus propias palabras. Busca patrones; un resumen de tickets no alcanza._
 
@@ -98,7 +98,7 @@ _Insights de Customer Success: qué dicen los administradores sobre el feature e
 - ¿El feature generó comentarios positivos espontáneos? ¿En qué contextos?
 - ¿Hay algo que los administradores esperaban que el feature hiciera y no hace?
 
-### 7 · Conclusiones y recomendaciones
+### Conclusiones y recomendaciones
 
 - **¿Se cumplió la hipótesis?** Sí / Parcialmente / No
 - **¿Qué recomienda este reporte?** Que siga / que se ajuste (en qué y cuándo) / que se retire
@@ -107,7 +107,7 @@ _Insights de Customer Success: qué dicen los administradores sobre el feature e
 - **Aprendizaje clave para futuros PRDs:**
 - **¿Aplica [Post Mortem](post-mortem.md)?** Sí / No. Aplica si una iniciativa de impacto no movió la métrica de éxito del PRD.
 
-### 8 · Aprendizajes sobre el proceso
+### Aprendizajes sobre el proceso
 
 _Aquí no se habla del feature. Se habla de cómo trabajamos para lanzarlo._
 
@@ -115,7 +115,7 @@ _Aquí no se habla del feature. Se habla de cómo trabajamos para lanzarlo._
 - **Qué no funcionó y qué cambiaríamos:**
 - **En qué se equivocó un agente, y qué regla salió de ahí:**
 
-### 9 · Voto de cierre
+### Voto de cierre
 
 | Campo | Valor |
 | --- | --- |
@@ -131,7 +131,7 @@ _Aquí no se habla del feature. Se habla de cómo trabajamos para lanzarlo._
 Para que un Impact Report se considere completo:
 
 - **Basado en datos:** cada conclusión tiene una métrica que la respalda.
-- **Anclado en el PRD:** la sección 1 (Criterios comprometidos) se llenó antes de ver los datos, y el criterio de éxito no se ajusta después.
+- **Anclado en el PRD:** los criterios comprometidos se llenaron antes de ver los datos, y el criterio de éxito no se ajusta después.
 - **Honesto:** si la hipótesis no se cumplió, se dice con la misma claridad que si se hubiera cumplido.
 - **Accionable:** cada conclusión lleva a una recomendación concreta: que siga, que se ajuste o que se retire.
 - **Compartido:** se distribuye como se explica más abajo.
@@ -180,7 +180,7 @@ _Es un ejemplo inventado, con el reporte completo de una iniciativa hipotética.
 
 ---
 
-### 1 · Criterios de éxito comprometidos (del PRD)
+### Criterios de éxito comprometidos (del PRD)
 
 | Criterio comprometido | Métrica asociada | Evento de analytics | Meta | Estado |
 | --- | --- | --- | --- | --- |
@@ -189,13 +189,13 @@ _Es un ejemplo inventado, con el reporte completo de una iniciativa hipotética.
 
 ---
 
-### 2 · Hipótesis original
+### Hipótesis original
 
 _Si el administrador puede identificar rápidamente a sus marchantes con adeudo más crítico en una vista dedicada, reducirá el tiempo que dedica a conciliar manualmente y aumentará la probabilidad de que tome acción de cobro, lo que mejora la percepción de valor de la plataforma y reduce el riesgo de churn. Hipótesis causal documentada en D1: este feature contribuye al Outcome del trimestre porque la confianza en los datos de cobro es condición necesaria para que el administrador use la plataforma como herramienta de gestión._
 
 ---
 
-### 3 · Métrica principal
+### Métrica principal
 
 | Métrica | Valor antes | Valor actual (7 días) | Variación |
 | --- | --- | --- | --- |
@@ -203,7 +203,7 @@ _Si el administrador puede identificar rápidamente a sus marchantes con adeudo 
 
 ---
 
-### 4 · Métricas complementarias
+### Métricas complementarias
 
 | Métrica | Valor antes | Valor actual | Variación |
 | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ _Si el administrador puede identificar rápidamente a sus marchantes con adeudo 
 
 ---
 
-### 5 · Análisis del resultado
+### Análisis del resultado
 
 La adopción de la vista (38%) está cerca del 40% comprometido. Con solo 7 días es una buena señal, pero hay que volver a medir a los 30 para confirmar retención. El tiempo en el reporte bajó 26%, lo que sugiere que los administradores encuentran lo que buscan más rápido.
 
@@ -220,13 +220,13 @@ El segmento que más adoptó la vista son los tianguis con más de 50 puestos: l
 
 ---
 
-### 6 · Feedback cualitativo
+### Feedback cualitativo
 
 Customer Success reporta que los tickets sobre "cómo identificar a los marchantes con adeudo" bajaron, pero aparecieron preguntas nuevas sobre cómo exportar la lista de adeudos a Excel. Esto no era parte del feature inicial. Tres administradores comentaron espontáneamente que "por fin pueden preparar el reporte para la asamblea más rápido".
 
 ---
 
-### 7 · Conclusiones y recomendaciones
+### Conclusiones y recomendaciones
 
 - **¿Se cumplió la hipótesis?** Parcialmente. La adopción quedó cerca del objetivo, los tickets bajaron aunque es pronto para confirmarlo, y el tiempo en el reporte sí se redujo.
 - **¿Qué recomienda este reporte?** Que se ajuste: agregar la exportación a Excel de la lista de adeudos, que ya están pidiendo.
@@ -235,7 +235,7 @@ Customer Success reporta que los tickets sobre "cómo identificar a los marchant
 
 ---
 
-### 9 · Voto de cierre
+### Voto de cierre
 
 | Campo | Valor |
 | --- | --- |

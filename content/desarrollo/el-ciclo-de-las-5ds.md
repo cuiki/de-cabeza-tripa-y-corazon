@@ -1,4 +1,4 @@
-# 3 · El Ciclo de las 5Ds
+# El Ciclo de las 5Ds
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
@@ -20,4 +20,4 @@ El trabajo de dos fases se puede traslapar. Mientras el research de D2 está en 
 
 Las decisiones sí llevan orden: primero qué problema se atiende, luego qué apuestas se prueban, después qué se construye, a quién se le abre y al final si se queda. Cada una tiene su [control](#/desarrollo/mecanismos-de-validacion-y-control) y alguien que la firma.
 
-Qué hace un agente y qué hace una persona en cada fase está en [Personas y agentes](#/personas-y-agentes), §4.
+Qué hace un agente y qué hace una persona en cada fase está en [Personas y agentes](#/personas-y-agentes:fase-por-fase).

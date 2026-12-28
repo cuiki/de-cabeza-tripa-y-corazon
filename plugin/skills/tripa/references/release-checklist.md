@@ -73,7 +73,7 @@ Estos campos se completan al inicio de D4 y no cambian:
 
 > **¿Qué es staging?** Es una copia del sistema idéntica a producción pero que solo el equipo puede ver. Cuando EM hace el deploy a staging, Customer Success, Data & Analytics y PD pueden acceder a esa versión para probar el feature, preparar materiales y verificar flujos, tal como lo verá el stakeholder en producción.
 
-## Sección 1 · Técnica Base _(siempre aplica)_
+## Técnica Base _(siempre aplica)_
 
 **Responsable: EM**
 
@@ -85,7 +85,7 @@ Estos campos se completan al inicio de D4 y no cambian:
 - [ ] Plan de rollback documentado en la herramienta de gestión, y alguien ya lo probó en staging
 - [ ] Sin degradación de performance en módulos existentes
 
-## Sección 2 · Datos Críticos _(solo si la Clasificación de Riesgo es "Datos Críticos")_
+## Datos Críticos _(solo si la Clasificación de Riesgo es "Datos Críticos")_
 
 **Responsable: EM**
 
@@ -96,7 +96,7 @@ Estos campos se completan al inicio de D4 y no cambian:
 - [ ] Customer Success probó casos de uso críticos con datos reales en staging (usando la URL registrada en la herramienta de gestión)
 - [ ] Ningún agente puede mover dinero, borrar datos ni avisarles a los usuarios sin una persona
 
-## Sección 3 · Design Review _(siempre aplica)_
+## Design Review _(siempre aplica)_
 
 **Responsable: PD**
 
@@ -104,7 +104,7 @@ Estos campos se completan al inicio de D4 y no cambian:
 - [ ] Lista de la revisión continua sin pendientes, o con los pendientes aceptados como deuda
 - [ ] Checkpoint 2 completado (cierre de D3): implementación final aprobada contra el diseño aprobado
 
-## Sección 4 · Materiales Customer Success _(aplica en Full Launch y Soft Launch)_
+## Materiales Customer Success _(aplica en Full Launch y Soft Launch)_
 
 **Responsable: Customer Success. Consolida y aprueba Data & Analytics**
 
@@ -114,7 +114,7 @@ Estos campos se completan al inicio de D4 y no cambian:
 
 > En Silent Release, Customer Success solo produce materiales si el bug o cambio afectó directamente a usuarios activos. En ese caso comunica la resolución de forma breve.
 
-## Sección 5 · Materiales Data & Analytics _(solo en Full Launch)_
+## Materiales Data & Analytics _(solo en Full Launch)_
 
 **Responsable: Data & Analytics**
 
@@ -147,19 +147,19 @@ _Una página para quien va a probar el feature en staging sin haber estado en el
 
 Abrir a todos requiere tres confirmaciones documentadas en la herramienta de gestión. **Las dos primeras se pueden dar al mismo tiempo. La de PM va al final**, con las otras dos enfrente. En un Silent Release de riesgo Estándar basta la primera.
 
-### 1 · EM confirma los checkboxes técnicos
+### EM confirma los checkboxes técnicos
 
 EM confirma en la herramienta de gestión que todos los ítems de la Sección Técnica Base están completados, y los de Datos Críticos si aplica. La confirmación debe incluir evidencia: capturas de staging, resultado de tests, registro del plan de rollback.
 
 > Sin evidencia adjunta, la confirmación no es válida. Un agente la puede juntar. EM la abre y la firma.
 
-### 2 · Data & Analytics confirma los materiales
+### Data & Analytics confirma los materiales
 
-Data & Analytics confirma en la herramienta de gestión que los materiales de Customer Success (Sección 4) y los de Data & Analytics (Sección 5, si aplica Full Launch) están listos. La confirmación debe incluir evidencia: links a las guías publicadas, capturas del Feature Tour, links a los assets.
+Data & Analytics confirma en la herramienta de gestión que los materiales de Customer Success y los de Data & Analytics (si aplica Full Launch) están listos. La confirmación debe incluir evidencia: links a las guías publicadas, capturas del Feature Tour, links a los assets.
 
 > Todo lo que viene de Customer Success pasa primero por Data & Analytics antes de llegar a PM. Data & Analytics es responsable de consolidar y validar los materiales de ambas áreas. Sin evidencia adjunta, la confirmación no es válida.
 
-### 3 · PM aprueba el release
+### PM aprueba el release
 
 Solo después de recibir las confirmaciones documentadas de EM y Data & Analytics en la herramienta de gestión, PM puede aprobar el release. PM no revisa cada ítem; valida que ambos responsables hayan confirmado sus secciones con evidencia.
 
@@ -169,9 +169,9 @@ Solo después de recibir las confirmaciones documentadas de EM y Data & Analytic
 
 | Paso | Responsable | Evidencia | Fecha | Estado |
 | --- | --- | --- | --- | --- |
-| 1 · Técnica | EM | [Capturas, tests, plan de rollback] | [AAAA-MM-DD] | [ ] |
-| 2 · Materiales | Data & Analytics | [Links a guías, tour y assets] | [AAAA-MM-DD] | [ ] |
-| 3 · Release | PM | [Confirmaciones 1 y 2] | [AAAA-MM-DD] | [ ] |
+| Técnica | EM | [Capturas, tests, plan de rollback] | [AAAA-MM-DD] | [ ] |
+| Materiales | Data & Analytics | [Links a guías, tour y assets] | [AAAA-MM-DD] | [ ] |
+| Release | PM | [Confirmaciones de EM y de Data & Analytics] | [AAAA-MM-DD] | [ ] |
 
 ## Calendario de Release · Timings de Referencia
 

@@ -1,10 +1,10 @@
-# 6 · Cultura y liderazgo
+# Cultura y liderazgo
 
 *Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
 
-## 6.1 · Quién gestiona la función de Diseño
+## Quién gestiona la función de Diseño
 
-En equipos pequeños, el líder de Diseño suele ser el **PM** o quien lidera producto. Ayuda que tenga un coach externo mientras se implementa el playbook. Cuando se cumplan los [disparadores para crecer](#/disciplinas/diseno/roadmap-de-implementacion-del-playbook) (§8.2), el rol pasa a una persona dedicada, interna o externa.
+En equipos pequeños, el líder de Diseño suele ser el **PM** o quien lidera producto. Ayuda que tenga un coach externo mientras se implementa el playbook. Cuando se cumplan los [disparadores para crecer](#/disciplinas/diseno/roadmap-de-implementacion-del-playbook:disparadores-para-crecer), el rol pasa a una persona dedicada, interna o externa.
 
 El PM puede llevarlo aunque no sea diseñador de oficio:
 
@@ -13,13 +13,13 @@ El PM puede llevarlo aunque no sea diseñador de oficio:
 - El playbook le da rúbricas, rituales, principios y un lenguaje para hablar de desarrollo con diseñadores.
 - Si hay un coach externo, le ayuda a calibrar contra las rúbricas, a ver señales de progreso o de estancamiento y a ajustar las conversaciones.
 
-## 6.2 · Cómo se gestiona
+## Cómo se gestiona
 
 ### Qué sí hace el líder de Diseño
 
 - Define la dirección de la función: qué problemas resolvemos, en qué orden y con qué prioridad.
 - La mantiene conectada al negocio, con métricas claras y contribución al Outcome del trimestre.
-- Construye y protege los rituales y los principios (§1.2.1).
+- Construye y protege los rituales y los [siete principios fundacionales](#/disciplinas/diseno/filosofia-y-principios:los-siete-principios-fundacionales).
 - Tiene 1:1 con cada diseñador y lleva sus PDPs.
 - Defiende el espacio del diseño donde el diseñador no puede estar.
 - Decide promociones, ajustes de nivel y, si llega el caso, salidas.
@@ -86,7 +86,7 @@ Dos rituales lo sostienen:
 - **[Design Critique informal](#/guias/design-critique) (30 a 45 min, en el Cooldown).** PD trae trabajo en borrador y recibe reacciones tempranas. Es distinto de los Design Reviews formales de D3.
 - **Loops de feedback con devs.** Después de cada feature shipped, 15 minutos entre PD y los devs que lo implementaron: ¿qué les facilitó el diseño?, ¿qué les complicó?, ¿qué cambiamos para el siguiente?
 
-## 6.3 · El rol del coach externo
+## El rol del coach externo
 
 Si el equipo contrata un coach mientras implementa el playbook, le tocan cuatro cosas:
 
@@ -97,7 +97,7 @@ Si el equipo contrata un coach mientras implementa el playbook, le tocan cuatro 
 
 Cuando el coach se va, ese espacio puede volverse mentoría con un diseñador externo de la red (Friends of Figma, IDF, contactos propios) o eliminarse, según la autonomía que ya tenga PD. Se decide al cierre del trimestre en que termina.
 
-## 6.4 · Cuándo se contrata un líder de Diseño dedicado
+## Cuándo se contrata un líder de Diseño dedicado
 
 Se decide cuando se cumple un disparador, sin fecha fija. Mientras no se cumpla ninguno, alcanza con el PM, el playbook y el coach:
 
@@ -108,7 +108,7 @@ Se decide cuando se cumple un disparador, sin fecha fija. Mientras no se cumpla 
 | Aparece un Lead Product Designer interno que puede tomar el rol | Promoverlo y pasarle las responsabilidades de gestión |
 | El PM gasta >30% de su tiempo en gestión de Diseño | Evaluar un Design Manager o una promoción interna |
 
-## 6.5 · Cómo se arma un scorecard formal
+## Cómo se arma un scorecard formal
 
 Para evaluar en serio a un diseñador hace falta verlo desde varios ángulos. Un scorecard completo combina **cuatro lentes**:
 
@@ -123,7 +123,7 @@ Los lentes pueden cambiar. Lo que se mantiene es la triangulación: cada scoreca
 
 Un solo lente engaña, sobre todo si es peer feedback en números. Puede capturar la *"ilusión de ejecución"*: el equipo califica alto a un diseñador porque cumple con lo que hoy se entiende por diseño en la organización, y nadie lo mide contra el estándar al que la función quiere llegar.
 
-## 6.6 · Tiempo, presupuesto y recursos para aprender
+## Tiempo, presupuesto y recursos para aprender
 
 ### Tiempo
 

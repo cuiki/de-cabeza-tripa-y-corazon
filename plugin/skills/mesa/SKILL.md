@@ -97,7 +97,7 @@ AAAA-MM-DD hh:mm · [trabajo] · Hice: [...] · Decidí sin preguntar: [... o «
 
 ## 7. Mantén la mesa al día
 
-- Lo que te corrijan por segunda vez, propónlo como regla para la sección 7 de la mesa.
+- Lo que te corrijan por segunda vez, propónlo para «Reglas que ya aprendimos», en la mesa.
 - Si una tarea lleva diez auditorías seguidas sin fallas, propón bajar su muestra o sumar otra tarea.
 - Cuando alguien entre o salga del equipo, avisa qué votos se quedan sin nombre.
 

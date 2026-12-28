@@ -27,6 +27,8 @@ Investigar es estudiar información de forma sistemática para establecer hechos
 
 Las dos miran el mismo problema desde alturas distintas:
 
+![Dos paneles que se suman. Usuarios, de cerca: la persona y por qué actúa así. Mercado, de lejos: la industria, quién es quién y qué oportunidades hay. Juntos forman la Investigación de Producto.](assets/graficos/usuarios-y-mercado.svg)
+
 | | Investigación de Usuarios | Investigación de Mercado |
 | --- | --- | --- |
 | Vista | Micro. La persona y su comportamiento. | Macro. La industria y la competencia. |
@@ -95,23 +97,23 @@ Un agente puede leer todos los tickets del trimestre en lo que tú abres el prim
 | Analizar | Ordenar, etiquetar, contar, buscar lo que contradice la hipótesis | Interpretar, y revisar que cada conclusión llegue a su dato |
 | Comunicar | Armar el borrador del Reporte | Presentarlo, discutirlo y decidir |
 
-Una regla no tiene excepciones: **lo que genera una IA no cuenta como fuente.** Está explicada en [Fundamentos](#/evidencia/fundamentos), §1.7.
+Una regla no tiene excepciones: **lo que genera una IA no cuenta como fuente.** Está explicada en [Fundamentos](#/evidencia/fundamentos:lo-que-genera-una-ia-no-es-evidencia).
 
 ## Contenido
 
 El Motor de Evidencia tiene catorce secciones, cada una en su página:
 
-1. [Fundamentos](#/evidencia/fundamentos)
-2. [Tipos de research](#/evidencia/tipos-de-research)
-3. [Anatomía del Plan de Investigación](#/evidencia/anatomia-del-plan-de-investigacion)
-4. [Métodos disponibles](#/evidencia/metodos-disponibles)
-5. [Ejecución](#/evidencia/ejecucion)
-6. [Análisis](#/evidencia/analisis)
-7. [Comunicación](#/evidencia/comunicacion)
-8. [Estándares de calidad](#/evidencia/estandares-de-calidad)
-9. [Anti-patrones y red flags](#/evidencia/anti-patrones-y-red-flags)
-10. [Stack de herramientas](#/evidencia/stack-de-herramientas)
-11. [Conexión con el Marco de Desarrollo](#/evidencia/conexion-con-el-marco-de-desarrollo)
-12. [Plantillas](#/evidencia/plantillas)
-13. [Recursos y referencias](#/evidencia/recursos-y-referencias)
-14. [Glosario](#/evidencia/glosario)
+- [Fundamentos](#/evidencia/fundamentos)
+- [Tipos de research](#/evidencia/tipos-de-research)
+- [Anatomía del Plan de Investigación](#/evidencia/anatomia-del-plan-de-investigacion)
+- [Métodos disponibles](#/evidencia/metodos-disponibles)
+- [Ejecución](#/evidencia/ejecucion)
+- [Análisis](#/evidencia/analisis)
+- [Comunicación](#/evidencia/comunicacion)
+- [Estándares de calidad](#/evidencia/estandares-de-calidad)
+- [Anti-patrones y red flags](#/evidencia/anti-patrones-y-red-flags)
+- [Stack de herramientas](#/evidencia/stack-de-herramientas)
+- [Conexión con el Marco de Desarrollo](#/evidencia/conexion-con-el-marco-de-desarrollo)
+- [Plantillas](#/evidencia/plantillas)
+- [Recursos y referencias](#/evidencia/recursos-y-referencias)
+- [Glosario](#/evidencia/glosario)

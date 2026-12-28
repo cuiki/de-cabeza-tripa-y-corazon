@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 454">
+<path d="M0 0H896V454H0Z" fill="#f2efe8"/>
+<path d="M31 7H865Q865 31 889 31V423Q865 423 865 447H31Q31 423 7 423V31Q31 31 31 7Z" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 13H860Q860 36 883 36V418Q860 418 860 441H36Q36 418 13 418V36Q36 36 36 13Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(181)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(203)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(225)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 7) rotate(247)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(269)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 447) rotate(271)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 447) rotate(293)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 447) rotate(315)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 447) rotate(337)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 447) rotate(359)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 447) rotate(1)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 447) rotate(23)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 447) rotate(45)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 447) rotate(67)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 447) rotate(89)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(716.537 48.9) rotate(62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(716.537 58) rotate(88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(716.537 66.4) rotate(112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(179.463 48.9) rotate(-62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(179.463 58) rotate(-88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(179.463 66.4) rotate(-112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(448 74) rotate(-1.2)">
+<text x="-6" y="6" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">¿Qué tan firme es?</text>
+<text x="-5" y="5" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">¿Qué tan firme es?</text>
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">¿Qué tan firme es?</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">¿Qué tan firme es?</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">¿Qué tan firme es?</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">¿Qué tan firme es?</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke">¿Qué tan firme es?</text>
+</g>
+<path d="M205.463 93.3Q448 85.0 692.537 86.9" fill="none" stroke="#cf677d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(28 120)">
+<path d="M8 0L3 5L2 270L157 267L162 262L7 265Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M8 0L161 2L162 262L7 265Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="84" y="28" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Confirmado</text>
+<text x="84" y="52.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Alcanza para</text>
+<text x="84" y="70.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">comprometerse.</text>
+<path d="M8 92H160" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 92v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 92v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 92v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 109H160" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 109v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M67 109v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106 109v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M145 109v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 126H160" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 126v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 126v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 126v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 143H160" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 143v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M67 143v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106 143v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M145 143v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 160H160" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 160v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 160v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 160v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 177H160" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 177v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M67 177v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106 177v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M145 177v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 194H160" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 194v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 194v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 194v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 211H160" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M67 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M145 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 228H160" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 245H160" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M67 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M145 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 42L170 47L171 268L324 270L329 265L176 263Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M175 42L332 40L329 265L176 263Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="253" y="68" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Respaldado</text>
+<text x="253" y="92.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Para comprometerse</text>
+<text x="253" y="110.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">con algo que se</text>
+<text x="253" y="128.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">puede deshacer.</text>
+<path d="M177 160H329" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M216 160v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255 160v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M294 160v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 177H329" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M197 177v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236 177v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M275 177v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M314 177v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 194H329" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M216 194v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255 194v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M294 194v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 211H329" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M197 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M275 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M314 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 228H329" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M216 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M294 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 245H329" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M197 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M275 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M314 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M345 81L340 86L338 270L496 268L501 263L343 265Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M345 81L498 80L501 263L343 265Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="422" y="108" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Direccional</text>
+<text x="422" y="132.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Para decidir qué</text>
+<text x="422" y="150.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">investigar.</text>
+<path d="M346 177H498" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M385 177v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M424 177v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M463 177v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M346 194H498" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366 194v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M405 194v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M444 194v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M483 194v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M346 211H498" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M385 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M424 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M463 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M346 228H498" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M405 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M444 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M483 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M346 245H498" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M385 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M424 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M463 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M514 120L509 125L510 268L663 269L668 264L515 263Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M514 120L669 121L668 264L515 263Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="591" y="148" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Supuesto</text>
+<text x="591" y="172.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Para avanzar con la</text>
+<text x="591" y="190.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">duda escrita.</text>
+<path d="M515 211H667" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M554 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M593 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M632 211v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M515 228H667" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M574 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M613 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M652 228v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M515 245H667" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M554 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M593 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M632 245v17" fill="none" stroke="#1a0101" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M682 160H838V264H682Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<text x="760" y="188" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Simulado</text>
+<text x="760" y="212.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Para ensayar. Nunca</text>
+<text x="760" y="230.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">se presenta como</text>
+<text x="760" y="248.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">real.</text>
+<path d="M0 274H840" fill="none" stroke="#1a0101" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="4" y="298" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Más firme</text>
+<text x="836" y="298" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Menos firme</text>
+<path d="M92 293L738 293" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M732 288L738 293L732 298" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

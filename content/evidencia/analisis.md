@@ -1,10 +1,10 @@
-# 6 · Análisis
+# Análisis
 
 *Sección de [Motor de Evidencia](#/evidencia)*
 
 La plantilla para planear este trabajo es la [Estrategia de Análisis](#/plantillas/estrategia-de-analisis).
 
-## 6.1 · Los cuatro pasos
+## Los cuatro pasos
 
 | Paso | Qué se hace | Cuándo |
 | --- | --- | --- |
@@ -15,7 +15,7 @@ La plantilla para planear este trabajo es la [Estrategia de Análisis](#/plantil
 
 Un agente puede adelantar los pasos 1 a 3. Antes de ver su análisis, lee tú al menos dos transcripciones completas. Si lees primero el resumen, vas a encontrar en las sesiones lo que el resumen ya te dijo.
 
-## 6.2 · La pirámide Datos → Hallazgos → Insights
+## La pirámide Datos → Hallazgos → Insights
 
 ![Una pirámide de tres pisos. Abajo, los datos: observaciones crudas, como citas y métricas. En medio, los hallazgos: patrones con N mayor o igual a 3. Arriba, los insights: la implicación que permite decidir.](assets/graficos/datos-a-insights.svg)
 
@@ -27,7 +27,7 @@ Un agente puede adelantar los pasos 1 a 3. Antes de ver su análisis, lee tú al
 
 La regla vale igual para lo que escribe un agente, y ahí hace más falta: redacta con la misma seguridad cuando acierta y cuando inventa. Pídele que cada hallazgo lleve el código del participante y el minuto, y abre tres al azar.
 
-## 6.3 · Anatomía de un insight bien formado
+## Anatomía de un insight bien formado
 
 Un insight lleva tres partes, y las tres hacen falta:
 
@@ -39,7 +39,9 @@ Sin hallazgo, es una opinión. Sin interpretación, se queda en hallazgo. Sin im
 
 > *Hallazgo:* Los administradores (5 de 6) eligen presets al primer set-up por reducción de trabajo. *Interpretación:* Esto valida que el patrón "guided onboarding" funciona para esta audiencia y que los administradores están dispuestos a confiar en sugerencias del sistema cuando son específicas a su contexto. *Implicación:* Invertir en cobertura del catálogo de presets es high-ROI, y se puede aplicar el mismo patrón a otras configuraciones iniciales.
 
-## 6.4 · Análisis a ciegas
+## Análisis a ciegas
+
+![El facilitador y un observador etiquetan las mismas transcripciones sin verse. Luego se comparan. Donde coinciden, el código es confiable y pasa al hallazgo. Donde difieren, la observación es ambigua y se reporta así o sale del veredicto.](assets/graficos/analisis-a-ciegas.svg)
 
 Procedimiento:
 
@@ -58,11 +60,16 @@ Es la mejor defensa contra el sesgo de confirmación cuando el investigador tamb
 
 Si coinciden, revisa además una parte tú: los dos pueden estar equivocados igual. Con una apuesta grande, que el segundo codificador sea una persona.
 
-## 6.5 · Técnicas de análisis disponibles
+## Técnicas de análisis disponibles
 
-Estas técnicas se aplican durante los cuatro pasos de §6.1, sobre todo en el 3 (encontrar temáticas) y el 4 (insights). El analista elige según el tipo de dato y la pregunta del estudio.
+Estas técnicas se aplican durante los cuatro pasos, sobre todo al encontrar temáticas y al escribir los insights. El analista elige según el tipo de dato y la pregunta del estudio.
+
+<!-- tarjetas -->
 
 ### Análisis temático (Braun & Clarke)
+
+![](assets/portadas/tecnica-tematico.svg)
+
 **Qué es.** Encontrar temas que se repiten en datos cualitativos por medio de codificación inductiva. Es la técnica default cuando no hay un framework previo y el dato es abierto (entrevistas, transcripciones).
 
 **Cuándo aplica.** Estudios generativos descriptivos donde no sabes qué patrones van a salir. Análisis de tickets Customer Success cuando no hay taxonomía previa.
@@ -79,6 +86,9 @@ Estas técnicas se aplican durante los cuatro pasos de §6.1, sobre todo en el 3
 - *Entrevistas exploratorias para Comunicados:* análisis temático sobre 8 transcripciones mostró que el "canal informal" son las conversaciones en el pasillo, y no WhatsApp como se asumía.
 
 ### Mental model diagrams (Indi Young)
+
+![](assets/portadas/tecnica-mental-model.svg)
+
 **Qué es.** Diagrama jerárquico de cómo piensa el usuario una tarea o un dominio, que puede no coincidir con cómo está organizado el sistema. Arriba van sus comportamientos y motivos; abajo, los features que los soportan, o el hueco si no hay ninguno.
 
 **Cuándo aplica.** Cuando el equipo está rediseñando arquitectura de información o cuando hay desconexión entre el modelo mental del usuario y la organización del producto. También ayuda a detectar gaps funcionales.
@@ -94,6 +104,9 @@ Estas técnicas se aplican durante los cuatro pasos de §6.1, sobre todo en el 3
 - *Modelo mental para "comunicación con marchantes":* el administrador agrupa los mensajes por urgencia social y no por canal, así que hubo que repensar la prioridad de las notificaciones.
 
 ### Journey mapping
+
+![](assets/portadas/tecnica-journey.svg)
+
 **Qué es.** El recorrido del usuario por una experiencia con varios puntos de contacto, paso a paso: qué hace, qué piensa, qué siente y qué se puede mejorar.
 
 **Cuándo aplica.** Cuando una experiencia abarca múltiples sesiones, canales o estados (no una sola pantalla). Ayuda a que todas las áreas vean la misma experiencia completa.
@@ -109,6 +122,9 @@ Estas técnicas se aplican durante los cuatro pasos de §6.1, sobre todo en el 3
 - *Journey de "cuotas vencidas mes a mes":* siguió el ciclo emocional del administrador del día 1 al día 30. Lo que más le duele es la conversación con la mesa directiva de comerciantes, por encima de la falta de pago.
 
 ### Affinity diagramming
+
+![](assets/portadas/tecnica-afinidad.svg)
+
 **Qué es.** Agrupar observaciones sueltas por afinidad, sin categorías previas. Es la técnica más simple para encontrar estructura en data dispersa.
 
 **Cuándo aplica.** Cuando tienes muchas observaciones (50+) y no sabes cómo organizarlas. Funciona bien en sesiones con el equipo.
@@ -124,6 +140,9 @@ Estas técnicas se aplican durante los cuatro pasos de §6.1, sobre todo en el 3
 - *Post-concept-test debrief:* observaciones del observador silente agrupadas por afinidad antes del análisis estructurado, para detectar señales que no caben en las apuestas predefinidas.
 
 ### Triangulación cualitativa-cuantitativa
+
+![](assets/portadas/tecnica-triangulacion.svg)
+
 **Qué es.** Confirmar (o desafiar) un hallazgo cualitativo con un dato cuantitativo, o viceversa. Se aplica en el paso 3 del análisis, con cualquiera de las otras técnicas.
 
 **Cuándo aplica.** Siempre que un hallazgo principal vaya a entrar al reporte. Sin triangulación, el hallazgo es hipótesis.
@@ -139,6 +158,9 @@ Estas técnicas se aplican durante los cuatro pasos de §6.1, sobre todo en el 3
 - *Hallazgo cualitativo:* "los administradores no usan el dashboard porque está sobrecargado." *Triangulación:* analytics muestra que 4 de las 5 cards más usadas están en el dashboard. **Contradicho.** El hallazgo se reformula: el administrador usa el dashboard, pero no recuerda que lo hace.
 
 ### Análisis de planeación estratégica (FODA / OKR mapping)
+
+![](assets/portadas/tecnica-foda-okr.svg)
+
 **Qué es.** Cruzar los hallazgos con el OST trimestral o con un FODA de la iniciativa, para ver si tienen sentido estratégico. Traduce insights a decisiones de portafolio.
 
 **Cuándo aplica.** Al cierre del estudio, antes de la sesión de presentación, cuando la decisión Build / Pivot / No build implica trade-offs estratégicos (capacidad de Eng, scope del trimestre, prioridades cross-equipo).
@@ -153,7 +175,9 @@ Estas técnicas se aplican durante los cuatro pasos de §6.1, sobre todo en el 3
 - *Reporte de Actividades Fase 1:* la triangulación con OST mostró que A4 (audit trail) acelera retención (Outcome del Q3) más que A5 (reagendar), lo que reordenó la prioridad de implementación.
 - *Reporte post-launch de Comunicados:* cruzar los hallazgos con el FODA mostró que convenía cancelar el módulo y mandar esa capacidad al Cobro de cuotas.
 
-## 6.6 · Diferencia entre hallazgo e insight
+<!-- /tarjetas -->
+
+## Diferencia entre hallazgo e insight
 
 Dos equipos pueden leer el mismo hallazgo y sacar insights distintos según su contexto y sus prioridades. Eso se vale. Lo que no se vale es brincarse el hallazgo y publicar la interpretación como si fuera el dato.
 
@@ -162,7 +186,9 @@ Dos equipos pueden leer el mismo hallazgo y sacar insights distintos según su c
 | 4 de 6 administradores expresan preocupación de que su personal de plaza no pueda escanear un QR. | El handoff vía QR asume un nivel de digitalización del personal que no existe en la mayoría de los tianguis. Implicación: el QR no puede ser la ruta principal y hay que diseñar otra. |
 | 3 de 6 administradores de tianguis pequeños mencionan que el audit trail "sería raro" para su personal de confianza. | La narrativa del audit trail como protección legal no resuena en tianguis pequeños. Implicación: el copy debe contextualizar el audit trail según el tamaño del tianguis. |
 
-## 6.7 · Qué tan firme es lo que sabemos
+## Qué tan firme es lo que sabemos
+
+![Cinco muros, del más alto al más bajo: confirmado, respaldado, direccional, supuesto y simulado. Mientras más tabiques, más firme es el dato y a más alcanza. El simulado es solo un contorno: sirve para ensayar.](assets/graficos/que-tan-firme.svg)
 
 Cada dato que entra a un PRD, a un reporte o a un voto lleva una de estas cinco etiquetas. Así, quien decide sabe sobre qué está parado, y un agente no trata igual una medición que una corazonada.
 

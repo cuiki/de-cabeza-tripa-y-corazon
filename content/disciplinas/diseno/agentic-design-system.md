@@ -1,4 +1,4 @@
-# 3 · Agentic Design System
+# Agentic Design System
 
 *Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
 
@@ -6,7 +6,7 @@ Un design system agéntico guarda las decisiones de diseño en un formato que un
 
 La librería de componentes la escoge cada empresa, y también cómo la construye. Lo que sigue aplica con cualquiera.
 
-## 3.1 · La idea: primero la decisión, después el componente
+## La idea: primero la decisión, después el componente
 
 Una decisión de diseño casi siempre vive en la cabeza de alguien: *"este rojo es solo para acciones que no se pueden deshacer"*. Si esa persona no está en la sala, el equipo adivina. Con IA pasa lo mismo y más rápido, porque la IA repite a gran velocidad lo que encuentra, incluidos los errores.
 
@@ -22,7 +22,7 @@ En un tianguis se vería así:
 
 Para cada regla el equipo escribe tres cosas: qué es correcto, qué es incorrecto y qué cuenta como excepción.
 
-## 3.2 · Dos niveles
+## Dos niveles
 
 **Listo para IA.** La IA *usa* mejor el sistema. Encuentra el componente que ya existe, entiende para qué sirve y no inventa otro.
 
@@ -30,7 +30,9 @@ Para cada regla el equipo escribe tres cosas: qué es correcto, qué es incorrec
 
 El primero ya sirve por sí mismo. Un equipo se puede quedar ahí el tiempo que quiera.
 
-## 3.3 · Qué necesita la IA para entender el sistema
+## Qué necesita la IA para entender el sistema
+
+![A la izquierda, las cuatro capas que lee la IA: valores, intención, mapa e instrucciones. A la derecha, tres escalones de lo que hace: auditar, reportar y componer. El último es un contorno, porque todavía es futuro.](assets/graficos/sistema-agentico.svg)
 
 | Capa | Qué guarda | Pregunta que contesta |
 | --- | --- | --- |
@@ -43,7 +45,7 @@ Cada capa se apoya en la de arriba. Si los valores están desordenados, lo demá
 
 **Más contexto no siempre ayuda.** En una entrevista, Morales cuenta que en algunas de sus pruebas los agentes trabajaron mejor con menos instrucciones. Dale a la IA lo que necesita para la tarea y guarda el resto para cuando lo pida.
 
-## 3.4 · Auditar, reportar, componer
+## Auditar, reportar, componer
 
 Morales ordena la madurez en tres pasos, que llama ARC. Cada uno necesita el anterior.
 
@@ -62,7 +64,7 @@ En los términos del marco, auditar y reportar los puede hacer un agente [solo](
 
 Con la primera pregunta, el auditor de Morales encontró 43 problemas. Cuando le agregó la segunda, encontró 64.
 
-## 3.5 · El papel de Diseño
+## El papel de Diseño
 
 Si el sistema produce algo incorrecto, lo primero es revisar la decisión que se codificó. Por eso el cambio más grande es de responsabilidad: PD responde por las reglas y por lo que sale de ellas.
 
@@ -75,7 +77,7 @@ El ciclo funciona con personas:
 
 Sin ese ciclo, el sistema repite el mismo error con mucha consistencia.
 
-## 3.6 · Cómo se conecta con el marco
+## Cómo se conecta con el marco
 
 **Con [Evidencia](#/evidencia).** Una regla de diseño es una hipótesis sobre lo que le funciona a la gente. Anota de dónde salió: un estudio, una prueba o el criterio de alguien. Cuando la evidencia cambia, la regla también.
 
@@ -83,7 +85,7 @@ Sin ese ciclo, el sistema repite el mismo error con mucha consistencia.
 
 **Con [Disciplinas](#/disciplinas).** Vive en la costura entre Diseño e Ingeniería. Diseño decide las reglas, e Ingeniería decide dónde viven y cómo se revisan en cada cambio.
 
-## 3.7 · Por dónde empezar
+## Por dónde empezar
 
 Este orden toma el de Morales y lo ajusta a un equipo chico:
 
@@ -97,7 +99,7 @@ Si trabajas en solitario, los tres primeros ya te ahorran explicarle lo mismo a 
 
 **Señales de que está funcionando:** baja el número de desviaciones por ciclo, Ingeniería avanza sin preguntarte por consistencia visual y el sistema cubre más pantallas. En [Métricas](#/disciplinas/diseno/metricas) está cómo se miden.
 
-## 3.8 · Qué tan sólido es esto
+## Qué tan sólido es esto
 
 Morales mide y publica sus resultados, y por eso su serie es la base de esta página. También hay que leerlos con su tamaño real:
 

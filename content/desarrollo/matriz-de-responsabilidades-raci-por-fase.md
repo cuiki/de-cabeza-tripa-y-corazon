@@ -1,4 +1,4 @@
-# 7 · Matriz de Responsabilidades (RACI) por Fase
+# Matriz de Responsabilidades (RACI) por Fase
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 

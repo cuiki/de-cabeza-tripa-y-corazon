@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 461">
+<path d="M0 0H896V461H0Z" fill="#f2efe8"/>
+<path d="M31 7H865Q865 31 889 31V430Q865 430 865 454H31Q31 430 7 430V31Q31 31 31 7Z" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 13H860Q860 36 883 36V425Q860 425 860 448H36Q36 425 13 425V36Q36 36 36 13Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(181)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(203)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(225)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 7) rotate(247)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(269)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 454) rotate(271)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 454) rotate(293)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 454) rotate(315)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 454) rotate(337)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 454) rotate(359)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 454) rotate(1)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 454) rotate(23)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 454) rotate(45)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 454) rotate(67)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 454) rotate(89)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(720.335 48.9) rotate(62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(720.335 58) rotate(88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(720.335 66.4) rotate(112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(175.665 48.9) rotate(-62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(175.665 58) rotate(-88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(175.665 66.4) rotate(-112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(448 74) rotate(-1.2)">
+<text x="-6" y="6" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿Qué tan cerca está?</text>
+<text x="-5" y="5" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿Qué tan cerca está?</text>
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿Qué tan cerca está?</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿Qué tan cerca está?</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿Qué tan cerca está?</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">¿Qué tan cerca está?</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" paint-order="stroke">¿Qué tan cerca está?</text>
+</g>
+<path d="M201.665 91.6Q448 84.1 696.335 85.8" fill="none" stroke="#cf677d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(28 120)">
+<path d="M15.2 148.4Q15.2 101.6 56 101.6Q96.8 101.6 96.8 148.4Z" fill="#d78b15" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="56" cy="74" r="24" fill="#fffdf8" stroke="#1a0101" stroke-width="3"/>
+<circle cx="47.36" cy="71.12" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<circle cx="64.64" cy="71.12" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<path d="M47.84 83.12Q56 90.32 64.16 83.12" fill="none" stroke="#1a0101" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="172" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">La persona que</text>
+<text x="56" y="190" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">usa el producto</text>
+<path d="M112 100H836" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M122 88V112" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M182 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M212 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M242 88V112" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M272 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M302 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M332 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M362 88V112" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M392 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M422 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M452 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M482 88V112" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M512 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M542 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M572 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M602 88V112" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M632 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M662 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M692 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M722 88V112" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M752 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M782 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M812 94V106" fill="none" stroke="#1a0101" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="248" cy="100" r="9" fill="#6089b8" stroke="#1a0101" stroke-width="3"/>
+<path d="M248 114L248 128" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M142 130L137 135L136 312L351 309L356 304L141 307Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M142 130L355 132L356 304L141 307Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="248" y="181" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Primaria</text>
+<text x="248" y="205.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">La oyes y la ves tú, en su</text>
+<text x="248" y="223.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">contexto o en una sesión.</text>
+<text x="248" y="246.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Calidad máxima</text>
+<text x="248" y="269.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Con esto se validan hipótesis.</text>
+<circle cx="484" cy="100" r="9" fill="#f3d9a4" stroke="#1a0101" stroke-width="3"/>
+<path d="M484 114L484 128" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M376 132L371 137L372 310L585 312L590 307L377 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M376 132L593 130L590 307L377 305Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="484" y="163" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Secundaria</text>
+<text x="484" y="187.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Te la cuenta quien trata con</text>
+<text x="484" y="205.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">ella: Customer Success,</text>
+<text x="484" y="223.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">gerentes, Legal.</text>
+<text x="484" y="246.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Calidad media</text>
+<text x="484" y="269.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Complementa. Trae los</text>
+<text x="484" y="287.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">sesgos de quien cuenta.</text>
+<circle cx="720" cy="100" r="9" fill="#f0cfd5" stroke="#1a0101" stroke-width="3"/>
+<path d="M720 114L720 128" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M613 131L608 136L606 312L824 310L829 305L611 307Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M613 131L826 130L829 305L611 307Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="720" y="163" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Terciaria</text>
+<text x="720" y="187.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">La lees en un reporte de la</text>
+<text x="720" y="205.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">industria.</text>
+<text x="720" y="228.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Calidad baja para decidir</text>
+<text x="720" y="246.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">producto</text>
+<text x="720" y="269.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sirve de contexto de</text>
+<text x="720" y="287.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">mercado.</text>
+<text x="140" y="74" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">más cerca</text>
+<text x="832" y="74" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">más lejos</text>
+<path d="M222 69L748 69" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M742 64L748 69L742 74" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

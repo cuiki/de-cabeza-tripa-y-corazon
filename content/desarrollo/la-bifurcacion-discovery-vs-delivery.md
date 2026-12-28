@@ -1,4 +1,4 @@
-# 4 · La Bifurcación: Discovery vs. Delivery
+# La Bifurcación: Discovery vs. Delivery
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 

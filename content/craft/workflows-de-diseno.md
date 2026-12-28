@@ -2,7 +2,13 @@
 
 Así trabajan personas que diseñan o hacen producto con IA, desde quien lo hace por su cuenta hasta quien está en un equipo grande. Cada una lleva su fecha, porque estas formas de trabajar cambian en semanas. Toma lo que te sirva. Las herramientas están en [Stack de herramientas](#/disciplinas/diseno/stack-de-herramientas).
 
+<!-- personas -->
+
 ## Darío Muñoz · Diseñador de producto
+
+> Empieza en código y refina en Figma solo las pantallas clave.
+
+![Darío Muñoz](assets/personas/dario-munoz.webp)
 
 *Diciembre de 2026. Soy el autor de este wiki.*
 
@@ -15,6 +21,8 @@ Figma sigue en mi proceso, con un papel bastante más chico que antes. También 
 **Herramientas:** Claude, Figma, Claude Code y Dessn.
 
 ## James McDonald · Diseñador visual independiente
+
+> Se fabrica herramientas chicas para explorar formas.
 
 *Octubre de 2026. Lo contó en [Dive Club](https://www.youtube.com/watch?v=IStiszvY5h8), en inglés.*
 
@@ -30,6 +38,8 @@ Siempre le entregó sus diseños a ingeniería. Este es el primer sitio de un cl
 
 ## Teisanu Tudor · La única persona de UX en su empresa
 
+> Prototipa casi a diario, y volvió a analizar las entrevistas a mano.
+
 *Noviembre de 2026. Lo escribió en [UX Collective](https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e), en inglés.*
 
 Está en una empresa de e-commerce para negocios. Cuenta qué le ha funcionado y qué no.
@@ -44,6 +54,8 @@ Está en una empresa de e-commerce para negocios. Cuenta qué le ha funcionado y
 
 ## Katerina Bulkina · Diseñadora de producto en UITOP
 
+> Primero resuelve la lógica. Luego unos agentes revisan la pantalla.
+
 *Diciembre de 2026. Lo escribió en [su newsletter](https://katerinabulkina.substack.com/p/half-a-year-of-designing-in-claude), en inglés.*
 
 Desde hace medio año arma las pantallas en código. En Figma se quedaron el sistema de diseño y su documentación.
@@ -57,6 +69,8 @@ Desde hace medio año arma las pantallas en código. En Figma se quedaron el sis
 **Herramientas:** Claude Code, Figma y su MCP, shadcn, y FeelReal, un revisor gratuito que hizo su equipo.
 
 ## Belén Beneyto · Líder de diseño de producto en Shakers
+
+> En el canvas discuten solo las pantallas clave. Lo demás va en código.
 
 *Noviembre de 2026. Lo contó en una plática que está en el [blog de Shakers](https://blog.shakersworks.com/de-figma-a-codigo-diseno-con-ia), en español.*
 
@@ -74,6 +88,8 @@ Antes de producir algo, ella usa una skill que la llena de preguntas para aclara
 
 ## Alex Cornell · Director de Diseño en Meta
 
+> Prototipa en código nativo y usa su propia versión de la app.
+
 *Diciembre de 2026. Lo contó en [Dive Club](https://www.youtube.com/watch?v=2SXW5PuvoiU), en inglés.*
 
 Muse, el agente de Meta, empezó con un prototipo suyo que nadie le había pedido. Aunque no es ingeniero, armó la app en dos o tres semanas, con Cursor y Xcode, y la presentó funcionando al consejo directivo.
@@ -89,6 +105,8 @@ Muse, el agente de Meta, empezó con un prototipo suyo que nadie le había pedid
 
 ## Derek Briggs · Principal designer en Shopify
 
+> Un agente vigila lo que lanza, y sus pláticas se vuelven reglas.
+
 *Noviembre de 2026. Lo contó en [Dive Club](https://www.youtube.com/watch?v=r4IW73e6tE4), en inglés.*
 
 Entra unos meses a un proyecto, lo mejora y deja las reglas para que siga bien sin él.
@@ -103,6 +121,8 @@ Entra unos meses a un proyecto, lo mejora y deja las reglas para que siga bien s
 **Herramientas:** Codex, Claude Code y archivos Markdown con sus reglas.
 
 ## Noah Levin · VP de Diseño en Figma
+
+> Cada noche unos agentes ponen al día una copia del producto.
 
 *Diciembre de 2026. Lo contó en [Dive Club](https://www.youtube.com/watch?v=qXQ1WzNxicE), en inglés.*
 
@@ -121,6 +141,8 @@ Dice que lo que ahora tarda es decidir qué hacer, porque prototipa mucha más g
 
 ## Ezra Mechaber · PM de growth en Figma
 
+> Entre 60 y 70 PMs trabajan con las mismas 31 skills.
+
 *Noviembre de 2026. Lo contó en [How I AI](https://www.lennysnewsletter.com/p/how-i-ai-grok-vs-dot-vs-muse-vs-duet), en inglés.*
 
 - **Todo el equipo usa las mismas reglas.** Entre 60 y 70 PMs comparten 31 skills en un repositorio, y una revisión automática cuida que nadie trabaje con una versión vieja.
@@ -128,6 +150,8 @@ Dice que lo que ahora tarda es decidir qué hacer, porque prototipa mucha más g
 - **Una persona revisa antes de lanzar.** Tres agentes encuentran dónde se cae la gente, proponen textos nuevos y dejan listo el cambio. Alguien lo revisa una vez y de ahí sale el experimento.
 
 **Herramientas:** Codex, Claude Code y FigJam.
+
+<!-- /personas -->
 
 ## Con números
 

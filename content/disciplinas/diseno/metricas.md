@@ -1,8 +1,8 @@
-# 7 · Métricas
+# Métricas
 
 *Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
 
-## 7.1 · Nivel 1: contribución al Outcome del trimestre
+## Nivel 1: contribución al Outcome del trimestre
 
 Vienen del Marco de Desarrollo. Las de una iniciativa se reportan en su Impact Report (D5). Las del ciclo completo, en la Retrospectiva de Resultados del Cooldown.
 
@@ -11,7 +11,7 @@ Vienen del Marco de Desarrollo. Las de una iniciativa se reportan en su Impact R
 - **Opportunities originadas por PD.** Cuántas Opportunities del OST trimestral nacieron de insights que trajo PD.
 - **Decisiones de priorización con evidencia provista por PD.** Cualitativo, capturado en Design Journal.
 
-## 7.2 · Nivel 2: salud de la función de Diseño
+## Nivel 2: salud de la función de Diseño
 
 Son propias de Diseño y casi todas cualitativas. Preferimos una señal que haya que interpretar a un número fácil de manipular.
 
@@ -32,7 +32,7 @@ Son propias de Diseño y casi todas cualitativas. Preferimos una señal que haya
 - **Decisiones documentadas con evidencia.**
 - **Ownership demostrado.**
 
-## 7.3 · Cadencia de review de métricas
+## Cadencia de review de métricas
 
 | Nivel | Métrica | Frecuencia | Dónde se discute |
 | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Son propias de Diseño y casi todas cualitativas. Preferimos una señal que haya
 | 2 | Decisiones con evidencia | Mensual | Design Journal + 1:1 |
 | 2 | Ownership | Mensual | Design Journal + 1:1 |
 
-## 7.4 · Lo que no medimos y por qué
+## Lo que no medimos y por qué
 
 - **Número de pantallas entregadas.** Premia el volumen y castiga la calidad. Con agentes, además, cualquiera lo infla en una tarde.
 - **Horas ahorradas con IA.** Nadie las puede comprobar, y ponen a la gente a contar volumen otra vez.

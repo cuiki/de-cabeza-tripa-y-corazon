@@ -15,7 +15,7 @@ El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Tra
 | Estado | [Borrador / En revisión / Aprobado en Kick-off] |
 | Basado en | [PRD] · [Design Spec] |
 
-## 1 · Alcance
+## Alcance
 
 **Objetivo:** [qué se va a construir, en una oración.]
 
@@ -25,17 +25,17 @@ El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Tra
 | [RN1] | [...] | [...] |
 | [UX1] | [...] | [...] |
 
-## 2 · Arquitectura
+## Arquitectura
 
 | Servicio | Nuevo o modificado | Cambio |
 | --- | --- | --- |
 | [Servicio] | [Nuevo / Modificado] | [Qué cambia] |
 
-## 3 · Modelo de datos
+## Modelo de datos
 
 [Tablas, campos, migraciones e índices. Si no hay cambios, dilo.]
 
-## 4 · Endpoints y servicios
+## Endpoints y servicios
 
 | Endpoint o servicio | Acción | Descripción |
 | --- | --- | --- |
@@ -43,13 +43,13 @@ El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Tra
 
 **Dependencias externas:** [lista o «Ninguna».]
 
-## 5 · Frontend
+## Frontend
 
 | Vista o componente | Acción | Descripción |
 | --- | --- | --- |
 | [Vista] | [Crear / Modificar / Reutilizar] | [Qué cambia] |
 
-## 6 · Requerimientos no funcionales
+## Requerimientos no funcionales
 
 | Aspecto | Requerimiento |
 | --- | --- |
@@ -58,13 +58,13 @@ El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Tra
 | Seguridad | [Datos sensibles, permisos] |
 | Observabilidad | [Logs, métricas, alertas y eventos] |
 
-## 7 · Riesgos técnicos y mitigaciones
+## Riesgos técnicos y mitigaciones
 
 | # | Riesgo | Severidad | Mitigación |
 | --- | --- | --- | --- |
 | R1 | [Riesgo] | [Alta / Media / Baja] | [Mitigación] |
 
-## 8 · Estrategia de despliegue
+## Estrategia de despliegue
 
 | Etapa | Acción | Criterio para avanzar |
 | --- | --- | --- |
@@ -74,7 +74,7 @@ El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Tra
 
 **Lo que no se puede deshacer:** [migraciones, borrados, mensajes enviados, cobros. Si hay algo aquí, el release es de Datos Críticos.]
 
-## 9 · Estimación de esfuerzo
+## Estimación de esfuerzo
 
 _En días de personas. Lo que trabaja un agente no se cuenta; revisarlo, sí._
 
@@ -86,7 +86,7 @@ _En días de personas. Lo que trabaja un agente no se cuenta; revisarlo, sí._
 
 **Qué puede construir un agente solo:** [piezas que se pueden deshacer, con la prueba contra la que se revisan.]
 
-## 10 · Pendientes
+## Pendientes
 
 | # | Pendiente | Estado | Responsable |
 | --- | --- | --- | --- |

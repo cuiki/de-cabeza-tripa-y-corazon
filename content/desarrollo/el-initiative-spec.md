@@ -1,4 +1,4 @@
-# 5 · El Initiative Spec
+# El Initiative Spec
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
@@ -10,21 +10,18 @@ La plantilla [Initiative Spec](#/plantillas/initiative-spec) trae la página ra�
 
 ## Estructura
 
-```yaml
-TASK en la herramienta de gestión: [Nombre de la iniciativa]
-  Status, assignee, fechas, subtareas de trabajo
-  DOC: Initiative Spec
-    Pagina raiz: Resumen ejecutivo + Bitacora + estado actual de la iniciativa
-    Sub-pagina D1: PRD (Contexto, evidencia, JTBD, requerimientos de producto, hipotesis, hipotesis causal Oportunidad hacia Outcome hacia NSM)
-    Sub-pagina D2:
-      - Product Design Brief (estrategia de diseno, apuestas, riesgos UX)
-      - Plan de Investigacion + Reporte de Hallazgos (Motor de Evidencia)
-      - RFC (solucion tecnica)
-      - Product Design Spec (solucion final, handoff a ingenieria)
-    Sub-pagina D3: ADR (si aplica)
-    Sub-pagina D4: Release Checklist
-    Sub-pagina D5: Impact Report + Post Mortem (si aplica)
-```
+![Un expediente con una página raíz y cinco pestañas. En D1, el PRD. En D2, el Product Design Brief, el Plan de Investigación, el Reporte de Hallazgos, el RFC y el Product Design Spec. En D3, el ADR si aplica. En D4, el Release Checklist. En D5, el Impact Report y el Post Mortem si aplica.](assets/graficos/initiative-spec.svg)
+
+Vive adentro de la tarea de la iniciativa, en la herramienta de gestión. La tarea lleva el estado, el responsable, las fechas y las subtareas.
+
+| Parte | Qué lleva |
+| --- | --- |
+| Página raíz | Resumen ejecutivo, bitácora y estado actual de la iniciativa |
+| D1 | PRD: contexto, evidencia, JTBD, requerimientos de producto, hipótesis e hipótesis causal, de la Oportunidad al Outcome y a la NSM |
+| D2 | Product Design Brief (estrategia, apuestas y riesgos UX), Plan de Investigación, Reporte de Hallazgos, RFC (solución técnica) y Product Design Spec (solución final y handoff a Ingeniería) |
+| D3 | ADR, si aplica |
+| D4 | Release Checklist |
+| D5 | Impact Report, y Post Mortem si aplica |
 
 ## Quién prepara y quién aprueba
 

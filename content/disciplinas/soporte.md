@@ -2,7 +2,7 @@
 
 Este playbook describe el oficio de Soporte y Customer Success: acompañar al cliente. Ya tiene lo mínimo para usarse: en qué cree la disciplina y qué aporta a las mesas compartidas.
 
-## 1 · Filosofía y principios
+## Filosofía y principios
 
 Soporte es el canal de voz del cliente, la línea directa con lo que el usuario vive todos los días.
 
@@ -11,7 +11,7 @@ Soporte es el canal de voz del cliente, la línea directa con lo que el usuario 
 - **La meta es la autonomía del usuario.** El éxito se mide por cuántos usuarios dejan de necesitar a Soporte. El producto debería explicarse solo.
 - **Empatía operativa.** Entender el contexto y la emoción del usuario, además de su problema técnico.
 
-## 3 · Qué método aporta a Evidencia y a Desarrollo
+## Qué método aporta a Evidencia y a Desarrollo
 
 **A [Evidencia](#/evidencia), la voz del cliente.** Feedback cualitativo continuo, tickets categorizados con dimensiones que revelan el porqué además del qué, y reclutamiento de participantes para los estudios.
 
@@ -29,7 +29,7 @@ Las reglas están en [Personas y agentes](#/personas-y-agentes).
 
 | Sección | Qué iría ahí |
 | --- | --- |
-| 2 · Operación día a día | Gestión y categorización de tickets, escalamiento, SLAs y cómo se coordina con la célula durante un release |
-| 4 · Herramientas | Sistema de tickets, base de conocimiento, canales de contacto y el stack concreto |
-| 5 · Crecimiento profesional | Niveles, rúbricas y trayectoria |
-| 6 · Reclutamiento | Cómo se evalúa y se incorpora talento de soporte, con foco en empatía y capacidad de observación |
+| Operación día a día | Gestión y categorización de tickets, escalamiento, SLAs y cómo se coordina con la célula durante un release |
+| Herramientas | Sistema de tickets, base de conocimiento, canales de contacto y el stack concreto |
+| Crecimiento profesional | Niveles, rúbricas y trayectoria |
+| Reclutamiento | Cómo se evalúa y se incorpora talento de soporte, con foco en empatía y capacidad de observación |

@@ -1,10 +1,12 @@
-# 12 · Protocolo de Urgencias
+# Protocolo de Urgencias
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
 Toda iniciativa entra por el Opportunity Mapping. Las urgencias son la excepción y se atienden de inmediato. Los ajustes chicos que caben en la [ruta Directo](#/desarrollo/la-bifurcacion-discovery-vs-delivery) tampoco pasan por ahí, porque no llegan a ser una iniciativa.
 
 ## ¿Qué califica como urgencia?
+
+![Una lista de cuatro criterios. Si cumple al menos uno, es urgencia: EM evalúa, PM autoriza, EM ejecuta y se hace un post-mortem de 30 minutos. Si no cumple ninguno, entra al siguiente Opportunity Mapping.](assets/graficos/es-urgencia.svg)
 
 Es urgencia si cumple al menos uno de estos criterios:
 

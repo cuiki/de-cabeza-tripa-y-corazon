@@ -398,7 +398,6 @@ body.resizing { cursor: col-resize; user-select: none; }
 .md li::marker { color: var(--muted); }
 .md li > p { margin: 0 0 8px; }
 .md li:has(> input[type="checkbox"]) { list-style: none; }
-.md .numbered { padding-left: 0; list-style: none; }   /* el número ya viene en el texto */
 .md input[type="checkbox"] { width: 16px; height: 16px; margin: 0 4px 0 -24px; vertical-align: -2px; accent-color: var(--accent); }
 
 .md hr { height: 1px; border: 0; margin: 40px 0; background: var(--line); }
@@ -466,7 +465,7 @@ body.resizing { cursor: col-resize; user-select: none; }
    Son letreros de papel y traen sus colores. */
 .grafico { margin: 32px 0; container-type: inline-size; overflow-x: auto; }
 .grafico svg { display: block; width: 100%; height: auto; max-width: 896px; }
-.grafico svg.vertical { display: none; min-width: 340px; max-width: 420px; }
+.grafico svg.vertical { display: none; min-width: 340px; max-width: 420px; margin-inline: auto; }
 @container (max-width: 740px) { .grafico svg { display: none; } .grafico svg.vertical { display: block; } }
 .grafico .g-t { fill: var(--head); }
 .grafico .g-m { fill: var(--muted); }
@@ -618,10 +617,8 @@ body.resizing { cursor: col-resize; user-select: none; }
   .sitefoot li a { padding-block: 10px; }
   .topbar { flex-wrap: wrap; align-content: start; gap: 8px; height: var(--topbar); padding: 10px 12px; }
   .menu-toggle { display: grid; }
-  .theme-toggle { margin-left: -8px; }
   html:has(.nav-open) { overflow: hidden; }
   .iconbtn { width: 44px; height: 44px; }
-  .brand { flex: 1 1 0; width: auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
   .paleta { padding: 8px; }
   .paleta-caja { max-height: 100%; }
   .paleta-pie { display: none; }

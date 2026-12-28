@@ -797,7 +797,7 @@
   /* ---- Publicar: enseña qué va a salir, revisa y espera tu clic ---- */
   function enlacesRotos(ruta, texto) {
     const ids = new Set(paginas().map((p) => p.id)), id = ruta.replace(/^content\/|\.\w+$/g, ""), mal = [];
-    for (const m of texto.matchAll(/(?:\]\(|href=")#\/([^)"\s]+)[)"]/g)) if (!ids.has(m[1])) mal.push("Un enlace lleva a una página que no existe: #/" + m[1]);
+    for (const m of texto.matchAll(/(?:\]\(|href=")#\/([^)"\s]+)[)"]/g)) if (!ids.has(m[1].replace(/:.*$/, ""))) mal.push("Un enlace lleva a una página que no existe: #/" + m[1]);
     (function w(l) { l.forEach((n) => { if (n.va && n.va[0] === id && n.va[1] && !texto.split("\n").some((x) => /^#+ /.test(x) && x.replace(/^#+ /, "").startsWith(n.va[1]))) mal.push("El menú lleva a la sección «" + n.va[1] + "», y ya no hay un título que empiece así"); if (n.children) w(n.children); }); })(window.WIKI.tree);
     return mal;
   }

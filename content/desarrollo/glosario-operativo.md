@@ -1,4 +1,4 @@
-# 13 · Glosario Operativo
+# Glosario Operativo
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 

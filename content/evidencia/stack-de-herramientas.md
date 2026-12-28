@@ -1,8 +1,8 @@
-# 10 · Stack de herramientas
+# Stack de herramientas
 
 *Sección de [Motor de Evidencia](#/evidencia)*
 
-## 10.1 · Stack actual (default)
+## Stack actual (default)
 
 | Herramienta | Función | Costo | Cuándo se usa |
 | --- | --- | --- | --- |
@@ -12,7 +12,7 @@
 | Hoja de cálculo | Tagging de observaciones · matrices de análisis · plantillas de notas con fórmulas | Depende de la herramienta | Análisis cualitativo estructurado |
 | Inflight | Internal review de prototipos · feedback asíncrono del equipo | Plan existente | Entre construcción del prototipo y testing externo |
 
-## 10.2 · Stack escalable (cuando aplique)
+## Stack escalable (cuando aplique)
 
 | Herramienta | Función | Costo aprox. | Cuándo activarla |
 | --- | --- | --- | --- |
@@ -21,7 +21,7 @@
 | Optimal Workshop | Card sorting y tree testing async con análisis estadístico | USD 191/mes | Solo para iniciativas de rediseño de IA mayor. No es default. |
 | Herramienta de encuestas | Encuestas async cuantitativas | Depende de la herramienta | Para triangulación cuantitativa de hallazgos cualitativos. |
 
-## 10.3 · Reglas del stack
+## Reglas del stack
 
 - **Probar antes del primer participante.** Cualquier herramienta nueva en el stack se valida en sesión piloto antes de la primera sesión real. Una falla técnica en una sesión real echa a perder el dato.
 - **Cada herramienta resuelve un dolor concreto.** Que esté de moda o que tenga una función nueva no alcanza para entrar al stack.

@@ -1,8 +1,8 @@
-# 5 · Ejecución
+# Ejecución
 
 *Sección de [Motor de Evidencia](#/evidencia)*
 
-## 5.1 · Pre-flight check
+## Pre-flight check
 
 Antes de cada sesión:
 
@@ -13,7 +13,7 @@ Antes de cada sesión:
 - [ ] Consentimiento del participante confirmado por escrito, incluido el uso de IA si la hay.
 - [ ] Backup de invitación enviado al participante 24h y 1h antes.
 
-## 5.2 · Conducción de la sesión
+## Conducción de la sesión
 
 ### Roles obligatorios
 
@@ -38,12 +38,12 @@ Al empezar, dile al participante que hay una herramienta tomando notas y pregún
 - Sesiones moderadas: 60 min máximo, idealmente 45.
 - Pasada la hora, la calidad del dato baja. El participante se cansa antes que el facilitador.
 
-## 5.3 · Mitigación de sesgo del facilitador
+## Mitigación de sesgo del facilitador
 
 Cuando quien facilita también diseñó la solución, hay sesgo de confirmación. Es un riesgo conocido y se mitiga de tres formas:
 
 1. **Observador silente:** codifica notas en paralelo sin ver las del facilitador.
-2. **[Análisis a ciegas](#/guias/analisis-ciegas):** el observador (o un tercero, como Data & Analytics) etiqueta los datos sin ver lo que etiquetó el facilitador. Un agente puede ser ese tercero, con las condiciones de [Análisis](#/evidencia/analisis), §6.4. Después se comparan los taggings. Donde coinciden, el código es confiable. Donde difieren, la observación es ambigua y se trata como tal.
+2. **[Análisis a ciegas](#/guias/analisis-ciegas):** el observador (o un tercero, como Data & Analytics) etiqueta los datos sin ver lo que etiquetó el facilitador. Un agente puede ser ese tercero, con [estas condiciones](#/evidencia/analisis:analisis-a-ciegas). Después se comparan los taggings. Donde coinciden, el código es confiable. Donde difieren, la observación es ambigua y se trata como tal.
 3. **Revisión cruzada:** un par (otro PD, el PM, o el EM) revisa el reporte antes de la presentación al equipo.
 
 Las tres son obligatorias cuando el facilitador es el dueño de la solución. Sin ellas, el estudio acaba validando sus prejuicios.

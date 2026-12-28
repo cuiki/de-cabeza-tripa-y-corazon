@@ -12,22 +12,22 @@ Por eso hay un playbook por disciplina. Todos responden las mismas preguntas: ¿
 | --- | --- | --- |
 | [Diseño de Producto](#/disciplinas/diseno) | Completo | Nada |
 | [Ingeniería](#/disciplinas/ingenieria) | Tiene el índice | Todo el detalle |
-| [Customer Success](#/disciplinas/soporte) | Tiene el núcleo | Secciones 2, 4, 5 y 6 |
-| [Growth y Data](#/disciplinas/growth-data) | Tiene el núcleo | Secciones 2, 4, 5 y 6 |
-| [Producto](#/disciplinas/producto) | Tiene el núcleo | Secciones 2, 4, 5 y 6 |
+| [Customer Success](#/disciplinas/soporte) | Tiene el núcleo | Operación, herramientas, crecimiento y reclutamiento |
+| [Growth y Data](#/disciplinas/growth-data) | Tiene el núcleo | Operación, herramientas, crecimiento y reclutamiento |
+| [Producto](#/disciplinas/producto) | Tiene el núcleo | Operación, herramientas, crecimiento y reclutamiento |
 
 ## Las seis secciones de un playbook
 
 Todos comparten la misma estructura. Así sabes dónde buscar sin importar la disciplina, y puedes ver qué tan madura está cada área.
 
-1. **Filosofía y principios:** la actitud y las creencias de la disciplina.
-2. **Operación día a día:** cómo trabaja el área en su rutina.
-3. **Qué método aporta a Evidencia y a Desarrollo:** lo que lleva a las mesas compartidas.
-4. **Herramientas:** con qué trabaja.
-5. **Crecimiento profesional:** rúbricas, niveles y cómo se avanza.
-6. **Reclutamiento:** cómo se evalúa y se incorpora talento.
+- **Filosofía y principios:** la actitud y las creencias de la disciplina.
+- **Operación día a día:** cómo trabaja el área en su rutina.
+- **Qué método aporta a Evidencia y a Desarrollo:** lo que lleva a las mesas compartidas.
+- **Herramientas:** con qué trabaja.
+- **Crecimiento profesional:** rúbricas, niveles y cómo se avanza.
+- **Reclutamiento:** cómo se evalúa y se incorpora talento.
 
-El **núcleo** son la 1 y la 3. Con la filosofía y el método que aporta, una disciplina ya puede sentarse a la mesa. Las otras cuatro se llenan conforme el área madura.
+El **núcleo** es la filosofía y el método que aporta. Con esas dos, una disciplina ya puede sentarse a la mesa. Las otras cuatro se llenan conforme el área madura.
 
 Por eso unos playbooks están llenos y otros no. Diseño e Ingeniería ya tienen métodos maduros. Los demás pueden empezar con el núcleo y crecer después. Ver cuáles están a medias también sirve: dice hacia dónde madurar.
 
@@ -69,9 +69,9 @@ El método de cada disciplina (cómo se diseña, cómo se ejecuta X-Workflow) es
 
 ## Cómo crear un playbook nuevo
 
-1. Copia el esqueleto de seis secciones.
-2. Llena primero el núcleo: en qué cree tu disciplina y qué lleva a Evidencia y a Desarrollo.
-3. Publica el esbozo aunque esté incompleto. Con el núcleo ya es útil.
-4. Escribe las otras cuatro secciones cuando tu disciplina las necesite.
+- Copia el esqueleto de seis secciones.
+- Llena primero el núcleo: en qué cree tu disciplina y qué lleva a Evidencia y a Desarrollo.
+- Publica el esbozo aunque esté incompleto. Con el núcleo ya es útil.
+- Escribe las otras cuatro secciones cuando tu disciplina las necesite.
 
 > Es mejor un esbozo honesto que un documento inflado que finge una madurez que no existe.

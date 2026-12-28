@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
+<path d="M160 262V204" fill="none" stroke="#1a0101" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 206L160 198Q160 190 152 190L93 190Q84 190 84 181L84 172" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M79 178L84 172L89 178" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 206L160 198Q160 190 168 190L227 190Q236 190 236 181L236 172" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M231 178L236 172L241 178" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 48L26 54L25 173L130 170L136 164L31 167Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M32 48L135 50L136 164L31 167Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M42 60H124V82H42Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.4"/>
+<path d="M88 128.8h22V156h-22Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.6"/>
+<path d="M44 106H76" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 119H76" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 132H63.2" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M182 50L176 56L177 171L280 173L286 167L183 165Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M182 50L289 48L286 167L183 165Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M194 60H276V82H194Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.4"/>
+<path d="M240 93.6h22V156h-22Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.6"/>
+<path d="M196 106H228" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M196 119H228" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M196 132H215.2" fill="none" stroke="#b9ab95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(82 42) rotate(0)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 32px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">A</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 32px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">A</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 32px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">A</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 32px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">A</text>
+<text x="0" y="0" text-anchor="middle" fill="#6089b8" style="font:400 32px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke">A</text>
+</g>
+<g transform="translate(234 42) rotate(0)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 32px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">B</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 32px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">B</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 32px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">B</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 32px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">B</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 32px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke">B</text>
+</g>
+<path transform="translate(286 58) scale(1.5)" d="M-13 0Q-9 -3 -7 -3Q-5 2 -3 5Q4 -9 14 -14Q6 -4 -1 13Q-4 13 -5 12Q-8 5 -13 0Z" fill="#6089b8" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="146" cy="244" r="7" fill="#cf677d" stroke="#1a0101" stroke-width="2.6"/>
+<circle cx="174" cy="236" r="7" fill="#cf677d" stroke="#1a0101" stroke-width="2.6"/>
+<circle cx="150" cy="222" r="7" fill="#cf677d" stroke="#1a0101" stroke-width="2.6"/>
+</svg>

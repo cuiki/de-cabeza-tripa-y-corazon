@@ -21,7 +21,7 @@
 | Facilita | [Nombre · rol] |
 | Duración estimada | 45 a 60 min |
 
-## 1 · Script de apertura
+## Script de apertura
 
 > _Hola [nombre], muchísimas gracias por darnos este tiempo. Yo soy [nombre], voy a llevar la conversación. Aquí también está [colega], que va a tomar notas y va a estar callado durante la sesión._
 >
@@ -33,7 +33,7 @@
 >
 > _¿Tienes alguna duda antes de arrancar?_
 
-## 2 · Preguntas de calentamiento (warm-up)
+## Preguntas de calentamiento (warm-up)
 
 _No te las saltes: ayudan a que la persona se relaje y te dan contexto._
 
@@ -42,7 +42,7 @@ _No te las saltes: ayudan a que la persona se relaje y te dan contexto._
 - ¿Cómo se ve un día típico entre semana para ti?
 - ¿Qué te llevó a empezar a usar el producto (o la plataforma equivalente que estés usando hoy)?
 
-## 3 · Preguntas principales
+## Preguntas principales
 
 ### Tipos de preguntas
 
@@ -108,7 +108,7 @@ _Cambia esta sección por preguntas de tu iniciativa._
 - _(Problemas)_ ¿Alguna vez se te ha ido un mantenimiento y nadie se enteró hasta que falló algo?
 - _(Deseos)_ Si pudieras pedirle algo a tu administrador para que tu trabajo fuera más fácil, ¿qué sería?
 
-## 4 · Preguntas de sondeo (probing)
+## Preguntas de sondeo (probing)
 
 Sirven para profundizar en las principales. La lista completa está en [Probing Questions](#/plantillas/probing-questions).
 
@@ -122,7 +122,7 @@ Sirven para profundizar en las principales. La lista completa está en [Probing 
 - ¿Quién más participa en este proceso?
 - ¿Siempre lo haces de la misma manera? ¿Qué te haría hacerlo distinto?
 
-## 5 · Script de cierre
+## Script de cierre
 
 > _Vamos a terminar en un par de minutos. ¿Hay algo en lo que has estado pensando durante la conversación de lo que no hayamos hablado?_
 >

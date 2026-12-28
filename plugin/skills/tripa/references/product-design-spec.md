@@ -21,11 +21,11 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 | Audiencia | Ingeniería, QA, Diseño |
 | Sub-página | [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) · D2 (cierre) |
 
-### 1 · Resumen ejecutivo
+### Resumen ejecutivo
 
 [1 párrafo. Qué se construye, para qué problema, qué apuestas del Brief quedaron validadas y entran como decisiones firmes aquí.]
 
-### 2 · Apuestas validadas
+### Apuestas validadas
 
 [Tabla compacta. Cada apuesta del Brief con su veredicto del Reporte y cómo se manifiesta en esta solución. Aquí solo se citan; la justificación está en el Brief.]
 
@@ -37,7 +37,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 > Las apuestas con veredicto "No pasa" no aparecen aquí, porque reabrieron el Brief.
 
-### 3 · Modelo de entidades
+### Modelo de entidades
 
 [Entidades, atributos, relaciones. Diagrama si ayuda.]
 
@@ -58,7 +58,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 [Diagrama o descripción narrativa.]
 
-### 4 · Máquina de estados
+### Máquina de estados
 
 [Si la entidad principal tiene estados que cambian a lo largo de su vida, modelarlos aquí. Si no aplica, eliminar la sección.]
 
@@ -73,7 +73,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 [Diagrama o lista narrativa. Ej: "Borrador → Programada (administrador). Programada → En ejecución (staff)."]
 
-### 5 · Flujos por actor
+### Flujos por actor
 
 [Flujos finales por cada actor. Wireframes o enlace a Figma.]
 
@@ -91,7 +91,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 [...]
 
-### 6 · Reglas de comportamiento
+### Reglas de comportamiento
 
 [Reglas de validación, precondiciones, postcondiciones, casos de borde.]
 
@@ -99,7 +99,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 - [Regla 2]
 - [Regla 3]
 
-### 7 · Estados de UI obligatorios
+### Estados de UI obligatorios
 
 [Loading, empty, error, success por cada pantalla principal.]
 
@@ -108,7 +108,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 | [Pantalla 1] | [Descripción] | [Descripción] | [Descripción] | [Descripción] |
 | [Pantalla 2] | [...] | [...] | [...] | [...] |
 
-### 8 · Responsive y accesibilidad
+### Responsive y accesibilidad
 
 | Aspecto | Especificación |
 | --- | --- |
@@ -117,11 +117,11 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 | Contraste | [WCAG AA · AAA · cuál cumple] |
 | Jerarquía semántica | [Heading levels, landmarks] |
 
-### 9 · Motion y microinteracciones
+### Motion y microinteracciones
 
 [Solo si la solución depende de motion para funcionar. Si no aplica, eliminar.]
 
-### 10 · Anatomía de componentes
+### Anatomía de componentes
 
 [Componentes nuevos o modificados del Design System. Tokens. Si todo es componentes existentes, sección corta diciéndolo.]
 
@@ -130,7 +130,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 | [Componente 1] | [Existente · Modificado · Nuevo] | [Tokens] |
 | [Componente 2] | [...] | [...] |
 
-### 11 · Copy final
+### Copy final
 
 [Strings de UI, mensajes de error, mensajes vacíos, confirmaciones.]
 
@@ -140,7 +140,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 | [Error de validación] | "[Texto]" |
 | [Empty state] | "[Texto]" |
 
-### 12 · Edge cases
+### Edge cases
 
 [Qué pasa cuando algo falla, condiciones no esperadas, acciones no previstas del usuario.]
 
@@ -149,7 +149,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 | [Edge case 1] | [Acción] |
 | [Edge case 2] | [Acción] |
 
-### 13 · Métricas de instrumentación
+### Métricas de instrumentación
 
 [Qué eventos se trackean para validar en D5 que el diseño funciona. Se conectan con las métricas del PRD. Hazlo con ayuda de Data & Analytics.]
 
@@ -158,11 +158,11 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 | `[event_name]` | [Trigger] | [Métrica del PRD] |
 | `[event_name]` | [...] | [...] |
 
-### 14 · Decisiones técnicas (RFC · EM)
+### Decisiones técnicas (RFC · EM)
 
 [Endpoints, modelo de datos, dependencias, riesgos de implementación. Esta sección la escribe EM.]
 
-### 15 · Reglas para la revisión continua
+### Reglas para la revisión continua
 
 [Lo que un agente va a comparar contra cada cambio mientras se construye. Escribe solo lo que se puede contestar con sí o no. Lo demás se ve en los Design Reviews.]
 
@@ -174,7 +174,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 **Lo que ninguna regla alcanza a revisar y PD quiere ver en persona:** [lista]
 
-### 16 · Definition of Done de este Spec
+### Definition of Done de este Spec
 
 [Se marca al cierre, antes del Kick-off.]
 

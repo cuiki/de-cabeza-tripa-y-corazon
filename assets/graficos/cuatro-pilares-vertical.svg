@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 625">
+<path d="M0 0H390V625H0Z" fill="#f2efe8"/>
+<path d="M24 7H366Q366 24 383 24V601Q366 601 366 618H24Q24 601 7 601V24Q24 24 24 7Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 12H362Q362 28 378 28V597Q362 597 362 613H28Q28 597 12 597V28Q28 28 28 12Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(181)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(203)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(225)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 7) rotate(247)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(269)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 618) rotate(271)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 618) rotate(293)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 618) rotate(315)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 618) rotate(337)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 618) rotate(359)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 618) rotate(1)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 618) rotate(23)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 618) rotate(45)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 618) rotate(67)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 618) rotate(89)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<g transform="translate(195 62) rotate(-1.2)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Cuatro</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Cuatro</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Cuatro</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Cuatro</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">Cuatro</text>
+</g>
+<g transform="translate(195 95.6) rotate(-1.2)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">pilares</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">pilares</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">pilares</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">pilares</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">pilares</text>
+</g>
+<path d="M130.665 108.2Q195 102.8 261.335 104.0" fill="none" stroke="#cf677d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(20 133.6)">
+<path transform="translate(-5 5)" d="M6 62L176 4L346 62Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M6 62L176 4L346 62Z" fill="#d78b15" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<text x="176" y="52" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">La evaluación</text>
+<path d="M8 66L3 71L2 164L341 161L346 156L7 159Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M8 66L345 68L346 156L7 159Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<g transform="translate(54 122) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke">25%</text>
+</g>
+<text x="106" y="107.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Getting Things Done</text>
+<text x="106" y="130.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Drive y la ejecución de Craft</text>
+<path d="M6 168L1 173L2 262L339 264L344 259L7 257Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M6 168L347 166L344 259L7 257Z" fill="#f3d9a4" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<g transform="translate(54 222) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke">25%</text>
+</g>
+<text x="106" y="198.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Creating Strong Relationships</text>
+<text x="106" y="221.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Collaboration y parte de</text>
+<text x="106" y="239.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Self-Awareness</text>
+<path d="M7 267L2 272L0 364L342 362L347 357L5 359Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M7 267L344 266L347 357L5 359Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<g transform="translate(54 322) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke">25%</text>
+</g>
+<text x="106" y="298.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Improving the Team</text>
+<text x="106" y="321.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">parte de Collaboration y de AI</text>
+<text x="106" y="339.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Fluency</text>
+<path d="M7 366L2 371L3 462L340 463L345 458L8 457Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M7 366L346 367L345 458L8 457Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<g transform="translate(54 422) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">25%</text>
+<text x="0" y="0" text-anchor="middle" fill="#fffdf8" style="font:400 23px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke">25%</text>
+</g>
+<text x="106" y="389.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Technical Skills, Empathy &amp;</text>
+<text x="106" y="407.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Vision</text>
+<text x="106" y="430.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Product Thinking, Craft, Research</text>
+<text x="106" y="448.5" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">y AI Fluency</text>
+</g>
+</svg>

@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="assets/iconos.css" />
   <link rel="stylesheet" href="assets/styles.css" />
   <link rel="stylesheet" href="assets/rotulo.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌮%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
 </head>
 <body>
   <a class="skip style-body-s-semibold" href="#content">Saltar al contenido</a>
@@ -28,15 +28,18 @@
 
     <header class="topbar">
       <button class="iconbtn menu-toggle" id="menuToggle" data-swap="ph-list ph-x" aria-label="Abrir menú" aria-expanded="false" aria-controls="sidebar"></button>
-      <a class="brand style-title-m" href="#/inicio"><span class="m-azul">Cabeza</span>, <span class="m-ambar">Tripa</span> y <span class="m-rosa">Corazón</span></a>
+      <a class="brand" href="#/inicio" aria-label="Cabeza, Tripa y Corazón">
+        <!-- El mismo dibujo que assets/logo.svg -->
+        <svg class="marca" aria-hidden="true" viewBox="0 0 68 68"><clipPath id="abre"><path d="M23 63C7 65 0 49 4.5 33C10 15 28 3.5 47 6.5L53 12Z"/></clipPath><path d="M23 63C7 65 0 49 4.5 33C10 15 28 3.5 47 6.5L53 12Z" fill="#f2efe8" stroke="#1a0101" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="41.5" cy="13.5" r="8.95" fill="#1a0101"/><circle cx="31.5" cy="16.5" r="9.35" fill="#1a0101"/><circle cx="41.5" cy="13.5" r="6.25" fill="#cf677d"/><circle cx="31.5" cy="16.5" r="6.65" fill="#cf677d"/><circle cx="24.5" cy="25" r="9.95" fill="#1a0101"/><circle cx="18" cy="33.5" r="9.75" fill="#1a0101"/><circle cx="24.5" cy="25" r="7.25" fill="#d78b15"/><circle cx="18" cy="33.5" r="7.05" fill="#d78b15"/><circle cx="15" cy="44.5" r="9.55" fill="#1a0101"/><circle cx="18.5" cy="53" r="8.35" fill="#1a0101"/><circle cx="15" cy="44.5" r="6.85" fill="#6089b8"/><circle cx="18.5" cy="53" r="5.65" fill="#6089b8"/><path d="M23 63C22 46 31 22 48 9C57 3 67 10 66.5 23C66 37 56 43 46 47C36 51 29 55 23 63Z" fill="#1a0101" stroke="#1a0101" stroke-width="5.7" stroke-linejoin="round" clip-path="url(#abre)"/><path d="M23 63C22 46 31 22 48 9C57 3 67 10 66.5 23C66 37 56 43 46 47C36 51 29 55 23 63Z" fill="#f2efe8" stroke="#1a0101" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="50" cy="21" rx="2.8" ry="1.9" transform="rotate(-38 50 21)" fill="#d78b15"/><ellipse cx="42" cy="34" rx="2.5" ry="1.7" transform="rotate(-38 42 34)" fill="#d78b15"/><ellipse cx="57" cy="31" rx="2.4" ry="1.7" transform="rotate(-38 57 31)" fill="#d78b15"/><ellipse cx="33.5" cy="47" rx="1.9" ry="1.4" transform="rotate(-38 33.5 47)" fill="#d78b15"/></svg>
+        <span class="b-nombre"><span class="b-nombre-in"><span class="m-azul">Cabeza</span>, <span class="m-ambar">Tripa</span> y <span class="m-rosa">Corazón</span></span></span>
+      </a>
       <span class="complement style-title-m" id="complement"></span>
       <nav class="topnav" id="topnav" aria-label="Principal"></nav>
-      <button class="search" id="searchToggle" type="button" aria-haspopup="dialog">
-        <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
-        <span>Buscar</span>
-        <kbd class="style-body-s" id="searchKey" aria-hidden="true"></kbd>
-      </button>
-      <button class="iconbtn theme-toggle" id="themeToggle" data-swap="ph-moon ph-sun"></button>
+      <div class="barra-der">
+        <a class="iconbtn" id="repo" target="_blank" rel="noopener noreferrer"><svg class="gh" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><span class="solo-lector">GitHub</span><span class="tip style-body-s" aria-hidden="true">Ver en GitHub</span></a>
+        <button class="iconbtn" id="searchToggle" type="button" aria-haspopup="dialog"><i class="ph ph-magnifying-glass" aria-hidden="true"></i><span class="solo-lector">Buscar</span><span class="tip style-body-s" aria-hidden="true">Buscar <kbd id="searchKey"></kbd></span></button>
+        <button class="iconbtn theme-toggle" id="themeToggle" data-swap="ph-moon ph-sun"></button>
+      </div>
     </header>
 
     <aside class="sidebar" id="sidebar">

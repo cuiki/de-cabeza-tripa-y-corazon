@@ -1,4 +1,4 @@
-# 10 · Protocolos de Memoria Técnica
+# Protocolos de Memoria Técnica
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 

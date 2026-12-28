@@ -2,7 +2,7 @@
 
 Ya puedes tener a varios agentes investigando, diseñando y construyendo al mismo tiempo. Esta página dice qué les toca a ellos, qué te toca a ti y cómo revisas su trabajo sin leerlo todo. Aplica a todo el marco: si otra página dice algo distinto, vale lo de aquí.
 
-## 1 · Quién se sienta a la mesa y quién vota
+## Quién se sienta a la mesa y quién vota
 
 Un agente tiene lugar en la mesa. Trae datos, prepara opciones, construye y revisa. El **voto** es de una persona.
 
@@ -22,6 +22,8 @@ Son tres renglones. Si uno queda vacío, todavía no se puede votar:
 
 El primero lo puede preparar un agente completo. Los otros dos los escribes tú.
 
+![Una comanda con los tres renglones de un voto. En qué se apoya, que lo puede preparar un agente. A qué compromete y a quién afecta, que los escribe una persona. Abajo firma Laura, PM.](assets/graficos/voto-completo.svg)
+
 *Así se ve uno, en un ejemplo inventado:*
 
 > **Voto: avisar por mensaje a los marchantes con más de 30 días de adeudo**
@@ -31,7 +33,7 @@ El primero lo puede preparar un agente completo. Los otros dos los escribes tú.
 > - **Afecta a:** los marchantes con adeudo. Soporte habló con cinco.
 > - **Vota:** Laura, PM · 14 de abril.
 
-## 2 · Tres formas de trabajar
+## Tres formas de trabajar
 
 | Forma | Qué hace el agente | Qué haces tú | Cuándo |
 | --- | --- | --- | --- |
@@ -40,6 +42,8 @@ El primero lo puede preparar un agente completo. Los otros dos los escribes tú.
 | **Tuyo** | Ayuda: agenda, toma notas, busca, ordena | Lo haces tú | Hablar con usuarios, escoger qué problema importa, cuidar a tu gente |
 
 ### Cómo sabes cuál toca
+
+![Tres puertas en fila: ¿se puede deshacer hoy mismo?, si sale mal, ¿afecta a poca gente?, y ¿hay una regla escrita? Con tres sí, el agente lo hace solo y se revisa una muestra. Con un no, o si toca dinero, datos personales o algo legal, va con voto: el agente lo prepara y decide una persona.](assets/graficos/solo-o-con-voto.svg)
 
 Contesta tres preguntas antes de empezar:
 
@@ -53,7 +57,7 @@ La segunda pregunta es por el daño. Un texto corregido lo ve todo el mundo y, s
 
 Cuánta es "poca gente" lo define cada equipo en [La mesa](#/plantillas/la-mesa), junto con quién vota qué.
 
-## 3 · Las doce reglas
+## Las doce reglas
 
 | # | Regla | Por qué | Cómo se comprueba |
 | --- | --- | --- | --- |
@@ -72,7 +76,7 @@ Cuánta es "poca gente" lo define cada equipo en [La mesa](#/plantillas/la-mesa)
 
 Los números son un punto de partida: cinco votos en espera por persona, una sesión por trimestre y las muestras de la [guía de auditoría](#/guias/auditar-a-un-agente). Cámbialos con lo que veas en tu equipo y anota por qué.
 
-## 4 · Fase por fase
+## Fase por fase
 
 | Fase | El agente va solo | El agente prepara y una persona vota | Le toca a una persona |
 | --- | --- | --- | --- |
@@ -84,7 +88,7 @@ Los números son un punto de partida: cinco votos en espera por persona, una ses
 
 Escribir en paralelo está bien. Los votos conservan su orden: primero el problema, luego las apuestas, después la solución.
 
-## 5 · Dos escenas
+## Dos escenas
 
 ### Trabajas en solitario, o son dos o tres
 
@@ -106,7 +110,7 @@ Ninguno de los dos decide. Dejan escrita la diferencia y en qué se apoya cada p
 
 Cada agente trabaja para alguien, y su límite es el de esa persona. El de Diseño puede opinar de arquitectura; el que acepta es EM. La siguiente vez que dos agentes lleguen al mismo choque, la decisión ya está escrita y no hace falta otra junta.
 
-## 6 · Qué necesita un agente para trabajar contigo
+## Qué necesita un agente para trabajar contigo
 
 Un agente no estuvo en la junta de ayer. Antes de darle trabajo, asegúrate de que pueda leer cuatro cosas:
 
@@ -119,13 +123,13 @@ Las dos primeras están en el [Initiative Spec](#/desarrollo/el-initiative-spec)
 
 Para que todo eso llegue a cada conversación y a cada herramienta sirve [Fiel](https://github.com/cuiki/fiel). Cómo se acompañan está en [El sistema](#/sistema).
 
-## 7 · Cómo empezar
+## Cómo empezar
 
 1. **Llena [La mesa](#/plantillas/la-mesa).** Quién vota qué, cuáles son los límites y dónde queda el registro. En un equipo chico sale en una sentada.
 2. **[Llévate el marco a tus agentes](#/agentes).** Son cuatro skills que traen estas reglas y las plantillas.
 3. **Dale una sola tarea para que la haga solo.** Audítala completa las primeras veces. Cuando ya no encuentres nada, pasa a revisar una muestra y dale la siguiente.
 
-## 8 · Qué tan probado está y de dónde sale
+## Qué tan probado está y de dónde sale
 
 La base del marco viene de equipos reales que trabajaron sin agentes. El reparto de esta página es nuevo: todavía no hay un equipo que lo haya corrido completo y no hay resultados que enseñar. Si lo pruebas, [cuéntame](#/acerca) qué te funcionó y qué no.
 
@@ -137,4 +141,4 @@ Esto es lo que otros ya encontraron, y dónde pesa aquí:
 | La IA amplifica lo que el equipo ya hacía, lo bueno y lo malo. Se entrega más y también se rompe más | [Reporte DORA 2025](https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf), de Google | Reglas 6 y 12 |
 | Compararon 12 pruebas de primer clic de 3,431 personas con las respuestas de un modelo. En 53% de las tareas los clics fueron significativamente distintos | [Kuric, Demcak y Krajcovic, 2026](https://arxiv.org/abs/2605.18302) (preprint) | Regla 9 |
 | Construir se abarató, y llevar algo a producción y sostenerlo todavía cuesta | [Teresa Torres y Petra Wille](https://www.producttalk.org/delivery-isnt-free-all-things-product-podcast-with-teresa-torres-petra-wille), en su podcast | Regla 12 |
-| Quien le delegó todo el código a la IA aprendió menos de lo que estaba usando | [Shen y Tamkin, 2026](https://arxiv.org/abs/2601.20245) (preprint) | Las [rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas), §5.9 |
+| Quien le delegó todo el código a la IA aprendió menos de lo que estaba usando | [Shen y Tamkin, 2026](https://arxiv.org/abs/2601.20245) (preprint) | [Crecer cuando un agente puede hacer la tarea](#/disciplinas/diseno/escalera-de-carrera-y-rubricas:crecer-cuando-un-agente-puede-hacer-la-tarea) |

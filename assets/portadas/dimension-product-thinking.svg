@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
+<path d="M40.4 246.8Q40.4 192.2 88 192.2Q135.6 192.2 135.6 246.8Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="88" cy="160" r="28" fill="#fffdf8" stroke="#1a0101" stroke-width="3"/>
+<circle cx="77.92" cy="156.64" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<circle cx="98.08" cy="156.64" r="1.7" fill="#1a0101" stroke="#1a0101" stroke-width="0"/>
+<path d="M78.48 170.64Q88 179.04 97.52 170.64" fill="none" stroke="#1a0101" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="128" cy="108" r="5" fill="#fffdf8" stroke="#1a0101" stroke-width="2.6"/>
+<circle cx="144" cy="90" r="8" fill="#fffdf8" stroke="#1a0101" stroke-width="2.6"/>
+<path d="M158 30L152 36L151 137L288 134L294 128L157 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M158 30L293 32L294 128L157 131Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<path d="M225 64L225 63" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M225 63L225 67Q225 71 221 71L190.5 71Q184 71 184 77.5L184 84" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M179 78L184 84L189 78" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M225 63L225 67Q225 71 229 71L259.5 71Q266 71 266 77.5L266 84" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M261 78L266 84L271 78" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202 42L199 45L200 66L243 68L246 65L203 63Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M202 42L249 40L246 65L203 63Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M167 93L164 96L162 120L200 118L203 115L165 117Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M167 93L200 92L203 115L165 117Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M249 92L246 95L247 118L280 119L283 116L250 115Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M249 92L284 93L283 116L250 115Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M24 248H296" fill="none" stroke="#1a0101" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

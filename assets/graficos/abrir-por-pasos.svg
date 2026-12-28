@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 434">
+<path d="M0 0H896V434H0Z" fill="#f2efe8"/>
+<path d="M31 7H865Q865 31 889 31V403Q865 403 865 427H31Q31 403 7 403V31Q31 31 31 7Z" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 13H860Q860 36 883 36V398Q860 398 860 421H36Q36 398 13 398V36Q36 36 36 13Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(181)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(203)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(225)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 7) rotate(247)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(269)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 427) rotate(271)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 427) rotate(293)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 427) rotate(315)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 427) rotate(337)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 427) rotate(359)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 427) rotate(1)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 427) rotate(23)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 427) rotate(45)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 427) rotate(67)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 427) rotate(89)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(685.282 48.9) rotate(62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(685.282 58) rotate(88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(685.282 66.4) rotate(112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(210.718 48.9) rotate(-62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(210.718 58) rotate(-88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(210.718 66.4) rotate(-112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(448 74) rotate(-1.2)">
+<text x="-6" y="6" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Abrir por pasos</text>
+<text x="-5" y="5" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Abrir por pasos</text>
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Abrir por pasos</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Abrir por pasos</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Abrir por pasos</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Abrir por pasos</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke">Abrir por pasos</text>
+</g>
+<path d="M236.718 93.3Q448 85.0 661.282 86.9" fill="none" stroke="#cf677d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(28 120)">
+<path transform="translate(-6 6)" d="M68 158a42 42 0 1 0 84 0a42 42 0 1 0 -84 0Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="110" cy="158" r="42" fill="#c9d8e7" stroke="#1a0101" stroke-width="3"/>
+<circle cx="122.5" cy="158" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="96.9651" cy="169.941" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<g transform="translate(36.1259 237) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="0" y="0" text-anchor="middle" fill="#6089b8" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" paint-order="stroke">1</text>
+</g>
+<text x="114" y="234" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">El equipo</text>
+<text x="110" y="255" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">en staging</text>
+<text x="110" y="278" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Lo abre EM, o un agente</text>
+<path transform="translate(-6 6)" d="M326 134a66 66 0 1 0 132 0a66 66 0 1 0 -132 0Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="392" cy="134" r="66" fill="#f3d9a4" stroke="#1a0101" stroke-width="3"/>
+<circle cx="399.395" cy="134" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="381.291" cy="143.811" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="393.675" cy="114.911" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="405.921" cy="152.156" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="366.328" cy="129.459" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="416.395" cy="118.481" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<g transform="translate(288.009 237) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" paint-order="stroke">2</text>
+</g>
+<text x="396" y="234" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Un grupo chico</text>
+<text x="392" y="255" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">que aceptó probar</text>
+<text x="392" y="278" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Lo abre EM</text>
+<path transform="translate(-6 6)" d="M602 102a98 98 0 1 0 196 0a98 98 0 1 0 -196 0Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="700" cy="102" r="98" fill="#cf677d" stroke="#1a0101" stroke-width="3"/>
+<circle cx="707.395" cy="102" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="689.291" cy="111.811" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="701.675" cy="82.9112" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="713.921" cy="120.156" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="674.328" cy="97.4593" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="724.395" cy="86.4814" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="691.823" cy="132.419" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="684.38" cy="71.926" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="733.929" cy="114.39" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="664.67" cy="116.585" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="717.043" cy="65.576" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="712.605" cy="142.182" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="661.992" cy="79.9755" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="744.606" cy="92.1914" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="672.768" cy="140.738" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="693.704" cy="53.4325" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="738.65" cy="134.571" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="647.978" cy="104.154" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<circle cx="737.953" cy="64.2274" r="6.4" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2"/>
+<g transform="translate(646.774 237) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="0" y="0" text-anchor="middle" fill="#cf677d" style="font:400 24px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="1.7" stroke-linejoin="round" paint-order="stroke">3</text>
+</g>
+<text x="704" y="234" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Todos</text>
+<text x="700" y="257" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Lo abre PM, con EM y Data &amp;</text>
+<text x="700" y="275" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Analytics</text>
+<path d="M160 150L316 150" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 145L316 150L310 155" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235" y="102" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">La sección técnica</text>
+<text x="235" y="120" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">del checklist está</text>
+<text x="235" y="138" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">completa</text>
+<path d="M466 150L592 150" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M586 145L592 150L586 155" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="526" y="102" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Lo usaron de verdad</text>
+<text x="526" y="120" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">y el regreso se</text>
+<text x="526" y="138" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">probó</text>
+</g>
+</svg>

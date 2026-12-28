@@ -22,19 +22,19 @@ Es el anexo operativo del [Plan de Investigación](#/plantillas/plan-de-investig
 | Anexa a | [Initiative Spec](#/desarrollo/el-initiative-spec) D[#] · [Sub-página] |
 | Versión | [v1.0 · Draft / v1.0 · Lista] |
 
-> **Cómo se usa.** El facilitador lo imprime o lo tiene en pantalla durante cada sesión. Lo más importante es la sección 5 (guion y escenarios); lo demás es contexto. No se lee tal cual: es la red de seguridad para cuando te atoras.
+> **Cómo se usa.** El facilitador lo imprime o lo tiene en pantalla durante cada sesión. Lo más importante es el guion de la sesión, con sus escenarios; lo demás es contexto. No se lee tal cual: es la red de seguridad para cuando te atoras.
 
-### 1 · Contexto rápido
+### Contexto rápido
 
 Este Brief es un anexo del [Plan de Investigación](#/plantillas/plan-de-investigacion) · {iniciativa}. Si ya leíste el Plan, aquí está lo que necesitas a la mano durante la sesión.
 
-#### 1.1 La hipótesis del test
+#### La hipótesis del test
 
 > **Hipótesis principal:** Si [condición / estímulo del test], entonces [efecto esperado en el participante], resultando en [output observable que valida la hipótesis].
 
-La hipótesis se divide en las apuestas de la sección 4 del Plan. Cada escenario scripted (sección 5) activa una o más.
+La hipótesis se divide en las apuestas del Plan. Cada escenario scripted del guion activa una o más.
 
-#### 1.2 Lo que no estamos probando
+#### Lo que no estamos probando
 
 Recuérdale al participante, y a quien facilita, qué queda fuera:
 
@@ -45,7 +45,7 @@ Recuérdale al participante, y a quien facilita, qué queda fuera:
 
 Así nadie extrapola de más los hallazgos.
 
-### 2 · Logística de la sesión
+### Logística de la sesión
 
 | Elemento | Detalle |
 | --- | --- |
@@ -56,7 +56,7 @@ Así nadie extrapola de más los hallazgos.
 | Prototipo | [URL + URL de respaldo] |
 | Plantilla de notas | [Link a Sheets / al template] |
 
-### 3 · Reclutamiento de este test
+### Reclutamiento de este test
 
 Cuotas específicas de este test (deben ser consistentes con el Plan):
 
@@ -74,11 +74,11 @@ Cuotas específicas de este test (deben ser consistentes con el Plan):
 
 [Política: ej. "Pagar incentivo por la disposición. Eliminar de futuros estudios si lo solicita."]
 
-### 4 · Observables por apuesta
+### Observables por apuesta
 
 Son lo que el facilitador y el observador tienen que poder ver en la sesión para validar o invalidar cada apuesta. Una apuesta sin observables no se puede medir.
 
-Estos observables se etiquetan en la plantilla de notas (sección 7) usando los códigos A1 a A#.
+Estos observables se etiquetan en la plantilla de notas usando los códigos A1 a A#.
 
 | Código | Observables a buscar |
 | --- | --- |
@@ -86,7 +86,7 @@ Estos observables se etiquetan en la plantilla de notas (sección 7) usando los 
 | A2 · [Nombre] | · [...]<br>· [...] |
 | ... |  |
 
-### 5 · Guion de la sesión
+### Guion de la sesión
 
 La sesión tiene cuatro bloques. **Tiempo total: [60 a 75 min].** El facilitador se aprende los prompts y los adapta a cada participante.
 
@@ -139,9 +139,9 @@ La sesión tiene cuatro bloques. **Tiempo total: [60 a 75 min].** El facilitador
 
 Con N pequeña el número no dice mucho. Lo que se analiza es el "por qué ese número".
 
-### 6 · Reglas de conducción y prompts de respaldo
+### Reglas de conducción y prompts de respaldo
 
-#### 6.1 Reglas de moderación
+#### Reglas de moderación
 
 - **Contestar preguntas con preguntas.** _"¿Qué hace este botón?"_ → _"¿Qué te imaginas que hace?"_
 - **Crear contextos hipotéticos.** _"Imagina que…"_ hace que el participante deje de revisar la pantalla y se ponga a resolver el problema.
@@ -149,29 +149,29 @@ Con N pequeña el número no dice mucho. Lo que se analiza es el "por qué ese n
 - **Observar lo que no se dice.** Dudas, frases que se repiten, cuándo se quedan congelados.
 - **Evitar "¿Te gustó?"** al cierre. Reemplazar con _"¿Lo usarías? ¿Cuándo?"_
 
-Los errores más comunes están en [anti-patrones](#/evidencia/anti-patrones-y-red-flags) (§9.2).
+Los errores más comunes están en [anti-patrones en la ejecución](#/evidencia/anti-patrones-y-red-flags:anti-patrones-en-la-ejecucion).
 
-#### 6.2 Cuando el participante se atora
+#### Cuando el participante se atora
 
 - _"Tómate tu tiempo, no hay prisa."_
 - _"Si esto fuera tu sistema, ¿qué harías ahora?"_
 - _"¿Qué necesitarías para sentirte seguro de hacer X?"_
 
-#### 6.3 Cuando el participante divaga
+#### Cuando el participante divaga
 
 - _"Eso me interesa. Déjame regresarte un momento a [tema previo] y luego volvemos a esto."_
 
-#### 6.4 Cuando el prototipo falla técnicamente
+#### Cuando el prototipo falla técnicamente
 
 - _"Parece que el prototipo se atoró. Mientras lo arreglo, cuéntame: si esto que estabas haciendo funcionara perfecto, ¿qué esperarías que pasara después?"_
 
 Si la falla no deja seguir, pasa al Bloque 4 (preguntas verbales) y reagenda la parte interactiva si hace falta.
 
-### 7 · Plantilla de notas
+### Plantilla de notas
 
 El observador (y el facilitador, en debrief post-sesión) llena esta plantilla por sesión. Está en [Sheets / link al template].
 
-#### 7.1 Estructura de la hoja
+#### Estructura de la hoja
 
 | Timestamp | Bloque | Tipo | Observación literal | Etiqueta |
 | --- | --- | --- | --- | --- |
@@ -180,14 +180,14 @@ El observador (y el facilitador, en debrief post-sesión) llena esta plantilla p
 | 00:21:45 | B3 / E2 | Cita | "[...]" | A[#] · [descriptor] |
 | 00:31:02 | B3 / E3 | Inferencia | [Lo que se interpreta del lenguaje corporal] | A[#] · [descriptor] |
 
-#### 7.2 Reglas de captura
+#### Reglas de captura
 
 - **Tipo "Cita":** transcripción literal entre comillas. Si no se pudo capturar exacta en vivo, marcar como "Parafraseo" y validar contra transcripción.
 - **Tipo "Observación":** lo que se ve, sin interpretación. Tiempo en encontrar algo, dónde hace clic, qué pasa por alto.
 - **Tipo "Inferencia":** lo que se interpreta del lenguaje corporal o tono. Se marca siempre como inferencia, para tomarla con reserva en el análisis.
 - **Etiqueta:** código de apuesta (A1 a A#) + descriptor (positivo, negativo, friction, gap, mental model, etc.).
 
-#### 7.3 Workflow operativo
+#### Workflow operativo
 
 - Durante la sesión: el observador toma notas en tiempo real.
 - Inmediatamente post-sesión (15 min): debrief facilitador + observador. Validar las observaciones más críticas.
@@ -196,6 +196,6 @@ El observador (y el facilitador, en debrief post-sesión) llena esta plantilla p
 
 > **No acumules.** Etiqueta el mismo día de la sesión.
 
-### 8 · Cierre
+### Cierre
 
 Si ajustas el guion entre sesiones, anótalo al pie del Brief. No lo reescribas sin avisar.

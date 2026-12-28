@@ -4,7 +4,7 @@ Este playbook describe el oficio de decidir qué se construye y por qué (Produc
 
 > **Producto tiene un doble papel.** Es una disciplina con su propio oficio y también el rol que convoca la mesa de [Desarrollo](#/desarrollo): prioriza, cuida el alcance y decide con el trío. Funciona como una banda de jazz. Cada músico domina su instrumento en su sala de ensayo, y en el escenario Producto marca el tiempo.
 
-## 1 · Filosofía y principios
+## Filosofía y principios
 
 Producto mantiene al equipo construyendo lo correcto.
 
@@ -13,7 +13,7 @@ Producto mantiene al equipo construyendo lo correcto.
 - **Prioriza con evidencia.** Cada prioridad se justifica contra el Outcome del trimestre y la evidencia, aunque alguien opine más fuerte.
 - **Decide con el trío.** Decide junto con Diseño e Ingeniería, cada quien desde su dominio.
 
-## 3 · Qué método aporta a Evidencia y a Desarrollo
+## Qué método aporta a Evidencia y a Desarrollo
 
 **A [Evidencia](#/evidencia), la prioridad estratégica.** Decide qué vale la pena investigar y aprueba el alcance de los planes que alimentan el árbol de oportunidades.
 
@@ -29,7 +29,7 @@ Las reglas están en [Personas y agentes](#/personas-y-agentes).
 
 | Sección | Qué iría ahí |
 | --- | --- |
-| 2 · Operación día a día | Gestión del [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree), priorización, redacción de PRDs y cómo se convoca y sostiene la cadencia de la célula |
-| 4 · Herramientas | Gestión del roadmap, documentación de iniciativas y el stack concreto |
-| 5 · Crecimiento profesional | Niveles, rúbricas y trayectoria |
-| 6 · Reclutamiento | Cómo se evalúa y se incorpora talento de producto |
+| Operación día a día | Gestión del [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree), priorización, redacción de PRDs y cómo se convoca y sostiene la cadencia de la célula |
+| Herramientas | Gestión del roadmap, documentación de iniciativas y el stack concreto |
+| Crecimiento profesional | Niveles, rúbricas y trayectoria |
+| Reclutamiento | Cómo se evalúa y se incorpora talento de producto |

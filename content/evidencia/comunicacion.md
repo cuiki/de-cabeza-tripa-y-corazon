@@ -1,28 +1,30 @@
-# 7 · Comunicación
+# Comunicación
 
 *Sección de [Motor de Evidencia](#/evidencia)*
 
 La plantilla de esta etapa es el [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos).
 
-## 7.1 · Documentación final
+## Documentación final
 
 Cada estudio produce dos documentos al cierre:
 
 - **Reporte de hallazgos:** es el que lee el equipo. Tiene la narrativa, los insights y las recomendaciones, y se anexa al Initiative Spec D2 de la iniciativa.
 - **Repositorio de evidencia:** carpeta con grabaciones, transcripciones, notas y datos crudos. Con ella, cualquiera del equipo puede volver a verificar un hallazgo o reusar la data en otro estudio.
 
-## 7.2 · Estructura del reporte
+## Estructura del reporte
 
 | Sección | Qué contiene |
 | --- | --- |
-| 1. Contexto del estudio | Pregunta de investigación, apuestas evaluadas, método, calendario, participantes, y quién preparó el análisis: persona o agente. |
-| 2. Validez del estudio | Limitaciones de muestra, sesgos identificados, qué tan generalizable es la información. |
-| 3. Hallazgos por apuesta | Cada apuesta con su veredicto explícito y la evidencia que lo sostiene. |
-| 4. Insights | Hallazgo · Interpretación · Implicación para los hallazgos centrales. |
-| 5. Recomendación | Veredicto global y propuesta de siguiente paso. |
-| 6. Anexos | Citas textuales, capturas, tabla completa de tagging. |
+| Contexto del estudio | Pregunta de investigación, apuestas evaluadas, método, calendario, participantes, y quién preparó el análisis: persona o agente. |
+| Validez del estudio | Limitaciones de muestra, sesgos identificados, qué tan generalizable es la información. |
+| Hallazgos por apuesta | Cada apuesta con su veredicto explícito y la evidencia que lo sostiene. |
+| Insights | Hallazgo · Interpretación · Implicación para los hallazgos centrales. |
+| Recomendación | Veredicto global y propuesta de siguiente paso. |
+| Anexos | Citas textuales, capturas, tabla completa de tagging. |
 
-## 7.3 · Veredicto explícito
+## Veredicto explícito
+
+![Cada apuesta pasa, queda ambigua o no pasa. Se cuenta cuántas pasan y se prende un semáforo: rojo con dos o menos, ámbar con tres o cuatro, verde con cinco o más.](assets/graficos/veredicto.svg)
 
 El reporte clasifica cada apuesta:
 
@@ -42,7 +44,7 @@ Y le pone un veredicto al conjunto:
 
 Los umbrales se ajustan a cada estudio; los de la tabla son los del Plan de Actividades. Se definen siempre antes de ver los datos.
 
-## 7.4 · Presentación en vivo
+## Presentación en vivo
 
 El reporte se le presenta al equipo en vivo. Si se manda por Slack, nadie lo lee y se vuelve un PDF que muere en una carpeta.
 
@@ -56,7 +58,7 @@ Estructura sugerida (~30 min):
 | Insights y recomendación | 7 min | Los 3 a 5 insights centrales. Recomendación global. |
 | Discusión y decisión | 5 min | El equipo discute y PM firma la decisión. El facilitador modera. |
 
-## 7.5 · Quién decide
+## Quién decide
 
 El reporte recomienda. La decisión Build / Pivot / No build se discute con el equipo en la sesión de presentación y la firma PM, con su nombre. Si la toma el investigador por su cuenta, el research ya no se distingue de su opinión.
 

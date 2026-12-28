@@ -6,7 +6,7 @@ Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. La diferencia s
 
 | | |
 | --- | --- |
-| Quién la prepara | Un agente puede llenar las secciones 1, 3 y 4 con lo que está en los registros |
+| Quién la prepara | Un agente puede llenar «Lo planeado y lo que pasó», «Votos» y «Agentes» con lo que está en los registros |
 | Quién la cierra | PM, con el equipo, en la [Retrospectiva de Resultados](#/desarrollo/la-cadencia-sprint-cooldown) |
 | Cuánto toma | 45 minutos con el borrador ya leído |
 | Qué alimenta | El siguiente Sprint, y el [Opportunity Mapping](#/plantillas/opportunity-solution-tree) si empieza un trimestre |
@@ -21,7 +21,7 @@ Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. La diferencia s
 - **Preparó el borrador:** [persona o agente]
 - **Cierra:** [Nombre]
 
-### 1 · Lo planeado y lo que pasó
+### Lo planeado y lo que pasó
 
 | Iniciativa | Lo planeado | Lo que pasó | Deriva | Por qué |
 | --- | --- | --- | --- | --- |
@@ -29,19 +29,19 @@ Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. La diferencia s
 
 **Lo que entró sin estar en el plan:** [lista con quién lo decidió, o «Nada»]
 
-### 2 · Qué nos dice la deriva
+### Qué nos dice la deriva
 
 - **Cambió porque aprendimos algo:** [qué, y dónde está la evidencia]
 - **Cambió sin que nadie lo decidiera:** [qué, y quién debió votarlo]
 - **Lo que haríamos distinto al planear:** [una cosa]
 
-### 3 · Votos
+### Votos
 
 - **Votos dados en el ciclo:** [número]
 - **Votos en espera hoy:** [número] · **el más viejo lleva:** [días]
 - **Lo que se decidió sin voto y sí lo llevaba:** [lista o «Nada»]
 
-### 4 · Agentes
+### Agentes
 
 | Tarea | Trabajos que salieron solos | Auditados | No pasaron | Muestra para el siguiente ciclo |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. La diferencia s
 
 **Correcciones que se repitieron y ya son regla:** [lista con link]
 
-### 5 · Qué se queda y qué se va
+### Qué se queda y qué se va
 
 _Todo lo que llegó a su fecha de revisión en este ciclo._
 
@@ -57,13 +57,13 @@ _Todo lo que llegó a su fecha de revisión en este ciclo._
 | --- | --- | --- | --- |
 | [Función] | [Nombre] | [Dato con fecha, o «sin medir»] | [Sigue / Se ajusta / Se retira] · nueva fecha: [AAAA-MM-DD] |
 
-### 6 · A quién oímos
+### A quién oímos
 
 | Quién del equipo | A quién oyó | Qué le sorprendió |
 | --- | --- | --- |
 | [Nombre] | [Tipo de usuario, sin datos personales] | [Una línea] |
 
-### 7 · El siguiente ciclo
+### El siguiente ciclo
 
 _Escríbelo ahora. Es lo que vas a copiar en la columna «Lo planeado» del próximo cierre._
 

@@ -1,4 +1,4 @@
-# 9 · Plantillas, guías y anexos
+# Plantillas, guías y anexos
 
 *Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
 
@@ -32,7 +32,7 @@ Otros documentos de la función que cada equipo arma por su cuenta:
 - *Negocio para Diseñadores*
 - *Refactoring UI*
 - *Practical UI*, 2ª edición
-- *Towards an agentic design system*, de Cristian Morales Achiardi, y *The Business Value of Design Systems* ([sección 3](#/disciplinas/diseno/agentic-design-system))
+- *Towards an agentic design system*, de Cristian Morales Achiardi, y *The Business Value of Design Systems* ([Agentic Design System](#/disciplinas/diseno/agentic-design-system))
 
 ### Referencias de este playbook
 

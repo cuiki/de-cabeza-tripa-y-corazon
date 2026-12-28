@@ -74,7 +74,7 @@ Uno o dos párrafos: qué es y para qué sirve.
 ## Primera sección
 ```
 
-- Un solo `#` por página. Las secciones numeradas llevan punto medio: `## 6.4 · Nombre`.
+- Un solo `#` por página. Los títulos van sin número, en el menú y en el texto: las secciones se nombran, no se numeran. Los pasos sí llevan número («Paso 1»), porque el orden importa.
 - No pongas versión, estado ni audiencia. El estado es una nota interna y va en el manifest.
 - No pongas migas de pan ni índice: la app los arma.
 - Los rangos van con "a": 6 a 8 sesiones.
@@ -83,7 +83,7 @@ Uno o dos párrafos: qué es y para qué sirve.
 ## Enlaces
 
 - A otra página: `[Marco de Desarrollo](#/desarrollo)`. El `id` tiene que existir en `assets/manifest.js`.
-- A una sección de la misma página o de otra, escribe el número como texto: "§7.3". No hay anclas.
+- A una sección, el título en minúsculas, sin acentos y con guiones, después de dos puntos: `[análisis a ciegas](#/evidencia/analisis:analisis-a-ciegas)`. Si cambias ese título, cambia los enlaces: `node herramientas/enlaces.js` dice cuáles quedaron rotos.
 - Un recurso que es una sección de otra página no lleva archivo propio. Se declara en el manifest con `va: ["id", "inicio del encabezado"]` y el menú lleva ahí. Si cambias ese encabezado, cambia también el `va`.
 
 ## Plantillas que se copian
@@ -106,7 +106,8 @@ Una tabla de tres columnas con la marca `<!-- herramientas -->` arriba se ve com
 | [Nombre](https://su-sitio.com) | Qué hace, en una o dos frases | Explorar · Refinar |
 ```
 
-- Los usos van separados con « · » y se llaman igual que los trabajos de §4.1 en [Stack de herramientas](content/disciplinas/diseno/stack-de-herramientas.md). Cada nombre distinto crea un filtro.
+- Los usos van separados con « · » y se llaman igual que los trabajos de «Lo que tu stack tiene que resolver», en [Stack de herramientas](content/disciplinas/diseno/stack-de-herramientas.md). Cada nombre distinto crea un filtro.
+- El logo se une por el nombre, en `logos`, dentro de `assets/manifest.js`. El archivo va en `assets/logos/` tal como lo publica la marca, sin redibujarlo, y se anota de dónde salió en `assets/logos/LEEME.md`. Sin logo, la tarjeta lleva la inicial.
 - Una herramienta entra con su sitio oficial y algo reciente que muestre que gente de diseño o de producto la usa. La página dice cuándo se revisó la lista.
 
 ## Catálogos: Plantillas, Guías y Craft
@@ -117,9 +118,40 @@ Para agregar una plantilla, ponla en las dos tablas. La tarjeta enseña la hoja 
 
 En `content/guias.md` y `content/craft.md` es una sola tabla, con nombre, fase, disciplina y para qué sirve. En la fase va `D1`, `D3 y D4` o `Transversal`, que quiere decir todas. Su tarjeta lleva una portada dibujada, `assets/portadas/<última parte del id>.svg`, que enseña de qué trata el recurso. Se dibuja en `herramientas/portadas.py`; si falta, la tarjeta sale con la pared sola.
 
+## Tarjetas que se abren en una ventana
+
+Cuando una página lleva una lista de cosas del mismo tipo y cada una trae mucho texto (métodos, técnicas, rúbricas), va entre `<!-- tarjetas -->` y `<!-- /tarjetas -->`. Cada título abre una tarjeta y se lee completa en una ventana, así la página no se hace larga.
+
+```markdown
+<!-- tarjetas -->
+
+### Nombre del método
+
+![](assets/portadas/metodo-nombre.svg)
+
+*Cualitativa · Generativa*
+
+Qué es, en una o dos frases.
+
+Lo demás: la tabla, los pasos, los ejemplos.
+
+<!-- /tarjetas -->
+```
+
+- En la tarjeta se ven la portada, el título, el renglón en cursivas (si hay) y el primer párrafo. Lo demás sale en la ventana. El primer párrafo tiene que alcanzar para saber de qué se trata.
+- La portada se dibuja en `herramientas/portadas.py`. No lleva texto alternativo, porque el título ya dice lo mismo.
+- Con el editor prendido, la tarjeta se abre en su lugar para poder escribir.
+- Sirve para comparar y escoger. Si las partes se leen en orden, si son textos cortos o si es una plantilla para copiar, van normales.
+
 ## Workflows de diseño
 
 En `content/craft/workflows-de-diseno.md` cada entrada lleva el nombre de la persona, qué hace, el mes y el año, un enlace a donde ella lo contó, los pasos que sigue y todas las herramientas que nombra. Van de quien trabaja por su cuenta a quien está en un equipo grande.
+
+Las entradas van entre `<!-- personas -->` y `<!-- /personas -->`, y cada una se ve como tarjeta. Su título es «Nombre · Qué hace». Justo abajo lleva una cita (`>`) de una línea con lo más propio de su forma de trabajar: es lo único que se lee antes de abrirla. Al abrirla, sale en una ventana; con el editor prendido se abre ahí mismo, para poder escribir. Los logos salen solos de la línea «**Herramientas:**».
+
+Para poner una foto, guárdala cuadrada en `assets/personas/` y agrega `![Foto de Nombre](assets/personas/nombre.jpg)` debajo de la cita. Usa solo fotos que la persona te dio o te dejó usar. Sin foto, van sus iniciales.
+
+En cualquier otra página, una foto de `assets/personas/` se ve prendida con una tachuela junto al texto. Va vertical (4 a 5), sola en su renglón, y si le sigue algo en cursivas sale abajo, escrito a mano: `![Qué se ve en la foto](assets/personas/nombre.webp) *Nombre*`.
 
 Lee la fuente completa antes de escribir: el artículo o la transcripción. La descripción de un episodio no alcanza, y sin pasos la entrada no entra. Resume con tus palabras. Si la fuente no dice algo, no lo supongas.
 
@@ -140,7 +172,7 @@ Marca como probado solo lo que de verdad se usó con un equipo. Si a una página
 
 ## Gráficos y diagramas
 
-- Los gráficos grandes son SVG en `assets/graficos/`. No se editan a mano: se cambian en `herramientas/graficos.py`, que explica cómo generarlos.
+- Los gráficos grandes son SVG en `assets/graficos/`. No se editan a mano: se cambian en `herramientas/graficos.py`, que explica cómo generarlos. Los del marco (los de cada página de Evidencia, Desarrollo y Disciplinas) están en `herramientas/graficos_marco.py`, y se generan con el mismo comando.
 - Se insertan con un texto alternativo que cuente lo que se ve: `![Qué muestra](assets/graficos/cascada.svg)`. En pantallas angostas la app pone sola la versión vertical.
 - Son letreros pintados a mano, con dirección de rotulismo popular mexicano. Los dibujos sueltos están en `herramientas/ilustraciones/`.
 - Un color significa lo mismo en todos: azul, Discovery; ámbar, Delivery; rosa, el Outcome y las oportunidades; línea rosa punteada, lo que regresa; caja punteada, lo descartado o lo que queda fuera.

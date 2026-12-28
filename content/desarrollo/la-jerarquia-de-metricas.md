@@ -1,4 +1,4 @@
-# 1.1 · La jerarquía de métricas
+# La jerarquía de métricas
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
@@ -38,6 +38,8 @@ En un modelo Product-Led, **el producto es el principal motor de adquisición, a
 El Outcome es el **indicador adelantado (leading indicator)** que el equipo de Producto se compromete a mover cada trimestre. Es un cambio observable y medible en el comportamiento del usuario que el producto puede causar directamente.
 
 Un indicador adelantado predice el resultado. Uno rezagado lo confirma cuando ya pasó.
+
+![Una línea de tiempo con tres puntos. La oportunidad es lo que se resuelve. El Outcome avisa antes. La NSM confirma después. Cada uno lleva su ejemplo.](assets/graficos/antes-y-despues.svg)
 
 **Ejemplo de la cadena:**
 

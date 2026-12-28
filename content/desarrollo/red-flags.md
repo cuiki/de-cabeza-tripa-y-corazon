@@ -1,4 +1,4 @@
-# 11 · Red Flags
+# Red Flags
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 

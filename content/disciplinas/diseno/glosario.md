@@ -1,4 +1,4 @@
-# 10 · Glosario
+# Glosario
 
 *Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
 

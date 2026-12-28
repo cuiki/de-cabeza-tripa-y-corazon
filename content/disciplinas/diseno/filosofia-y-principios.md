@@ -1,8 +1,8 @@
-# 1 · Filosofía y principios
+# Filosofía y principios
 
 *Sección de [Playbook: Diseño de Producto](#/disciplinas/diseno)*
 
-## 1.1 · La función de diseño
+## La función de diseño
 
 La función de diseño de producto existe para **convertir problemas reales del negocio en soluciones validadas que los usuarios adopten y que muevan métricas.**
 
@@ -12,7 +12,7 @@ La función de diseño de producto existe para **convertir problemas reales del 
 
 **Cómo se mide.** Por el progreso de cada persona contra las [rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas) y por la salud de la función contra [métricas cualitativas](#/disciplinas/diseno/metricas). Contar pantallas entregadas u horas en Figma no dice nada. Si una métrica se puede manipular sin generar valor, es la equivocada.
 
-## 1.2 · Scientific Design: la postura de fondo
+## Scientific Design: la postura de fondo
 
 En este sistema el Diseño se practica como **scientific design**: diseñar empieza por conocer, y el buen gusto viene después.
 
@@ -20,7 +20,7 @@ Eso no le quita lo creativo. El diseño **inventa lo que debería ser**: propone
 
 Por eso el diseñador trabaja como facilitador e investigador, y deja el papel de gurú. No es el dueño de la verdad sobre el usuario; la busca con método. Product Design facilita el [Motor de Evidencia](#/evidencia) por esa razón: su oficio es convertir ideas en hipótesis y ponerlas a prueba. *(Estas ideas vienen del scientific design de Dr. Nick Fine.)*
 
-## 1.2.1 · Los siete principios fundacionales
+## Los siete principios fundacionales
 
 Cuando una decisión es difícil y no hay tiempo de consultar al manager, el diseñador debería poder sacar la respuesta de aquí.
 
@@ -52,7 +52,7 @@ El diseño se gana la confianza cuando se conecta con metas de negocio, realidad
 
 Construye para aprender. Observa antes de opinar. Cada hipótesis es una pregunta abierta hasta que los datos la cierran.
 
-## 1.3 · La IA es parte del oficio
+## La IA es parte del oficio
 
 **Dominar herramientas de IA es parte del nivel.** Es una de las seis dimensiones de las [rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas) (AI Fluency & Systems Thinking), y sin fluidez con IA un diseñador no pasa de Designer II a Senior.
 
@@ -70,7 +70,7 @@ Los tres se apoyan en saber hacer el trabajo. Por eso la [escalera de carrera](#
 
 Aplica para todos, los que están y los que lleguen. Si a alguien no le acomoda esta dirección, se trabaja de frente en su PDP.
 
-## 1.4 · Calidad de la decisión y calidad del resultado
+## Calidad de la decisión y calidad del resultado
 
 Mike Davidson, ex-Head of Design en Twitter, propone algo que adoptamos aquí: **se evalúa la calidad de la decisión, aunque el resultado haya salido mal**.
 
@@ -78,11 +78,13 @@ Hacer producto se parece más al póker que al ajedrez. En el ajedrez, el mejor 
 
 Si un diseñador tomó la mejor decisión posible con la información que tenía y el resultado falló por algo fuera de su control (cambiaron las prioridades, hubo un problema técnico, se movió el mercado), eso no cuenta en su contra. Si decidió mal y salió bien por suerte, tampoco cuenta a su favor.
 
+![Una matriz de cuatro cuadros: decidió bien o mal, y salió bien o mal. Decidir bien cuenta a favor aunque el resultado falle. Decidir mal no cuenta a favor aunque salga bien. Se evalúa la fila y no la columna.](assets/graficos/decision-y-resultado.svg)
+
 Lo que evaluamos es: ¿buscó la información correcta?, ¿consideró alternativas?, ¿documentó su razonamiento?, ¿involucró a quien debía?, ¿aprendió del resultado, haya sido bueno o malo?
 
 Así nadie paga por lo que no controla, y el estándar sube donde importa: en cómo se decide.
 
-## 1.5 · Los cinco no-negociables
+## Los cinco no-negociables
 
 El Marco de Desarrollo ya tiene [controles entre fases](#/desarrollo/mecanismos-de-validacion-y-control) (D1→D2, D2→D3, D3→D4, D4→D5). Estos cinco dicen cómo se viven desde Diseño, y suman lo que es propio de la disciplina.
 

@@ -25,7 +25,7 @@ Una prueba de usabilidad es como dejar que alguien maneje tu coche por primera v
 | Duración estimada | 45 a 60 min |
 | Prototipo | [link al Figma / Lovable / staging] |
 
-## 1 · Introducción
+## Introducción
 
 > _Hola [nombre], muchísimas gracias por darnos este tiempo. Yo soy [nombre], voy a guiarte en la sesión. Aquí también está [colega], que va a estar callado tomando notas._
 >
@@ -41,7 +41,7 @@ Una prueba de usabilidad es como dejar que alguien maneje tu coche por primera v
 >
 > _Si te parece bien, vamos a grabar la pantalla y nuestra conversación. La grabación es solo para el equipo. ¿Está bien? ¿Tienes alguna duda antes de empezar?_
 
-## 2 · Preguntas de calentamiento
+## Preguntas de calentamiento
 
 - ¿En qué trabajas? ¿Cuánto tiempo llevas en eso?
 - ¿Cómo se ve un día típico entre semana?
@@ -49,13 +49,13 @@ Una prueba de usabilidad es como dejar que alguien maneje tu coche por primera v
 - ¿Tienes alguna app o página web favorita?
 - ¿Has usado alguna herramienta para [contexto, ej. "administrar tu tianguis" / "controlar accesos como vigilante" / "reservar un espacio como marchante"]? ¿Cuáles?
 
-## 3 · Setup
+## Setup
 
 > _Listo, ya con eso terminamos las preguntas iniciales y vamos a ver el prototipo. Lo primero que te voy a pedir es que compartas tu pantalla. Para hacerlo, [instrucción]. Antes de compartir, asegúrate de cerrar pestañas con información personal o sensible._
 >
 > _Perfecto. Ahora abre el link que te mandé. Cuando cargue, antes de hacer nada, dime qué impresión te da. ¿Para qué crees que sirve esta pantalla? Puedes pasar el cursor sobre las cosas, pero no le des clic todavía._
 
-## 4 · Escenario y tareas
+## Escenario y tareas
 
 ### Escenario
 
@@ -114,7 +114,7 @@ _(Aplica los mismos seguimientos / camino esperado / prompts.)_
 > **Tarea:** Genera un acceso temporal para este proveedor, valida con el marchante, y registra la entrada.
 _(Aplica los mismos seguimientos / camino esperado / prompts.)_
 
-## 5 · Preguntas retrospectivas
+## Preguntas retrospectivas
 
 _Cuando terminen todas las tareas:_
 
@@ -123,7 +123,7 @@ _Cuando terminen todas las tareas:_
 - Si tuvieras tres deseos para mejorarlo, ¿qué pedirías? ¿Por qué?
 - En una escala del 1 al 5, ¿qué tan probable es que usarías esto en tu rutina diaria? ¿Por qué ese número y no más / no menos?
 
-## 6 · Cierre
+## Cierre
 
 > _Esto nos sirvió un montón. Tu retroalimentación es muy valiosa para el equipo. ¿Tienes alguna pregunta antes de cerrar?_
 >

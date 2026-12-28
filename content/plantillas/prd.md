@@ -20,19 +20,19 @@ El PRD (Product Requirements Document) define **el problema y qué debe lograr l
 | Preparó el borrador | [Persona o agente] |
 | Aprueba (PM) | [Nombre] · [AAAA-MM-DD] |
 
-## 1 · Contexto
+## Contexto
 
 [1 o 2 párrafos: qué está pasando, desde cuándo, a quién le pasa y por qué atenderlo ahora.]
 
-## 2 · JTBD
+## JTBD
 
 _El trabajo que el usuario intenta resolver, en el formato de Alan Klement._
 
 **Cuando** [situación], **quiero** [motivación], **así puedo** [resultado].
 
-## 3 · Evidencia
+## Evidencia
 
-_Cada fuente es una persona, un registro o una medición. Lo que genera una IA no va en esta tabla. Las etiquetas de firmeza están en [Análisis](#/evidencia/analisis), §6.7._
+_Cada fuente es una persona, un registro o una medición. Lo que genera una IA no va en esta tabla. Las etiquetas de firmeza están en [Análisis](#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos)._
 
 | Fuente | Tipo | Dato concreto | Fecha | Firmeza |
 | --- | --- | --- | --- | --- |
@@ -42,17 +42,17 @@ _Cada fuente es una persona, un registro o una medición. Lo que genera una IA n
 
 **Lo que estos datos no prueban:** [límites de la evidencia: muestra, método, lo que todavía es suposición.]
 
-## 4 · Hipótesis de valor
+## Hipótesis de valor
 
 Si [el usuario puede hacer algo que hoy no puede], entonces [qué cambia para él], resultando en [qué observaremos].
 
-## 5 · Hipótesis causal
+## Hipótesis causal
 
 _Conecta el problema con el Outcome del trimestre. Sin ella, la iniciativa no entra al árbol._
 
 "Creemos que [problema del usuario] impide [comportamiento que el Outcome busca mover] porque [evidencia concreta]. Si resolvemos este problema, [comportamiento] mejorará, lo que moverá el Outcome del trimestre."
 
-## 6 · Requerimientos de producto
+## Requerimientos de producto
 
 _Qué debe hacer el sistema, nunca cómo se ve ni cómo se construye. Las seis categorías, con ejemplos, están en [Tipos de requerimientos](#/desarrollo/tipos-de-requerimientos-y-separacion-de-dominios). La que no aplique se marca «No aplica»._
 
@@ -65,7 +65,7 @@ _Qué debe hacer el sistema, nunca cómo se ve ni cómo se construye. Las seis c
 | RC1 | De cumplimiento | [Marco legal o regulatorio que aplica] |
 | RI1 | De integración | [Qué sistema externo participa y qué se intercambia] |
 
-## 7 · Alcance
+## Alcance
 
 **Dentro:** [lo que esta iniciativa se compromete a resolver.]
 
@@ -73,7 +73,7 @@ _Qué debe hacer el sistema, nunca cómo se ve ni cómo se construye. Las seis c
 
 _Después del Kick-off, todo cambio de alcance pasa por el Scope Creep Log del [Initiative Spec](#/plantillas/initiative-spec)._
 
-## 8 · Supuestos críticos
+## Supuestos críticos
 
 _Lo que damos por cierto sin haberlo comprobado. Es crítico si, al ser falso, tumba la iniciativa._
 
@@ -81,7 +81,7 @@ _Lo que damos por cierto sin haberlo comprobado. Es crítico si, al ser falso, t
 | --- | --- | --- |
 | [Supuesto] | [Sí / No] | [Método y momento] |
 
-## 9 · Criterios de éxito comprometidos
+## Criterios de éxito comprometidos
 
 | Criterio | Métrica asociada | Evento de analytics | Línea base | Meta |
 | --- | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ _Lo que no debe empeorar mientras mejora lo demás._
 
 **Justificación:** [por qué este enfoque.]
 
-## 10 · Definition of Ready · gate D1 → D2
+## Definition of Ready · gate D1 → D2
 
 - [ ] Hipótesis causal redactada y anclada al Outcome del trimestre
 - [ ] Evidencia confirmada con al menos dos fuentes independientes, y ninguna es la respuesta de una IA

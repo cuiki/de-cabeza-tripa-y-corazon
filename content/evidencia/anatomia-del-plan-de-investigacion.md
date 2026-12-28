@@ -1,10 +1,10 @@
-# 3 · Anatomía del Plan de Investigación
+# Anatomía del Plan de Investigación
 
 *Sección de [Motor de Evidencia](#/evidencia)*
 
 La plantilla completa está en [Plan de Investigación](#/plantillas/plan-de-investigacion).
 
-## 3.1 · Las cuatro preguntas de planeación
+## Las cuatro preguntas de planeación
 
 Si una de estas no se puede contestar, el plan no está listo para ejecutarse:
 
@@ -19,6 +19,8 @@ En la cuarta se atora casi todo el mundo. *"Para entender mejor a los usuarios"*
 
 **La fórmula del objetivo.** Un objetivo bien redactado tiene cuatro componentes:
 
+![Cuatro piezas de rompecabezas que arman un objetivo: qué queremos hacer, la pregunta clave, de quién y para qué. Cada una lleva su parte del ejemplo del tianguis. Abajo, la prueba para saber si está bien escrito.](assets/graficos/formula-del-objetivo.svg)
+
 > **[Qué queremos hacer] + [Pregunta clave] + [De quién] + [Para qué]**
 
 Ejemplo:
@@ -27,7 +29,7 @@ Ejemplo:
 
 **Prueba del objetivo.** Lee tu objetivo en voz alta. Si puedes terminarlo con la frase *"…y según lo que descubramos, vamos a decidir si X o Y"*, está bien escrito. Si no puedes (no hay X y Y claros), el objetivo está vago.
 
-## 3.2 · El lenguaje de las hipótesis
+## El lenguaje de las hipótesis
 
 El Motor de Evidencia usa vocabulario propio para nombrar lo que el research valida:
 
@@ -37,25 +39,25 @@ El Motor de Evidencia usa vocabulario propio para nombrar lo que el research val
 - **Hipótesis de valor:** el *"Si… entonces… resultando en…"* que define la apuesta de toda la iniciativa. Viene del Initiative Spec, y el Plan la descompone en apuestas que se puedan probar.
 - **Triangulación:** confirmar un hallazgo con al menos dos fuentes independientes. Sin triangulación, sigue siendo hipótesis.
 
-## 3.3 · Estructura del Plan
+## Estructura del Plan
 
 | Sección | Contenido |
 | --- | --- |
-| 1. Contexto | Señales que detonaron el estudio. Qué se hizo antes. Qué decisión bloquea. |
-| 2. Objetivos | Pregunta(s) de investigación con la fórmula de §3.1. Indicadores de éxito. |
-| 3. Apuestas y observables | Lista de apuestas con sus observables y umbrales de decisión. |
-| 4. Metodología | Método(s) elegidos, justificación, conexión con los tipos de research. |
-| 5. Perfiles y reclutamiento | Quién, cuántos, cuotas de mezcla, criterios de inclusión y exclusión. |
-| 6. Tareas y escenarios | Qué hará el participante en sesión. Para tests con prototipo, los escenarios scripted. |
-| 7. Logística | Calendario, herramientas, roles, incentivos, plan B. |
-| 8. Análisis y entregables | Cómo se procesa el dato (referencia a la [Estrategia de Análisis](#/plantillas/estrategia-de-analisis)). Qué documentos salen del estudio ([Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos)). |
-| 9. Riesgos y mitigaciones | Qué puede fallar. Sesgos del facilitador. Protocolo de urgencias. |
+| Contexto | Señales que detonaron el estudio. Qué se hizo antes. Qué decisión bloquea. |
+| Objetivos | Pregunta(s) de investigación con la fórmula de las cuatro preguntas de planeación. Indicadores de éxito. |
+| Apuestas y observables | Lista de apuestas con sus observables y umbrales de decisión. |
+| Metodología | Método(s) elegidos, justificación, conexión con los tipos de research. |
+| Perfiles y reclutamiento | Quién, cuántos, cuotas de mezcla, criterios de inclusión y exclusión. |
+| Tareas y escenarios | Qué hará el participante en sesión. Para tests con prototipo, los escenarios scripted. |
+| Logística | Calendario, herramientas, roles, incentivos, plan B. |
+| Análisis y entregables | Cómo se procesa el dato (referencia a la [Estrategia de Análisis](#/plantillas/estrategia-de-analisis)). Qué documentos salen del estudio ([Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos)). |
+| Riesgos y mitigaciones | Qué puede fallar. Sesgos del facilitador. Protocolo de urgencias. |
 
-## 3.4 · Reclutamiento
+## Reclutamiento
 
 El método y el reclutamiento cargan con la mayor parte del riesgo del estudio. Si se recluta mal, ningún método lo compensa.
 
-**Tamaño de muestra.** El número mínimo que da señal sin caer en estadística falsa. Los rangos por método están en §4. Como referencia general:
+**Tamaño de muestra.** El número mínimo que da señal sin caer en estadística falsa. Los rangos por método están en [Métodos disponibles](#/evidencia/metodos-disponibles). Como referencia general:
 
 - **Cualitativo moderado:** 5 a 8 participantes por segmento. La saturación llega típicamente entre el sexto y el octavo.
 - **Cualitativo async:** 15 a 30, según qué tan pareja se espere la señal.
@@ -65,12 +67,12 @@ El método y el reclutamiento cargan con la mayor parte del riesgo del estudio. 
 
 **Demasiados power users.** El error más común es reclutar solo a los administradores más activos, porque son los que contestan más rápido. Ellos ya están convencidos del valor, y su feedback no representa a la audiencia que queremos convertir. Reserva al menos 30% del reclutamiento para perfiles de uso medio o bajo.
 
-## 3.5 · Logística
+## Logística
 
 Sin estos detalles, la prueba se cae el mero día:
 
 - **Calendario:** fechas límite para reclutamiento, ventana de ejecución, fecha de entrega de hallazgos.
-- **Herramientas:** stack confirmado y probado antes del primer participante (ver §10).
+- **Herramientas:** stack confirmado y probado antes del primer participante (ver [Stack de herramientas](#/evidencia/stack-de-herramientas)).
 - **Roles:** quién facilita, quién toma notas, quién observa, quién analiza. En sesión moderada, mínimo dos personas: facilitador + observador silente.
 - **Incentivos:** monto, forma de entrega, condiciones.
 - **Consentimiento:** documento que el participante firma antes de la sesión, autorizando grabación y uso interno de los datos. Si una IA va a transcribir o a analizar la sesión, se dice ahí mismo cuál herramienta y para qué.

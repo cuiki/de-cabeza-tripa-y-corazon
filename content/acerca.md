@@ -1,5 +1,7 @@
 # Acerca de este marco
 
+![Darío Muñoz sonríe, con los lentes en la mano, frente a una repisa llena de libros](assets/personas/dario-munoz-libros.webp) *Cuiki*
+
 Hola, soy Darío Muñoz. Casi todos me dicen Cuiki. Soy diseñador de producto y cofundador, y llevo años investigando y definiendo cómo se trabaja en equipos de producto: en las empresas que he creado y dirigido, y en otras donde me ha tocado hacerlo desde adentro.
 
 Esta es la última versión de ese trabajo. Es gratis y es para la comunidad: para que la gente que trabaja en equipos de producto avance y crezca haciendo lo que hace.

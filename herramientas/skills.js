@@ -24,12 +24,12 @@ const SKILLS = {
     ...REGLAS,
     "rutas.md": "desarrollo/la-bifurcacion-discovery-vs-delivery",
     "evidencia.md": { titulo: "Evidencia: qué cuenta y qué tan firme es", partes: [
-      ["evidencia/fundamentos", ["## 1.5", "## 1.7"]],
-      ["evidencia/analisis", ["## 6.2", "## 6.3", "## 6.4", "## 6.7"]],
-      ["evidencia/estandares-de-calidad", ["## 8.1", "## 8.3", "## 8.6"]],
-      ["evidencia/anti-patrones-y-red-flags", ["## 9.1", "## 9.3"]],
+      ["evidencia/fundamentos", ["## Principio rector: justo la investigación necesaria", "## Lo que genera una IA no es evidencia"]],
+      ["evidencia/analisis", ["## La pirámide Datos → Hallazgos → Insights", "## Anatomía de un insight bien formado", "## Análisis a ciegas", "## Qué tan firme es lo que sabemos"]],
+      ["evidencia/estandares-de-calidad", ["## Estándares de planeación", "## Estándares de análisis", "## Tamaños de muestra"]],
+      ["evidencia/anti-patrones-y-red-flags", ["## Anti-patrones en la planeación", "## Anti-patrones en el análisis y reporte"]],
     ] },
-    "metodos.md": { titulo: "Cómo elegir método", partes: [["evidencia/metodos-disponibles", ["## 4.1", "## 4.2"]]] },
+    "metodos.md": { titulo: "Cómo elegir método", partes: [["evidencia/metodos-disponibles", ["## Matriz de decisión: cómo elegir método", "## Catálogo de métodos"]]] },
     "prd.md": "plantillas/prd",
     "opportunity-solution-tree.md": "plantillas/opportunity-solution-tree",
     "plan-de-investigacion.md": "plantillas/plan-de-investigacion",
@@ -56,8 +56,8 @@ const SKILLS = {
     ...REGLAS,
     "auditar-a-un-agente.md": "guias/auditar-a-un-agente",
     "design-review.md": "guias/design-review",
-    "design-system.md": { titulo: "Reglas de diseño que una IA puede leer", partes: [["disciplinas/diseno/agentic-design-system", ["## 3.1", "## 3.3", "## 3.4", "## 3.5", "## 3.7"]]] },
-    "rubricas.md": { titulo: "Rúbricas de Diseño de Producto", partes: [["disciplinas/diseno/escalera-de-carrera-y-rubricas", ["## 5.1", "## 5.2", "## 5.3", "## 5.7", "## 5.9"]]] },
+    "design-system.md": { titulo: "Reglas de diseño que una IA puede leer", partes: [["disciplinas/diseno/agentic-design-system", ["## La idea: primero la decisión, después el componente", "## Qué necesita la IA para entender el sistema", "## Auditar, reportar, componer", "## El papel de Diseño", "## Por dónde empezar"]]] },
+    "rubricas.md": { titulo: "Rúbricas de Diseño de Producto", partes: [["disciplinas/diseno/escalera-de-carrera-y-rubricas", ["## Los cuatro niveles IC", "## Las seis dimensiones de competencia", "## Rúbricas detalladas", "## Planes de Desarrollo Individual (PDPs)", "## Crecer cuando un agente puede hacer la tarea"]]] },
   },
 };
 
@@ -76,9 +76,10 @@ function limpia(texto, vecinas) {
   return texto
     .replace(/^\*Sección de .*\*\n+/m, "")
     .replace(/^<!-- \/?plantilla -->\n?/gm, "")
+    .replace(/^<!-- \/?tarjetas -->\n?|^!\[\]\(assets\/portadas\/[^)]*\)\n?/gm, "")
     .replace(/!\[([^\]]*)\]\(assets\/[^)]*\)/g, (_, alt) => `*Gráfico: ${alt}*`)
     .replace(/<br>/g, " · ")
-    .replace(/\]\(#\/([^)]*)\)/g, (_, id) => vecinas[id] ? `](${vecinas[id]})` : `](${SITIO}#/${id})`)
+    .replace(/\]\(#\/([^)]*)\)/g, (_, id) => vecinas[id.replace(/:.*$/, "")] ? `](${vecinas[id.replace(/:.*$/, "")]})` : `](${SITIO}#/${id})`)
     .replace(/\n{3,}/g, "\n\n").trim();
 }
 const baja = (t) => t.split("\n").reduce((o, l) => { if (l.startsWith("```")) o.b = !o.b; o.r.push(!o.b && nivel(l) ? "#" + l : l); return o; }, { r: [], b: false }).r.join("\n");

@@ -1,4 +1,4 @@
-# 14 · Glosario
+# Glosario
 
 *Sección de [Motor de Evidencia](#/evidencia)*
 
@@ -32,8 +32,8 @@
 - **Hallazgos:** Patrones que aparecen en los datos y se categorizan. Se construyen con N≥3 fuentes independientes. Con N=1 solo hay una anécdota.
 - **Insight:** Interpretación de un hallazgo en el contexto del problema, con la fórmula Hallazgo · Interpretación · Implicación. Hacen falta las tres partes.
 - **Evidencia:** Hallazgo triangulado: respaldado por ≥2 fuentes independientes. Sin triangulación, sigue siendo hipótesis.
-- **Firmeza de un dato:** Qué tanto se puede confiar en él: confirmado, respaldado, direccional, supuesto o simulado (§6.7).
-- **Usuario sintético:** Una IA que contesta como si fuera tu usuario. Sirve para ensayar y no cuenta como fuente (§1.7).
+- **Firmeza de un dato:** Qué tanto se puede confiar en él: confirmado, respaldado, direccional, supuesto o simulado. Está en [Análisis](#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos).
+- **Usuario sintético:** Una IA que contesta como si fuera tu usuario. Sirve para ensayar y [no cuenta como fuente](#/evidencia/fundamentos:lo-que-genera-una-ia-no-es-evidencia).
 - **Triangulación:** Confirmar un hallazgo con ≥2 fuentes independientes (dos métodos cualitativos, cuali + cuanti, o primario + secundario). En la consolidación le toca a Data & Analytics.
 - **Valencia:** Etiqueta de codificación: Positivo · Negativo · Neutro · Friction · Ambiguo. Junto con la apuesta, define el código completo de cada observación.
 - **Veredicto:** Clasificación por apuesta (PASA / AMBIGUO / NO PASA) y global (Verde / Ámbar / Rojo). Umbrales definidos antes de ver datos. El veredicto recomienda; la decisión se discute con el equipo y la firma PM.
