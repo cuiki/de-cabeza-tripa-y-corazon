@@ -68,7 +68,7 @@ The content is shared under the [Creative Commons Attribution 4.0](https://creat
 
 > Based on "Head, Guts & Heart", by Darío Muñoz (CC BY 4.0).
 
-The license doesn't cover X-Workflow, which belongs to Fernando Trasviña, or the works I cite, which belong to their authors.
+The license doesn't cover X-Workflow, which belongs to Fernando Trasviña, or the works I cite, which belong to their authors. It doesn't cover the logo or the site's illustrations either. You can use the diagrams that explain the system.
 
 ## Write to me
 

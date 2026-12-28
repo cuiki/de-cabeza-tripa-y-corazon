@@ -68,7 +68,7 @@ El contenido se comparte con licencia [Creative Commons Atribución 4.0](https:/
 
 > Basado en "Cabeza, Tripa y Corazón", de Darío Muñoz (CC BY 4.0).
 
-La licencia no cubre X-Workflow, que es de Fernando Trasviña, ni las obras que cito, que son de sus autores.
+La licencia no cubre X-Workflow, que es de Fernando Trasviña, ni las obras que cito, que son de sus autores. Tampoco el logo ni las ilustraciones del sitio. Los gráficos que explican el sistema sí los puedes usar.
 
 ## Escríbeme
 

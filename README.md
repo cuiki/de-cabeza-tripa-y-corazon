@@ -129,4 +129,4 @@ node herramientas/skills.js --revisa
 
 ## Licencia
 
-El contenido es de Darío Muñoz y se comparte con [CC BY 4.0](LICENSE). El archivo `LICENSE` dice qué queda fuera.
+El contenido es de Darío Muñoz y se comparte con [CC BY 4.0](LICENSE). El logo y las ilustraciones quedan fuera, y el archivo `LICENSE` dice qué más.
