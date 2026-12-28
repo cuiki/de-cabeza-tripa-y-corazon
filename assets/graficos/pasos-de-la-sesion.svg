@@ -1,41 +1,171 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 842 352">
-<rect x="0" y="88" width="204" height="174" rx="12" class="g-lv"/>
-<rect x="236" y="0" width="368" height="350" rx="12" class="g-ld"/>
-<rect x="636" y="88" width="204" height="174" rx="12" class="g-lv"/>
-<text x="18" y="122" class="style-heading-xs g-t" text-anchor="start">Antes</text>
-<text x="256" y="34" class="style-heading-xs g-t" text-anchor="start">En la sesión</text>
-<text x="654" y="122" class="style-heading-xs g-t" text-anchor="start">Entregable</text>
-<text x="18" y="152" class="style-caption g-t" text-anchor="start">PM define el Outcome</text>
-<text x="18" y="170" class="style-caption g-m" text-anchor="start">con Liderazgo</text>
-<text x="18" y="202" class="style-caption g-t" text-anchor="start">Cada rol prepara</text>
-<text x="18" y="220" class="style-caption g-m" text-anchor="start">sus oportunidades, con</text>
-<text x="18" y="238" class="style-caption g-m" text-anchor="start">evidencia</text>
-<text x="256" y="69" class="style-heading-xs g-a" text-anchor="start">1</text>
-<text x="284" y="66" class="style-caption g-t" text-anchor="start">PM presenta el Outcome</text>
-<text x="284" y="84" class="style-caption g-m" text-anchor="start">Solo se hacen preguntas para aclararlo.</text>
-<path d="M254 102L586 102" class="g-r"/>
-<text x="256" y="131" class="style-heading-xs g-a" text-anchor="start">2</text>
-<text x="284" y="128" class="style-caption g-t" text-anchor="start">El equipo mapea oportunidades</text>
-<text x="284" y="146" class="style-caption g-m" text-anchor="start">Sin filtro inicial: se trata de abrir el espacio.</text>
-<path d="M254 164L586 164" class="g-r"/>
-<text x="256" y="193" class="style-heading-xs g-a" text-anchor="start">3</text>
-<text x="284" y="190" class="style-caption g-t" text-anchor="start">PM prioriza las oportunidades</text>
-<text x="284" y="208" class="style-caption g-m" text-anchor="start">Por su impacto en el Outcome y su evidencia.</text>
-<path d="M254 226L586 226" class="g-r"/>
-<text x="256" y="255" class="style-heading-xs g-a" text-anchor="start">4</text>
-<text x="284" y="252" class="style-caption g-t" text-anchor="start">El equipo propone soluciones</text>
-<text x="284" y="270" class="style-caption g-m" text-anchor="start">Mínimo dos por oportunidad.</text>
-<path d="M254 288L586 288" class="g-r"/>
-<text x="256" y="317" class="style-heading-xs g-a" text-anchor="start">5</text>
-<text x="284" y="314" class="style-caption g-t" text-anchor="start">PM define la bifurcación</text>
-<text x="284" y="332" class="style-caption g-m" text-anchor="start">Alta incertidumbre, a Discovery. Baja, a Delivery.</text>
-<text x="654" y="152" class="style-caption g-t" text-anchor="start">El árbol del trimestre</text>
-<text x="654" y="184" class="style-caption g-t" text-anchor="start">La lista de iniciativas</text>
-<text x="654" y="216" class="style-caption g-t" text-anchor="start">Un resumen de las</text>
-<text x="654" y="234" class="style-caption g-t" text-anchor="start">apuestas</text>
-<text x="654" y="252" class="style-caption g-m" text-anchor="start">para todo el equipo</text>
-<path d="M204 175L233 175" class="g-l"/>
-<path d="M228 170.5L233 175L228 179.5" class="g-l"/>
-<path d="M604 175L633 175" class="g-l"/>
-<path d="M628 170.5L633 175L628 179.5" class="g-l"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 598">
+<path d="M0 0H896V598H0Z" fill="#f2efe8"/>
+<path d="M31 7H865Q865 31 889 31V567Q865 567 865 591H31Q31 567 7 567V31Q31 31 31 7Z" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 13H860Q860 36 883 36V562Q860 562 860 585H36Q36 562 13 562V36Q36 36 36 13Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(181)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(203)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(225)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 7) rotate(247)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(269)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 591) rotate(271)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 591) rotate(293)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 591) rotate(315)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 591) rotate(337)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 591) rotate(359)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 591) rotate(1)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 591) rotate(23)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 591) rotate(45)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 591) rotate(67)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 591) rotate(89)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(771.074 48.9) rotate(62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(771.074 58) rotate(88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(771.074 66.4) rotate(112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(124.926 48.9) rotate(-62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(124.926 58) rotate(-88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(124.926 66.4) rotate(-112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(448 74) rotate(-1.2)">
+<text x="-6" y="6" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">Mapeo de oportunidades</text>
+<text x="-5" y="5" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">Mapeo de oportunidades</text>
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">Mapeo de oportunidades</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">Mapeo de oportunidades</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">Mapeo de oportunidades</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" aria-hidden="true">Mapeo de oportunidades</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 42px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.9" stroke-linejoin="round" paint-order="stroke">Mapeo de oportunidades</text>
+</g>
+<path d="M150.926 91.6Q448 84.1 747.074 85.8" fill="none" stroke="#cf677d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(28 120)">
+<path d="M240 34L236 38L235 105L598 102L602 98L239 101Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M240 34L601 36L602 98L239 101Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<g transform="translate(266 78) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">1</text>
+<text x="0" y="0" text-anchor="middle" fill="#cf677d" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">1</text>
+</g>
+<text x="296" y="62.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">PM presenta el Outcome</text>
+<text x="296" y="80.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Solo se hacen preguntas para aclararlo.</text>
+<path d="M420 105L420 114" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415 108L420 114L425 108" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M238 122L234 126L235 189L596 191L600 187L239 185Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M238 122L603 120L600 187L239 185Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<g transform="translate(266 164) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">2</text>
+<text x="0" y="0" text-anchor="middle" fill="#6089b8" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">2</text>
+</g>
+<text x="296" y="148.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">El equipo mapea oportunidades</text>
+<text x="296" y="166.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sin filtro inicial: se trata de abrir el espacio.</text>
+<path d="M420 191L420 200" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415 194L420 200L425 194" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M239 207L235 211L233 277L599 275L603 271L237 273Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M239 207L600 206L603 271L237 273Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<g transform="translate(266 250) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">3</text>
+<text x="0" y="0" text-anchor="middle" fill="#cf677d" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">3</text>
+</g>
+<text x="296" y="225.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">PM prioriza las oportunidades</text>
+<text x="296" y="243.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Por su impacto en el Outcome y su</text>
+<text x="296" y="261.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">evidencia.</text>
+<path d="M420 277L420 286" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415 280L420 286L425 280" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M239 292L235 296L236 361L597 362L601 358L240 357Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M239 292L602 293L601 358L240 357Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<g transform="translate(266 336) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">4</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">4</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">4</text>
+<text x="0" y="0" text-anchor="middle" fill="#6089b8" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">4</text>
+</g>
+<text x="296" y="320.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">El equipo propone soluciones</text>
+<text x="296" y="338.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Mínimo dos por oportunidad.</text>
+<path d="M420 363L420 372" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415 366L420 372L425 366" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 378L236 382L235 449L598 446L602 442L239 445Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M240 378L601 380L602 442L239 445Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<g transform="translate(266 422) rotate(0)">
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">5</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">5</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">5</text>
+<text x="0" y="0" text-anchor="middle" fill="#cf677d" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">5</text>
+</g>
+<text x="296" y="397.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">PM define la bifurcación</text>
+<text x="296" y="415.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Alta incertidumbre, a Discovery. Baja, a</text>
+<text x="296" y="433.6" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Delivery.</text>
+<text x="420" y="18" text-anchor="middle" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">En la sesión</text>
+<path d="M4 149L0 153L1 334L194 336L198 332L5 330Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M4 149L201 147L198 332L5 330Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="20" y="179" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Antes</text>
+<text x="20" y="207" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">PM define el Outcome</text>
+<text x="20" y="225" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">con Liderazgo</text>
+<text x="20" y="255" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cada rol prepara</text>
+<text x="20" y="273" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">sus oportunidades, con</text>
+<text x="20" y="291" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">evidencia</text>
+<path d="M643 148L639 152L637 336L835 334L839 330L641 332Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M643 148L836 147L839 330L641 332Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="658" y="179" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Entregable</text>
+<text x="658" y="207" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">El árbol del trimestre</text>
+<text x="658" y="237" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">La lista de iniciativas</text>
+<text x="658" y="267" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Un resumen de las</text>
+<text x="658" y="285" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">apuestas</text>
+<text x="658" y="303" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">para todo el equipo</text>
+<g transform="translate(676 351) scale(0.63)"><path fill="#d78b15" d="M11 73 41 45l-13 2 41-16-11 9 38-13L40 65l7-13zM109 114l40-28-12 15 36-16-48 34 9-13-30 21z"/>
+<path fill="#1a0101" d="M5 122q4-13 17-10 3-15 18-12 10-19 28-6l11 17-21 16q6 14-11 15l1-6q-14 13-31 3l5-5q-16 1-17-12Z"/>
+<path fill="#fffdf8" d="M8 123q0-10 17-7 0-16 17-12 4-12 17-9l9 12-19 19q9 0 3 10l-3-7q-12 16-27 9 10-4 9-13-5 9-16 5-5-1-7-7Z"/>
+<path fill="#d78b15" d="M17 122q3-7 11-3 1-9 11-10-7 5-6 14-9-4-16-1Z"/>
+<path fill="#cf677d" d="M72 81Q47 88 33 111l14-4-25 27 31-13-4 9q24-7 35-31z"/>
+<path fill="#d78b15" d="M65 92 42 105l13-3-21 23 30-16-5 9 20-16z"/>
+<path fill="#fffdf8" d="m72 92-24 22 30-15Z"/>
+<g transform="translate(111 66) rotate(-34)">
+<path fill="#1a0101" d="M1-18Q-29-50-76-31l-8 5q24-3 36 17l-11 3 2 19 13 1q-9 13-31 18l-7 1q48 17 82-12z"/>
+<path fill="#cf677d" d="M-17-20q-12-16-48-11 17 4 24 16ZM-12 21q-21 16-51 12 13-4 24-16Z"/>
+<path fill="#fffdf8" d="M-63-31q23-4 35 3-17-3-35-3Zm3 65 30-5q-18 7-30 5ZM-55-4l23-6-11 21-10 1z"/>
+<path fill="#1a0101" d="M-49-14Q-1-42 69-9L88 0Q33 39-43 17l-6-1Q-43 1-49-14Z"/>
+<path fill="#fffdf8" d="M-43-12C-8-26 37-25 78 0Q28 24-43 13q6-11 0-25Z"/>
+<path fill="#d78b15" d="M-41 10Q6 20 37 8l7-9L68 1Q19 26-42 13Z"/>
+<path fill="#1a0101" d="M39-19q14 12 1 35L81 0ZM-38-14q7 13 0 29l5 2q8-20 0-32ZM-25 6l24 3-24 2ZM-35 21q25 7 61-1-31 11-61 1Z"/>
+<path fill="#cf677d" d="M45-15Q60-10 80 0L47 12q6-14-2-27Z"/>
+<path fill="#fffdf8" d="M49-11Q60-8 72-1L51-7Z"/>
+<path fill="#1a0101" d="M5-1C6-20 36-22 35-4 35 15 4 15 5-1Z"/>
+<path fill="#d78b15" d="M8-5C14-20 32-15 32-5 27-16 15-14 8-5Z"/>
+<path fill="#fffdf8" d="M10-2C10-14 30-15 30-5 31 9 10 11 10-2Z"/>
+<path fill="#1a0101" d="M14-2C13-10 27-13 27-4 27 6 14 8 14-2Z"/>
+<path fill="#fffdf8" d="M15 0q0-8 8-7Z"/>
+<path fill="#1a0101" d="M-11-6Q-20 0-63 4l-5 5q35 2 56-6 9-4 1-9Z"/>
+<path fill="#cf677d" d="M-13-2Q-28 3-55 6q26 0 40-5z"/>
+<path fill="#1a0101" d="M-29-11Q-16-18 5-17l-13 2 5 1-26 5Z"/>
+</g>
+<path fill="#cf677d" d="M89 3q1 15 12 15-13 0-17 15 0-15-13-15Q86 18 89 3ZM137 111l38-23q6-3 7 0 1 4-45 23ZM41 43l18-17q4-3 6-1 2 3-24 18Z"/>
+<path fill="#1a0101" d="M179 50Q177 68 194 66 177 68 173 86q3-17-13-16 17-2 19-20ZM112 22l17-15q4-2 5 0 2 3-22 15ZM87 141l43-25-34 25q-12 7-9 0Z"/>
+<path fill="#d78b15" d="M187 45q8-4 8 1-1 5-8-1ZM62 16q8-6 8-1t-8 1ZM9 98q3-7 7-2t-7 2ZM103 129l13-13q6-4 7-2Z"/></g>
+<g transform="translate(42 351) scale(0.58)"><path fill="#d78b15" d="M10 81 5 59l18 8-12-30 24 15L30 8l23 24 17-21 9 66-24 28-53 8 20-21ZM128 31l35-26-6 19 28-5-48 30ZM75 120l23-14 2 20 12-15 18 27-30-5-22 11 8-17Z"/>
+<path fill="#1a0101" d="M28 136q24-11 45-13l-12 5 10 2Z"/>
+<path fill="#cf677d" d="M8 21q2-6 8 0l11 21-16-14ZM5 130q-2-5 32-12l-23 12q-8 3-9 0ZM135 11q4-8 8-6 4 2-17 17Z"/>
+<path fill="#1a0101" d="M103 97l19-22 16 11q6-2 10 1l41 29c12 9-1 31-15 27-9-3-37-29-44-34l-7-1Z"/>
+<path fill="#fffdf8" d="m111 96 9-14 14 9q-8 3-9 11ZM129 104q3-13 14-13l-8 11-4 4ZM137 108q2-11 12-14l35 24-43-6Z"/>
+<path fill="#cf677d" d="M139 109q2-9 11-13l34 23q4 11-9 17Z"/>
+<path fill="#d78b15" d="m139 109 2-6 35 25-2 8Z"/>
+<path fill="#fffdf8" d="M148 100l6 1 25 20Z"/>
+<path fill="#1a0101" d="M20 72C17 32 59 5 92 7c34 1 56 28 45 59-10 29-41 49-74 47-26-1-42-20-43-41Z"/>
+<path fill="#d78b15" d="M32 91q18 21 56 12 32-10 45-38-4 26-43 40-41 13-58-14Z"/>
+<path fill="#fffdf8" d="M25 69C25 34 68 5 101 13 69 10 32 35 25 69ZM31 72C25 51 55 17 87 17c24-1 43 14 40 35-3 25-31 46-58 47-24 1-35-12-38-27Z"/>
+<path fill="#1a0101" d="M35 62q7-33 48-40-40 16-43 51l-2-14ZM58 88q30 11 57-24l-4 10q11-9 12-23-3 31-34 40-19 6-31-3Z"/>
+<path fill="#d78b15" d="M94 17q-6 40 25 38-35 2-43 40 0-37-31-33 35-5 49-45Z"/>
+<path fill="#cf677d" d="M86 21Q81 54 114 50 79 54 71 91 77 56 42 62 77 54 86 21Z"/>
+<path fill="#fffdf8" d="M82 43q-2 10 9 10-10 0-15 13 2-11-10-9 10-3 16-14Z"/>
+<path fill="#1a0101" d="M106 25q-2 13 9 12-13 1-15 13 1-11-10-11 13-1 16-14ZM157 44q4-19 9-15 4 4-9 15ZM155 72q29-12 29-6-1 6-29 6ZM50 68q6-8 8-4 5 4-8 4ZM8 86q-5-6-1-8 5-2 6 8Z"/>
+<path fill="#cf677d" d="M176 27Q171 52 197 50q-25 5-32 28 3-22-21-21 24-4 32-30ZM99 112q1 16 17 15-18 2-22 19 0-15-17-15 16-1 22-19Z"/>
+<path fill="#d78b15" d="M182 89q3-5 6-1t-6 1ZM55 129q33-16 26-8ZM187 91q-1 4-25-5 25-1 25 5Z"/></g>
+<path d="M203 239L229 239" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M223 234L229 239L223 244" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M605 239L633 239" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M627 234L633 239L627 244" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
 </svg>

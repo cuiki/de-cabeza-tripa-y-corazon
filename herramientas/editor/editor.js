@@ -439,7 +439,7 @@
     if (!ed) return true;
     const e = ed, doc = docs[e.k], u = e.u;
     if (u.tipo === "html") return cierraHTML(e, doc);
-    if (e.el.matches(".fichas h3") && e.campo.querySelectorAll("a").length === 1) { const a = $("a", e.campo), todo = [...e.campo.childNodes], i = todo.indexOf(a); if (i >= 0) { a.prepend(...todo.slice(0, i)); a.append(...todo.slice(i + 1)); } }   // el nombre entero lleva al sitio
+    if (e.el.matches(":is(.fichas, .catalogo) h3") && e.campo.querySelectorAll("a").length === 1) { const a = $("a", e.campo), todo = [...e.campo.childNodes], i = todo.indexOf(a); if (i >= 0) { a.prepend(...todo.slice(0, i)); a.append(...todo.slice(i + 1)); } }   // el nombre entero lleva al sitio
     const md = escrito(e.campo, u);
     if (md == null) { avisa("Este texto no se puede guardar como está. Quita el formato raro o usa «Markdown»."); return false; }
     if (md === u.crudo.trim() || (e.nuevo && !md)) { restaura(); return true; }
@@ -454,7 +454,7 @@
       const mismo = !u.nuevo && !junto && otro.unidades.length === doc.unidades.length && igual && igual.a === (cel && u.vacia ? u.a + 1 : u.a) && igual.tipo === u.tipo;
       suelta();
       if (u.tipo === "h" && u.nivel === 1) avisa("Guardado. El menú lleva su propio nombre: si también cambia, pídeselo a tu agente.", true);
-      if (!mismo || (u.tipo === "h" && u.nivel < 3) || e.el.closest(".fichas")) { await repinta(); return true; }
+      if (!mismo || (u.tipo === "h" && u.nivel < 3) || e.el.closest(":is(.fichas, .catalogo)")) { await repinta(); return true; }
       docs[e.k] = otro;
       e.campo.className = e.clase;
       e.campo.innerHTML = enLinea(igual.crudo);
@@ -587,7 +587,7 @@
     const { u, k, campo: c, el } = ed, doc = docs[k];
     if (u.nuevo) { const otro = doc.unidades[u.nuevo.viene]; if (c.textContent.trim()) return; restaura(); if (otro) empieza(elemento(k, otro.n), otro, k); return; }
     const p = doc.unidades[u.n - 1];
-    if (!p || p.tipo !== u.tipo || p.pref !== u.pref || el.closest(".fichas")) return;
+    if (!p || p.tipo !== u.tipo || p.pref !== u.pref || el.closest(":is(.fichas, .catalogo)")) return;
     const seguidos = u.tipo === "p" ? (p.blq === u.blq || doc.bloques[u.blq.n - 1] === p.blq) : u.tipo === "li" && p.lista === u.lista && p.k === u.k - 1 && u.lista.items[u.k].solo;
     if (!seguidos) return;
     const md = escrito(c, u);
@@ -726,7 +726,7 @@
     const { u } = ed, html = u.tipo === "html", f = (n) => $('[data-f="' + n + '"]', formato);
     $(".ed-solo-md", formato).hidden = html;
     $(".ed-solo-bloque", formato).hidden = html || !!u.nuevo;
-    const cosa = u.tipo === "celda" ? (ed.el.closest(".fichas") ? "tarjeta" : "fila") : u.tipo === "li" ? "punto" : "";
+    const cosa = u.tipo === "celda" ? (ed.el.closest(":is(.fichas, .catalogo)") ? "tarjeta" : "fila") : u.tipo === "li" ? "punto" : "";
     f("quitar").textContent = cosa ? "Eliminar " + cosa : "Eliminar";
     f("bold").hidden = f("italic").hidden = u.tipo === "h";
     f("subir").hidden = f("bajar").hidden = f("quitar").hidden = u.tipo === "h" && u.nivel === 1;
@@ -884,7 +884,7 @@
     document.addEventListener("click", (e) => {
       if (!activo || e.button || esBarra(e.target)) return;
       if (ed && ed.campo.contains(e.target)) { if (e.target.closest("a, button")) { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); e.stopPropagation(); } return; }
-      if (e.metaKey || e.ctrlKey || e.target.closest(".filtros, .split, .contact, .tools, input")) return;
+      if (e.metaKey || e.ctrlKey || e.target.closest(".filtros, .segmentos, .cat-copiar, .split, .contact, .tools, input")) return;
       const dibujo = e.target.closest("#content .mermaid"), el = e.target.closest("#content [data-ed]");
       if (e.target.closest("#content .grafico")) return avisa("Este gráfico se dibuja aparte. Pídele el cambio a tu agente.");
       if (dibujo) {
@@ -993,7 +993,7 @@
       else if (f === "codigo") { const s = getSelection(), t = s.toString(), c = s.anchorNode && s.anchorNode.parentElement.closest("code"); if (c) c.replaceWith(...c.childNodes); else if (t) document.execCommand("insertHTML", false, '<code class="style-code">' + esc(t) + "</code>"); }
       else if (f === "enlace") abreEnlace();
       else if (f === "agregar") {
-        const m = $(".ed-menu", formato), abre = m.hidden, ficha = ed.el.closest(".fichas");
+        const m = $(".ed-menu", formato), abre = m.hidden, ficha = ed.el.closest(":is(.fichas, .catalogo)");
         cierraMenus();
         m.innerHTML = [...(bloque ? [[bloque, bloque === "punto" ? "Otro punto" : ficha ? "Otra tarjeta" : "Otra fila"]] : []), ["parrafo", "Párrafo"], ["h2", "Título de sección"], ["h3", "Subtítulo"], ["lista", "Lista"], ["cita", "Cita"]].map(([q, t], i) => '<button type="button" data-que="' + q + '">' + t + "</button>" + (bloque && !i ? "<hr>" : "")).join("");
         m.hidden = !abre;

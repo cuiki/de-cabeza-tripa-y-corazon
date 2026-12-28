@@ -109,6 +109,12 @@ Una tabla de tres columnas con la marca `<!-- herramientas -->` arriba se ve com
 - Los usos van separados con « · » y se llaman igual que los trabajos de §4.1 en [Stack de herramientas](content/disciplinas/diseno/stack-de-herramientas.md). Cada nombre distinto crea un filtro.
 - Una herramienta entra con su sitio oficial y algo reciente que muestre que gente de diseño o de producto la usa. La página dice cuándo se revisó la lista.
 
+## Catálogo de plantillas
+
+En `content/plantillas.md`, las dos tablas que van después de `<!-- catalogo -->` se ven como tarjetas. La primera lleva una plantilla por fila y dice su fase, su nombre y para qué sirve. La segunda dice de qué disciplina es cada una.
+
+Para agregar una plantilla, ponla en las dos tablas. La tarjeta enseña la hoja de verdad: se actualiza sola cuando cambia la plantilla. Lo que va después de «Por escribirse:» sale al filtrar por esa disciplina.
+
 ## Workflows de diseño
 
 En `content/craft/workflows-de-diseno.md` cada entrada lleva el nombre de la persona, qué hace, el mes y el año, un enlace a donde ella lo contó, los pasos que sigue y todas las herramientas que nombra. Van de quien trabaja por su cuenta a quien está en un equipo grande.
@@ -134,7 +140,8 @@ Marca como probado solo lo que de verdad se usó con un equipo. Si a una página
 
 - Los gráficos grandes son SVG en `assets/graficos/`. No se editan a mano: se cambian en `herramientas/graficos.py`, que explica cómo generarlos.
 - Se insertan con un texto alternativo que cuente lo que se ve: `![Qué muestra](assets/graficos/cascada.svg)`. En pantallas angostas la app pone sola la versión vertical.
-- Un color significa lo mismo en todos: borde naranja, Discovery; relleno oscuro, Delivery; punteado, descartado o fuera.
+- Son letreros pintados a mano, con dirección de rotulismo popular mexicano. Los dibujos sueltos están en `herramientas/ilustraciones/`.
+- Un color significa lo mismo en todos: azul, Discovery; ámbar, Delivery; rosa, el Outcome y las oportunidades; línea rosa punteada, lo que regresa; caja punteada, lo descartado o lo que queda fuera.
 - Los diagramas chicos van en bloques `mermaid`, sin colores ni `init`. Para destacar un nodo usa `class X acento;` o `class X firme;`.
 
 ## Antes de guardar

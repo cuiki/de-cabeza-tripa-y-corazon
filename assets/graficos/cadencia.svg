@@ -1,64 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 842 372">
-<text x="0" y="18" class="style-heading-xs g-t" text-anchor="start">Ciclo 1</text>
-<text x="0" y="42" class="style-caption g-m" text-anchor="start">Sprint · 3 semanas</text>
-<text x="205.5" y="42" class="style-caption g-m" text-anchor="start">Cooldown</text>
-<text x="0" y="74" class="style-overline g-m" text-anchor="start">Discovery</text>
-<rect x="0" y="82" width="199.5" height="48" rx="8" class="g-d"/>
-<text x="99.75" y="110.5" class="style-caption g-t" text-anchor="middle">Validar qué construir</text>
-<rect x="205.5" y="82" width="62.5" height="48" rx="8" class="g-n"/>
-<text x="236.75" y="110.5" class="style-caption g-t" text-anchor="middle">Insights</text>
-<text x="0" y="156" class="style-overline g-m" text-anchor="start">Delivery</text>
-<rect x="0" y="164" width="199.5" height="48" rx="8" class="g-v"/>
-<text x="99.75" y="192.5" class="style-caption g-tv" text-anchor="middle">Construir bien</text>
-<rect x="205.5" y="164" width="62.5" height="48" rx="8" class="g-n"/>
-<text x="236.75" y="183.5" class="style-caption g-t" text-anchor="middle">Deuda</text>
-<text x="236.75" y="201.5" class="style-caption g-t" text-anchor="middle">técnica</text>
-<text x="0" y="238" class="style-overline g-m" text-anchor="start">Todo el equipo</text>
-<rect x="0" y="246" width="199.5" height="48" rx="8" class="g-n"/>
-<text x="99.75" y="274.5" class="style-caption g-t" text-anchor="middle">Standup diario</text>
-<rect x="205.5" y="246" width="62.5" height="48" rx="8" class="g-n"/>
-<text x="236.75" y="265.5" class="style-caption g-t" text-anchor="middle">+ 2</text>
-<text x="236.75" y="283.5" class="style-caption g-t" text-anchor="middle">retros</text>
-<text x="283" y="18" class="style-heading-xs g-t" text-anchor="start">Ciclo 2</text>
-<text x="283" y="42" class="style-caption g-m" text-anchor="start">Sprint · 3 semanas</text>
-<text x="488.5" y="42" class="style-caption g-m" text-anchor="start">Cooldown</text>
-<rect x="283" y="82" width="199.5" height="48" rx="8" class="g-d"/>
-<text x="382.75" y="110.5" class="style-caption g-t" text-anchor="middle">Validar qué construir</text>
-<rect x="488.5" y="82" width="62.5" height="48" rx="8" class="g-n"/>
-<text x="519.75" y="110.5" class="style-caption g-t" text-anchor="middle">Insights</text>
-<rect x="283" y="164" width="199.5" height="48" rx="8" class="g-v"/>
-<text x="382.75" y="192.5" class="style-caption g-tv" text-anchor="middle">Construir bien</text>
-<rect x="488.5" y="164" width="62.5" height="48" rx="8" class="g-n"/>
-<text x="519.75" y="183.5" class="style-caption g-t" text-anchor="middle">Deuda</text>
-<text x="519.75" y="201.5" class="style-caption g-t" text-anchor="middle">técnica</text>
-<rect x="283" y="246" width="199.5" height="48" rx="8" class="g-n"/>
-<text x="382.75" y="274.5" class="style-caption g-t" text-anchor="middle">Standup diario</text>
-<rect x="488.5" y="246" width="62.5" height="48" rx="8" class="g-n"/>
-<text x="519.75" y="265.5" class="style-caption g-t" text-anchor="middle">+ 2</text>
-<text x="519.75" y="283.5" class="style-caption g-t" text-anchor="middle">retros</text>
-<text x="566" y="18" class="style-heading-xs g-t" text-anchor="start">Ciclo 3</text>
-<text x="566" y="42" class="style-caption g-m" text-anchor="start">Sprint · 3 semanas</text>
-<text x="771.5" y="42" class="style-caption g-m" text-anchor="start">Cooldown</text>
-<rect x="566" y="82" width="199.5" height="48" rx="8" class="g-d"/>
-<text x="665.75" y="110.5" class="style-caption g-t" text-anchor="middle">Validar qué construir</text>
-<rect x="771.5" y="82" width="62.5" height="48" rx="8" class="g-n"/>
-<text x="802.75" y="110.5" class="style-caption g-t" text-anchor="middle">Insights</text>
-<rect x="566" y="164" width="199.5" height="48" rx="8" class="g-v"/>
-<text x="665.75" y="192.5" class="style-caption g-tv" text-anchor="middle">Construir bien</text>
-<rect x="771.5" y="164" width="62.5" height="48" rx="8" class="g-n"/>
-<text x="802.75" y="183.5" class="style-caption g-t" text-anchor="middle">Deuda</text>
-<text x="802.75" y="201.5" class="style-caption g-t" text-anchor="middle">técnica</text>
-<rect x="566" y="246" width="199.5" height="48" rx="8" class="g-n"/>
-<text x="665.75" y="274.5" class="style-caption g-t" text-anchor="middle">Standup diario</text>
-<rect x="771.5" y="246" width="62.5" height="48" rx="8" class="g-n"/>
-<text x="802.75" y="265.5" class="style-caption g-t" text-anchor="middle">+ 2</text>
-<text x="802.75" y="283.5" class="style-caption g-t" text-anchor="middle">retros</text>
-<path d="M519.5 328L519.5 302" class="g-l"/>
-<path d="M515 307L519.5 302L524 307" class="g-l"/>
-<text x="550.5" y="346" class="style-caption g-t" text-anchor="end">Opportunity Mapping</text>
-<text x="550.5" y="364" class="style-caption g-m" text-anchor="end">del siguiente trimestre</text>
-<path d="M578 328L578 302" class="g-l"/>
-<path d="M573.5 307L578 302L582.5 307" class="g-l"/>
-<text x="566" y="346" class="style-caption g-t" text-anchor="start">Checkpoint</text>
-<text x="566" y="364" class="style-caption g-m" text-anchor="start">¿Las apuestas siguen siendo válidas?</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 536">
+<path d="M0 0H896V536H0Z" fill="#f2efe8"/>
+<path d="M31 7H865Q865 31 889 31V505Q865 505 865 529H31Q31 505 7 505V31Q31 31 31 7Z" fill="none" stroke="#1a0101" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36 13H860Q860 36 883 36V500Q860 500 860 523H36Q36 500 13 500V36Q36 36 36 13Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(181)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 7) rotate(203)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(225)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 7) rotate(247)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 7) rotate(269)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 529) rotate(271)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(889 529) rotate(293)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 529) rotate(315)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(889 529) rotate(337)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(889 529) rotate(359)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 529) rotate(1)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 529) rotate(23)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 529) rotate(45)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 529) rotate(67)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 529) rotate(89)" d="M0 0C3.6 -7.7 3.2 -17.7 0 -22.1C-3.2 -17.7 -3.6 -7.7 0 0Z" fill="#6089b8"/>
+<path transform="translate(754.761 48.9) rotate(62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(754.761 58) rotate(88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(754.761 66.4) rotate(112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(141.239 48.9) rotate(-62)" d="M0 0C4.2 -9.1 3.8 -20.8 0 -26.0C-3.8 -20.8 -4.2 -9.1 0 0Z" fill="#6089b8"/>
+<path transform="translate(141.239 58) rotate(-88)" d="M0 0C4.2 -7.0 3.8 -16.0 0 -20.0C-3.8 -16.0 -4.2 -7.0 0 0Z" fill="#d78b15"/>
+<path transform="translate(141.239 66.4) rotate(-112)" d="M0 0C4.2 -4.9 3.8 -11.2 0 -14.0C-3.8 -11.2 -4.2 -4.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(448 74) rotate(-1.2)">
+<text x="-6" y="6" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Ciclos del trimestre</text>
+<text x="-5" y="5" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Ciclos del trimestre</text>
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Ciclos del trimestre</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Ciclos del trimestre</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Ciclos del trimestre</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true">Ciclos del trimestre</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 46px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke">Ciclos del trimestre</text>
+</g>
+<path d="M167.239 93.3Q448 85.0 730.761 86.9" fill="none" stroke="#cf677d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(28 120)">
+<text x="0" y="18" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Ciclo 1</text>
+<path transform="translate(6 39) scale(1)" d="M3 -11L-7 2L-1 1L-4 11L7 -3L1 -2Z" fill="#d78b15" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="18" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sprint · 3 semanas</text>
+<text x="188" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cooldown</text>
+<text x="0" y="75" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Discovery</text>
+<path d="M6 84L2 88L1 137L172 134L176 130L5 133Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M6 84L175 86L176 130L5 133Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="90" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Validar qué construir</text>
+<path d="M190 86L186 90L187 135L262 137L266 133L191 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M190 86L269 84L266 133L191 131Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="229" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Insights</text>
+<text x="0" y="161" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Delivery</text>
+<path d="M5 171L1 175L-1 223L173 221L177 217L3 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M5 171L174 170L177 217L3 219Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="90" y="198.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Construir bien</text>
+<path d="M191 170L187 174L188 221L263 222L267 218L192 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M191 170L268 171L267 218L192 217Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="229" y="189.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deuda</text>
+<text x="229" y="207.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">técnica</text>
+<text x="0" y="247" text-anchor="start" fill="#574640" style="font:400 12.5px Bungee,sans-serif;letter-spacing:0.01em">Todo el equipo</text>
+<path d="M6 256L2 260L1 309L172 306L176 302L5 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M6 256L175 258L176 302L5 305Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="90" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Standup diario</text>
+<path d="M190 258L186 262L187 307L262 309L266 305L191 303Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M190 258L269 256L266 305L191 303Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="229" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">+ 2 retros</text>
+<text x="286" y="18" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Ciclo 2</text>
+<path transform="translate(292 39) scale(1)" d="M3 -11L-7 2L-1 1L-4 11L7 -3L1 -2Z" fill="#d78b15" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="304" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sprint · 3 semanas</text>
+<text x="474" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cooldown</text>
+<path d="M291 85L287 89L285 137L459 135L463 131L289 133Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M291 85L460 84L463 131L289 133Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="376" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Validar qué construir</text>
+<path d="M477 84L473 88L474 135L549 136L553 132L478 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M477 84L554 85L553 132L478 131Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="515" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Insights</text>
+<path d="M292 170L288 174L287 223L458 220L462 216L291 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M292 170L461 172L462 216L291 219Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="376" y="198.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Construir bien</text>
+<path d="M476 172L472 176L473 221L548 223L552 219L477 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M476 172L555 170L552 219L477 217Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="515" y="189.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deuda</text>
+<text x="515" y="207.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">técnica</text>
+<path d="M291 257L287 261L285 309L459 307L463 303L289 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M291 257L460 256L463 303L289 305Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="376" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Standup diario</text>
+<path d="M477 256L473 260L474 307L549 308L553 304L478 303Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M477 256L554 257L553 304L478 303Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="515" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">+ 2 retros</text>
+<text x="572" y="18" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Ciclo 3</text>
+<path transform="translate(578 39) scale(1)" d="M3 -11L-7 2L-1 1L-4 11L7 -3L1 -2Z" fill="#d78b15" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="590" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Sprint · 3 semanas</text>
+<text x="760" y="44" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cooldown</text>
+<path d="M578 84L574 88L573 137L744 134L748 130L577 133Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M578 84L747 86L748 130L577 133Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="662" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Validar qué construir</text>
+<path d="M762 86L758 90L759 135L834 137L838 133L763 131Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M762 86L841 84L838 133L763 131Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="801" y="112.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Insights</text>
+<path d="M577 171L573 175L571 223L745 221L749 217L575 219Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M577 171L746 170L749 217L575 219Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="662" y="198.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Construir bien</text>
+<path d="M763 170L759 174L760 221L835 222L839 218L764 217Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M763 170L840 171L839 218L764 217Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="801" y="189.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Deuda</text>
+<text x="801" y="207.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">técnica</text>
+<path d="M578 256L574 260L573 309L744 306L748 302L577 305Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M578 256L747 258L748 302L577 305Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="662" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Standup diario</text>
+<path d="M762 258L758 262L759 307L834 309L838 305L763 303Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M762 258L841 256L838 305L763 303Z" fill="#fffdf8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="801" y="284.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">+ 2 retros</text>
+<path d="M277 4L277 310" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<path d="M563 4L563 310" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<path d="M515 342L515 318" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M510 324L515 318L520 324" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="553" y="362" text-anchor="end" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Opportunity Mapping</text>
+<text x="553" y="380" text-anchor="end" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">del siguiente trimestre</text>
+<path d="M588 342L588 318" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M583 324L588 318L593 324" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="576" y="362" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Checkpoint</text>
+<text x="576" y="380" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">¿Las apuestas siguen siendo válidas?</text>
+<path transform="translate(794 11) scale(1)" d="M0 0L0.0 -9.0M-2.6 -6.0L0.0 -4.0L2.6 -6.0M0 0L7.8 -4.5M3.9 -5.3L3.5 -2.0L6.5 -0.7M0 0L7.8 4.5M6.5 0.7L3.5 2.0L3.9 5.3M0 0L0.0 9.0M2.6 6.0L0.0 4.0L-2.6 6.0M0 0L-7.8 4.5M-3.9 5.3L-3.5 2.0L-6.5 0.7M0 0L-7.8 -4.5M-6.5 -0.7L-3.5 -2.0L-3.9 -5.3" fill="none" stroke="#2f5a8c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(222 11) scale(1)" d="M0 0L0.0 -9.0M-2.6 -6.0L0.0 -4.0L2.6 -6.0M0 0L7.8 -4.5M3.9 -5.3L3.5 -2.0L6.5 -0.7M0 0L7.8 4.5M6.5 0.7L3.5 2.0L3.9 5.3M0 0L0.0 9.0M2.6 6.0L0.0 4.0L-2.6 6.0M0 0L-7.8 4.5M-3.9 5.3L-3.5 2.0L-6.5 0.7M0 0L-7.8 -4.5M-6.5 -0.7L-3.5 -2.0L-3.9 -5.3" fill="none" stroke="#2f5a8c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(508 11) scale(1)" d="M0 0L0.0 -9.0M-2.6 -6.0L0.0 -4.0L2.6 -6.0M0 0L7.8 -4.5M3.9 -5.3L3.5 -2.0L6.5 -0.7M0 0L7.8 4.5M6.5 0.7L3.5 2.0L3.9 5.3M0 0L0.0 9.0M2.6 6.0L0.0 4.0L-2.6 6.0M0 0L-7.8 4.5M-3.9 5.3L-3.5 2.0L-6.5 0.7M0 0L-7.8 -4.5M-6.5 -0.7L-3.5 -2.0L-3.9 -5.3" fill="none" stroke="#2f5a8c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
 </svg>

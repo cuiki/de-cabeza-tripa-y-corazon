@@ -89,6 +89,10 @@
     const link = row.appendChild(el("a", "nav-link style-body-s", '<span class="label">' + esc(node.navLabel || node.title) + "</span>"));
     link.href = "#/" + node.id;
     link.dataset.id = node.id;
+    link.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") fullLabel(link); });
+    link.addEventListener("pointerleave", () => fullLabel());
+    link.addEventListener("focus", () => { if (link.matches(":focus-visible")) fullLabel(link); });
+    link.addEventListener("blur", () => fullLabel());
     NODES[node.id] = { row, link };
     if (!node.children) return item;
 
@@ -108,7 +112,25 @@
     return item;
   }
 
+  /* Un nombre que no cabe se corta con «…». Al pasar o al llegar con el teclado, se completa ahí
+     mismo: la fila crece sobre la página, sin moverse ni esperar. */
+  let tip;
+  function fullLabel(link) {
+    tip?.remove();
+    tip = null;
+    const label = link && link.querySelector(".label");
+    if (!label || label.scrollWidth <= label.clientWidth) return;
+    const row = link.closest(".nav-row"), r = row.getBoundingClientRect(), at = label.getBoundingClientRect(), css = getComputedStyle(label);
+    tip = document.body.appendChild(el("div", "nav-tip" + (row.classList.contains("active") ? " active" : ""), esc(label.textContent)));
+    tip.setAttribute("aria-hidden", "true");                       // el enlace ya dice su nombre completo
+    Object.assign(tip.style, { left: r.left + "px", top: r.top + "px", height: r.height + "px", paddingLeft: at.left - r.left + "px", minWidth: r.width + "px", font: css.font, letterSpacing: css.letterSpacing });
+    tip.style.clipPath = "inset(0 calc(100% - " + r.width + "px) 0 0)";
+    void tip.offsetHeight;
+    tip.style.clipPath = "";
+  }
+
   function markActive(id) {
+    fullLabel();
     Object.values(NODES).forEach(({ row, link }) => { row.classList.remove("active"); link.removeAttribute("aria-current"); });
     const on = NODES[id];
     if (!on) return;
@@ -265,6 +287,136 @@
       choose("");
       table.replaceWith(box);
     });
+  }
+  /* ---- Catálogo de plantillas: las dos tablas que van después de <!-- catalogo --> se ven como
+     tarjetas. La primera es Fase | Plantilla | Para qué; la segunda, Disciplina | Plantillas.
+     Cada tarjeta enseña la hoja de verdad, así que cambia cuando cambia la plantilla. ---- */
+  const VIEW = { mode: "fase", pick: "" };                          // lo que se escogió sigue ahí al volver de una plantilla
+  function placeCatalog(body) {
+    const mark = [...body.childNodes].find((n) => n.nodeType === 8 && n.data.trim() === "catalogo");
+    const tables = mark ? [...body.querySelectorAll(":scope > table")].filter((t) => mark.compareDocumentPosition(t) & 4).slice(0, 2) : [];
+    if (tables.length < 2) return;
+    const box = el("div", "catalogo"), bar = box.appendChild(el("div", "cat-barra"));
+    const seg = bar.appendChild(el("div", "segmentos")), chips = bar.appendChild(el("div", "filtros"));
+    box.insertBefore(el("h2", "solo-lector", "Catálogo"), bar);
+    const count = box.appendChild(el("p", "cuenta style-body-s"));
+    const list = box.appendChild(el("ul")), note = box.appendChild(el("div", "cat-nota"));
+    count.setAttribute("role", "status");
+    [seg, chips].forEach((x, i) => { x.setAttribute("role", "group"); x.setAttribute("aria-label", ["Ordenar por", "Mostrar"][i]); });
+
+    // disciplina: su nombre, sus plantillas y lo que falta por escribir
+    const crafts = [...tables[1].tBodies[0].rows].map(({ cells: [name, all] }) => ({
+      name: name.textContent.split(" (")[0].trim(), ids: [...all.querySelectorAll("a")].map((a) => a.hash.slice(2)),
+      falta: (/Por escribirse: (.+)$/.exec(all.textContent.trim()) || [])[1],
+    }));
+    const craftOf = (id) => (crafts.find((c) => c.ids.includes(id)) || { name: "" }).name;
+    const wall = (craft) => ({ "Research": "azul", "Todo el equipo": "ambar" })[craft] || "rosa";     // la pieza del marco de donde sale
+
+    const PHASES = ["D1", "D2", "D3", "D4", "D5"], names = {};
+    const cards = [...tables[0].tBodies[0].rows].map((row, n) => {
+      const [phase, name, what] = row.cells, id = name.querySelector("a").hash.slice(2), craft = craftOf(id);
+      const text = phase.textContent.trim(), [from, to] = text.match(/D\d/g) || [];
+      const full = /^D\d · .+$/.exec(text);
+      if (full) names[from] = text;
+      const phases = text === "Todas" ? PHASES : !from ? [text] : / a /.test(text) ? PHASES.slice(PHASES.indexOf(from), PHASES.indexOf(to) + 1) : [from, to].filter(Boolean);
+      const li = list.appendChild(el("li", "de-" + wall(craft)));
+      const pared = li.appendChild(el("div", "muro", '<div class="hoja" aria-hidden="true"><div class="hoja-in md"></div></div>'));
+      const tag = carry(phase, el("p", "cat-tag style-body-s", esc({ Todas: "Todas las fases", Cualquiera: "Cualquier fase" }[text] || text)));
+      li.append(tag, carry(name, el("h3", null, name.innerHTML)), carry(what, el("p", "cat-para style-body-s", what.innerHTML)));
+      pared.firstElementChild.inert = true;
+      return { li, id, n, phases, craft, tag, tagText: tag.textContent, pared, order: crafts.findIndex((c) => c.name === craft) * 100 + n };
+    });
+
+    const groups = () => VIEW.mode === "fase"
+      ? [...new Set(cards.flatMap((c) => c.phases))].sort((a, b) => rank(a) - rank(b)).map((p) => ({ name: p === "Cualquiera" ? "Cualquier fase" : names[p] || p, test: (c) => c.phases.includes(p), key: p }))
+      : crafts.map((c) => ({ name: c.name, test: (x) => x.craft === c.name, key: c.name, falta: c.falta }));
+    const first = {}; cards.forEach((c) => c.phases.forEach((p) => first[p] ??= PHASES.includes(p) ? 10 + PHASES.indexOf(p) : c.n < 2 ? c.n : 20 + c.n));
+    const rank = (p) => first[p];
+
+    const show = (animate) => {
+      const all = groups(), g = all.find((x) => x.key === VIEW.pick), was = new Map();
+      if (!g) VIEW.pick = "";
+      if (animate && !calm.matches) cards.forEach((c) => { if (!c.li.hidden) was.set(c, c.li.getBoundingClientRect()); });
+      [...cards].sort((a, b) => VIEW.mode === "fase" ? a.n - b.n : a.order - b.order).forEach((c) => {
+        c.li.hidden = !!g && !g.test(c);
+        c.tag.textContent = VIEW.mode === "fase" ? c.tagText : c.craft;
+        list.appendChild(c.li);
+      });
+      [...seg.children].forEach((b) => b.setAttribute("aria-pressed", b.dataset.modo === VIEW.mode));
+      [...chips.children].forEach((b) => b.setAttribute("aria-pressed", b.dataset.uso === VIEW.pick));
+      const n = cards.filter((c) => !c.li.hidden).length;
+      count.textContent = n + (n === 1 ? " plantilla" : " plantillas");
+      count.hidden = !n;
+      note.innerHTML = g && g.falta ? '<p class="style-body-m-semibold">Por escribirse: ' + esc(g.falta) + '</p><p class="style-body-m">Si este es tu oficio y quieres escribirla, búscame.</p>' + contact("Quiero contribuir: plantillas de " + g.name) : "";
+      if (!was.size && !animate) return;
+      cards.forEach((c) => {                                       // cada tarjeta viaja de donde estaba a donde queda
+        if (c.li.hidden || calm.matches) return;
+        const a = was.get(c), b = c.li.getBoundingClientRect();
+        if (b.top > innerHeight * 1.5 || b.bottom < 0) return;
+        const from = a && Math.abs(a.top - b.top) < innerHeight * 1.5 ? { transform: "translate(" + (a.left - b.left) + "px," + (a.top - b.top) + "px)" } : { opacity: 0, transform: "scale(.97)" };
+        c.li.getAnimations().forEach((x) => x.cancel());
+        c.li.animate([from, { opacity: 1, transform: "none" }], { duration: 400, easing: "cubic-bezier(.22, 1, .36, 1)" });
+      });
+    };
+    const fill = () => {
+      chips.innerHTML = "";
+      [{ name: "Todas", key: "", test: () => true }, ...groups()].forEach((g) => {
+        const b = chips.appendChild(el("button", "style-body-s-semibold", esc(g.name) + " <span>" + cards.filter(g.test).length + "</span>"));
+        b.type = "button";
+        b.dataset.uso = g.key;
+        b.addEventListener("click", () => { VIEW.pick = g.key; show(true); up(); });
+      });
+    };
+    const up = () => { const y = box.getBoundingClientRect().top; if (y < 0) scrollBy(0, y - $(".topbar").offsetHeight); };   // con la barra fija arriba, el filtro enseña desde la primera
+    [["fase", "Por fase"], ["disciplina", "Por disciplina"]].forEach(([mode, name]) => {
+      const b = seg.appendChild(el("button", "style-body-s-semibold", name));
+      b.type = "button";
+      b.dataset.modo = mode;
+      b.addEventListener("click", () => { if (VIEW.mode === mode) return; VIEW.mode = mode; VIEW.pick = ""; fill(); show(true); up(); });
+    });
+    fill();
+    show(false);
+
+    // la hoja se dibuja al acercarse; es la plantilla de verdad, en chico
+    const size = window.ResizeObserver && new ResizeObserver((l) => l.forEach((x) => x.target.style.setProperty("--s", x.contentRect.width / 560)));
+    const draw = async (c) => {
+      const sheet = c.pared.querySelector(".hoja"), page = sheet.firstElementChild;
+      size?.observe(sheet);
+      try {
+        const res = await fetch("content/" + c.id + ".md"), md = await res.text(), tpl = templateOf(md);
+        if (!res.ok) throw res.status;
+        const art = !tpl && /\((assets\/graficos\/[^)]+)\)/.exec(md);
+        if (art) { page.innerHTML = await getGraphic(art[1]); page.classList.add("con-grafico"); }
+        else {
+          page.innerHTML = renderMarkdown(tpl ? tpl.rich ? tpl.text.replace(/^# .+\n+/, "") : tpl.text : md);
+          [...page.children].slice(16).forEach((n) => n.remove());
+          page.prepend(el("p", "hoja-titulo", esc(BY_ID[c.id].title)));
+          applyType(page, c.id);
+          postProcess(page);
+          page.querySelectorAll("[tabindex], [id]").forEach((n) => { n.removeAttribute("tabindex"); n.removeAttribute("id"); });
+        }
+        if (tpl) {
+          const b = c.pared.appendChild(el("button", "cat-copiar", iconSwap("ph-copy", "ph-check")));
+          b.type = "button";
+          b.title = "Copiar plantilla";
+          b.setAttribute("aria-label", "Copiar plantilla: " + BY_ID[c.id].title);
+          let back;
+          b.addEventListener("click", async () => {
+            clearTimeout(back);
+            try { await copyTemplate(tpl); b.firstElementChild.dataset.state = "b"; b.title = "Copiada. Pégala en tu documento"; count.hidden = false; count.textContent = BY_ID[c.id].title + ": copiada. Pégala en tu documento"; }
+            catch (e) { count.textContent = "Tu navegador no dejó copiar"; }
+            back = setTimeout(() => { b.firstElementChild.dataset.state = "a"; b.title = "Copiar plantilla"; show(false); }, 3500);
+          });
+        }
+      } catch (e) { page.innerHTML = '<p class="hoja-titulo">' + esc(BY_ID[c.id].title) + "</p>"; }
+      sheet.classList.add("lista");
+    };
+    const near = new IntersectionObserver((l) => l.forEach((x) => { if (x.isIntersecting) { near.unobserve(x.target); draw(cards.find((c) => c.li === x.target)); } }), { rootMargin: "500px" });
+    cards.forEach((c) => near.observe(c.li));
+
+    const last = tables[1];
+    for (let n = mark; n;) { const next = n.nextSibling, end = n === last; if (n !== mark) n.remove(); if (end) break; n = next; }
+    mark.after(box);
   }
   const carry = (from, to) => { Object.assign(to.dataset, from.dataset); return to; };   // lo que venga anotado en la celda pasa a la ficha
 
@@ -478,6 +630,7 @@
     page.insertAdjacentHTML("beforeend", (MENU[id] ? buildPageNav(id) : "") + footer(node));
     if (id.startsWith("plantillas/")) wrapTemplate(body);
     placeCards(body);
+    placeCatalog(body);
     applyType(body, id);
     cartel(body, id);
     placeTools(body, node, md);
@@ -560,7 +713,7 @@
     root.addEventListener("focusin", (e) => { const n = e.target.closest(".por-ver"); if (n) show(n); });
   }
   const LAND = "section:not(.e-hero) :is(h2, .l-head > p, .l-two > p, .l-pains > li, .pared, .l-ways > li, .lane, .l-lanes li > :not(.lane), .platillos > li, .l-roles > li, .l-tabs, .l-sheet, .l-skills > li, .l-names > div, .l-team, .l-quotes > *, .l-faq > div, .l-pair > div, .l-more, .l-acts)";
-  const PAGE = ".md > :is(h2, h3, p, ul, ol, blockquote, .table-wrap, .grafico, .mermaid, .sheet, pre), .fichas li, .page-nav a";
+  const PAGE = ".md > :is(h2, h3, p, ul, ol, blockquote, .table-wrap, .grafico, .mermaid, .sheet, pre), .fichas li, .catalogo > ul > li, .page-nav a";
 
   /* ---- Pie del sitio, igual en todas las páginas ---- */
   function buildFooter() {

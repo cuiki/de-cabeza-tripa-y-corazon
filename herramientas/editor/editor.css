@@ -44,7 +44,7 @@
 .ed-campo { outline: 2px solid #3b7cff !important; outline-offset: 6px; border-radius: 3px; cursor: text; caret-color: #3b7cff; }
 .ed-campo:empty::before, .ed-campo:has(> br:only-child)::before { content: "Escribe aquí"; opacity: .45; }
 .ed-activo td[data-ed]:empty { min-width: 6rem; height: 3rem; }
-.ed-activo .fichas h3 a::after { display: none; }                 /* en la ficha se toca el texto, no el enlace */
+.ed-activo :is(.fichas, .catalogo) h3 a::after { display: none; }                 /* en la ficha se toca el texto, no el enlace */
 .ed-linea { display: inline-block; vertical-align: top; max-width: 100%; }
 .app .sitefoot { padding-bottom: 112px; }                        /* que la barra no tape el pie */
 @media print { .ed { display: none !important; } }

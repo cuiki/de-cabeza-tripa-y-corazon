@@ -1,48 +1,166 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 352 819">
-<text x="0" y="30" class="style-heading-xs g-t" text-anchor="start">North Star Metric</text>
-<text x="0" y="51" class="style-caption g-m" text-anchor="start">Es contexto, no un nivel del árbol. Mide a toda la</text>
-<text x="0" y="69" class="style-caption g-m" text-anchor="start">compañía y confirma tarde.</text>
-<path d="M0 167L350 167" class="g-r"/>
-<text x="0" y="197" class="style-heading-xs g-t" text-anchor="start">Outcome</text>
-<text x="0" y="218" class="style-caption g-m" text-anchor="start">Cambio de comportamiento que Producto se</text>
-<text x="0" y="236" class="style-caption g-m" text-anchor="start">compromete a mover. Uno por trimestre.</text>
-<path d="M0 334L350 334" class="g-r"/>
-<text x="0" y="364" class="style-heading-xs g-t" text-anchor="start">Oportunidades</text>
-<text x="0" y="385" class="style-caption g-m" text-anchor="start">Problemas del usuario que, si se resuelven, mueven el</text>
-<text x="0" y="403" class="style-caption g-m" text-anchor="start">Outcome.</text>
-<path d="M0 501L350 501" class="g-r"/>
-<text x="0" y="531" class="style-heading-xs g-t" text-anchor="start">Soluciones</text>
-<text x="0" y="552" class="style-caption g-m" text-anchor="start">Mínimo dos por oportunidad. Con borde naranja van a</text>
-<text x="0" y="570" class="style-caption g-m" text-anchor="start">Discovery; en oscuro, a Delivery.</text>
-<path d="M0 668L350 668" class="g-r"/>
-<text x="0" y="698" class="style-heading-xs g-t" text-anchor="start">Experimentos</text>
-<text x="0" y="719" class="style-caption g-m" text-anchor="start">La prueba más chica que valida una solución de</text>
-<text x="0" y="737" class="style-caption g-m" text-anchor="start">Discovery. Uno a la vez.</text>
-<rect x="105" y="95" width="140" height="54" rx="8" class="g-n"/>
-<text x="175" y="117.5" class="style-caption g-t" text-anchor="middle">Cuentas activas</text>
-<text x="175" y="135.5" class="style-caption g-m" text-anchor="middle">indicador rezagado</text>
-<rect x="105" y="262" width="140" height="54" rx="8" class="g-n"/>
-<text x="175" y="284.5" class="style-caption g-t" text-anchor="middle">Outcome</text>
-<text x="175" y="302.5" class="style-caption g-m" text-anchor="middle">indicador adelantado</text>
-<rect x="10" y="429" width="152" height="54" rx="8" class="g-n"/>
-<text x="86" y="451.5" class="style-caption g-t" text-anchor="middle">Oportunidad 1</text>
-<text x="86" y="469.5" class="style-caption g-m" text-anchor="middle">+ hipótesis causal</text>
-<rect x="188" y="429" width="152" height="54" rx="8" class="g-n"/>
-<text x="264" y="451.5" class="style-caption g-t" text-anchor="middle">Oportunidad 2</text>
-<text x="264" y="469.5" class="style-caption g-m" text-anchor="middle">+ hipótesis causal</text>
-<rect x="2" y="596" width="82" height="54" rx="8" class="g-d"/>
-<text x="43" y="618.5" class="style-caption g-t" text-anchor="middle">Solución A</text>
-<text x="43" y="636.5" class="style-caption g-m" text-anchor="middle">a probar</text>
-<rect x="90" y="596" width="82" height="54" rx="8" class="g-x"/>
-<text x="131" y="618.5" class="style-caption g-m" text-anchor="middle">Solución B</text>
-<text x="131" y="636.5" class="style-caption g-m" text-anchor="middle">no elegida</text>
-<rect x="178" y="596" width="82" height="54" rx="8" class="g-v"/>
-<text x="219" y="618.5" class="style-caption g-tv" text-anchor="middle">Solución C</text>
-<text x="219" y="636.5" class="style-caption g-mv" text-anchor="middle">a construir</text>
-<rect x="266" y="596" width="82" height="54" rx="8" class="g-x"/>
-<text x="307" y="618.5" class="style-caption g-m" text-anchor="middle">Solución D</text>
-<text x="307" y="636.5" class="style-caption g-m" text-anchor="middle">no elegida</text>
-<rect x="0" y="763" width="120" height="54" rx="8" class="g-d"/>
-<text x="60" y="785.5" class="style-caption g-t" text-anchor="middle">Experimento 1</text>
-<text x="60" y="803.5" class="style-caption g-m" text-anchor="middle">hipótesis y meta</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 1142">
+<path d="M0 0H390V1142H0Z" fill="#f2efe8"/>
+<path d="M24 7H366Q366 24 383 24V1118Q366 1118 366 1135H24Q24 1118 7 1118V24Q24 24 24 7Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 12H362Q362 28 378 28V1114Q362 1114 362 1130H28Q28 1114 12 1114V28Q28 28 28 12Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(181)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(203)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(225)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 7) rotate(247)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(269)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 1135) rotate(271)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 1135) rotate(293)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 1135) rotate(315)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 1135) rotate(337)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 1135) rotate(359)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 1135) rotate(1)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 1135) rotate(23)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 1135) rotate(45)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 1135) rotate(67)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 1135) rotate(89)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<g transform="translate(195 62) rotate(-1.2)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Árbol de</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Árbol de</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Árbol de</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Árbol de</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">Árbol de</text>
+</g>
+<g transform="translate(195 95.6) rotate(-1.2)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">oportunidades</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">oportunidades</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">oportunidades</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">oportunidades</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">oportunidades</text>
+</g>
+<path d="M65.6238 108.2Q195 102.8 326.376 104.0" fill="none" stroke="#cf677d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(20 133.6)">
+<g transform="translate(8 10) scale(0.3333)"><path fill="#d78b15" d="M17 53C18 31 39 17 58 18C39 22 25 33 17 53ZM31 97C53 112 91 103 102 71C104 98 59 122 31 97Z"/>
+<path fill="#1a0101" d="M16 62C15 38 32 16 60 16C84 15 104 34 104 59C104 82 86 103 60 103C34 104 17 85 16 62Z"/>
+<path fill="#fffdf8" d="M22 61C21 38 37 21 60 21C82 20 101 38 99 61C98 82 82 97 61 97C39 98 23 81 22 61Z"/>
+<path fill="#1a0101" d="M25 62Q25 33 52 26Q29 35 25 62ZM95 58Q96 85 70 92Q92 82 95 58ZM37 82L42 82L43 87ZM79 33L84 34L83 40Z"/>
+<path fill="#cf677d" d="M25 25Q6 15 10 10Q15 6 25 25ZM20 31Q3 29 5 24Q6 21 20 31ZM31 20Q20 7 25 6Q29 4 31 20ZM96 95Q115 103 111 109Q107 113 96 95ZM102 88Q117 90 116 94Q114 98 102 88ZM89 100Q99 113 94 115Q90 117 89 100Z"/>
+<g transform="rotate(13 60 60)">
+<path fill="#d78b15" d="M63 6L73 43L98 27L82 52L118 63L81 74L96 98L71 82L62 117L52 81L28 95L42 73L7 62L43 52L26 26L52 42Z"/>
+<path fill="#1a0101" d="M60 2L70 39L96 24L81 50L116 60L80 71L95 95L70 81L60 116L49 80L25 95L40 71L3 60L39 50L24 24L50 39Z"/>
+<path fill="#d78b15" d="M33 32L53 45L48 49ZM87 33L75 52L71 47ZM86 86L66 74L73 71ZM34 86L46 66L49 73Z"/>
+<path fill="#fffdf8" d="M60 9L71 48L108 60L71 71L60 109L48 71L11 60L48 49Z"/>
+<path fill="#1a0101" d="M60 13L60 59L50 50ZM60 60L104 60L70 69ZM60 60L60 105L50 70ZM16 60L59 60L48 52Z"/>
+<path fill="#cf677d" d="M60 11L69 51L60 60ZM60 106L60 60L69 70Z"/>
+<path fill="#d78b15" d="M19 61L60 60L51 69ZM60 60L70 51L102 60Z"/>
+<path fill="#1a0101" d="M52 59C52 49 69 48 69 60C69 72 51 71 52 59Z"/>
+<path fill="#fffdf8" d="M56 59C56 54 64 53 64 60C64 65 55 66 56 59Z"/>
+</g></g>
+<text x="62" y="36" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">North Star Metric</text>
+<text x="0" y="70" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Es contexto, no un nivel del árbol. Mide a toda la</text>
+<text x="0" y="88" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">compañía y confirma tarde.</text>
+<path d="M0 188L350 188" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<g transform="translate(8 198) scale(0.3333)"><path fill="#1a0101" d="M4 113Q44 105 102 106L85 109L101 110Q39 115 4 113Z"/>
+<path fill="#d78b15" d="M34 109C4 96 4 39 46 25C90 11 105 68 84 94C71 110 54 116 34 109Z"/>
+<path fill="#1a0101" d="M8 72C7 42 28 18 54 19C88 19 102 52 89 83C77 111 46 117 26 104C15 97 9 86 8 72Z"/>
+<path fill="#fffdf8" d="M19 71C18 46 36 24 58 24C83 24 95 55 84 81C72 110 23 117 19 71ZM12 63Q14 36 41 25Q20 36 12 63ZM14 69Q14 87 28 99Q19 86 14 69Z"/>
+<path fill="#cf677d" d="M22 72C22 50 36 28 57 28C78 28 92 52 80 79C68 106 25 111 22 72Z"/>
+<path fill="#fffdf8" d="M31 71C30 53 42 38 57 38C73 38 81 56 73 75C65 94 33 100 31 71Z"/>
+<path fill="#1a0101" d="M36 70Q34 50 51 43Q38 52 36 70ZM49 88Q64 88 69 75Q60 87 49 88Z"/>
+<path fill="#cf677d" d="M40 69C39 57 46 48 56 48C74 48 69 80 52 81Q40 81 40 69Z"/>
+<path fill="#d78b15" d="M48 67C48 56 63 54 60 66C58 75 48 76 48 67Z"/>
+<path fill="#1a0101" d="M50 70L58 49L62 55L88 29L89 17L101 5L101 16L108 10L112 14L106 20L116 21L102 33L92 33L67 59L73 62Z" stroke="#fffdf8" stroke-width="2.4" stroke-linejoin="round"/>
+<path fill="#cf677d" d="M90 29L90 18L100 7L100 18ZM93 32L104 21L115 21L103 32Z"/>
+<path fill="#d78b15" d="M68 59L90 35L97 33ZM62 49L81 31L79 35Z"/>
+<path fill="#fffdf8" d="M65 55L105 15L96 26ZM54 65L58 55L58 60Z"/>
+<path fill="#cf677d" d="M20 26Q-1 18 5 12Q9 8 20 26ZM15 33Q1 33 3 28Q4 25 15 33ZM27 21Q13 5 19 4Q23 2 27 21Z"/>
+<path fill="#d78b15" d="M80 21Q81 4 85 6Q89 8 80 21ZM74 20L67 8Q72 4 74 20ZM97 51L116 42Q119 49 97 51ZM98 57Q121 57 114 62Z"/>
+<path fill="#1a0101" d="M93 98Q101 89 102 77Q105 86 113 86Q102 88 93 98ZM32 12L36 12L37 18Q33 16 32 12Z"/></g>
+<text x="62" y="224" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Outcome</text>
+<text x="0" y="258" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Cambio de comportamiento que Producto se</text>
+<text x="0" y="276" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">compromete a mover. Uno por trimestre.</text>
+<path d="M0 376L350 376" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<g transform="translate(8 386) scale(0.3333)"><path fill="#cf677d" d="M25 53Q3 50 4 45Q5 40 25 53ZM26 45Q1 31 8 26Q12 22 26 45ZM32 37Q12 15 18 13Q23 10 32 37ZM86 30Q96 7 102 11Q106 16 86 30ZM91 37Q111 20 114 25Q118 30 91 37ZM96 45Q116 36 117 41Q118 45 96 45Z"/>
+<path fill="#d78b15" d="M37 27L30 6Q36 1 37 27ZM51 24Q47 2 53 3Q58 3 51 24ZM65 24Q70 1 76 5Q81 8 65 24ZM28 73L9 78L17 69L4 63L27 66ZM96 70L115 56L107 67L117 70L98 75Z"/>
+<path fill="#1a0101" d="M8 114Q42 104 112 97L92 104L117 101Q54 115 8 114Z"/>
+<g transform="rotate(-8 60 67)">
+<path fill="#d78b15" d="M78 34Q92 41 94 58L99 85L105 87L108 100Q71 111 22 104L29 94L89 86Z"/>
+<path fill="#1a0101" d="M23 90L29 54Q32 28 58 27Q84 26 90 53L97 86ZM18 86Q59 78 102 85L107 99Q81 107 15 101Z"/>
+<path fill="#fffdf8" d="M29 84L34 53Q36 33 59 32Q80 32 85 53L91 83Q58 80 29 84Z"/>
+<path fill="#cf677d" d="M31 81L37 51Q41 34 58 35C84 34 82 58 88 80Q57 76 31 81Z"/>
+<path fill="#fffdf8" d="M38 68Q40 42 55 41Q46 47 44 56L42 66ZM37 74L38 71L42 69L41 74ZM62 36Q77 38 78 53Q72 39 62 36Z"/>
+<path fill="#1a0101" d="M43 79L46 73L55 72L57 62L68 59L69 72L78 73L80 78Z"/>
+<path fill="#d78b15" d="M40 62L58 57L62 37L66 56L82 59L66 63L61 74L58 63Z"/>
+<path fill="#fffdf8" d="M49 61L60 59L62 49L64 58L74 59L64 61L61 68L60 62ZM24 88Q57 82 97 87Q52 86 23 93ZM22 97Q54 101 89 97Q50 102 22 99Z"/>
+<path fill="#d78b15" d="M80 90L85 90L82 96L77 96ZM88 89L94 89L91 95L85 96ZM97 89L101 89L99 94L94 95Z"/>
+</g></g>
+<text x="62" y="412" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Oportunidades</text>
+<text x="0" y="446" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Problemas del usuario que, si se resuelven, mueven</text>
+<text x="0" y="464" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">el Outcome.</text>
+<path d="M0 564L350 564" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<g transform="translate(8 574) scale(0.3333)"><path fill="#cf677d" d=" M33 30Q9 17 15 13Q20 9 33 30ZM23 39Q2 34 6 28Q9 24 23 39ZM38 23Q24 3 31 3Q36 2 38 23ZM98 34Q113 22 116 27Q119 32 98 34ZM98 44Q116 40 117 45Q116 50 98 44ZM90 28Q99 9 104 13Q109 17 90 28Z"/>
+<path fill="#d78b15" d="M53 12Q45 3 50 3Q55 2 53 12ZM76 13Q82 0 87 4Q91 7 76 13ZM24 66L8 73L12 66L3 63L23 59ZM96 62L114 62L106 67L113 75L94 67ZM88 83Q99 83 103 78Q97 84 98 97Q95 88 88 83Z"/>
+<g transform="rotate(15 59 59)">
+<path fill="#d78b15" d="M82 24Q102 37 97 60C93 77 83 75 79 89L76 106L66 114L51 108L46 78Z"/>
+<path fill="#1a0101" d="M43 85Q42 79 35 74C21 63 21 41 30 29C43 11 70 8 86 25C101 41 97 63 83 75Q77 80 76 85L75 99Q74 105 68 106Q64 115 55 112Q50 111 49 107L45 105Z"/>
+<path fill="#fffdf8" d="M48 84Q44 76 39 71C27 61 24 46 34 32C44 17 66 14 79 26C94 39 93 56 79 71Q73 76 71 83Z"/>
+<path fill="#d78b15" d="M51 80C44 67 31 64 32 48C33 29 54 16 71 24C91 33 92 55 76 69L68 80Z"/>
+<path fill="#cf677d" d="M56 80L41 46L55 51L61 35L67 50L81 44L64 80Q64 70 72 54L64 57L60 46L57 57L50 54Z"/>
+<path fill="#fffdf8" d="M36 53Q33 32 56 27Q40 33 41 49ZM37 57L42 54L43 60Q38 63 37 57ZM64 25Q80 28 81 41Q74 30 64 25ZM50 89L73 86L70 90L48 92ZM48 96L72 93L70 97L49 99ZM49 102L66 100L63 103L51 104Z"/>
+<path fill="#1a0101" d="M63 80Q74 77 81 61Q75 68 67 70ZM70 28Q75 28 77 36Z"/>
+</g>
+<path fill="#1a0101" d="M12 98Q25 93 28 78Q28 90 39 91Q26 92 23 105Q22 97 12 98Z"/></g>
+<text x="62" y="600" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Soluciones</text>
+<text x="0" y="634" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Mínimo dos por oportunidad. En azul van a</text>
+<text x="0" y="652" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Discovery; en ámbar, a Delivery.</text>
+<path d="M0 812L350 812" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<g transform="translate(8 822) scale(0.3333)"><path fill="#1a0101" d="M8 113Q59 105 111 107L94 110L117 110Q72 115 8 113Z"/>
+<path fill="#d78b15" d="M21 53L3 40L13 54L5 55L25 61ZM91 52L109 34L103 50L118 47L95 59ZM54 30Q79 19 74 37L70 41L73 54L106 88Q120 106 93 107L32 111L65 87Z"/>
+<path fill="#1a0101" d="M38 34L65 26Q73 24 74 33Q75 39 69 41L73 56L104 90Q113 101 97 104L27 110Q14 110 20 95L41 57L39 48C30 47 28 37 38 34Z"/>
+<path fill="#fffdf8" d="M45 46L64 41L68 58L99 93Q103 98 94 99L29 105Q21 106 28 96L47 58ZM37 39L68 30L68 34L38 43Z"/>
+<path fill="#cf677d" d="M41 77Q55 65 67 71Q76 74 79 72L97 94Q98 96 92 96L31 102Q29 102 32 96Z"/>
+<path fill="#1a0101" d="M50 49L59 44L63 59L70 67L63 65L58 60L55 48ZM31 93L39 76L54 68L40 80Z"/>
+<path fill="#d78b15" d="M54 55L58 59L45 70ZM69 75L77 75L90 90L84 87Z"/>
+<path fill="#fffdf8" d="M35 98L46 81L43 93L78 95ZM51 83C53 77 61 78 60 84C60 90 49 89 51 83ZM64 78C64 74 70 74 70 78Q67 84 64 78ZM74 88C74 84 80 83 81 88C81 92 74 93 74 88Z"/>
+<path fill="#1a0101" d="M34 20C34 8 53 5 55 17C57 32 34 35 34 20ZM62 10C62 1 75 0 75 9C75 18 62 18 62 10ZM11 92Q12 79 23 71Q16 79 11 92Z"/>
+<path fill="#d78b15" d="M38 19C39 11 51 12 51 19C51 29 37 28 38 19ZM65 9C65 5 72 4 72 9Q70 16 65 9Z"/>
+<path fill="#fffdf8" d="M40 20Q40 15 47 15Q43 16 43 20Z"/>
+<path fill="#cf677d" d="M18 28Q0 22 6 17Q9 14 18 28ZM23 21Q8 5 15 4Q19 2 23 21ZM85 33Q93 10 99 14Q104 17 85 33ZM92 34Q110 20 112 26Q115 30 92 34Z"/>
+<path fill="#1a0101" d="M97 74Q106 69 108 59Q109 69 117 70Q106 72 105 82Q104 74 97 74Z"/></g>
+<text x="62" y="848" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Experimentos</text>
+<text x="0" y="882" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">La prueba más chica que valida una solución de</text>
+<text x="0" y="900" text-anchor="start" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Discovery. Uno a la vez.</text>
+<path d="M101 110L97 114L96 169L247 166L251 162L100 165Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M101 110L250 112L251 162L100 165Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="175" y="132.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Cuentas activas</text>
+<text x="175" y="150.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">indicador rezagado</text>
+<path d="M99 300L95 304L96 355L245 357L249 353L100 351Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M99 300L252 298L249 353L100 351Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="175" y="320.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Outcome</text>
+<text x="175" y="338.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">indicador adelantado</text>
+<path d="M11 487L7 491L5 545L159 543L163 539L9 541Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M11 487L160 486L163 539L9 541Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="86" y="508.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Oportunidad 1</text>
+<text x="86" y="526.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">+ hipótesis causal</text>
+<path d="M189 486L185 490L186 543L335 544L339 540L190 539Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M189 486L340 487L339 540L190 539Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="264" y="508.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Oportunidad 2</text>
+<text x="264" y="526.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">+ hipótesis causal</text>
+<path d="M12 674L8 678L7 729L158 726L162 722L11 725Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M12 674L161 676L162 722L11 725Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="86" y="694.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Solución A</text>
+<text x="86" y="712.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">a probar</text>
+<path d="M10 738H162V788H10Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<text x="86" y="758.6" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Solución B</text>
+<text x="86" y="776.6" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">no elegida</text>
+<path d="M188 676L184 680L185 727L334 729L338 725L189 723Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M188 676L341 674L338 725L189 723Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="264" y="694.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Solución C</text>
+<text x="264" y="712.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">a construir</text>
+<path d="M188 738H340V788H188Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<text x="264" y="758.6" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Solución D</text>
+<text x="264" y="776.6" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">no elegida</text>
+<path d="M5 923L1 927L-1 981L125 979L129 975L3 977Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M5 923L126 922L129 975L3 977Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="66" y="944.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Experimento 1</text>
+<text x="66" y="962.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">hipótesis y meta</text>
+</g>
 </svg>

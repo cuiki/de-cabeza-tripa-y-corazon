@@ -1,83 +1,164 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 352 946">
-<rect x="0" y="0" width="350" height="70" rx="8" class="g-n"/>
-<text x="175" y="21.5" class="style-caption g-t" text-anchor="middle">Outcome del Q2 2026</text>
-<text x="175" y="39.5" class="style-caption g-m" text-anchor="middle">Del 40 % al 60 % de administradores nuevos generan</text>
-<text x="175" y="57.5" class="style-caption g-m" text-anchor="middle">su primer reporte en 14 días</text>
-<path d="M175 70L175 95" class="g-l"/>
-<path d="M170.5 90L175 95L179.5 90" class="g-l"/>
-<rect x="0" y="98" width="350" height="70" rx="8" class="g-n"/>
-<text x="175" y="119.5" class="style-caption g-t" text-anchor="middle">Activación incompleta</text>
-<text x="175" y="137.5" class="style-caption g-m" text-anchor="middle">El administrador nuevo no termina de configurar sin</text>
-<text x="175" y="155.5" class="style-caption g-m" text-anchor="middle">ayuda.</text>
-<path d="M175 168L175 178" class="g-l"/>
-<path d="M175 178L175 182Q175 186 171 186L91.5 186Q85 186 85 192.5L85 199" class="g-l"/>
-<path d="M80.5 194L85 199L89.5 194" class="g-l"/>
-<path d="M175 178L175 182Q175 186 179 186L258.5 186Q265 186 265 192.5L265 199" class="g-l"/>
-<path d="M260.5 194L265 199L269.5 194" class="g-l"/>
-<rect x="0" y="202" width="170" height="70" rx="8" class="g-n"/>
-<text x="85" y="241.5" class="style-caption g-t" text-anchor="middle">Pasos poco claros</text>
-<rect x="180" y="202" width="170" height="70" rx="8" class="g-x"/>
-<text x="265" y="223.5" class="style-caption g-m" text-anchor="middle">Se bloquea en la</text>
-<text x="265" y="241.5" class="style-caption g-m" text-anchor="middle">estructura</text>
-<text x="265" y="259.5" class="style-caption g-m" text-anchor="middle">sin soluciones aún</text>
-<path d="M85 272L85 303" class="g-l"/>
-<path d="M80.5 298L85 303L89.5 298" class="g-l"/>
-<path d="M85 282L85 286Q85 290 89 290L258.5 290Q265 290 265 296.5L265 303" class="g-l"/>
-<path d="M260.5 298L265 303L269.5 298" class="g-l"/>
-<rect x="0" y="306" width="170" height="34" rx="8" class="g-v"/>
-<text x="85" y="327.5" class="style-caption g-tv" text-anchor="middle">Checklist de onboarding</text>
-<rect x="180" y="306" width="170" height="34" rx="8" class="g-d"/>
-<text x="265" y="327.5" class="style-caption g-t" text-anchor="middle">Guía interactiva</text>
-<path d="M265 340L265 361" class="g-l"/>
-<path d="M260.5 356L265 361L269.5 356" class="g-l"/>
-<rect x="180" y="364" width="170" height="70" rx="8" class="g-d"/>
-<text x="265" y="385.5" class="style-caption g-t" text-anchor="middle">70 % de quienes la ven</text>
-<text x="265" y="403.5" class="style-caption g-t" text-anchor="middle">completan el paso (hoy,</text>
-<text x="265" y="421.5" class="style-caption g-t" text-anchor="middle">55 %)</text>
-<path d="M0 452L350 452" class="g-r"/>
-<rect x="0" y="470" width="350" height="52" rx="8" class="g-n"/>
-<text x="175" y="491.5" class="style-caption g-t" text-anchor="middle">Desconfianza en los datos</text>
-<text x="175" y="509.5" class="style-caption g-m" text-anchor="middle">No entiende cómo se calcula su reporte de cobro.</text>
-<path d="M175 522L175 532" class="g-l"/>
-<path d="M175 532L175 536Q175 540 171 540L91.5 540Q85 540 85 546.5L85 553" class="g-l"/>
-<path d="M80.5 548L85 553L89.5 548" class="g-l"/>
-<path d="M175 532L175 536Q175 540 179 540L258.5 540Q265 540 265 546.5L265 553" class="g-l"/>
-<path d="M260.5 548L265 553L269.5 548" class="g-l"/>
-<rect x="0" y="556" width="170" height="52" rx="8" class="g-n"/>
-<text x="85" y="586.5" class="style-caption g-t" text-anchor="middle">Pendiente vs. vencido</text>
-<rect x="180" y="556" width="170" height="52" rx="8" class="g-x"/>
-<text x="265" y="577.5" class="style-caption g-m" text-anchor="middle">La gráfica engaña</text>
-<text x="265" y="595.5" class="style-caption g-m" text-anchor="middle">sin soluciones aún</text>
-<path d="M85 608L85 639" class="g-l"/>
-<path d="M80.5 634L85 639L89.5 634" class="g-l"/>
-<path d="M85 618L85 622Q85 626 89 626L258.5 626Q265 626 265 632.5L265 639" class="g-l"/>
-<path d="M260.5 634L265 639L269.5 634" class="g-l"/>
-<rect x="0" y="642" width="170" height="34" rx="8" class="g-v"/>
-<text x="85" y="663.5" class="style-caption g-tv" text-anchor="middle">Tooltips en cada campo</text>
-<rect x="180" y="642" width="170" height="34" rx="8" class="g-v"/>
-<text x="265" y="663.5" class="style-caption g-tv" text-anchor="middle">«¿Cómo se calcula esto?»</text>
-<path d="M0 694L350 694" class="g-r"/>
-<rect x="0" y="712" width="350" height="70" rx="8" class="g-n"/>
-<text x="175" y="733.5" class="style-caption g-t" text-anchor="middle">Baja adopción de módulos</text>
-<text x="175" y="751.5" class="style-caption g-m" text-anchor="middle">Lleva más de 6 meses y no usa módulos que le</text>
-<text x="175" y="769.5" class="style-caption g-m" text-anchor="middle">ahorrarían tiempo.</text>
-<path d="M175 782L175 792" class="g-l"/>
-<path d="M175 792L175 796Q175 800 171 800L91.5 800Q85 800 85 806.5L85 813" class="g-l"/>
-<path d="M80.5 808L85 813L89.5 808" class="g-l"/>
-<path d="M175 792L175 796Q175 800 179 800L258.5 800Q265 800 265 806.5L265 813" class="g-l"/>
-<path d="M260.5 808L265 813L269.5 808" class="g-l"/>
-<rect x="0" y="816" width="170" height="52" rx="8" class="g-d"/>
-<text x="85" y="837.5" class="style-caption g-t" text-anchor="middle">Campaña de</text>
-<text x="85" y="855.5" class="style-caption g-t" text-anchor="middle">re-engagement</text>
-<rect x="180" y="816" width="170" height="52" rx="8" class="g-d"/>
-<text x="265" y="846.5" class="style-caption g-t" text-anchor="middle">Feature highlights</text>
-<path d="M85 868L85 889" class="g-l"/>
-<path d="M80.5 884L85 889L89.5 884" class="g-l"/>
-<rect x="0" y="892" width="170" height="52" rx="8" class="g-d"/>
-<text x="85" y="913.5" class="style-caption g-t" text-anchor="middle">30 % abre el módulo en</text>
-<text x="85" y="931.5" class="style-caption g-t" text-anchor="middle">una semana</text>
-<path d="M265 868L265 889" class="g-l"/>
-<path d="M260.5 884L265 889L269.5 884" class="g-l"/>
-<rect x="180" y="892" width="170" height="52" rx="8" class="g-d"/>
-<text x="265" y="922.5" class="style-caption g-t" text-anchor="middle">25 % hace clic en 7 días</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 1254">
+<path d="M0 0H390V1254H0Z" fill="#f2efe8"/>
+<path d="M24 7H366Q366 24 383 24V1230Q366 1230 366 1247H24Q24 1230 7 1230V24Q24 24 24 7Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 12H362Q362 28 378 28V1226Q362 1226 362 1242H28Q28 1226 12 1226V28Q28 28 28 12Z" fill="none" stroke="#1a0101" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(7 7) rotate(91)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 7) rotate(113)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(135)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 7) rotate(157)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 7) rotate(179)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(181)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 7) rotate(203)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(225)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 7) rotate(247)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 7) rotate(269)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 1247) rotate(271)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(383 1247) rotate(293)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 1247) rotate(315)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(383 1247) rotate(337)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(383 1247) rotate(359)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 1247) rotate(1)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<path transform="translate(7 1247) rotate(23)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 1247) rotate(45)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#cf677d"/>
+<path transform="translate(7 1247) rotate(67)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#d78b15"/>
+<path transform="translate(7 1247) rotate(89)" d="M0 0C3.6 -5.5 3.2 -12.5 0 -15.6C-3.2 -12.5 -3.6 -5.5 0 0Z" fill="#6089b8"/>
+<g transform="translate(158 18) scale(0.6167)"><path fill="#1a0101" d="M4 113Q44 105 102 106L85 109L101 110Q39 115 4 113Z"/>
+<path fill="#d78b15" d="M34 109C4 96 4 39 46 25C90 11 105 68 84 94C71 110 54 116 34 109Z"/>
+<path fill="#1a0101" d="M8 72C7 42 28 18 54 19C88 19 102 52 89 83C77 111 46 117 26 104C15 97 9 86 8 72Z"/>
+<path fill="#fffdf8" d="M19 71C18 46 36 24 58 24C83 24 95 55 84 81C72 110 23 117 19 71ZM12 63Q14 36 41 25Q20 36 12 63ZM14 69Q14 87 28 99Q19 86 14 69Z"/>
+<path fill="#cf677d" d="M22 72C22 50 36 28 57 28C78 28 92 52 80 79C68 106 25 111 22 72Z"/>
+<path fill="#fffdf8" d="M31 71C30 53 42 38 57 38C73 38 81 56 73 75C65 94 33 100 31 71Z"/>
+<path fill="#1a0101" d="M36 70Q34 50 51 43Q38 52 36 70ZM49 88Q64 88 69 75Q60 87 49 88Z"/>
+<path fill="#cf677d" d="M40 69C39 57 46 48 56 48C74 48 69 80 52 81Q40 81 40 69Z"/>
+<path fill="#d78b15" d="M48 67C48 56 63 54 60 66C58 75 48 76 48 67Z"/>
+<path fill="#1a0101" d="M50 70L58 49L62 55L88 29L89 17L101 5L101 16L108 10L112 14L106 20L116 21L102 33L92 33L67 59L73 62Z" stroke="#fffdf8" stroke-width="2.4" stroke-linejoin="round"/>
+<path fill="#cf677d" d="M90 29L90 18L100 7L100 18ZM93 32L104 21L115 21L103 32Z"/>
+<path fill="#d78b15" d="M68 59L90 35L97 33ZM62 49L81 31L79 35Z"/>
+<path fill="#fffdf8" d="M65 55L105 15L96 26ZM54 65L58 55L58 60Z"/>
+<path fill="#cf677d" d="M20 26Q-1 18 5 12Q9 8 20 26ZM15 33Q1 33 3 28Q4 25 15 33ZM27 21Q13 5 19 4Q23 2 27 21Z"/>
+<path fill="#d78b15" d="M80 21Q81 4 85 6Q89 8 80 21ZM74 20L67 8Q72 4 74 20ZM97 51L116 42Q119 49 97 51ZM98 57Q121 57 114 62Z"/>
+<path fill="#1a0101" d="M93 98Q101 89 102 77Q105 86 113 86Q102 88 93 98ZM32 12L36 12L37 18Q33 16 32 12Z"/></g>
+<path transform="translate(260.2 48.72) rotate(62)" d="M0 0C3.3600000000000003 -7.3 3.0 -16.6 0 -20.8C-3.0 -16.6 -3.3600000000000003 -7.3 0 0Z" fill="#6089b8"/>
+<path transform="translate(260.2 56) rotate(88)" d="M0 0C3.3600000000000003 -5.6 3.0 -12.8 0 -16.0C-3.0 -12.8 -3.3600000000000003 -5.6 0 0Z" fill="#d78b15"/>
+<path transform="translate(260.2 62.72) rotate(112)" d="M0 0C3.3600000000000003 -3.9 3.0 -9.0 0 -11.2C-3.0 -9.0 -3.3600000000000003 -3.9 0 0Z" fill="#cf677d"/>
+<path transform="translate(129.8 48.72) rotate(-62)" d="M0 0C3.3600000000000003 -7.3 3.0 -16.6 0 -20.8C-3.0 -16.6 -3.3600000000000003 -7.3 0 0Z" fill="#6089b8"/>
+<path transform="translate(129.8 56) rotate(-88)" d="M0 0C3.3600000000000003 -5.6 3.0 -12.8 0 -16.0C-3.0 -12.8 -3.3600000000000003 -5.6 0 0Z" fill="#d78b15"/>
+<path transform="translate(129.8 62.72) rotate(-112)" d="M0 0C3.3600000000000003 -3.9 3.0 -9.0 0 -11.2C-3.0 -9.0 -3.3600000000000003 -3.9 0 0Z" fill="#cf677d"/>
+<g transform="translate(195 124) rotate(-1.2)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Activación</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Activación</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Activación</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">Activación</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">Activación</text>
+</g>
+<g transform="translate(195 157.6) rotate(-1.2)">
+<text x="-4" y="4" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">en 14 días</text>
+<text x="-3" y="3" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">en 14 días</text>
+<text x="-2" y="2" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">en 14 días</text>
+<text x="-1" y="1" text-anchor="middle" fill="#1a0101" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" aria-hidden="true">en 14 días</text>
+<text x="0" y="0" text-anchor="middle" fill="#d78b15" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke">en 14 días</text>
+</g>
+<path d="M100.621 170.2Q195 164.8 291.379 166.0" fill="none" stroke="#cf677d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(20 195.6)">
+<path d="M6 0L2 4L1 73L346 70L350 66L5 69Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M6 0L349 2L350 66L5 69Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="177" y="20.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Outcome del Q2 2026</text>
+<text x="177" y="38.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Del 40 % al 60 % de administradores nuevos</text>
+<text x="177" y="56.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">generan su primer reporte en 14 días</text>
+<path d="M177 73L177 94" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M172 88L177 94L182 88" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 102L0 106L1 173L344 175L348 171L5 169Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M4 102L351 100L348 171L5 169Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="177" y="121.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Activación incompleta</text>
+<text x="177" y="139.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">El administrador nuevo no termina de configurar</text>
+<text x="177" y="157.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">sin ayuda.</text>
+<path d="M177 174L177 183" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 183L177 187Q177 191 173 191L93.5 191Q87 191 87 197.5L87 204" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 198L87 204L92 198" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 183L177 187Q177 191 181 191L260.5 191Q267 191 267 197.5L267 204" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 198L267 204L272 198" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 209L1 213L-1 283L167 281L171 277L3 279Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M5 209L168 208L171 277L3 279Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="87" y="247.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Pasos poco claros</text>
+<path d="M184 208H350V278H184Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<text x="267" y="229.6" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Se bloquea en la</text>
+<text x="267" y="247.6" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">estructura</text>
+<text x="267" y="265.6" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">sin soluciones aún</text>
+<path d="M87 282L87 312" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 306L87 312L92 306" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 291L87 295Q87 299 91 299L260.5 299Q267 299 267 305.5L267 312" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 306L267 312L272 306" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 316L1 320L2 371L165 372L169 368L6 367Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M5 316L170 317L169 368L6 367Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="87" y="337.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Checklist de</text>
+<text x="87" y="355.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">onboarding</text>
+<path d="M186 316L182 320L181 373L346 370L350 366L185 369Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M186 316L349 318L350 366L185 369Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="267" y="346.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Guía interactiva</text>
+<path d="M267 373L267 392" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 386L267 392L272 386" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184 398L180 402L181 469L344 471L348 467L185 465Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M184 398L351 396L348 467L185 465Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="267" y="417.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">70 % de quienes la ven</text>
+<text x="267" y="435.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">completan el paso (hoy,</text>
+<text x="267" y="453.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">55 %)</text>
+<path d="M4 490L346 490" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<path d="M5 511L1 515L-1 567L347 565L351 561L3 563Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M5 511L348 510L351 561L3 563Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="177" y="531.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Desconfianza en los datos</text>
+<text x="177" y="549.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">No entiende cómo se calcula su reporte de cobro.</text>
+<path d="M177 566L177 575" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 575L177 579Q177 583 173 583L93.5 583Q87 583 87 589.5L87 596" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 590L87 596L92 590" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 575L177 579Q177 583 181 583L260.5 583Q267 583 267 589.5L267 596" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 590L267 596L272 590" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 600L1 604L2 655L165 656L169 652L6 651Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M5 600L170 601L169 652L6 651Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="87" y="630.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Pendiente vs. vencido</text>
+<path d="M184 600H350V652H184Z" fill="none" stroke="#574640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<text x="267" y="621.6" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">La gráfica engaña</text>
+<text x="267" y="639.6" text-anchor="middle" fill="#574640" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">sin soluciones aún</text>
+<path d="M87 656L87 686" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 680L87 686L92 680" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 665L87 669Q87 673 91 673L260.5 673Q267 673 267 679.5L267 686" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 680L267 686L272 680" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 690L2 694L1 747L166 744L170 740L5 743Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M6 690L169 692L170 740L5 743Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="87" y="711.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Tooltips en cada</text>
+<text x="87" y="729.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">campo</text>
+<path d="M184 692L180 696L181 745L344 747L348 743L185 741Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M184 692L351 690L348 743L185 741Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="267" y="711.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">«¿Cómo se calcula</text>
+<text x="267" y="729.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">esto?»</text>
+<path d="M4 766L346 766" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+<path d="M5 787L1 791L-1 861L347 859L351 855L3 857Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M5 787L348 786L351 855L3 857Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="177" y="807.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Baja adopción de módulos</text>
+<text x="177" y="825.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Lleva más de 6 meses y no usa módulos que le</text>
+<text x="177" y="843.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">ahorrarían tiempo.</text>
+<path d="M177 860L177 869" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 869L177 873Q177 877 173 877L93.5 877Q87 877 87 883.5L87 890" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 884L87 890L92 884" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 869L177 873Q177 877 181 877L260.5 877Q267 877 267 883.5L267 890" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 884L267 890L272 884" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 894L1 898L2 949L165 950L169 946L6 945Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M5 894L170 895L169 946L6 945Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="87" y="915.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Campaña de</text>
+<text x="87" y="933.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">re-engagement</text>
+<path d="M186 894L182 898L181 951L346 948L350 944L185 947Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M186 894L349 896L350 944L185 947Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="267" y="924.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Feature highlights</text>
+<path d="M87 951L87 970" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 964L87 970L92 964" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 976L0 980L1 1029L164 1031L168 1027L5 1025Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M4 976L171 974L168 1027L5 1025Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="87" y="995.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">30 % abre el módulo en</text>
+<text x="87" y="1013.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">una semana</text>
+<path d="M267 951L267 970" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 964L267 970L272 964" fill="none" stroke="#1a0101" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M185 975L181 979L179 1031L347 1029L351 1025L183 1027Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M185 975L348 974L351 1025L183 1027Z" fill="#c9d8e7" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="267" y="995.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">25 % hace clic en 7</text>
+<text x="267" y="1013.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">días</text>
+</g>
 </svg>

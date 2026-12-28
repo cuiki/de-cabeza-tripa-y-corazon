@@ -2,15 +2,7 @@
 
 Piensa en la barra de un taquero: todo está picado y listo para tomarse. Aquí están las plantillas que usan los marcos y los playbooks. Tómalas cuando las necesites, sin importar el tamaño de tu equipo.
 
-[Evidencia](#/evidencia), [Desarrollo](#/desarrollo) y los [playbooks de disciplina](#/disciplinas) son las recetas. Una receta dice *"toma el Brief de la barra"* y lo enlaza. Así, cuando el Brief cambia, cambia una sola vez.
-
-La barra tiene tres cosas:
-
-- **Plantillas**, en esta página. Son el *molde*: documentos con estructura fija que alguien llena.
-- **[Guías de proceso](#/guias).** Son la *receta*: cómo conducir un ritual o una actividad de principio a fin.
-- **[Craft](#/craft).** Es el *sazón*: el oficio fino de cada disciplina, que no se aprende llenando un molde.
-
-Un agente puede llenar casi cualquiera de estas. Por eso varias dicen arriba quién preparó el borrador y quién lo aprobó. Si quieres que tu agente las use sin que se las copies, [llévale las skills](#/agentes).
+<!-- catalogo -->
 
 ## Por fase
 
@@ -58,3 +50,13 @@ Si quieres afilar tu oficio, sin importar la fase:
 | Growth y Data | [Impact Report](#/plantillas/impact-report). Por escribirse: plan de medición y KPIs (D2 y D5) |
 | Customer Success | Por escribirse: materiales de autonomía del usuario (D4) |
 | Todo el equipo ([Marco de Desarrollo](#/desarrollo)) | [La mesa](#/plantillas/la-mesa), [Cierre de ciclo](#/plantillas/cierre-de-ciclo), [Initiative Spec](#/plantillas/initiative-spec), [Release Checklist](#/plantillas/release-checklist), [Post Mortem](#/plantillas/post-mortem) |
+
+## La barra tiene tres cosas
+
+- **Plantillas**, en esta página. Son el *molde*: documentos con estructura fija que alguien llena.
+- **[Guías de proceso](#/guias).** Son la *receta*: cómo conducir un ritual o una actividad de principio a fin.
+- **[Craft](#/craft).** Es el *sazón*: el oficio fino de cada disciplina, que no se aprende llenando un molde.
+
+[Evidencia](#/evidencia), [Desarrollo](#/desarrollo) y los [playbooks de disciplina](#/disciplinas) son las recetas. Una receta dice *"toma el Brief de la barra"* y lo enlaza. Así, cuando el Brief cambia, cambia una sola vez.
+
+Un agente puede llenar casi cualquiera de estas. Por eso varias dicen arriba quién preparó el borrador y quién lo aprobó. Si quieres que tu agente las use sin que se las copies, [llévale las skills](#/agentes).

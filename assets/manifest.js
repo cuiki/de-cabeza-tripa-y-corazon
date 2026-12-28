@@ -23,7 +23,7 @@ window.WIKI = {
   menu: [
     { title: "Inicio",   va: "inicio" },
     { title: "El marco", va: "sistema",    menu: "marco" },
-    { title: "Recursos", va: "plantillas", menu: "recursos" },
+    { title: "Recursos", va: "agentes", menu: "recursos" },
     { title: "Acerca",   va: "acerca" },
   ],
   // Por dónde escribirle al autor. Un canal vacío no se muestra.
