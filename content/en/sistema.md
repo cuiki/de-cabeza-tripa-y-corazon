@@ -173,7 +173,7 @@ The three of them hand the same things along: the plan, the decision and the dri
 
 | | The system says | Fiel keeps | Ephemeris shows |
 | --- | --- | --- | --- |
-| **The plan** | That it gets written first: the outcome, the bets and their threshold | Which version is current and who approved it | The cycle's plan next to what is happening |
+| **The plan** | That it gets written first: the outcome, the bets and their threshold | How it looked when the cycle opened, which version is current and who approved it | The cycle's plan next to what is happening |
 | **The decision** | Who makes the call, and what a complete call includes | The call and its why, for every session and every agent | When the course changed |
 | **The drift** | When it gets reviewed, and who decides what to do about it | What it taught you, so it doesn't happen again | What moved without anyone deciding it |
 

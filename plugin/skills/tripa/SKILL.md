@@ -60,7 +60,7 @@ Nada se queda en producción sin responsable ni fecha para volver a verlo.
 - **Post Mortem** (`references/post-mortem.md`): si participó un agente, busca qué regla, qué dato o qué límite le faltó.
 - **Cierre de ciclo** (`references/cierre-de-ciclo.md`): copia "Lo planeado" de lo que se escribió al abrir el ciclo. Si no se escribió, pon "No se escribió". Lo que alguien decidió mover es un cambio de rumbo y lleva su nombre; lo que nadie decidió es deriva. Describe las dos sin calificar a nadie.
 
-Si el proyecto lleva sus decisiones con Fiel (`DECISIONS.md`, `PROJECT-STATE.md`), toma de ahí los votos del ciclo y deja ahí lo que se decida.
+Si el proyecto usa Fiel, copia "Lo planeado" de la foto de apertura, en `docs/board/`. Si ya hay una de cierre, parte de ella para no comparar dos veces. Los votos salen de `DECISIONS.md`, y ahí se deja lo que se decida.
 
 ## Según lo que te pidan
 
@@ -72,7 +72,7 @@ Si el proyecto lleva sus decisiones con Fiel (`DECISIONS.md`, `PROJECT-STATE.md`
 | Escribir un RFC o un ADR | `references/rfc.md`, `references/adr.md`. Señala lo que no se puede deshacer |
 | Escribir un Resumen o una Especificación de Diseño | `references/product-design-brief.md`, `references/product-design-spec.md`. Las apuestas las escoge PD |
 | Hay una urgencia | Avisa a EM y PM, regresa a la versión anterior solo si la mesa te lo permite y junta la evidencia. Declararla le toca a PM. `references/urgencias.md` |
-| Planear el ciclo | Qué se espera al cerrar, quién vota y qué señal haría cambiar de rumbo. Eso es lo que se va a comparar en el cierre |
+| Planear el ciclo | Qué se espera al cerrar, quién vota y qué señal haría cambiar de rumbo. Eso es lo que se va a comparar en el cierre. Con Fiel, va en la foto de apertura, en `docs/board/` |
 
 ## De dónde sale
 

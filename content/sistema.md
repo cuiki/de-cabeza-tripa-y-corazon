@@ -173,7 +173,7 @@ Las tres se pasan lo mismo de mano en mano: el plan, la decisión y la deriva.
 
 | | El sistema dice | Fiel guarda | Ephemeris muestra |
 | --- | --- | --- | --- |
-| **El plan** | Que se escribe antes: el resultado, las apuestas y su umbral | Cuál es la versión vigente y quién la aprobó | El plan del ciclo junto a lo que va pasando |
+| **El plan** | Que se escribe antes: el resultado, las apuestas y su umbral | Cómo era al abrir el ciclo, cuál es la versión vigente y quién la aprobó | El plan del ciclo junto a lo que va pasando |
 | **La decisión** | Quién vota y qué lleva un voto completo | El voto con su porqué, para cada sesión y cada agente | En qué momento cambió el rumbo |
 | **La deriva** | Cuándo se revisa y quién decide qué hacer con ella | Lo que enseñó, para no repetirlo | Qué se movió sin que nadie lo decidiera |
 
