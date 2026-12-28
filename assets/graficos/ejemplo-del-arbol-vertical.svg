@@ -128,8 +128,8 @@
 <text x="87" y="729.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">campo</text>
 <path d="M184 692L180 696L181 745L344 747L348 743L185 741Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M184 692L351 690L348 743L185 741Z" fill="#d78b15" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="267" y="711.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">«¿Cómo se calcula</text>
-<text x="267" y="729.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">esto?»</text>
+<text x="267" y="711.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">“¿Cómo se calcula</text>
+<text x="267" y="729.6" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">esto?”</text>
 <path d="M4 766L346 766" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
 <path d="M5 787L1 791L-1 861L347 859L351 855L3 857Z" fill="#1a0101" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <path d="M5 787L348 786L351 855L3 857Z" fill="#f0cfd5" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>

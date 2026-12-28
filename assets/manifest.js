@@ -108,6 +108,7 @@ window.WIKI = {
           { id: "disciplinas/diseno/agentic-design-system", estado: null,                 title: "Agentic Design System", section: "disciplinas" },
           { id: "disciplinas/diseno/stack-de-herramientas", estado: "validar",                 title: "Stack de herramientas",                   section: "disciplinas" },
           { id: "disciplinas/diseno/escalera-de-carrera-y-rubricas",        title: "Escalera de carrera y rúbricas",          section: "disciplinas" },
+          { id: "disciplinas/diseno/reclutamiento",                         title: "Reclutamiento",                           section: "disciplinas" },
           { id: "disciplinas/diseno/cultura-y-liderazgo",                   title: "Cultura y liderazgo",                     section: "disciplinas" },
           { id: "disciplinas/diseno/metricas",                              title: "Métricas",                                section: "disciplinas" },
           { id: "disciplinas/diseno/roadmap-de-implementacion-del-playbook", title: "Roadmap de implementación del playbook", section: "disciplinas" },
@@ -129,7 +130,7 @@ window.WIKI = {
       hijos: "probado",
       menu: "recursos",
       children: [
-        { id: "plantillas/la-mesa", estado: "nuevo",         title: "La mesa",                            section: "plantillas" },
+        { id: "plantillas/la-mesa", estado: "nuevo",         title: "La mesa: quién decide qué", navLabel: "La mesa", section: "plantillas" },
         { id: "plantillas/initiative-spec", estado: "validar",          title: "Initiative Spec",                    section: "plantillas" },
         { id: "plantillas/opportunity-solution-tree", estado: "validar",title: "Opportunity Solution Tree",            section: "plantillas" },
         { id: "plantillas/prd", estado: "validar",                      title: "PRD",                                section: "plantillas" },

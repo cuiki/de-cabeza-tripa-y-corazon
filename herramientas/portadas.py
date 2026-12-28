@@ -298,7 +298,39 @@ def e_valores():
     g = Portada(); g.trazo("M20 240H300", 5); cara(g, 78, 166, 24, AMC); cara(g, 162, 166, 24, AZC); cara(g, 246, 166, 24, ROC)
     g.d("M162 116C112 82 126 46 146 50C157 52 162 62 162 66C162 62 167 52 178 50C198 46 212 82 162 116Z", RO, stroke=T, stroke_width=3.4, stroke_linejoin="round"); g.guarda("etapa-valores")
 
+# ---------------------------------------------------------------- Los siete principios de Diseño
+def significado():                                               # la pantalla fea que resuelve y la bonita que no
+    g = Portada(); g.tabla(26, 54, 124, 150, B, 6, 3); g.renglones(42, 78, 92, 4, 17, "#b9ab95", 5); g.tabla(42, 158, 60, 26, M, 3, 2.4); g.palomita(134, 200, 2)
+    g.tabla(176, 54, 124, 150, ROC, 6, 3); g.bola(238, 104, 26, AM); g.d("M190 160Q214 136 238 158T286 150V190H190Z", AZ, stroke=T, stroke_width=2.6); g.tache(286, 200, 2); g.guarda("principio-significado")
+def haciendo():                                                  # un prototipo en la mano y tres personas que lo probaron
+    g = Portada(); g.tabla(112, 22, 96, 120, AZC, 6, 3); g.trazo("M112 46H208", 2.6); g.renglones(126, 62, 66, 2, 12); g.tabla(126, 94, 68, 28, AM, 4, 2.6); g.d("M176 110L204 128L191 131L199 147L191 151L183 135L175 142Z", B, stroke=T, stroke_width=2.6, stroke_linejoin="round")
+    for x, c in ((62, AMC), (160, ROC), (258, AZC)): cara(g, x, 192, 19, c); g.palomita(x + 32, 172, .95)
+    g.trazo("M16 252H304", 5); g.guarda("principio-haciendo")
+def friccion():                                                  # tres que discuten, y una que trabaja con la puerta cerrada
+    g = Portada(); g.burbuja(20, 40, 58, 40, AM); g.burbuja(88, 24, 62, 46, B, -1); g.renglones(32, 54, 34, 2, 11, T); g.renglones(100, 40, 38, 2, 11, T)
+    for x, c in ((42, AZC), (92, AMC), (140, ROC)): cara(g, x, 144, 17, c)
+    g.trazo("M20 198H166", 5); g.guion("M184 30V246"); g.tabla(204, 58, 96, 176, AZ, 6, 3); g.tabla(218, 74, 68, 62, B, 4, 2.6); cara(g, 252, 98, 11, AMC, boca="n"); g.bola(286, 172, 5, AM, 2.4); g.guarda("principio-friccion")
+def ejecucion():                                                 # una pieza bien hecha, con su regla y sus guías
+    g = Portada(); g.guion("M20 60H300"); g.guion("M20 176H300"); g.guion("M78 24V232"); g.guion("M242 24V232"); g.tabla(78, 60, 164, 116, B, 7, 3.4); g.tabla(98, 80, 52, 76, RO, 4, 2.6); g.renglones(166, 90, 58, 4, 16, T, 4)
+    g.tabla(40, 206, 236, 34, AM, 6, 3)
+    for k in range(14): g.trazo(f"M{54 + k * 16} 207v{14 if k % 4 else 21}", 2.4)
+    g.guarda("principio-ejecucion")
+def restricciones():                                             # una planta que creció en la grieta de la banqueta
+    g = Portada(); g.tabla(18, 196, 284, 52, M, 7, 3); g.d("M146 196L158 214L150 226L164 248H172L164 226L172 212L170 196Z", T); g.trazo("M158 204C156 160 166 130 158 78", 6, T); g.trazo("M158 204C156 160 166 130 158 78", 2.4, AZ)
+    for x, y, d, c in ((158, 150, -1, AZC), (160, 124, 1, AZ), (160, 176, 1, AZC)): g.d(f"M{x} {y}C{x + d * 20} {y - 34} {x + d * 58} {y - 30} {x + d * 70} {y - 20}C{x + d * 54} {y + 8} {x + d * 24} {y + 12} {x} {y}Z", c, stroke=T, stroke_width=3, stroke_linejoin="round")
+    for a in range(6): g.o.append(f'<ellipse cx="158" cy="48" rx="11" ry="19" transform="rotate({a * 60} 158 68)" fill="{RO if a % 2 else ROC}" stroke="{T}" stroke-width="3"/>')
+    g.bola(158, 68, 11, AM); g.guarda("principio-restricciones")
+def impacto():                                                   # de la pantalla a lo que le importa al negocio
+    g = Portada(); cara(g, 62, 176, 23, AZC); g.burbuja(104, 34, 190, 142, B); g.trazo("M128 56V152H274", 3.4)
+    for k, (h, c) in enumerate(((26, AZC), (40, AMC), (56, AM), (78, RO))): g.tabla(140 + k * 33, 150 - h, 22, h, c, 3, 2.4)
+    g.trazo("M138 108L172 96L206 78L250 52M236 50L252 50L248 66", 4); g.trazo("M16 250H132", 5); g.guarda("principio-impacto")
+def brujula():                                                   # la evidencia marca el rumbo
+    g = Portada(); g.sombra("M160 36A104 104 0 1 1 159.9 36Z", 8); g.bola(160, 140, 104, AM, 3.4); g.bola(160, 140, 82, B, 3)
+    for a in range(12): c, q = math.cos(a * math.pi / 6), math.sin(a * math.pi / 6); r = 66 if a % 3 else 58; g.trazo(f"M{160 + c * 74:g} {140 + q * 74:g}L{160 + c * r:g} {140 + q * r:g}", 3 if a % 3 else 5)
+    g.d("M204 92L172 152L148 128Z", RO, stroke=T, stroke_width=3, stroke_linejoin="round"); g.d("M116 188L172 152L148 128Z", AZ, stroke=T, stroke_width=3, stroke_linejoin="round"); g.bola(160, 140, 8, B); g.guarda("principio-evidencia")
+
 if __name__ == "__main__":
     for f in (auditar, ost, rice, review, deuda, critique, cadena, sesion, matriz, sesgo, ciegas, git, metodos, tecnicas, workflows, biblioteca, ui,
-              entrevista, etnografia, concepto, usabilidad, preferencia, tarjetas, encuestas, ab, puerta, tematico, mental, journey, afinidad, triangula, foda, thinking, oficio, evidencia_d, colabora, fluidez, impulso, d_plan, d_brief, d_notas, d_estrategia, d_reporte, e_screening, e_portafolio, e_reto, e_valores): f()
+              entrevista, etnografia, concepto, usabilidad, preferencia, tarjetas, encuestas, ab, puerta, tematico, mental, journey, afinidad, triangula, foda, thinking, oficio, evidencia_d, colabora, fluidez, impulso, d_plan, d_brief, d_notas, d_estrategia, d_reporte, e_screening, e_portafolio, e_reto, e_valores,
+              significado, haciendo, friccion, ejecucion, restricciones, impacto, brujula): f()
     print(len(os.listdir(os.path.join(RAIZ, "portadas"))), "portadas")

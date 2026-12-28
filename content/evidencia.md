@@ -43,7 +43,7 @@ Se necesitan las dos. Sin la de usuarios, el producto se construye en el aire. S
 
 ## Qué documenta hoy el Motor de Evidencia
 
-Por ahora, solo Investigación de Usuarios. Por eso, cuando aquí dice «research» a secas, se refiere a usuarios. Si habla de mercado, lo dice.
+Por ahora, solo Investigación de Usuarios. Por eso, cuando aquí dice "research" a secas, se refiere a usuarios. Si habla de mercado, lo dice.
 
 Dejamos la de mercado para después a propósito. Suele estar repartida entre el PM (estrategia y posicionamiento) y Data & Analytics (Growth) (analítica de funnel y retención). En un modelo Product-Led Growth, Data & Analytics (Growth) define y documenta esa estrategia. Cuando se escriba, tendrá su propia sección con su propio playbook.
 

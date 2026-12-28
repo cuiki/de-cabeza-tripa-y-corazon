@@ -28,11 +28,11 @@ El primero lo puede preparar un agente completo. Los otros dos los escribes tú.
 
 *Así se ve uno, en un ejemplo inventado:*
 
-> **Voto: avisar por mensaje a los marchantes con más de 30 días de adeudo**
+> **Voto: avisar por mensaje a los comerciantes con más de 30 días de adeudo**
 >
 > - **Se apoya en:** 9 de 12 administradores ya mandan ese aviso a mano. Entrevistas de marzo, confirmado.
 > - **Compromete a:** contestar las dudas que lleguen por ese canal. Se apaga desde configuración el mismo día.
-> - **Afecta a:** los marchantes con adeudo. Soporte habló con cinco.
+> - **Afecta a:** los comerciantes con adeudo. Soporte habló con cinco.
 > - **Vota:** Laura, PM · 14 de abril.
 
 ## Tres formas de trabajar
@@ -55,9 +55,13 @@ Contesta tres preguntas antes de empezar:
 
 Con tres sí, el agente va solo. Con un no, va con voto. Si toca dinero, datos personales o algo legal, lleva voto aunque las tres respuestas sean sí.
 
-La segunda pregunta es por el daño. Un texto corregido lo ve todo el mundo y, si queda mal, casi nadie lo resiente: es un sí. Un recordatorio que le llega al marchante equivocado le pega a cada persona que lo recibe: es un no.
+La segunda pregunta es por el daño. Un texto corregido lo ve todo el mundo y, si queda mal, casi nadie lo resiente: es un sí. Un recordatorio que le llega al comerciante equivocado le pega a cada persona que lo recibe: es un no.
 
 Cuánta es "poca gente" lo define cada equipo en [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/la-mesa), junto con quién vota qué.
+
+### Dónde queda escrito: La mesa
+
+[La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/la-mesa) es una hoja con tres cosas: quién está en el equipo, quién decide cada tema y qué puede hacer un agente solo. Se llena antes de darle trabajo a un agente. Él la lee cada vez que empieza, y cuando algo necesita un voto ve ahí a quién le toca.
 
 ## Las doce reglas
 

@@ -17,7 +17,7 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 | D4 · Deploy | [Release Checklist](release-checklist.md) | EM, Data & Analytics, Customer Success y PD | Gate D3 → D4 |
 | D5 · Deliver | [Impact Report](impact-report.md) y [Post Mortem](post-mortem.md) si aplica | Data & Analytics y PM | Gate D4 → D5 |
 
-> **Regla:** una sub-página que no aplica se marca «No aplica» y se dice por qué. Si solo se deja vacía o no aparece, se confunde con un olvido.
+> **Regla:** una sub-página que no aplica se marca "No aplica" y se dice por qué. Si solo se deja vacía o no aparece, se confunde con un olvido.
 
 > **Lo que va por la ruta Directo no lleva Initiative Spec.** Le basta una línea en la bitácora del equipo. Las rutas están en [La Bifurcación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/la-bifurcacion-discovery-vs-delivery).
 
@@ -35,7 +35,7 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 | Responsable técnico (EM) | [Nombre] |
 | Responsable de diseño (PD) | [Nombre] |
 | Responsable de medición (Data & Analytics) | [Nombre] |
-| Iniciativa anterior | [Link o «Ninguna»] |
+| Iniciativa anterior | [Link o "Ninguna"] |
 | Carril | [Discovery · Lanzar para aprender / Discovery · Completo / Delivery · D2 ligero] |
 | Por qué ese carril | [Qué tanto sabemos · qué pasa si nos equivocamos] |
 | Fecha de inicio | [AAAA-MM-DD] |
@@ -73,7 +73,7 @@ _Registro cronológico, lo más reciente arriba. Aquí van las decisiones, los c
 - **Fase:** [D1 / D2 / D3 / D4 / D5]
 - **Estado:** [qué está listo y qué falta]
 - **Siguiente paso:** [acción, responsable y fecha]
-- **Votos en espera:** [qué, quién vota y desde cuándo, o «Ninguno»]
+- **Votos en espera:** [qué, quién vota y desde cuándo, o "Ninguno"]
 
 ### Para el agente que llega hoy
 
@@ -141,7 +141,7 @@ _Imaginen que la iniciativa ya salió y fracasó. ¿Qué la hizo fallar?_
 - [ ] Pre-mortem completado y mitigaciones acordadas
 - [ ] Eventos de analytics listados y validados contra el PRD
 - [ ] Plan de rollback esbozado
-- [ ] Escrito qué puede hacer un agente solo y qué lleva voto (en «Para el agente que llega hoy», en la página raíz)
+- [ ] Escrito qué puede hacer un agente solo y qué lleva voto (en "Para el agente que llega hoy", en la página raíz)
 
 ## D3 · Develop
 
@@ -156,7 +156,7 @@ _Imaginen que la iniciativa ya salió y fracasó. ¿Qué la hizo fallar?_
 - **Versión que se usó:** [link]
 - **Dónde se atoró la gente:** [lista]
 - **Plan de release confirmado:** [fecha objetivo]
-- **Ajustes de alcance detectados:** [lista o «Ninguno»]
+- **Ajustes de alcance detectados:** [lista o "Ninguno"]
 
 ### ADR
 
@@ -184,7 +184,7 @@ _Cada cambio de alcance se documenta aquí **antes** de ejecutarse. Solo PM lo a
 - **Revisa (PD):** [Nombre]
 - **Desviaciones de la revisión continua:** [encontradas] · [corregidas] · [aceptadas como deuda]
 - **Resultado:** [Aprobado / Requiere iteración]
-- **Observaciones finales:** [lista o «Ninguna»]
+- **Observaciones finales:** [lista o "Ninguna"]
 
 _Cómo se conducen: [Cómo llevar un Design Review](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/design-review)._
 
@@ -210,7 +210,7 @@ El contenido es el [Impact Report](impact-report.md). Su fecha se agenda desde e
 
 - **Decisión:** [Sigue / Se ajusta / Se retira]
 - **Votó (PM):** [Nombre] · [AAAA-MM-DD]
-- **Siguiente fecha de revisión:** [AAAA-MM-DD, o «No aplica» si se retira]
+- **Siguiente fecha de revisión:** [AAAA-MM-DD, o "No aplica" si se retira]
 
 ### ¿Aplica Post Mortem?
 

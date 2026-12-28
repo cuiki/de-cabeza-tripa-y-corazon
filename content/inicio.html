@@ -21,28 +21,36 @@
 <section class="suena" id="suena">
   <ul class="fila-t">
     <li>En una tarde salen cinco prototipos, y nadie sabe cuál resuelve el problema</li>
-    <li>Todo es prioridad</li>
+    <li class="de-ambar">Todo es prioridad</li>
     <li>Nueve cosas esperan tu visto bueno. La última la aprobaste sin leer</li>
-    <li>La deuda técnica siempre es para el siguiente ciclo</li>
+    <li class="de-azul">La deuda técnica siempre es para el siguiente ciclo</li>
+    <li>La junta duró una hora. Nadie anotó qué se decidió</li>
+    <li class="de-rosa">Dos agentes hicieron lo mismo, y no coinciden</li>
   </ul>
   <ul class="fila-t">
-    <li>«Lo pidió el cliente», y ya se está construyendo</li>
-    <li>La IA resumió las doce entrevistas, y nadie ha oído ninguna</li>
+    <li><span><em>“Lo pidió el cliente”</em>, y ya se está construyendo</span></li>
+    <li class="de-azul">La IA resumió las doce entrevistas, y nadie ha oído ninguna</li>
     <li>El roadmap tiene planes a más de un año</li>
-    <li>Una idea buenísima lleva meses sin pasar de la demo</li>
+    <li class="de-rosa">Una idea buenísima lleva meses sin pasar de la demo</li>
+    <li>Hay tres versiones del plan. Cada área tiene la suya</li>
+    <li class="de-ambar">El experimento terminó hace un mes y sigue prendido</li>
   </ul>
   <h2 class="rotulo">¿Te suena?</h2>
   <ul class="fila-t">
-    <li>Un agente cambió el alcance y te enteraste al ver el resultado</li>
+    <li class="de-rosa">Un agente cambió el alcance y te enteraste al ver el resultado</li>
     <li>El backlog crece y nadie sabe qué puede entrar</li>
     <li>Solo una persona sabe cómo funciona esa parte</li>
-    <li>La fuente del dato es «me lo dijo la IA»</li>
+    <li class="de-ambar"><span>La fuente del dato es <em>“me lo dijo la IA”</em></span></li>
+    <li>Esa pantalla nadie la usa, y nadie se atreve a quitarla</li>
+    <li class="de-azul">Diseño cambió el flujo. Ingeniería lo supo al final</li>
   </ul>
   <ul class="fila-t">
-    <li>Nadie ha platicado con un usuario en todo el trimestre</li>
+    <li class="de-ambar">Nadie ha platicado con un usuario en todo el trimestre</li>
     <li>Le has corregido lo mismo al agente tres veces</li>
-    <li>Se lanza cada semana, y nadie sabe quién usa qué</li>
+    <li class="de-azul">Se lanza cada semana, y nadie sabe quién usa qué</li>
     <li>Soporte se enteró del lanzamiento por un cliente enojado</li>
+    <li class="de-rosa"><span>Es la tercera <em>“urgencia”</em> de la semana</span></li>
+    <li>Preguntas por qué se hizo así, y quien lo sabía ya se fue</li>
   </ul>
 </section>
 
@@ -63,113 +71,110 @@
     <header class="como-inicio">
       <h2 class="style-display-l">Cómo funciona</h2>
       <p class="style-body-l">Sigue un pedido desde que llega hasta que se sabe si sirvió. La cabeza, la tripa y el corazón están en todo el camino y se turnan para llevarlo: una va al frente y las otras dos la cuidan.</p>
-      <p class="l-muted style-body-m">El ejemplo es inventado: una app con la que un tianguis cobra los lugares a sus marchantes.</p>
+      <p class="style-body-l">En cada paso se ve qué le toca a una persona y qué puede adelantar un agente.</p>
     </header>
     <ol class="pasos">
-      <li class="paso" data-lleva="todas">
+      <li class="paso" data-lleva="pedido">
         <h3 class="style-heading-l">Alguien pide algo</h3>
-        <p class="style-body-l">«Necesitamos un tablero de pagos», dicen en el tianguis. Antes de decir que sí, cada parte hace su pregunta.</p>
+        <p class="style-body-l">Tu app cobra los lugares de un tianguis. Un día la administradora escribe: <em>“Necesitamos un tablero de pagos”</em>. Antes de decir que sí, cada parte hace su pregunta.</p>
         <dl class="voces">
           <div class="v-cabeza"><dt class="style-label-m">Cabeza</dt><dd class="style-body-m">¿En qué se apoya? Nadie ha visto todavía cómo cobran.</dd></div>
           <div class="v-tripa"><dt class="style-label-m">Tripa</dt><dd class="style-body-m">¿A qué nos compromete? A construir y mantener una pantalla más.</dd></div>
-          <div class="v-corazon"><dt class="style-label-m">Corazón</dt><dd class="style-body-m">¿A quién afecta? A quien cobra y a cada marchante.</dd></div>
+          <div class="v-corazon"><dt class="style-label-m">Corazón</dt><dd class="style-body-m">¿A quién afecta? A quien cobra y a cada comerciante.</dd></div>
+        </dl>
+        <dl class="manos">
+          <div><dt class="style-label-m">La persona</dt><dd class="style-body-m">Contesta las tres y decide si vale la pena explorarlo.</dd></div>
+          <div><dt class="style-label-m">El agente</dt><dd class="style-body-m">Busca quién más lo ha pedido y separa el problema de la solicitud. <span class="con-skill">Con la skill <a href="#/agentes">cabeza</a></span></dd></div>
         </dl>
       </li>
       <li class="paso" data-lleva="cabeza">
-        <p class="fase style-label-m">D1 · Discover</p>
-        <h3 class="style-heading-l">Se busca el problema</h3>
-        <p class="style-body-l">Alguien del equipo va un sábado a ver cómo cobran. Quien pasa por los puestos trae una libreta y no sabe quién ya pagó. Ese es el problema, y queda escrito en el PRD.</p>
-        <dl class="voces">
-          <div class="v-cabeza"><dt class="style-label-m">Cabeza</dt><dd class="style-body-m">Cruza lo que vio con los tickets de soporte y con los números.</dd></div>
-          <div class="v-tripa"><dt class="style-label-m">Tripa</dt><dd class="style-body-m">Pone fecha para dejar de investigar.</dd></div>
-          <div class="v-corazon"><dt class="style-label-m">Corazón</dt><dd class="style-body-m">Platica con la gente. Eso lo hace una persona.</dd></div>
+        <p class="lleva style-label-m">Va al frente <b>Cabeza</b></p>
+        <h3 class="style-heading-l">Se explora el problema</h3>
+        <p class="style-body-l">Alguien del equipo va un sábado a ver cómo cobran. Quien pasa por los puestos trae una libreta y no sabe quién ya pagó. Ese es el problema, y queda escrito.</p>
+        <dl class="manos">
+          <div><dt class="style-label-m">La persona</dt><dd class="style-body-m">Platica con la gente y escoge qué problema importa.</dd></div>
+          <div><dt class="style-label-m">El agente</dt><dd class="style-body-m">Analiza las entrevistas, los tickets y los números, y prepara el borrador del PRD. Lo que genera no cuenta como evidencia. <span class="con-skill">Con la skill <a href="#/agentes">cabeza</a></span></dd></div>
         </dl>
-        <p class="enlaces style-label-m"><a href="#/plantillas/prd">PRD</a></p>
+        <p class="enlaces style-body-m">Esta etapa se llama <a href="#/desarrollo/el-ciclo-de-las-5ds">Discover, o D1</a>. Lo que sale de aquí es el <a href="#/plantillas/prd">PRD</a>.</p>
       </li>
       <li class="paso" data-lleva="tripa">
-        <p class="fase style-label-m">La Bifurcación</p>
-        <h3 class="style-heading-l">Se escoge la ruta</h3>
-        <p class="style-body-l">Con el problema claro salen varias ideas. Cada una toma un camino según lo que ya se sabe y lo que cuesta equivocarse.</p>
+        <p class="lleva style-label-m">Va al frente <b>Tripa</b></p>
+        <h3 class="style-heading-l">Cada idea toma su camino</h3>
+        <p class="style-body-l">Salen cuatro ideas. El camino de cada una depende de lo que ya se sabe y de lo que cuesta equivocarse.</p>
         <dl class="rutas">
-          <div><dt class="style-label-m">Se construye y se lanza</dt><dd class="style-body-m">Decir «vencido» en lugar de «pendiente».</dd></div>
-          <div><dt class="style-label-m">Se lanza en chico para aprender</dt><dd class="style-body-m">Avisarle al marchante un día antes.</dd></div>
-          <div><dt class="style-label-m">Se investiga primero</dt><dd class="style-body-m">Cobrar dentro de la app.</dd></div>
-          <div><dt class="style-label-m">Se queda fuera</dt><dd class="style-body-m">El tablero que pidieron.</dd></div>
+          <div class="cab" aria-hidden="true"><dt class="style-body-s">La idea</dt><dd class="style-body-s">Qué se hace con ella</dd></div>
+          <div><dt class="style-body-m">Decir <em>“vencido”</em> en vez de <em>“pendiente”</em></dt><dd><b class="style-label-m">Se construye y se lanza.</b> <span class="style-body-m">Es chica y se deshace hoy mismo.</span></dd></div>
+          <div><dt class="style-body-m">Avisarle al comerciante un día antes</dt><dd><b class="style-label-m">Se lanza con pocos.</b> <span class="style-body-m">Así se aprende si sirve.</span></dd></div>
+          <div><dt class="style-body-m">Cobrar dentro de la app</dt><dd><b class="style-label-m">Se investiga primero.</b> <span class="style-body-m">Toca dinero.</span></dd></div>
+          <div><dt class="style-body-m">El tablero que pidieron</dt><dd><b class="style-label-m">Se queda fuera.</b> <span class="style-body-m">No resuelve el problema.</span></dd></div>
         </dl>
-        <dl class="voces">
-          <div class="v-cabeza"><dt class="style-label-m">Cabeza</dt><dd class="style-body-m">Dice cuánta evidencia tiene cada idea.</dd></div>
-          <div class="v-tripa"><dt class="style-label-m">Tripa</dt><dd class="style-body-m">Escoge con cuáles se compromete el equipo.</dd></div>
-          <div class="v-corazon"><dt class="style-label-m">Corazón</dt><dd class="style-body-m">Cuida que un error nuestro no lo pague el marchante.</dd></div>
+        <dl class="manos">
+          <div><dt class="style-label-m">La persona</dt><dd class="style-body-m">Escoge con cuáles se compromete el equipo.</dd></div>
+          <div><dt class="style-label-m">El agente</dt><dd class="style-body-m">Dice cuánta evidencia tiene cada idea y propone un camino. <span class="con-skill">Con la skill <a href="#/agentes">cabeza</a></span></dd></div>
         </dl>
-        <p class="enlaces style-label-m"><a href="#/desarrollo/la-bifurcacion-discovery-vs-delivery">Cómo se decide</a></p>
+        <p class="enlaces style-body-m">Escoger el camino de cada idea se llama <a href="#/desarrollo/la-bifurcacion-discovery-vs-delivery">La Bifurcación</a>.</p>
       </li>
       <li class="paso" data-lleva="corazon">
-        <p class="fase style-label-m">La mesa</p>
-        <h3 class="style-heading-l">Se reparte el trabajo</h3>
-        <p class="style-body-l">Los agentes se sientan a la mesa, y el voto es tuyo. Votar es decidir con tu nombre.</p>
+        <p class="lleva style-label-m">Va al frente <b>Corazón</b></p>
+        <h3 class="style-heading-l">Se acuerda quién decide qué</h3>
+        <p class="style-body-l">Antes de construir, el equipo lo deja escrito en una hoja. El agente la lee antes de trabajar, y así sabe qué puede hacer sin preguntar.</p>
         <dl class="rutas">
-          <div><dt class="style-label-m">Solo</dt><dd class="style-body-m">Un agente clasifica los tickets y corrige textos.</dd></div>
-          <div><dt class="style-label-m">Con tu voto</dt><dd class="style-body-m">Prepara el cambio en los cobros y espera a que decidas.</dd></div>
-          <div><dt class="style-label-m">Tuyo</dt><dd class="style-body-m">Platicas con los marchantes y escoges qué problema importa.</dd></div>
+          <div class="cab" aria-hidden="true"><dt class="style-body-s">El trabajo</dt><dd class="style-body-s">Quién lo hace</dd></div>
+          <div><dt class="style-body-m">Clasificar tickets y corregir textos</dt><dd><b class="style-label-m">El agente, solo.</b> <span class="style-body-m">Después se revisa una muestra.</span></dd></div>
+          <div><dt class="style-body-m">Cambiar cómo se cobra</dt><dd><b class="style-label-m">El agente lo prepara.</b> <span class="style-body-m">Una persona decide, con su nombre.</span></dd></div>
+          <div><dt class="style-body-m">Platicar con los comerciantes</dt><dd><b class="style-label-m">Una persona.</b> <span class="style-body-m">El agente ayuda con la agenda y las notas.</span></dd></div>
         </dl>
-        <dl class="voces">
-          <div class="v-cabeza"><dt class="style-label-m">Cabeza</dt><dd class="style-body-m">Lo que genera un agente no cuenta como evidencia.</dd></div>
-          <div class="v-tripa"><dt class="style-label-m">Tripa</dt><dd class="style-body-m">Junta lo que hay que aprobar para que nada se atore.</dd></div>
-          <div class="v-corazon"><dt class="style-label-m">Corazón</dt><dd class="style-body-m">Revisa una muestra de lo que se hizo sin preguntar.</dd></div>
-        </dl>
-        <p class="enlaces style-label-m"><a href="#/personas-y-agentes">Las doce reglas y el reparto por fase</a></p>
+        <p class="enlaces style-body-m">Esa hoja se llama <a href="#/plantillas/la-mesa">La mesa</a>. Se llena una vez y se consulta todos los días. El agente la usa con la skill <a href="#/agentes">mesa</a>.</p>
       </li>
       <li class="paso" data-lleva="tripa">
-        <p class="fase style-label-m">D2 a D4 · Design, Develop y Deploy</p>
+        <p class="lleva style-label-m">Va al frente <b>Tripa</b></p>
         <h3 class="style-heading-l">Se construye y se abre por pasos</h3>
         <p class="style-body-l">El aviso lo usa primero el equipo, después tres tianguis y al final todos. Si algo sale mal, le pasa a poca gente y se puede apagar.</p>
-        <dl class="voces">
-          <div class="v-cabeza"><dt class="style-label-m">Cabeza</dt><dd class="style-body-m">Prueba el prototipo con marchantes antes de construirlo.</dd></div>
-          <div class="v-tripa"><dt class="style-label-m">Tripa</dt><dd class="style-body-m">Saca pronto algo que se pueda usar.</dd></div>
-          <div class="v-corazon"><dt class="style-label-m">Corazón</dt><dd class="style-body-m">Cuida que el aviso se entienda y no suene a regaño.</dd></div>
+        <dl class="manos">
+          <div><dt class="style-label-m">La persona</dt><dd class="style-body-m">Prueba el prototipo con comerciantes y decide cuándo le llega a más gente.</dd></div>
+          <div><dt class="style-label-m">El agente</dt><dd class="style-body-m">Prepara los documentos, construye, corre las pruebas y revisa que no falte nada para lanzar. <span class="con-skill">Con las skills <a href="#/agentes">tripa</a> y <a href="#/agentes">corazon</a></span></dd></div>
         </dl>
-        <p class="enlaces style-label-m"><a href="#/plantillas/product-design-brief">Product Design Brief</a> <a href="#/plantillas/design-review-deck">Design Review Deck</a> <a href="#/plantillas/release-checklist">Release Checklist</a></p>
+        <p class="enlaces style-body-m">Son tres etapas: <a href="#/desarrollo/el-ciclo-de-las-5ds">Design, Develop y Deploy, de D2 a D4</a>. Ayudan el <a href="#/plantillas/product-design-brief">Product Design Brief</a> y el <a href="#/plantillas/release-checklist">Release Checklist</a>.</p>
       </li>
       <li class="paso" data-lleva="cabeza">
-        <p class="fase style-label-m">D5 · Deliver</p>
+        <p class="lleva style-label-m">Va al frente <b>Cabeza</b></p>
         <h3 class="style-heading-l">Se mide qué cambió</h3>
-        <p class="style-body-l">La meta se escribió antes de lanzar: que quien cobra sepa quién ya pagó sin tener que preguntar. Con eso se decide si el aviso se queda, se ajusta o se retira.</p>
-        <dl class="voces">
-          <div class="v-cabeza"><dt class="style-label-m">Cabeza</dt><dd class="style-body-m">Compara la meta con lo que pasó.</dd></div>
-          <div class="v-tripa"><dt class="style-label-m">Tripa</dt><dd class="style-body-m">Sostiene la decisión, también cuando toca retirarlo.</dd></div>
-          <div class="v-corazon"><dt class="style-label-m">Corazón</dt><dd class="style-body-m">Pregunta cómo le fue a la gente.</dd></div>
+        <p class="style-body-l">La meta se escribió antes de lanzar: que quien cobra sepa quién ya pagó sin tener que preguntar. Ahora se compara con lo que pasó.</p>
+        <dl class="manos">
+          <div><dt class="style-label-m">La persona</dt><dd class="style-body-m">Pregunta cómo le fue a la gente y decide si el aviso se queda, se ajusta o se retira.</dd></div>
+          <div><dt class="style-label-m">El agente</dt><dd class="style-body-m">Junta los números, los pone junto a la meta y prepara el borrador del Impact Report. <span class="con-skill">Con la skill <a href="#/agentes">tripa</a></span></dd></div>
         </dl>
-        <p class="enlaces style-label-m"><a href="#/plantillas/impact-report">Impact Report</a></p>
+        <p class="enlaces style-body-m">Esta etapa se llama <a href="#/desarrollo/el-ciclo-de-las-5ds">Deliver, o D5</a>. Lo que sale de aquí es el <a href="#/plantillas/impact-report">Impact Report</a>.</p>
       </li>
-      <li class="paso" data-lleva="todas">
+      <li class="paso" data-lleva="cierre">
         <h3 class="style-heading-l">Con esto cierra la pinza</h3>
         <p class="style-body-l">Lo aprendido regresa, y el siguiente pedido ya no empieza de cero. Para eso hacen falta otras dos piezas, y también las estoy construyendo.</p>
         <dl class="rutas piezas">
-          <div><dt class="style-label-m">Cabeza, Tripa y Corazón</dt><dd class="style-body-m">Cómo se decide y quién vota. Es lo que estás leyendo.</dd></div>
-          <div><dt class="style-label-m">Fiel</dt><dd class="style-body-m">Qué se decidió, quién y por qué. Se lo lleva a cada persona y a cada agente del proyecto. <a href="https://github.com/cuiki/fiel">Ver Fiel en GitHub</a></dd></div>
-          <div><dt class="style-label-m">Ephemeris</dt><dd class="style-body-m">Qué pasó, junto a lo que se había planeado. La diferencia regresa como evidencia. <span class="l-soon">En construcción</span></dd></div>
+          <div><dt class="style-label-m">Cabeza, Tripa y Corazón</dt><dd class="style-body-m">Dice cómo se decide y quién decide. Es lo que estás leyendo.</dd></div>
+          <div><dt class="style-label-m">Fiel</dt><dd class="style-body-m">Recuerda qué se decidió, quién y por qué, y se lo lleva a cada persona y a cada agente. <a href="https://github.com/cuiki/fiel">Ver Fiel en GitHub</a></dd></div>
+          <div><dt class="style-label-m">Ephemeris</dt><dd class="style-body-m">Enseña qué pasó, junto a lo que se había planeado. <span class="l-soon">En construcción</span></dd></div>
         </dl>
-        <p class="enlaces style-label-m"><a href="#/sistema">Cómo trabajan juntas</a></p>
+        <p class="enlaces style-body-m"><a href="#/sistema:con-que-cierra-la-pinza-fiel-y-ephemeris">Cómo trabajan juntas</a></p>
       </li>
     </ol>
   </div>
   <div class="escena" aria-hidden="true">
-    <i class="muro-c muro-azul"></i><i class="muro-c muro-ambar"></i><i class="muro-c muro-rosa"></i><i class="muro-c muro-negro"></i>
+    <i class="muro-c muro-azul"></i><i class="muro-c muro-ambar"></i><i class="muro-c muro-rosa"></i>
     <b class="letrero l1 rotulo">Cabeza</b><b class="letrero l2 rotulo">Tripa</b><b class="letrero l3 rotulo">Corazón</b>
     <div class="comanda">
       <div class="papelito">
         <p class="comanda-t">Comanda</p>
         <ol>
-          <li class="t-t"><span></span><b>Un tablero de pagos</b></li>
-          <li class="t-a"><span>D1</span><b>No saben quién ya pagó</b></li>
-          <li class="t-m"><span></span><b>El tablero no. Un aviso, en chico</b></li>
-          <li class="t-r"><span></span><b>Cobros: con voto</b></li>
-          <li class="t-m"><span>D2 a D4</span><b>Tres tianguis, y luego todos</b></li>
-          <li class="t-a"><span>D5</span><b>Ya no preguntan. Se queda</b></li>
-          <li class="t-t"><span></span><b>Se guarda qué se decidió y por qué</b></li>
+          <li class="t-t"><span>Lo que piden</span><b>Un tablero de pagos</b></li>
+          <li class="t-a"><span>El problema</span><b>No saben quién ya pagó</b></li>
+          <li class="t-m"><span>La idea</span><b>El tablero no. Un aviso, con pocos</b></li>
+          <li class="t-r"><span>Quién decide</span><b>Los cobros, una persona</b></li>
+          <li class="t-m"><span>Cómo se abre</span><b>Tres tianguis, y luego todos</b></li>
+          <li class="t-a"><span>Qué cambió</span><b>Ya no preguntan. Se queda</b></li>
         </ol>
       </div>
     </div>
+    <div class="cierre" data-grafico="assets/graficos/cierra-la-pinza.svg"></div>
   </div>
 </section>
 

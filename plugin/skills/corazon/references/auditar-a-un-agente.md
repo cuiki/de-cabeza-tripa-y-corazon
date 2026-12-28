@@ -47,7 +47,7 @@ Al registrar un "no pasa", busca primero qué le faltó al agente: una regla, un
 
 La muestra sube y baja con lo que vas encontrando:
 
-*Gráfico: Tres momentos: con una tarea nueva se abren todos; con diez seguidos bien, uno de cada cinco; con otros diez sin fallas, uno de cada diez. Con un «no pasa» se regresa a abrirlos todos.*
+*Gráfico: Tres momentos: con una tarea nueva se abren todos; con diez seguidos bien, uno de cada cinco; con otros diez sin fallas, uno de cada diez. Con un "no pasa" se regresa a abrirlos todos.*
 
 1. **Tarea nueva:** todos, hasta que diez seguidos pasen.
 2. **Después:** uno de cada cinco, escogido al azar.

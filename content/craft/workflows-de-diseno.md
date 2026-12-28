@@ -79,7 +79,7 @@ En el verano pasaron a todo el equipo de Figma al código de un jalón, y salió
 1. **En el canvas discuten solo las pantallas clave.** En un registro son cuatro. Los casos raros, los errores, los textos y la accesibilidad los resuelven en código, con IA.
 2. **El prototipo sale de una rama del código real** con datos de prueba, y toda la empresa lo puede abrir.
 3. **Trae un selector con todos los casos.** Quien revisa brinca al que quiere ver sin recorrer el flujo completo.
-4. **El criterio de diseño está escrito para los agentes,** en un archivo `design.md`. Si alguien de otra área pide «una etiqueta», su agente sabe qué componente usar.
+4. **El criterio de diseño está escrito para los agentes,** en un archivo `design.md`. Si alguien de otra área pide "una etiqueta", su agente sabe qué componente usar.
 5. **Diseño sube su prototipo y el equipo técnico lo revisa** antes de construir. Ya en producción, siguen las métricas con Claude conectado a Looker y Amplitude.
 
 Antes de producir algo, ella usa una skill que la llena de preguntas para aclarar qué quiere lograr. También cuenta que diseño ahora tarda más, porque le toca una parte más grande del trabajo.

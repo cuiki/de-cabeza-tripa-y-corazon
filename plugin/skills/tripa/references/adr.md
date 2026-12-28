@@ -14,7 +14,7 @@ Es obligatorio si se cumple al menos uno:
 - [ ] Se adopta una tecnología nueva
 - [ ] Cambia la arquitectura de comunicación entre servicios
 
-Si ninguno se cumple, se marca «No aplica» en el Initiative Spec. El criterio completo está en [Protocolos de Memoria Técnica](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/protocolos-de-memoria-tecnica).
+Si ninguno se cumple, se marca "No aplica" en el Initiative Spec. El criterio completo está en [Protocolos de Memoria Técnica](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/protocolos-de-memoria-tecnica).
 
 ## [Título de la decisión]
 

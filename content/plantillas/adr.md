@@ -12,7 +12,7 @@ Es obligatorio si se cumple al menos uno:
 - [ ] Se adopta una tecnología nueva
 - [ ] Cambia la arquitectura de comunicación entre servicios
 
-Si ninguno se cumple, se marca «No aplica» en el Initiative Spec. El criterio completo está en [Protocolos de Memoria Técnica](#/desarrollo/protocolos-de-memoria-tecnica).
+Si ninguno se cumple, se marca "No aplica" en el Initiative Spec. El criterio completo está en [Protocolos de Memoria Técnica](#/desarrollo/protocolos-de-memoria-tecnica).
 
 <!-- plantilla -->
 

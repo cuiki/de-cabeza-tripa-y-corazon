@@ -34,15 +34,15 @@ _Llénalo en los 30 minutos después de cerrar con el participante, de preferenc
 
 | Seguir haciendo esto | Hay preguntas | Arreglar esto |
 | --- | --- | --- |
-| ej. El bloqueo automático de fechas por mantenimiento. La administradora lo notó en 2 segundos y lo entendió sin explicación. | ej. ¿Por qué la administradora asume que "Apartar" es un botón del marchante y no de ella? ¿Es problema de copy o de jerarquía visual? | ej. La fecha del calendario se muestra en formato US (mm/dd). La administradora se confundió dos veces. Cambiar a dd/mm. |
-| ej. La sección de "Próximos apartados" en el dashboard fue lo primero que miró. Hipótesis: el feed cronológico cumple su trabajo. | ej. La administradora tardó 40 segundos en encontrar dónde asignar el apartado a un marchante específico. ¿Es problema del flujo o del label? | ej. El estado "Pre-aprobado" no se entiende. Probar "Pendiente de pago" o "Apartado". |
+| ej. El bloqueo automático de fechas por mantenimiento. La administradora lo notó en 2 segundos y lo entendió sin explicación. | ej. ¿Por qué la administradora asume que "Apartar" es un botón del comerciante y no de ella? ¿Es problema de copy o de jerarquía visual? | ej. La fecha del calendario se muestra en formato US (mm/dd). La administradora se confundió dos veces. Cambiar a dd/mm. |
+| ej. La sección de "Próximos apartados" en el dashboard fue lo primero que miró. Hipótesis: el feed cronológico cumple su trabajo. | ej. La administradora tardó 40 segundos en encontrar dónde asignar el apartado a un comerciante específico. ¿Es problema del flujo o del label? | ej. El estado "Pre-aprobado" no se entiende. Probar "Pendiente de pago" o "Apartado". |
 | ... | ... | ... |
 | ... | ... | ... |
 
 ### Highlights cualitativos
 
 - **Frase textual memorable:** ej. _"Yo lo que necesito es ver de un jalón qué hay vencido y qué no, no andar buscándole."_
-- **Reacción emocional clave:** [ej. La administradora frunció el ceño al ver el campo "Saldo del marchante"; preguntó _"¿esto es lo que él me debe a mí o al tianguis completo?"_]
+- **Reacción emocional clave:** [ej. La administradora frunció el ceño al ver el campo "Saldo del comerciante"; preguntó _"¿esto es lo que él me debe a mí o al tianguis completo?"_]
 - **Sorpresa del facilitador:** [algo que no esperabas y te hace replantear una hipótesis]
 
 ### Acciones inmediatas
@@ -67,7 +67,7 @@ _Algo que se repitió en al menos 3 sesiones. Lo que salió en una o dos se anot
 2. ej. El personal de mantenimiento **no abre apps en su celular durante el día**; usa WhatsApp. Cualquier flujo nuevo que dependa de que el personal entre a la app arranca en contra.
 3. ej. La mesa directiva presiona al administrador **principalmente alrededor de tres temas:** cobro de cuotas, mantenimiento de instalaciones, y limpieza de pasillos. Cualquier feature de visibilidad debe priorizar estos antes que otros.
 4. ej. Cuando el administrador no encuentra algo en la app, no lo reporta: abre WhatsApp. La fricción se disfraza de "uso bajo del módulo X".
-5. ej. La métrica que más mueve a los administradores emocionalmente es **cuántos marchantes pagaron este mes**, incluso por encima de cuánto se recaudó en pesos.
+5. ej. La métrica que más mueve a los administradores emocionalmente es **cuántos comerciantes pagaron este mes**, incluso por encima de cuánto se recaudó en pesos.
 
 ### Frutos al alcance de la mano (cambios de corto plazo)
 
@@ -75,7 +75,7 @@ _Ajustes que se pueden hacer en el siguiente Sprint sin abrir una iniciativa nue
 
 - ej. Cambiar el label "Pre-aprobada" → "Pendiente de pago" en el módulo de reservas.
 - ej. Forzar el formato de fecha a dd/mm/aaaa en todo el producto.
-- ej. Agregar tooltip al campo "Saldo del marchante" aclarando si es deuda al tianguis o al administrador.
+- ej. Agregar tooltip al campo "Saldo del comerciante" aclarando si es deuda al tianguis o al administrador.
 
 ### Oportunidades de alto impacto
 

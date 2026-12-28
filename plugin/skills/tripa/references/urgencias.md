@@ -11,7 +11,7 @@ Toda iniciativa entra por el Opportunity Mapping. Las urgencias son la excepció
 Es urgencia si cumple al menos uno de estos criterios:
 
 - Afecta directamente la operación de cuentas activas (el sistema no funciona para una funcionalidad crítica)
-- Genera riesgo financiero para los marchantes o administradores (cálculos incorrectos, cobros duplicados, errores en transacciones)
+- Genera riesgo financiero para los comerciantes o administradores (cálculos incorrectos, cobros duplicados, errores en transacciones)
 - Hay un riesgo legal o de seguridad de datos
 - El sistema lleva caído más de 10 minutos
 

@@ -15,7 +15,7 @@ Es obligatorio si se cumple al menos uno:
 - [ ] Un agente hizo algo que llevaba voto y no lo pidió
 - [ ] Se ejecutó una urgencia: basta la versión breve
 
-Si ninguno se cumple, se marca «No aplica» en el Initiative Spec.
+Si ninguno se cumple, se marca "No aplica" en el Initiative Spec.
 
 > **Versión breve (30 min).** Después de una urgencia bastan el resumen, la causa raíz y las acciones. Cuándo algo es una urgencia está en el [Protocolo de Urgencias](#/desarrollo/protocolo-de-urgencias).
 
@@ -43,7 +43,7 @@ Si ninguno se cumple, se marca «No aplica» en el Initiative Spec.
 - **A quién afectó:** [usuarios o cuentas, con número]
 - **Cómo lo vivieron:** [qué no pudieron hacer]
 - **Efecto en negocio o datos:** [dinero, datos o confianza]
-- **Qué falta por reparar:** [lista o «Nada»]
+- **Qué falta por reparar:** [lista o "Nada"]
 
 ## Cronología
 
@@ -55,7 +55,7 @@ Si ninguno se cumple, se marca «No aplica» en el Initiative Spec.
 
 ## Causa raíz
 
-[Pregunten «¿por qué?» hasta llegar a algo del sistema o del proceso que el equipo pueda cambiar. Si la respuesta es el nombre de una persona, falta otro «¿por qué?».]
+[Pregunten "¿por qué?" hasta llegar a algo del sistema o del proceso que el equipo pueda cambiar. Si la respuesta es el nombre de una persona, falta otro "¿por qué?".]
 
 - **Causa raíz:** [...]
 - **Qué la hizo más probable o más grave:** [...]
@@ -63,7 +63,7 @@ Si ninguno se cumple, se marca «No aplica» en el Initiative Spec.
 
 ### Si participó un agente
 
-_Si la respuesta es «el agente se equivocó», falta otro «¿por qué?». Busca qué le hacía falta._
+_Si la respuesta es "el agente se equivocó", falta otro "¿por qué?". Busca qué le hacía falta._
 
 | Pregunta | Respuesta |
 | --- | --- |

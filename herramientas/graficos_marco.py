@@ -58,8 +58,8 @@ def g1():
 # ------------------------------------------------------------ G2 · El voto completo
 def g2():
     R = [("En qué se apoya", "9 de 12 administradores ya mandan ese aviso a mano. Entrevistas de marzo, confirmado.", AZ, "Lo puede preparar un agente"), ("A qué compromete", "Contestar las dudas que lleguen por ese canal. Se apaga desde configuración el mismo día.", AM, "Lo escribes tú"),
-         ("A quién afecta", "Los marchantes con adeudo. Soporte habló con cinco.", RO, "Lo escribes tú")]
-    tema = "Avisar por mensaje a los marchantes con más de 30 días de adeudo"
+         ("A quién afecta", "Los comerciantes con adeudo. Soporte habló con cinco.", RO, "Lo escribes tú")]
+    tema = "Avisar por mensaje a los comerciantes con más de 30 días de adeudo"
     def comanda(g, x, w, lado):
         alto = [23 + len(partir(b, w - 60)) * 18 + (24 if not lado else 0) + 22 for _, b, _, _ in R]; ta = partir(tema, w - 40, "fuerte"); top = 40 + len(ta) * 18 + 18; H = top + sum(alto) + 62
         n = 14; d = f"M{x} 0H{x + w}V{H}" + "".join(f"L{x + w - (i + .5) * w / n:g} {H - 9}L{x + w - (i + 1) * w / n:g} {H}" for i in range(n)) + "Z"; g.forma(d, B, 7); g.baja(H + 8)
@@ -265,12 +265,12 @@ def g13():
     for i, (a, b, on, c) in enumerate(N):
         x = 6 + i * (w + s); g.tabla(x, 0, w, 178, c, 6, 2.6); g.t(x + w / 2, 32, a, "heading-xs", a="middle"); g.t(x + w / 2, 53, b, a="middle"); lote(g, x + (w - 161) / 2, 74, on)
         if i < 2: g.linea([(x + w + 8, 92), (x + w + s - 10, 92)])
-    g.linea([(720, 192), (720, 226), (118, 226), (118, 194)], dash=True); g.linea([(418, 192), (418, 226)], dash=True, punta=False); g.sobre(268, 226, "con un «no pasa», otra vez todos"); g.baja(240); g.guarda("cuantos-abrir", "¿Cuántos abrir?")
+    g.linea([(720, 192), (720, 226), (118, 226), (118, 194)], dash=True); g.linea([(418, 192), (418, 226)], dash=True, punta=False); g.sobre(268, 226, "con un “no pasa”, otra vez todos"); g.baja(240); g.guarda("cuantos-abrir", "¿Cuántos abrir?")
     g = L(350)
     for i, (a, b, on, c) in enumerate(N):
         y = i * 206; g.tabla(56, y, 290, 170, c, 6, 2.6); g.t(201, y + 30, a, "heading-xs", a="middle"); g.t(201, y + 51, b, a="middle"); lote(g, 120, y + 72, on)
         if i < 2: g.linea([(201, y + 180), (201, y + 199)])
-    g.linea([(48, 497), (22, 497), (22, 85), (46, 85)], dash=True); g.linea([(48, 291), (22, 291)], dash=True, punta=False); g.o.append('<g transform="translate(12 190) rotate(-90)">'); g.t(0, 0, "con un «no pasa», otra vez todos", "fuerte", "r", "middle"); g.o.append("</g>"); g.guarda("cuantos-abrir-vertical", "¿Cuántos\nabrir?")
+    g.linea([(48, 497), (22, 497), (22, 85), (46, 85)], dash=True); g.linea([(48, 291), (22, 291)], dash=True, punta=False); g.o.append('<g transform="translate(12 190) rotate(-90)">'); g.t(0, 0, "con un “no pasa”, otra vez todos", "fuerte", "r", "middle"); g.o.append("</g>"); g.guarda("cuantos-abrir-vertical", "¿Cuántos\nabrir?")
 
 # ------------------------------------------------------------ G14 · El ciclo completo de la evidencia
 def g14():
@@ -302,17 +302,17 @@ def g15():
 
 # ------------------------------------------------------------ G16 · La fórmula del objetivo
 def g16():
-    F = [("Qué", "Qué queremos hacer", "Explorar", AZC), ("Pregunta", "La pregunta clave", "cuáles son los pasos que sigue el usuario para registrar el cobro de cuota de piso", AZ), ("De quién", "Los participantes", "en administraciones de tianguis medianos y grandes", AMC), ("Para qué", "Lo que se va a decidir", "para identificar oportunidades de simplificación del flujo", RO)]
-    Z = "La prueba: si lo puedes terminar con «y según lo que descubramos, vamos a decidir si X o Y», está bien escrito."
+    F = [("Qué", "Qué queremos hacer", "Explorar", AZC), ("Pregunta", "La pregunta clave", "cuáles son los pasos que sigue el usuario para registrar el cobro de cuota de plaza", AZ), ("De quién", "Los participantes", "en administraciones de tianguis medianos y grandes", AMC), ("Para qué", "Lo que se va a decidir", "para identificar oportunidades de simplificación del flujo", RO)]
+    Z = "La prueba: si lo puedes terminar con “y según lo que descubramos, vamos a decidir si X o Y”, está bien escrito."
     def pieza(g, x, y, w, h, c, d, sig):
         """Una pieza de rompecabezas: la saliente entra en la que sigue."""
         k = f"M{x} {y}H{x + w}V{y + h / 2 - 14}C{x + w + 26} {y + h / 2 - 26} {x + w + 26} {y + h / 2 + 26} {x + w} {y + h / 2 + 14}V{y + h}H{x}Z" if d == "h" and sig else f"M{x} {y}H{x + w}V{y + h}H{x + w / 2 + 14}C{x + w / 2 + 26} {y + h + 24} {x + w / 2 - 26} {y + h + 24} {x + w / 2 - 14} {y + h}H{x}Z" if sig else f"M{x} {y}H{x + w}V{y + h}H{x}Z"
         g.forma(k, c, 6); g.baja(y + h + 8)
     g = L(840); w = 204; h = 196
-    for i in (3, 2, 1, 0): a, b, t, c = F[i]; x = 8 + i * 208; pieza(g, x, 0, w, h, c, "h", i < 3); caja(g, x + (12 if i else 0), 0, w - (12 if i else 0), h, None, a, (b, "caption"), ("«" + t + "»", "fuerte"), m=10)
+    for i in (3, 2, 1, 0): a, b, t, c = F[i]; x = 8 + i * 208; pieza(g, x, 0, w, h, c, "h", i < 3); caja(g, x + (12 if i else 0), 0, w - (12 if i else 0), h, None, a, (b, "caption"), ("“" + t + "”", "fuerte"), m=10)
     caja(g, 40, 228, 760, 58, B, None, (Z, "fuerte")); g.guarda("formula-del-objetivo", "La fórmula del objetivo", px=42)
     g = L(350); H = (92, 128, 110, 110); Y = [0, 98, 232, 348]
-    for i in (3, 2, 1, 0): a, b, t, c = F[i]; pieza(g, 8, Y[i], 336, H[i], c, "v", i < 3); caja(g, 8, Y[i] + (10 if i else 0), 336, H[i] - (10 if i else 0), None, a, b, ("«" + t + "»", "fuerte"), m=14)
+    for i in (3, 2, 1, 0): a, b, t, c = F[i]; pieza(g, 8, Y[i], 336, H[i], c, "v", i < 3); caja(g, 8, Y[i] + (10 if i else 0), 336, H[i] - (10 if i else 0), None, a, b, ("“" + t + "”", "fuerte"), m=14)
     caja(g, 8, 480, 336, 88, B, None, (Z, "fuerte")); g.guarda("formula-del-objetivo-vertical", "La fórmula\ndel objetivo")
 
 # ------------------------------------------------------------ G17 · Qué tan cerca está la fuente
@@ -445,4 +445,41 @@ def g26():
         g.linea([(176, y - 16), (176, y - 5)]); g.tabla(6, y, 340, 226, c, 6, 2.6); num(g, 34, y + 42, i + 1, (AZ, AM, RO)[i], 31); g.t(60, y + 24, n, "etiqueta", "g-m"); g.t(60, y + 46, a, "heading-xs"); caja(g, 16, y + 60, 320, 74, B, None, ("Sprint", "fuerte"), s1, hondo=0, m=8); caja(g, 16, y + 142, 320, 74, B, None, ("Cooldown", "fuerte"), c1, hondo=0, m=8); y += 252
     g.guarda("primer-trimestre-vertical", "El primer\ntrimestre")
 
-TODOS = (g1, g2, g3, g4, g5, g6, g7, g8, g9, g10, g11, g12, g13, g14, g15, g16, g17, g18, g19, g20, g21, g22, g23, g24, g25, g26)
+# ------------------------------------------------------------ La mesa en corto: qué es y cuándo pasa
+def mesa():
+    H = [("Quién está", "personas y agentes", AZC), ("Quién decide cada tema", "una sola persona, con nombre", AMC), ("Qué hace un agente solo", "sin preguntarle a nadie", ROC)]
+    M_ = [("Antes de empezar", "El equipo llena la hoja."), ("Todos los días", "El agente la lee y sabe qué puede hacer solo."), ("Si hay que decidir", "El agente se detiene y le toca a quien dice la hoja."), ("Al cerrar el ciclo", "Se corrige con lo que se aprendió.")]
+    def hoja(g, x, y, w, a):
+        g.tabla(x, y, w, 58 + 3 * a, B, 7, 3); g.t(x + w / 2, y + 34, "La hoja", "heading-xs", a="middle"); g.trazo(f"M{x + 16} {y + 46}H{x + w - 16}", 3)
+        for i, (t, d, c) in enumerate(H): Y = y + 56 + i * a; g.tabla(x + 16, Y, w - 32, a - 12, c, 3, 2.2); caja(g, x + 16, Y, w - 32, a - 12, None, None, (t, "fuerte"), d)
+    g = L(840); hoja(g, 6, 0, 300, 72); g.linea([(318, 137), (356, 137)])
+    for i, (t, d) in enumerate(M_): y = i * 70; num(g, 386, y + 40, i + 1, (AZ, AM, RO, AZ)[i], 32); caja(g, 416, y, 418, 58, (AZC, B, AMC, B)[i], None, (t, "fuerte"), d, a="start", hondo=4)
+    g.guarda("la-mesa", "¿Qué es la mesa?")
+    g = L(350); hoja(g, 6, 0, 340, 68); g.linea([(176, 274), (176, 292)])
+    for i, (t, d) in enumerate(M_): y = 300 + i * 86; num(g, 26, y + 48, i + 1, (AZ, AM, RO, AZ)[i], 30); caja(g, 56, y, 290, 74, (AZC, B, AMC, B)[i], None, (t, "fuerte"), d, a="start", hondo=4)
+    g.guarda("la-mesa-vertical", "¿Qué es\nla mesa?")
+
+# ------------------------------------------------------------ El cierre de la portada: las tres piezas y la comanda que da la vuelta.
+# Va sin marco ni versión vertical. Las clases pz, fl y viaja las anima rotulo.css
+def cierre():
+    g = L(640); logo = re.sub(r"^.*?<svg[^>]*>|</svg>\s*$", "", open(os.path.join(RAIZ, "logo.svg"), encoding="utf8").read(), flags=re.S)
+    def grupo(cls, i, f): g.o.append(f'<g class="{cls}" style="--i:{i}">'); f(); g.o.append("</g>")
+    def marco():
+        g.tabla(170, 8, 300, 206, AMC, 9, 3); g.o.append(f'<g transform="translate(276 20) scale(1.3)">{logo}</g>')
+        g.t(320, 134, "Cabeza, Tripa\ny Corazón", "heading-xs", a="middle"); g.t(320, 184, "Cómo se decide y quién decide", "fuerte", a="middle")
+    def fiel():
+        g.tabla(362, 384, 270, 206, AZC, 9, 3); x = 442; g.tabla(x, 402, 110, 78, B, 5, 3); g.trazo(f"M{x + 22} 403V479", 2.4)
+        for k in range(4): g.bola(x + 1, 414 + k * 18, 4.4, AZ, 2)
+        g.renglones(x + 34, 420, 62, 3, 16, T, 3); g.palomita(x + 100, 472, 1.4); g.t(497, 516, "Fiel", "heading-xs", a="middle"); g.t(497, 542, "Recuerda qué se decidió,\nquién y por qué", "fuerte", a="middle")
+    def espejo():
+        g.tabla(8, 384, 270, 206, ROC, 9, 3); g.tabla(66, 408, 58, 66, AZC, 4, 3); g.renglones(76, 424, 38, 3, 15, T, 3); g.trazo("M143 398V486", 3, T, stroke_dasharray="1 8"); g.tabla(164, 408, 58, 66, B, 4, 3); g.renglones(174, 424, 38, 3, 15, T, 3); g.trazo("M172 470L214 452", 5, RO)
+        g.t(143, 516, "Ephemeris", "heading-xs", a="middle"); g.t(143, 542, "Enseña qué pasó, junto\na lo que se planeó", "fuerte", a="middle")
+    def f1(): g.linea([(484, 110), (556, 110), (556, 368)]); g.t(546, 268, "lo que se\ndecidió", "fuerte", a="end")
+    def f2(): g.linea([(352, 487), (290, 487)]); g.t(320, 512, "el plan", "fuerte", a="middle")
+    def f3(): g.linea([(84, 370), (84, 110), (156, 110)]); g.t(96, 268, "lo que se\naprendió", "fuerte")
+    for i, (c, f) in enumerate((("pz", marco), ("fl", f1), ("pz", fiel), ("fl", f2), ("pz", espejo), ("fl", f3))): grupo(c, i, f)
+    # la comanda que viaja: sale del marco, pasa por Fiel y por Ephemeris, y regresa
+    g.o.append('<g class="viaja" style="offset-path:path(\'M470 110H556V384L470 487H362L278 487H170L84 384V110H170\');offset-rotate:0deg">'); g.d("M-17 -22H17V20L11 15L5 20L-1 15L-7 20L-13 15L-17 20Z", B, stroke=T, stroke_width=2.6, stroke_linejoin="round"); g.renglones(-10, -12, 20, 3, 8, RO, 2.6); g.o.append("</g>")
+    with open(os.path.join(RAIZ, "graficos", "cierra-la-pinza.svg"), "w", encoding="utf8") as f: f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 0 656 606">\n' + "\n".join(g.o) + "\n</svg>\n")
+
+TODOS = (g1, g2, g3, g4, g5, g6, g7, g8, g9, g10, g11, g12, g13, g14, g15, g16, g17, g18, g19, g20, g21, g22, g23, g24, g25, g26, mesa, cierre)

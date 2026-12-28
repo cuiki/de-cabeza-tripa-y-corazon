@@ -1,6 +1,6 @@
 ---
 name: tripa
-description: Lleva una iniciativa de producto de principio a fin con agentes. Dice en qué fase está, qué falta para avanzar, qué puede adelantar un agente y qué necesita una firma. Prepara el Initiative Spec, el Kick-off, el Product Jam, RFC, ADR, el release por pasos, el Impact Report, el Post Mortem y el cierre de ciclo que compara lo planeado con lo que pasó. Úsala cuando pregunten «¿qué sigue?», «¿ya podemos lanzar?», «¿qué falta para el kick-off?» o «¿esto sigue o se retira?», al arrancar o retomar una iniciativa, al preparar un standup, un release o una retrospectiva, cuando haya una urgencia en producción y al cerrar un sprint o un ciclo. Parte del marco Cabeza, Tripa y Corazón.
+description: Lleva una iniciativa de producto de principio a fin con agentes. Dice en qué fase está, qué falta para avanzar, qué puede adelantar un agente y qué necesita una firma. Prepara el Initiative Spec, el Kick-off, el Product Jam, RFC, ADR, el release por pasos, el Impact Report, el Post Mortem y el cierre de ciclo que compara lo planeado con lo que pasó. Úsala cuando pregunten "¿qué sigue?", "¿ya podemos lanzar?", "¿qué falta para el kick-off?" o "¿esto sigue o se retira?", al arrancar o retomar una iniciativa, al preparar un standup, un release o una retrospectiva, cuando haya una urgencia en producción y al cerrar un sprint o un ciclo. Parte del marco Cabeza, Tripa y Corazón.
 ---
 
 # Tripa: llevarlo hasta el final
@@ -56,7 +56,7 @@ Nada se queda en producción sin responsable ni fecha para volver a verlo.
 
 - **Impact Report** (`references/impact-report.md`): copia los criterios del PRD antes de abrir los datos. Si el resultado es negativo, dilo con la misma claridad que si fuera positivo. Termina en un voto: sigue, se ajusta o se retira.
 - **Post Mortem** (`references/post-mortem.md`): si participó un agente, busca qué regla, qué dato o qué límite le faltó.
-- **Cierre de ciclo** (`references/cierre-de-ciclo.md`): copia «Lo planeado» de lo que se escribió al abrir el ciclo. Si no se escribió, pon «No se escribió». Lo que alguien decidió mover es un cambio de rumbo y lleva su nombre; lo que nadie decidió es deriva. Describe las dos sin calificar a nadie.
+- **Cierre de ciclo** (`references/cierre-de-ciclo.md`): copia "Lo planeado" de lo que se escribió al abrir el ciclo. Si no se escribió, pon "No se escribió". Lo que alguien decidió mover es un cambio de rumbo y lleva su nombre; lo que nadie decidió es deriva. Describe las dos sin calificar a nadie.
 
 Si el proyecto lleva sus decisiones con Fiel (`DECISIONS.md`, `PROJECT-STATE.md`), toma de ahí los votos del ciclo y deja ahí lo que se decida.
 
@@ -64,7 +64,7 @@ Si el proyecto lleva sus decisiones con Fiel (`DECISIONS.md`, `PROJECT-STATE.md`
 
 | Te piden | Qué haces |
 | --- | --- |
-| «¿Qué sigue?» | Pasos 1 y 2, y una sola recomendación con su responsable |
+| "¿Qué sigue?" | Pasos 1 y 2, y una sola recomendación con su responsable |
 | Preparar el standup | Tres listas cortas: votos en espera (con días), cambios de rumbo, choques. Lo que hizo cada quien se queda en el registro |
 | Preparar el Kick-off | Lo que está listo, las contradicciones abiertas, las decisiones que se van a tomar ahí y qué podrá hacer un agente solo después. Con `references/controles.md` |
 | Escribir un RFC o un ADR | `references/rfc.md`, `references/adr.md`. Señala lo que no se puede deshacer |

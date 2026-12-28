@@ -349,6 +349,7 @@
         c.querySelector(".cara").classList.add("con-foto");
         if (p && !p.textContent.trim()) p.remove();
       }
+      if (!people && !c.more.children.length) { c.classList.add("sola"); c.btn.remove(); c.more.remove(); return; }    // todo cabe en la tarjeta
       const line = people && [...c.more.querySelectorAll(":scope > p")].reverse().find((p) => /^Herramientas:/.test(p.textContent));
       if (line) {
         const seen = new Set(), list = el("ul", "logos");
@@ -822,14 +823,24 @@
      El scroll es el del navegador; esto solo lee dónde va.
      1. ¿Te suena?: cada fila se recorre de lado, una hacia un lado y la siguiente hacia el otro.
      2. Cómo funciona: tres paredes. La de quien lleva el paso se abre y ahí se queda la comanda,
-        que pasa de una a otra y se llena con lo que cada una le escribe.
+        que pasa de una a otra y se llena con lo que cada una le escribe. Al final una hoja las tapa,
+        con el dibujo de las tres piezas.
      3. Recursos: el muro está fijo y la sección es la ventana por donde se ve. ---- */
-  // dónde empieza cada pared, el fondo negro y la comanda, en % del escenario
-  const TURNS = { inicio: [-54, -36, -18, 0, 27], todas: [0, 18, 36, 54, 54], cabeza: [0, 64, 82, 100, 18], tripa: [0, 18, 82, 100, 36], corazon: [0, 18, 36, 100, 54] };
+  // dónde empieza cada pared, la hoja del cierre y la comanda, en % del escenario. Todo entra por la derecha,
+  // y la comanda siempre avanza hacia la derecha
+  const TURNS = { inicio: [100, 118, 136, 100, 8], pedido: [100, 118, 136, 100, 8], cabeza: [0, 64, 82, 100, 18], tripa: [0, 18, 82, 100, 36], corazon: [0, 18, 36, 100, 54], cierre: [-54, -36, -18, 0, 54] };
   function scrollScenes(land) {
     const rows = [...land.querySelectorAll(".fila-t")], stage = land.querySelector(".escena"), wallbox = land.querySelector(".collage"), sec = wallbox.parentElement;
     const stops = [land.querySelector(".como-inicio"), ...land.querySelectorAll(".paso")], lines = [...stage.querySelectorAll("li")];
     const wide = matchMedia("(min-width: 1100px)"), clamp = (n) => Math.max(0, Math.min(1, n));
+    // las filas siempre llegan a las dos orillas: si la pantalla es más ancha que la fila, sus papelitos se repiten
+    const own = rows.map((row) => [...row.children]);
+    const fill = () => rows.forEach((row, i) => {
+      while (row.children.length > own[i].length) row.lastChild.remove();
+      for (let k = 0; !calm.matches && k < 40 && row.scrollWidth < row.parentElement.clientWidth * 1.32; k++) row.appendChild(own[i][k % own[i].length].cloneNode(true)).setAttribute("aria-hidden", "true");
+    });
+    const sheet = stage.querySelector(".cierre");
+    getGraphic(sheet.dataset.grafico).then((svg) => { sheet.innerHTML = svg; }, () => {});
     let last = -1;
     const draw = () => {
       if (!land.isConnected) return stop();
@@ -837,8 +848,8 @@
       if (!calm.matches) rows.forEach((row, i) => {
         const r = row.parentElement.getBoundingClientRect();
         if (r.bottom < 0 || r.top > vh) return;
-        const p = clamp((vh - r.top) / (vh + r.height)), side = Math.min(48, r.width * .05), free = r.width - row.scrollWidth - side * 2;
-        row.style.transform = "translate3d(" + (side + free * (i % 2 ? 1 - p : p)) + "px, 0, 0)";
+        const p = clamp((vh - r.top) / (vh + r.height)), extra = row.scrollWidth - r.width, way = Math.min(extra, Math.max(420, r.width * .28));
+        row.style.transform = "translate3d(" + (way * (i % 2 ? p - .5 : .5 - p) - extra / 2) + "px, 0, 0)";
       });
       const s = stage.getBoundingClientRect();
       if (wide.matches && s.top < vh && s.bottom > 0) {
@@ -855,16 +866,18 @@
           last = now;
           lines.forEach((l, k) => l.classList.toggle("escrita", k < now));
           stops.forEach((n, k) => n.classList.toggle("va", k === now));
+          sheet.classList.toggle("va", now === stops.length - 1);
         }
-      }
+      } else if (!wide.matches && s.top < vh * .6) sheet.classList.add("va");
       const r = sec.getBoundingClientRect();
       if (!calm.matches && r.top < vh && r.bottom > 0) wallbox.style.setProperty("--p", ((vh - r.top) / (vh + r.height) - .5).toFixed(4));
     };
-    const stop = () => { removeEventListener("scroll", draw); removeEventListener("resize", draw); };
+    const size = () => { fill(); draw(); };
+    const stop = () => { removeEventListener("scroll", draw); removeEventListener("resize", size); };
     addEventListener("scroll", draw, { passive: true });
-    addEventListener("resize", draw);
-    document.fonts.ready.then(draw);
-    draw();
+    addEventListener("resize", size);
+    document.fonts.ready.then(size);
+    size();
   }
 
   /* El muro de recursos: plantillas de verdad y las portadas de Guías y Craft. Se dibuja al acercarse */
@@ -918,7 +931,7 @@
     addEventListener("scroll", end, { passive: true });
     root.addEventListener("focusin", (e) => { const n = e.target.closest(".por-ver"); if (n) show(n); });
   }
-  const LAND = "section:not(.e-hero, .recursos) :is(h2, .l-two > p, .l-lead, .pared, .paso > *, .platillos > li, .l-roles > li, .equipo-t > p, .l-team, .l-quotes > *, .l-faq > div, .l-pair > div, .l-acts)";
+  const LAND = "section:not(.e-hero, .recursos) :is(h2, .l-two > p, .l-lead, .pared, .paso > :not(.enlaces), .platillos > li, .l-roles > li, .equipo-t > p, .l-team, .l-quotes > *, .l-faq > div, .l-pair > div, .l-acts)";
   const PAGE = ".md > :is(h2, h3, p, ul, ol, blockquote, .table-wrap, .grafico, .mermaid, .sheet, pre), .fichas li, .catalogo > ul > li, .persona, .page-nav a";
 
   /* ---- Pie del sitio, igual en todas las páginas ---- */
@@ -1284,7 +1297,7 @@
       });
       group("Páginas", found.filter((x) => !x.s.n).map(row));
       group("Dentro de las páginas", found.filter((x) => x.s.n).map(row));
-      if (!items.length) panel.innerHTML = '<p class="none style-body-m">Nada con «' + esc(q) + "». Prueba con menos palabras o con otra.</p>";
+      if (!items.length) panel.innerHTML = '<p class="none style-body-m">Nada con “' + esc(q) + "”. Prueba con menos palabras o con otra.</p>";
       say.textContent = items.length === 1 ? "1 resultado" : items.length + " resultados";
       panel.scrollTop = 0;
       pick(0);

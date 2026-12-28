@@ -79,7 +79,7 @@ Cada punto de dolor (pain point) es una oportunidad. En el árbol, "los usuarios
 _Ejemplos de Opportunities bien formuladas:_
 
 - "El administrador no entiende qué significa cada número en su reporte de cobranza..."
-- "El administrador tarda demasiado en identificar qué marchantes tienen adeudos vencidos..."
+- "El administrador tarda demasiado en identificar qué comerciantes tienen adeudos vencidos..."
 - "El administrador no sabe cómo comunicarle a su mesa directiva el estado financiero del tianguis de forma profesional..."
 
 #### Sub-oportunidades
@@ -133,7 +133,7 @@ _Ejemplo de soluciones para la oportunidad "El administrador no puede identifica
 
 - _Agregar una vista de "Top 10 adeudos" ordenada por monto en el reporte de cobranza._
 - _Enviar una notificación automática semanal con el resumen de morosos críticos._
-- _Agregar un filtro de "vencimiento mayor a 30/60/90 días" en la lista de marchantes._
+- _Agregar un filtro de "vencimiento mayor a 30/60/90 días" en la lista de comerciantes._
 
 ### Nivel 4: Experiments
 
@@ -306,10 +306,10 @@ El administrador nuevo no logra completar su configuración inicial sin ayuda ex
 
 > **Hipótesis causal:** El 45% de los administradores nuevos abandona en el paso de configuración de estructura (analytics, Q1 2026). Este abandono impide que alcancen el AHA Moment, lo que reduce directamente el Outcome del trimestre.
 
-- Sub-oportunidad «pasos poco claros»: No entiende qué pasos debe completar para tener la plataforma lista.
-- Sub-oportunidad «se bloquea en la estructura»: Se bloquea al intentar configurar la estructura de su tianguis (zonas, pasillos, puestos) por primera vez.
+- Sub-oportunidad "pasos poco claros": No entiende qué pasos debe completar para tener la plataforma lista.
+- Sub-oportunidad "se bloquea en la estructura": Se bloquea al intentar configurar la estructura de su tianguis (zonas, pasillos, puestos) por primera vez.
 
-Soluciones candidatas para Sub-oportunidad «pasos poco claros»:
+Soluciones candidatas para Sub-oportunidad "pasos poco claros":
 
 - A) Checklist de onboarding visible en el dashboard con progreso por paso. → **Delivery** (baja incertidumbre, ya tenemos evidencia de que esto funciona en otras plataformas SaaS)
 - B) Guía interactiva paso a paso activada automáticamente al crear la cuenta. → **Discovery.** Hipótesis del experimento: "Creemos que el administrador nuevo abandona el paso de configuración de estructura **porque el flujo actual no le indica qué debe hacer ni por qué es importante completarlo** (evidencia: 45% de abandono en ese paso, Q1 2026). Si activamos una guía interactiva en el primer login que lo oriente paso a paso, el porcentaje que completa ese paso aumentará, y eso moverá directamente el Outcome del trimestre. Sabremos que funciona cuando al menos el 70% de los administradores que ven la guía completen ese paso en su primera sesión (vs. 55% actual)."
@@ -321,10 +321,10 @@ El administrador activo no confía en los datos de su reporte de cobro de cuotas
 
 > **Hipótesis causal:** Desconfianza en los datos → el administrador no usa el reporte como herramienta de gestión → reduce la percepción de valor → aumenta el riesgo de churn → amenaza la retención de cuentas activas en la NSM.
 
-- Sub-oportunidad «pendiente vs vencido»: No entiende la diferencia entre saldo pendiente y saldo vencido.
-- Sub-oportunidad «la gráfica engaña»: La gráfica de historial muestra datos que visualmente parecen correctos pero no lo son.
+- Sub-oportunidad "pendiente vs vencido": No entiende la diferencia entre saldo pendiente y saldo vencido.
+- Sub-oportunidad "la gráfica engaña": La gráfica de historial muestra datos que visualmente parecen correctos pero no lo son.
 
-Soluciones candidatas para Sub-oportunidad «pendiente vs vencido»:
+Soluciones candidatas para Sub-oportunidad "pendiente vs vencido":
 
 - A) Tooltips explicativos en cada campo del reporte. → **Delivery** (solución clara, bajo esfuerzo)
 - B) Sección de "¿Cómo se calcula esto?" expandible en el reporte. → **Delivery** (solución clara, bajo esfuerzo)

@@ -41,7 +41,7 @@
 <path transform="translate(-7 7)" d="M6 0H348V507L335.786 498L323.571 507L311.357 498L299.143 507L286.929 498L274.714 507L262.5 498L250.286 507L238.071 498L225.857 507L213.643 498L201.429 507L189.214 498L177 507L164.786 498L152.571 507L140.357 498L128.143 507L115.929 498L103.714 507L91.5 498L79.2857 507L67.0714 498L54.8571 507L42.6429 498L30.4286 507L18.2143 498L6 507Z" fill="#1a0101" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
 <path d="M6 0H348V507L335.786 498L323.571 507L311.357 498L299.143 507L286.929 498L274.714 507L262.5 498L250.286 507L238.071 498L225.857 507L213.643 498L201.429 507L189.214 498L177 507L164.786 498L152.571 507L140.357 498L128.143 507L115.929 498L103.714 507L91.5 498L79.2857 507L67.0714 498L54.8571 507L42.6429 498L30.4286 507L18.2143 498L6 507Z" fill="#fffdf8" stroke="#1a0101" stroke-width="3" stroke-linejoin="round"/>
 <text x="26" y="32" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">Voto</text>
-<text x="26" y="54" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Avisar por mensaje a los marchantes con</text>
+<text x="26" y="54" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Avisar por mensaje a los comerciantes con</text>
 <text x="26" y="72" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">más de 30 días de adeudo</text>
 <path d="M24 86H330" fill="none" stroke="#1a0101" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M26 102L41 104L42 201L25 204Z" fill="#6089b8" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
@@ -60,7 +60,7 @@
 <path d="M24 336L330 336" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
 <path d="M25 349L40 348L43 430L23 432Z" fill="#cf677d" stroke="#1a0101" stroke-width="2.2" stroke-linejoin="round"/>
 <text x="54" y="364" text-anchor="start" fill="#1a0101" style="font:400 19.2px Bungee,sans-serif;letter-spacing:-0.012em">A quién afecta</text>
-<text x="54" y="386" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Los marchantes con adeudo. Soporte</text>
+<text x="54" y="386" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Los comerciantes con adeudo. Soporte</text>
 <text x="54" y="404" text-anchor="start" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">habló con cinco.</text>
 <text x="54" y="427" text-anchor="start" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Lo escribes tú</text>
 <path d="M24 441L330 441" fill="none" stroke="#b9ab95" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>

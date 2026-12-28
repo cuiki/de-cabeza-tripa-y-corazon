@@ -82,7 +82,7 @@ Estas técnicas se aplican durante los cuatro pasos, sobre todo al encontrar tem
 5. Definición de cada tema con una frase declarativa.
 
 **Ejemplos.**
-- *Análisis de 47 tickets de Customer Success sobre "cuotas de plaza vencidas":* salieron 3 temas que nadie esperaba (la pena del marchante frente a sus vecinos de pasillo, el miedo a perder el lugar histórico en el corredor, la presión de la mesa directiva de comerciantes) que cambiaron el PRD original.
+- *Análisis de 47 tickets de Customer Success sobre "cuotas de plaza vencidas":* salieron 3 temas que nadie esperaba (la pena del comerciante frente a sus vecinos de pasillo, el miedo a perder el lugar histórico en el corredor, la presión de la mesa directiva de comerciantes) que cambiaron el PRD original.
 - *Entrevistas exploratorias para Comunicados:* análisis temático sobre 8 transcripciones mostró que el "canal informal" son las conversaciones en el pasillo, y no WhatsApp como se asumía.
 
 ### Mental model diagrams (Indi Young)
@@ -101,7 +101,7 @@ Estas técnicas se aplican durante los cuatro pasos, sobre todo al encontrar tem
 
 **Ejemplos.**
 - *Modelo mental del administrador para "operación diaria":* el administrador piensa en "zonas del tianguis" (pasillo de comida, pasillo de ropa, entrada) antes que en "tareas". De ahí salió el rediseño del modelo de Zonas en Actividades.
-- *Modelo mental para "comunicación con marchantes":* el administrador agrupa los mensajes por urgencia social y no por canal, así que hubo que repensar la prioridad de las notificaciones.
+- *Modelo mental para "comunicación con comerciantes":* el administrador agrupa los mensajes por urgencia social y no por canal, así que hubo que repensar la prioridad de las notificaciones.
 
 ### Journey mapping
 

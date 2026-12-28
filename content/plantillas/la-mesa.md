@@ -1,8 +1,29 @@
-# La mesa
+# La mesa: quién decide qué
 
 *Plantilla de todo el equipo · se llena una vez y se revisa cada trimestre*
 
-Dice quién está en el equipo, quién vota cada tema y hasta dónde llega un agente sin preguntar. Es lo primero que lee un agente antes de ponerse a trabajar, y lo primero que lee una persona que se acaba de sumar.
+La mesa es un acuerdo de una hoja. Dice quién está en el equipo, quién decide cada tema y qué puede hacer un agente sin preguntar.
+
+Se llama así porque ahí se sientan personas y agentes. Todos aportan, y cada decisión lleva el nombre de una sola persona. A decidir con tu nombre aquí le decimos **votar**.
+
+## Qué resuelve
+
+Sin ese acuerdo pasa una de dos. El agente te pregunta todo y el trabajo se atora contigo, o no pregunta nada y te enteras al ver el resultado. Entre personas es igual: dos creen que les toca decidir, o nadie sabe a quién le toca.
+
+## Cuándo pasa
+
+![A la izquierda, la hoja con sus tres partes: quién está, quién decide cada tema y qué hace un agente solo. A la derecha, los cuatro momentos en que se usa: antes de empezar, todos los días, cuando hay que decidir y al cerrar el ciclo.](assets/graficos/la-mesa.svg)
+
+| Momento | Qué pasa | Quién |
+| --- | --- | --- |
+| Antes de empezar | El equipo llena la hoja, en una sentada | PM, PD y EM. En solitario, tú |
+| Todos los días | El agente la lee antes de trabajar y sabe qué puede hacer solo | El agente |
+| Cuando hay que decidir | El agente prepara las opciones y se detiene | La persona que dice la hoja |
+| Al cerrar el ciclo | Se revisa una muestra de lo que se hizo solo, y lo que se corrigió dos veces se vuelve regla | Cada quien, en sus temas |
+
+Un ejemplo: un agente quiere mandarles un recordatorio de pago a todos los comerciantes. Lee la hoja, ve que un mensaje a más de diez personas lleva voto y que ese tema es de Laura. Prepara el mensaje, le explica a quién le llega y espera. Laura decide.
+
+## Cómo se llena
 
 | | |
 | --- | --- |
@@ -10,7 +31,7 @@ Dice quién está en el equipo, quién vota cada tema y hasta dónde llega un ag
 | Cuándo | Antes de darle trabajo a un agente. Se revisa al abrir el trimestre y cuando alguien entra o sale |
 | Dónde se guarda | Donde tus agentes la puedan leer: la carpeta del proyecto, el repositorio o sus instrucciones |
 
-> **Regla:** en la columna «Vota» va el nombre de una persona, una sola por tema. Un puesto vacante o "el equipo" no sirven.
+> **Regla:** en la columna "Vota" va el nombre de una persona, una sola por tema. Un puesto vacante o "el equipo" no sirven.
 
 Por qué funciona así está en [Personas y agentes](#/personas-y-agentes).
 
@@ -42,7 +63,7 @@ Por qué funciona así está en [Personas y agentes](#/personas-y-agentes).
 
 **Si dos temas chocan:** decide [Nombre].
 
-**Si quien vota no está:** [quién lo cubre, o «se espera»].
+**Si quien vota no está:** [quién lo cubre, o "se espera"].
 
 ### Qué puede hacer un agente solo
 

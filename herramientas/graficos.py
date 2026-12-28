@@ -430,7 +430,7 @@ def ejemplo():
     R = [dict(op="Activación incompleta", de="El administrador nuevo no termina de configurar sin ayuda.", sub=[("Pasos poco claros", None), ("Se bloquea en la estructura", "sin soluciones aún")],
               sol=[("v", "Checklist de onboarding"), ("d", "Guía interactiva")], exp=[None, "70 % de quienes la ven completan el paso (hoy, 55 %)"]),
          dict(op="Desconfianza en los datos", de="No entiende cómo se calcula su reporte de cobro.", sub=[("Pendiente vs. vencido", None), ("La gráfica engaña", "sin soluciones aún")],
-              sol=[("v", "Tooltips en cada campo"), ("v", "«¿Cómo se calcula esto?»")], exp=[None, None]),
+              sol=[("v", "Tooltips en cada campo"), ("v", "“¿Cómo se calcula esto?”")], exp=[None, None]),
          dict(op="Baja adopción de módulos", de="Lleva más de 6 meses y no usa módulos que le ahorrarían tiempo.", sub=None,
               sol=[("d", "Campaña de re-engagement"), ("d", "Feature highlights")], exp=["30 % abre el módulo en una semana", "25 % hace clic en 7 días"])]
     alto = lambda a, b, w: (len(partir(a, w - 10, "fuerte")) + (len(partir(b, w - 10)) if b else 0)) * 18 + 16

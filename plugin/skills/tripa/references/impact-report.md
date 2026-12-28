@@ -124,7 +124,7 @@ _Aquí no se habla del feature. Se habla de cómo trabajamos para lanzarlo._
 | Compromete a | [Qué se hace, quién lo sostiene y qué se deja de hacer] |
 | Afecta a | [Quién lo va a notar y cómo se le avisa] |
 | Votó (PM) | [Nombre] · [AAAA-MM-DD] |
-| Siguiente revisión | [AAAA-MM-DD, o «No aplica» si se retira] |
+| Siguiente revisión | [AAAA-MM-DD, o "No aplica" si se retira] |
 
 ## Estándar de calidad
 
@@ -164,7 +164,7 @@ Si el resultado fue negativo, si se va a retirar algo o si hay ajustes que requi
 
 Data & Analytics lleva estos aprendizajes a la siguiente sesión de Opportunity Mapping, como evidencia. Si el análisis reveló nuevas oportunidades, ya estarán registradas en el OST. Si refutó hipótesis que afectan iniciativas en curso, PM evalúa si hay ajustes al plan del trimestre.
 
-## Ejemplo · Vista de marchantes con adeudo crítico en el reporte de cobro
+## Ejemplo · Vista de comerciantes con adeudo crítico en el reporte de cobro
 
 _Es un ejemplo inventado, con el reporte completo de una iniciativa hipotética._
 
@@ -172,7 +172,7 @@ _Es un ejemplo inventado, con el reporte completo de una iniciativa hipotética.
 
 ### Metadatos
 
-- Iniciativa: Vista de marchantes con adeudo crítico en el reporte de cobro
+- Iniciativa: Vista de comerciantes con adeudo crítico en el reporte de cobro
 - Fecha de release: 2026-04-15
 - Fecha del reporte: 2026-04-22 (7 días post-release, enfoque continuo)
 - Responsable: Data & Analytics
@@ -185,13 +185,13 @@ _Es un ejemplo inventado, con el reporte completo de una iniciativa hipotética.
 | Criterio comprometido | Métrica asociada | Evento de analytics | Meta | Estado |
 | --- | --- | --- | --- | --- |
 | 40% de administradores que usan el reporte acceden a la vista de adeudos en su primera semana | % de usuarios únicos que abren la vista / total que abren el reporte | `delinquent_view_opened` | 40% | Parcial (38%) |
-| Reducción de tickets de "cómo identifico a los marchantes con adeudo" en un 30% | Volumen de tickets con esa categoría en Customer Success | Reporte manual de Customer Success | -30% | Cumplido (-33%), preliminar |
+| Reducción de tickets de "cómo identifico a los comerciantes con adeudo" en un 30% | Volumen de tickets con esa categoría en Customer Success | Reporte manual de Customer Success | -30% | Cumplido (-33%), preliminar |
 
 ---
 
 ### Hipótesis original
 
-_Si el administrador puede identificar rápidamente a sus marchantes con adeudo más crítico en una vista dedicada, reducirá el tiempo que dedica a conciliar manualmente y aumentará la probabilidad de que tome acción de cobro, lo que mejora la percepción de valor de la plataforma y reduce el riesgo de churn. Hipótesis causal documentada en D1: este feature contribuye al Outcome del trimestre porque la confianza en los datos de cobro es condición necesaria para que el administrador use la plataforma como herramienta de gestión._
+_Si el administrador puede identificar rápidamente a sus comerciantes con adeudo más crítico en una vista dedicada, reducirá el tiempo que dedica a conciliar manualmente y aumentará la probabilidad de que tome acción de cobro, lo que mejora la percepción de valor de la plataforma y reduce el riesgo de churn. Hipótesis causal documentada en D1: este feature contribuye al Outcome del trimestre porque la confianza en los datos de cobro es condición necesaria para que el administrador use la plataforma como herramienta de gestión._
 
 ---
 
@@ -207,7 +207,7 @@ _Si el administrador puede identificar rápidamente a sus marchantes con adeudo 
 
 | Métrica | Valor antes | Valor actual | Variación |
 | --- | --- | --- | --- |
-| Tickets "cómo identifico a los marchantes con adeudo" | 3 por semana (12 en las últimas 4 semanas) | 2 en los primeros 7 días post-release | -33% (tendencia positiva, necesita más tiempo) |
+| Tickets "cómo identifico a los comerciantes con adeudo" | 3 por semana (12 en las últimas 4 semanas) | 2 en los primeros 7 días post-release | -33% (tendencia positiva, necesita más tiempo) |
 | Tiempo promedio en el reporte de cobro | 4.2 min | 3.1 min | -26% |
 
 ---
@@ -222,7 +222,7 @@ El segmento que más adoptó la vista son los tianguis con más de 50 puestos: l
 
 ### Feedback cualitativo
 
-Customer Success reporta que los tickets sobre "cómo identificar a los marchantes con adeudo" bajaron, pero aparecieron preguntas nuevas sobre cómo exportar la lista de adeudos a Excel. Esto no era parte del feature inicial. Tres administradores comentaron espontáneamente que "por fin pueden preparar el reporte para la asamblea más rápido".
+Customer Success reporta que los tickets sobre "cómo identificar a los comerciantes con adeudo" bajaron, pero aparecieron preguntas nuevas sobre cómo exportar la lista de adeudos a Excel. Esto no era parte del feature inicial. Tres administradores comentaron espontáneamente que "por fin pueden preparar el reporte para la asamblea más rápido".
 
 ---
 

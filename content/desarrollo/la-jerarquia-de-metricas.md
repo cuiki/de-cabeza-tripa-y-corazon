@@ -16,7 +16,7 @@ Son tres niveles:
 
 ## La North Star Metric (NSM)
 
-En una plataforma B2B2C, la NSM puede ser el **número de cuentas activas**. En un producto que conecta administradores de tianguis con sus marchantes, serían los administradores que usan la plataforma con regularidad y le entregan valor a su comunidad de comerciantes.
+En una plataforma B2B2C, la NSM puede ser el **número de cuentas activas**. En un producto que conecta administradores de tianguis con sus comerciantes, serían los administradores que usan la plataforma con regularidad y le entregan valor a su comunidad de comerciantes.
 
 Es un indicador **rezagado (lagging)**: confirma el resultado acumulado de todo el funnel, que funciona así:
 

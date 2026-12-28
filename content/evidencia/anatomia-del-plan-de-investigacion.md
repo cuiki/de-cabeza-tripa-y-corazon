@@ -25,7 +25,7 @@ En la cuarta se atora casi todo el mundo. *"Para entender mejor a los usuarios"*
 
 Ejemplo:
 
-> *Explorar (qué) cuáles son los pasos que sigue el usuario para registrar el cobro de cuota de piso (pregunta) en administraciones de tianguis medianos y grandes (de quién) para identificar oportunidades de simplificación del flujo (para qué).*
+> *Explorar (qué) cuáles son los pasos que sigue el usuario para registrar el cobro de cuota de plaza (pregunta) en administraciones de tianguis medianos y grandes (de quién) para identificar oportunidades de simplificación del flujo (para qué).*
 
 **Prueba del objetivo.** Lee tu objetivo en voz alta. Si puedes terminarlo con la frase *"…y según lo que descubramos, vamos a decidir si X o Y"*, está bien escrito. Si no puedes (no hay X y Y claros), el objetivo está vago.
 

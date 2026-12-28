@@ -6,7 +6,7 @@ Cómo se escribe y se edita una página del wiki. Sirve para una persona y para 
 
 1. **No inventes contenido.** Ni datos, ni cifras, ni citas, ni ejemplos presentados como reales. Si falta algo, dilo en la página o pregunta.
 2. **Al editar, conserva la información.** Reglas, cifras, plazos, responsables, citas y enlaces se quedan. Lo que cambia es la redacción.
-3. **Los ejemplos son del tianguis** (administrador, marchante, mesa directiva). No uses clientes ni empresas reales.
+3. **Los ejemplos son del tianguis** (administrador, comerciante, mesa directiva). No uses clientes ni empresas reales.
 4. **Nada confidencial.** El repositorio es público: ni nombres de clientes, ni de sus personas, ni sus números.
 5. **Un archivo por página**, en `content/`, con la misma ruta que su `id` en `assets/manifest.js`.
 6. **El valor está en el juicio.** Producir con IA ya es rápido y barato, así que describe cómo decidir qué merece hacerse. No prometas velocidad.
@@ -22,7 +22,7 @@ Si transcribes un documento que ya existe, respeta su texto. Pulirlo es otro pas
 | Desarrollo | Marco de Desarrollo | La tripa |
 | Disciplinas | Playbooks de Disciplina | El corazón |
 
-El marco se llama «Cabeza, Tripa y Corazón», completo y con esas mayúsculas. «Producto» no es parte del nombre: es un complemento que puede ir antes, más chico o en otro tono, y algún día cambiarse por otra área. La relación con las tres piezas se cuenta en la portada, en El sistema y en Acerca, y en ningún otro lado. Las skills (`mesa`, `cabeza`, `tripa`, `corazon`) son la excepción: así se llaman.
+El marco se llama "Cabeza, Tripa y Corazón", completo y con esas mayúsculas. "Producto" no es parte del nombre: es un complemento que puede ir antes, más chico o en otro tono, y algún día cambiarse por otra área. La relación con las tres piezas se cuenta en la portada, en El sistema y en Acerca, y en ningún otro lado. Las skills (`mesa`, `cabeza`, `tripa`, `corazon`) son la excepción: así se llaman.
 
 ## Palabras que se usan siempre igual
 
@@ -44,6 +44,8 @@ Como Cuiki explicándole a un colega: directo, en español de México, de tú y 
 - Una frase, una idea. Palabras comunes.
 - Los términos del oficio se quedan en inglés cuando así se usan en los equipos (research, discovery, scope).
 - Explica el porqué de una regla cuando ayude a cumplirla.
+- Las comillas son "estas". Si es algo que dijo alguien, va además en *cursivas*.
+- Primero di qué es algo y luego cómo se llama. Un término del sistema (La mesa, La Bifurcación, D1) no abre una explicación.
 
 Lo que delata un texto hecho con IA, y aquí no va:
 
@@ -75,7 +77,7 @@ Uno o dos párrafos: qué es y para qué sirve.
 ## Primera sección
 ```
 
-- Un solo `#` por página. Los títulos van sin número, en el menú y en el texto: las secciones se nombran, no se numeran. Los pasos sí llevan número («Paso 1»), porque el orden importa.
+- Un solo `#` por página. Los títulos van sin número, en el menú y en el texto: las secciones se nombran, no se numeran. Los pasos sí llevan número ("Paso 1"), porque el orden importa.
 - No pongas versión, estado ni audiencia. El estado es una nota interna y va en el manifest.
 - No pongas migas de pan ni índice: la app los arma.
 - Los rangos van con "a": 6 a 8 sesiones.
@@ -107,7 +109,7 @@ Una tabla de tres columnas con la marca `<!-- herramientas -->` arriba se ve com
 | [Nombre](https://su-sitio.com) | Qué hace, en una o dos frases | Explorar · Refinar |
 ```
 
-- Los usos van separados con « · » y se llaman igual que los trabajos de «Lo que tu stack tiene que resolver», en [Stack de herramientas](content/disciplinas/diseno/stack-de-herramientas.md). Cada nombre distinto crea un filtro.
+- Los usos van separados con " · " y se llaman igual que los trabajos de "Lo que tu stack tiene que resolver", en [Stack de herramientas](content/disciplinas/diseno/stack-de-herramientas.md). Cada nombre distinto crea un filtro.
 - El logo se une por el nombre, en `logos`, dentro de `assets/manifest.js`. El archivo va en `assets/logos/` tal como lo publica la marca, sin redibujarlo, y se anota de dónde salió en `assets/logos/LEEME.md`. Sin logo, la tarjeta lleva la inicial.
 - Una herramienta entra con su sitio oficial y algo reciente que muestre que gente de diseño o de producto la usa. La página dice cuándo se revisó la lista.
 
@@ -115,7 +117,7 @@ Una tabla de tres columnas con la marca `<!-- herramientas -->` arriba se ve com
 
 En `content/plantillas.md`, las dos tablas que van después de `<!-- catalogo -->` se ven como tarjetas. La primera lleva una plantilla por fila y dice su fase, su nombre y para qué sirve. La segunda dice de qué disciplina es cada una.
 
-Para agregar una plantilla, ponla en las dos tablas. La tarjeta enseña la hoja de verdad: se actualiza sola cuando cambia la plantilla. Lo que va después de «Por escribirse:» sale al filtrar por esa disciplina.
+Para agregar una plantilla, ponla en las dos tablas. La tarjeta enseña la hoja de verdad: se actualiza sola cuando cambia la plantilla. Lo que va después de "Por escribirse:" sale al filtrar por esa disciplina.
 
 En `content/guias.md` y `content/craft.md` es una sola tabla, con nombre, fase, disciplina y para qué sirve. En la fase va `D1`, `D3 y D4` o `Transversal`, que quiere decir todas. Su tarjeta lleva una portada dibujada, `assets/portadas/<última parte del id>.svg`, que enseña de qué trata el recurso. Se dibuja en `herramientas/portadas.py`; si falta, la tarjeta sale con la pared sola.
 
@@ -142,13 +144,14 @@ Lo demás: la tabla, los pasos, los ejemplos.
 - En la tarjeta se ven la portada, el título, el renglón en cursivas (si hay) y el primer párrafo. Lo demás sale en la ventana. El primer párrafo tiene que alcanzar para saber de qué se trata.
 - La portada se dibuja en `herramientas/portadas.py`. No lleva texto alternativo, porque el título ya dice lo mismo.
 - Con el editor prendido, la tarjeta se abre en su lugar para poder escribir.
+- Si todo cabe en el primer párrafo, la tarjeta no se abre: se lee completa ahí mismo, como los siete principios de Diseño.
 - Sirve para comparar y escoger. Si las partes se leen en orden, si son textos cortos o si es una plantilla para copiar, van normales.
 
 ## Workflows de diseño
 
 En `content/craft/workflows-de-diseno.md` cada entrada lleva el nombre de la persona, qué hace, el mes y el año, un enlace a donde ella lo contó, los pasos que sigue y todas las herramientas que nombra. Van de quien trabaja por su cuenta a quien está en un equipo grande.
 
-Las entradas van entre `<!-- personas -->` y `<!-- /personas -->`, y cada una se ve como tarjeta. Su título es «Nombre · Qué hace». Justo abajo lleva una cita (`>`) de una línea con lo más propio de su forma de trabajar: es lo único que se lee antes de abrirla. Al abrirla, sale en una ventana; con el editor prendido se abre ahí mismo, para poder escribir. Los logos salen solos de la línea «**Herramientas:**».
+Las entradas van entre `<!-- personas -->` y `<!-- /personas -->`, y cada una se ve como tarjeta. Su título es "Nombre · Qué hace". Justo abajo lleva una cita (`>`) de una línea con lo más propio de su forma de trabajar: es lo único que se lee antes de abrirla. Al abrirla, sale en una ventana; con el editor prendido se abre ahí mismo, para poder escribir. Los logos salen solos de la línea "**Herramientas:**".
 
 Para poner una foto, guárdala cuadrada en `assets/personas/` y agrega `![Foto de Nombre](assets/personas/nombre.jpg)` debajo de la cita. Usa solo fotos que la persona te dio o te dejó usar. Sin foto, van sus iniciales.
 

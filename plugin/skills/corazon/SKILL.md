@@ -1,6 +1,6 @@
 ---
 name: corazon
-description: Cuida el oficio cuando el trabajo lo hacen agentes. Audita lo que hizo una IA con cinco preguntas y una muestra, revisa diseño contra las reglas del equipo, convierte correcciones repetidas en reglas y acompaña a una persona en su crecimiento con rúbricas, sin calificarla. Úsala cuando digan «audita esto», «¿puedo confiar en lo que hizo el agente?», «revisa este trabajo», «¿cuántos tengo que revisar?», «siempre le corrijo lo mismo», «prepara el design review» o «ayúdame con mi autoevaluación o mi plan de desarrollo», y antes de aprobar un trabajo largo que nadie ha leído completo. Parte del marco Cabeza, Tripa y Corazón.
+description: Cuida el oficio cuando el trabajo lo hacen agentes. Audita lo que hizo una IA con cinco preguntas y una muestra, revisa diseño contra las reglas del equipo, convierte correcciones repetidas en reglas y acompaña a una persona en su crecimiento con rúbricas, sin calificarla. Úsala cuando digan "audita esto", "¿puedo confiar en lo que hizo el agente?", "revisa este trabajo", "¿cuántos tengo que revisar?", "siempre le corrijo lo mismo", "prepara el design review" o "ayúdame con mi autoevaluación o mi plan de desarrollo", y antes de aprobar un trabajo largo que nadie ha leído completo. Parte del marco Cabeza, Tripa y Corazón.
 ---
 
 # Corazón: cuidar el oficio
@@ -31,16 +31,16 @@ Lo que encontré: [de lo más grave a lo menos, cada punto con dónde se ve]
 Lo que revisé y está bien: [en una línea]
 Lo que no pude comprobar: [...]
 Propongo: [pasa / pasa con ajuste / no pasa], porque [...]
-Regla que faltaba: [... o «ninguna»]
+Regla que faltaba: [... o "ninguna"]
 ```
 
 El veredicto lo da una persona. Tú propones.
 
 - Escoge al azar de verdad. Si eliges los casos fáciles, la auditoría sale bien y no sirve.
-- No suavices un «no pasa». Alguien va a decidir con eso.
+- No suavices un "no pasa". Alguien va a decidir con eso.
 - No inventes problemas para verte riguroso. Si las cinco salen bien, dilo en dos líneas.
 
-**Cuántos revisar:** una tarea nueva, todos hasta que diez seguidos pasen. Después uno de cada cinco, luego uno de cada diez. Con un «no pasa», otra vez todos. Está completo en `references/auditar-a-un-agente.md`.
+**Cuántos revisar:** una tarea nueva, todos hasta que diez seguidos pasen. Después uno de cada cinco, luego uno de cada diez. Con un "no pasa", otra vez todos. Está completo en `references/auditar-a-un-agente.md`.
 
 ## 2. Convertir correcciones en reglas
 
@@ -50,7 +50,7 @@ Cuando te corrijan algo por segunda vez, o cuando alguien diga "siempre le digo 
 | --- | --- |
 | Qué es correcto | Algo que se conteste con sí o no |
 | Qué es incorrecto | El caso real que se corrigió |
-| Excepción | Cuándo no aplica y quién la aprobó, o «ninguna» |
+| Excepción | Cuándo no aplica y quién la aprobó, o "ninguna" |
 | Cómo se revisa | Sola, con qué herramienta, o a ojo |
 
 Enséñala a quien tiene el voto de ese tema antes de guardarla. Si contradice otra regla, señala el choque. Si se puede revisar con una prueba automática, propónla: una regla que se revisa sola es una cosa menos que recordar.

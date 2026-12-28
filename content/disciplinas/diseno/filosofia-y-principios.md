@@ -24,33 +24,51 @@ Por eso el diseñador trabaja como facilitador e investigador, y deja el papel d
 
 Cuando una decisión es difícil y no hay tiempo de consultar al manager, el diseñador debería poder sacar la respuesta de aquí.
 
+<!-- tarjetas -->
+
 ### Resolver por significado antes que por estética
+
+![](assets/portadas/principio-significado.svg)
 
 El trabajo del diseño es atender necesidades humanas reales. El impacto se mide por cuánto le facilita la vida al usuario. Una pantalla fea que resuelve el problema correcto le gana siempre a una bella que resuelve el equivocado.
 
 ### Liderar haciendo, con evidencia
 
+![](assets/portadas/principio-haciendo.svg)
+
 La influencia viene de lo que haces, más que del título. Muestra el trabajo, explica cómo lo pensaste e invita a los demás. Tu opinión pesa menos que un prototipo probado con tres usuarios reales.
 
 ### Balancear fricción y foco
+
+![](assets/portadas/principio-friccion.svg)
 
 El buen diseño combina colaboración abierta con ratos de trabajo individual profundo. El puro consenso diluye y el lobo solitario se desconecta.
 
 ### Cuidar la ejecución (craft con rigor)
 
+![](assets/portadas/principio-ejecucion.svg)
+
 Tiene que verse bien y funcionar bien. Ejecutar con calidad es una forma de respeto: al usuario, a quienes van a implementar tu trabajo y al oficio. El descuido se nota, y la gente deja de confiar.
 
 ### Aprovechar las restricciones
+
+![](assets/portadas/principio-restricciones.svg)
 
 Las condiciones ideales no llegan. La ambigüedad, los recursos limitados, las restricciones técnicas y el caos de la organización son la materia prima. Si tienes una función de diseño pequeña, poca capacidad de ingeniería o mucha carga de mantenimiento, este playbook parte de ahí.
 
 ### Hablar de impacto
 
+![](assets/portadas/principio-impacto.svg)
+
 El diseño se gana la confianza cuando se conecta con metas de negocio, realidades técnicas y tiempos del mercado. Si le hablas a Liderazgo de pantallas, componentes y pixeles, lo pierdes. Háblale de retención, adopción, ingreso y costo.
 
 ### Dejar que la evidencia guíe
 
+![](assets/portadas/principio-evidencia.svg)
+
 Construye para aprender. Observa antes de opinar. Cada hipótesis es una pregunta abierta hasta que los datos la cierran.
+
+<!-- /tarjetas -->
 
 ## La IA es parte del oficio
 

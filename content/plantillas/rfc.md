@@ -41,7 +41,7 @@ El RFC (Request for Comments) es la **propuesta técnica** de la iniciativa. Tra
 | --- | --- | --- |
 | [Ruta] | [Crear / Modificar / Retirar] | [Qué expone o consume] |
 
-**Dependencias externas:** [lista o «Ninguna».]
+**Dependencias externas:** [lista o "Ninguna".]
 
 ## Frontend
 

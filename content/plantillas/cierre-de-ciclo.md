@@ -6,18 +6,18 @@ Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. Lo que alguien 
 
 | | |
 | --- | --- |
-| Quién la prepara | Un agente puede llenar «Lo planeado y lo que pasó», «Votos» y «Agentes» con lo que está en los registros |
+| Quién la prepara | Un agente puede llenar "Lo planeado y lo que pasó", "Votos" y "Agentes" con lo que está en los registros |
 | Quién la cierra | PM, con el equipo, en la [Retrospectiva de Resultados](#/desarrollo/la-cadencia-sprint-cooldown) |
 | Cuánto toma | 45 minutos con el borrador ya leído |
 | Qué alimenta | El siguiente Sprint, y el [Opportunity Mapping](#/plantillas/opportunity-solution-tree) si empieza un trimestre |
 
-> **Regla:** la columna «Lo planeado» se copia de lo que se escribió al abrir el ciclo. Si no se escribió, se pone «No se escribió». Reconstruirlo de memoria le quita el sentido.
+> **Regla:** la columna "Lo planeado" se copia de lo que se escribió al abrir el ciclo. Si no se escribió, se pone "No se escribió". Reconstruirlo de memoria le quita el sentido.
 
 <!-- plantilla -->
 
 ## Cierre del ciclo [número] · [mes y año]
 
-- **Outcome del trimestre:** [métrica] · **al abrir:** [valor] · **hoy:** [valor o «sin medir»]
+- **Outcome del trimestre:** [métrica] · **al abrir:** [valor] · **hoy:** [valor o "sin medir"]
 - **Preparó el borrador:** [persona o agente]
 - **Cierra:** [Nombre]
 
@@ -27,9 +27,9 @@ Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. Lo que alguien 
 | --- | --- | --- | --- | --- | --- |
 | [Nombre] | [Fase o resultado esperado] | [Fase o resultado real] | [Nada / La fecha / El alcance / El resultado esperado / No se hizo / Sin datos] | [Nombre, con link al voto / Nadie] | [Una línea] |
 
-_Con un nombre es un cambio de rumbo. Con «Nadie» es deriva._
+_Con un nombre es un cambio de rumbo. Con "Nadie" es deriva._
 
-**Lo que entró sin estar en el plan:** [cada cosa, con quién la decidió o «Nadie». Si no entró nada, «Nada»]
+**Lo que entró sin estar en el plan:** [cada cosa, con quién la decidió o "Nadie". Si no entró nada, "Nada"]
 
 ### Qué nos dice
 
@@ -41,7 +41,7 @@ _Con un nombre es un cambio de rumbo. Con «Nadie» es deriva._
 
 - **Votos dados en el ciclo:** [número]
 - **Votos en espera hoy:** [número] · **el más viejo lleva:** [días]
-- **Lo que se decidió sin voto y sí lo llevaba:** [lista o «Nada»]
+- **Lo que se decidió sin voto y sí lo llevaba:** [lista o "Nada"]
 
 ### Agentes
 
@@ -57,7 +57,7 @@ _Todo lo que llegó a su fecha de revisión en este ciclo._
 
 | Qué | Responsable | Uso o resultado | Voto |
 | --- | --- | --- | --- |
-| [Función] | [Nombre] | [Dato con fecha, o «sin medir»] | [Sigue / Se ajusta / Se retira] · nueva fecha: [AAAA-MM-DD] |
+| [Función] | [Nombre] | [Dato con fecha, o "sin medir"] | [Sigue / Se ajusta / Se retira] · nueva fecha: [AAAA-MM-DD] |
 
 ### A quién oímos
 
@@ -67,7 +67,7 @@ _Todo lo que llegó a su fecha de revisión en este ciclo._
 
 ### El siguiente ciclo
 
-_Escríbelo ahora. Es lo que vas a copiar en la columna «Lo planeado» del próximo cierre._
+_Escríbelo ahora. Es lo que vas a copiar en la columna "Lo planeado" del próximo cierre._
 
 | Iniciativa | Qué esperamos al cerrar | Quién vota | Qué nos haría cambiar de rumbo |
 | --- | --- | --- | --- |
@@ -83,6 +83,6 @@ _Escríbelo ahora. Es lo que vas a copiar en la columna «Lo planeado» del pró
 | Cambia el alcance y nadie recuerda quién lo aceptó | El voto de Producto se está brincando | ¿Dónde está escrito? |
 | Todo sale según el plan | Todo va muy bien, o el plan se escribió al final | ¿La fecha del plan es anterior a la del trabajo? |
 | Entra mucho que no estaba | Hay urgencias de verdad, o el Outcome no le dice nada al equipo | ¿Cuántas cumplían el [protocolo de urgencias](#/desarrollo/protocolo-de-urgencias)? |
-| Hay muchos «sin datos» | Se lanza sin medir | ¿Qué evento faltó en el Release Checklist? |
+| Hay muchos "sin datos" | Se lanza sin medir | ¿Qué evento faltó en el Release Checklist? |
 
 Son pistas para la conversación. La explicación la da el equipo, con lo que sabe.

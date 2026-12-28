@@ -271,7 +271,9 @@ body { background: var(--marco); }
 .con-portada svg { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity var(--duration-slow) var(--ease-in-out), transform var(--duration-slow) var(--ease-smooth-out); } .con-portada.lista svg { opacity: 1; }
 @media (hover: hover) { .persona:not(.abierta):hover .con-portada svg { transform: translateY(-6px) scale(1.04); } }
 .md .persona-datos > p { margin: 14px 0 0; } .md .persona-datos > .dato { margin: 8px 0 0; color: var(--muted); font-size: 1rem; line-height: 1.4; } .md .persona-datos > .dato em { font-style: normal; }
-.tarjetas .persona-abre { margin-top: auto; } .tarjetas .persona-datos > p:last-of-type { margin-bottom: 18px; }
+.tarjetas .persona-abre { margin-top: auto; } .persona.sola { cursor: auto; } .md .persona.sola .persona-datos > p:last-of-type { margin-bottom: 6px; }
+@media (min-width: 900px) { .persona.sola:last-of-type:nth-child(odd) { grid-column: 1 / -1; grid-template: auto / minmax(0, 1fr) minmax(0, 1fr); } .persona.sola:last-of-type:nth-child(odd) .persona-foto { aspect-ratio: auto; height: 100%; max-height: 17rem; border: 0; border-right: 2px solid #1a0101; } .persona.sola:last-of-type:nth-child(odd) .persona-datos { justify-content: center; padding: 32px 40px; } }
+ .tarjetas .persona-datos > p:last-of-type { margin-bottom: 18px; }
 .md > .tarjetas:has(> :nth-child(4):nth-last-child(2)) { grid-template-columns: repeat(auto-fill, minmax(min(100%, max(20rem, 40%)), 1fr)); }
 /* La ventana donde se abre: la foto y los datos se quedan a la vista y el texto baja */
 .ventana { width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 0; border: 0; background: none; color: var(--text); overflow: hidden auto; overscroll-behavior: contain; }
@@ -334,7 +336,7 @@ html:has(.ventana[open]) { overflow: hidden; }
 
 .land section { scroll-margin-top: 0; }
 /* ------------------------------- Portada -------------------------------- */
-.land .e-hero { padding: 80px 0 120px; text-align: center; }
+.land .e-hero { padding: 120px 0 120px; text-align: center; }
 .e-hero > .l-wrap { width: 100%; }
 .e-hero .nombre { position: relative; width: fit-content; margin: 0 auto; }
 .e-hero h1 { color: #000; white-space: nowrap; line-height: 1.17; }
@@ -415,9 +417,7 @@ html:has(.ventana[open]) { overflow: hidden; }
 .fila-t { display: flex; gap: 26px; width: max-content; will-change: transform; }
 .fila-t li { --c: #fffdf8; flex: none; display: grid; align-items: center; width: clamp(17rem, 27vw, 26rem); min-height: 7.2em; padding: 20px 26px; background: var(--c); color: #1a0101; box-shadow: 0 0 0 2px #1a0101, -7px 7px 0 2px #1a0101; font: 700 clamp(1.125rem, .95rem + .6vw, 1.5rem)/1.28 var(--font-body); text-wrap: balance; }
 .fila-t li:nth-child(4n+1) { rotate: -1.4deg; } .fila-t li:nth-child(4n+2) { rotate: 1deg; translate: 0 8px; } .fila-t li:nth-child(4n+3) { rotate: -.5deg; translate: 0 -5px; } .fila-t li:nth-child(4n) { rotate: 1.6deg; translate: 0 4px; }
-.fila-t:nth-of-type(1) li:nth-child(2), .fila-t:nth-of-type(3) li:nth-child(4), .fila-t:nth-of-type(4) li:nth-child(1) { --c: var(--ambar); }
-.fila-t:nth-of-type(1) li:nth-child(4), .fila-t:nth-of-type(2) li:nth-child(2), .fila-t:nth-of-type(4) li:nth-child(3) { --c: var(--azul); }
-.fila-t:nth-of-type(2) li:nth-child(4), .fila-t:nth-of-type(3) li:nth-child(1) { --c: var(--rosa); }
+.fila-t .de-azul { --c: var(--azul); } .fila-t .de-ambar { --c: var(--ambar); } .fila-t .de-rosa { --c: var(--rosa); } .fila-t em { font-style: italic; }
 :root[data-tema="oscuro"] .fila-t li { box-shadow: 0 0 0 2px #1a0101, -7px 7px 0 2px #0d0b07; }
 
 /* Cómo funciona. A la izquierda se lee; a la derecha, tres paredes que se abren para quien lleva el paso */
@@ -426,23 +426,39 @@ html:has(.ventana[open]) { overflow: hidden; }
 .como-inicio p { margin-top: 24px; } .como-inicio p + p { margin-top: 16px; }
 .paso { --q: var(--head); position: relative; padding-block: 56px; }
 .paso[data-lleva="cabeza"] { --q: var(--azul); } .paso[data-lleva="tripa"] { --q: var(--ambar); } .paso[data-lleva="corazon"] { --q: var(--rosa); }
-.paso .fase { margin-bottom: 14px; color: var(--muted); }
+.paso .lleva { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; color: var(--muted); }
+.lleva b { padding: 5px 10px 4px; background: var(--q); color: #1a0101; font: 400 .9375rem/1 "Bungee", system-ui, sans-serif; letter-spacing: -.01em; }
 .paso h3 { color: var(--head); text-wrap: balance; }
 .paso > .style-body-l { margin-top: 18px; }
 .paso .rutas { display: grid; gap: 0; margin-top: 24px; }
-.rutas > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 4px 24px; align-items: baseline; padding-block: 11px; border-top: 1px solid var(--line); }
-.rutas dt { color: var(--head); } .rutas dd { color: var(--text); }
+.rutas > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 4px 24px; align-items: baseline; padding-block: 9px; border-top: 1px solid var(--line); }
+.rutas dt { color: var(--head); } .rutas dd { color: var(--text); } .rutas dd b { color: var(--head); }
+.rutas .cab { padding-block: 0 8px; border: 0; } .rutas .cab :is(dt, dd) { color: var(--muted); }
+/* Qué le toca a una persona y qué adelanta un agente */
+.paso .manos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 24px; }
+.manos > div { padding-top: 12px; border-top: 5px solid var(--q); }
+.manos dt { margin-bottom: 6px; color: var(--head); } .manos dd { color: var(--text); }
+.con-skill { display: block; margin-top: 8px; color: var(--muted); } .con-skill a { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .9em; }
 .piezas dd a { display: block; width: fit-content; margin-top: 6px; }
 .piezas .l-soon { display: block; margin-top: 4px; color: var(--ambar-t); font: 400 1.5rem/1.1 "Swanky and Moo Moo", cursive; }
 .paso .voces { display: grid; gap: 8px; margin-top: 26px; }
 .voces > div { --v: var(--azul); display: grid; grid-template-columns: 6.6em minmax(0, 1fr); gap: 4px 16px; align-items: baseline; padding: 9px 16px 10px 14px; border-left: 8px solid var(--v); }
 .voces .v-tripa { --v: var(--ambar); } .voces .v-corazon { --v: var(--rosa); }
 .voces dt { font-family: "Bungee", system-ui, sans-serif; font-weight: 400; letter-spacing: -.02em; color: var(--head); } .voces dd { color: var(--text); }
-:is([data-lleva="cabeza"] .v-cabeza, [data-lleva="tripa"] .v-tripa, [data-lleva="corazon"] .v-corazon) { background: var(--v); }
-:is([data-lleva="cabeza"] .v-cabeza, [data-lleva="tripa"] .v-tripa, [data-lleva="corazon"] .v-corazon) :is(dt, dd) { color: #1a0101; }
-.paso .enlaces { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 22px; }
+.paso .enlaces { margin-top: 24px; color: var(--muted); }
 
 .comanda { --t: #1a0101; }
+/* La hoja del cierre: el dibujo se arma una vez y una comanda da la vuelta entre las tres piezas */
+.cierre { display: grid; place-items: center; background: #f2efe8; }
+.cierre svg { display: block; width: min(100%, 40rem); height: auto; }
+.cierre .viaja { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .cierre .pz { opacity: 0; transform: translateY(18px); transition: opacity var(--duration-slow) var(--ease-in-out), transform var(--duration-slow) var(--ease-smooth-out); }
+  .cierre .fl { opacity: 0; transition: opacity var(--duration-slow) var(--ease-in-out); }
+  .cierre.va :is(.pz, .fl) { opacity: 1; transform: none; transition-delay: calc(var(--i) * .22s + .25s); }
+  .cierre.va .viaja { animation: vuelta 5s 1.7s var(--ease-in-out) both; }
+}
+@keyframes vuelta { 0% { opacity: 0; offset-distance: 0%; } 6%, 14% { opacity: 1; offset-distance: 0%; } 34%, 44% { offset-distance: 33.3%; } 64%, 74% { offset-distance: 66.6%; } 94% { opacity: 1; offset-distance: 100%; } 100% { opacity: 0; offset-distance: 100%; } }
 .papelito { position: relative; max-width: 25rem; margin-inline: auto; padding: 26px 26px 44px; background: #fffdf8; color: #1a0101; box-shadow: 0 0 0 2px #1a0101; clip-path: polygon(-14px -4px, calc(100% + 4px) -4px, calc(100% + 4px) calc(100% - 12px), 95% 100%, 90% calc(100% - 12px), 85% 100%, 80% calc(100% - 12px), 75% 100%, 70% calc(100% - 12px), 65% 100%, 60% calc(100% - 12px), 55% 100%, 50% calc(100% - 12px), 45% 100%, 40% calc(100% - 12px), 35% 100%, 30% calc(100% - 12px), 25% 100%, 20% calc(100% - 12px), 15% 100%, 10% calc(100% - 12px), 5% 100%, 0 calc(100% - 12px), -14px calc(100% - 12px)); }
 .comanda-t { padding-bottom: 14px; border-bottom: 3px solid #1a0101; font: 400 clamp(1.25rem, 1.9vw, 1.75rem)/1 "Bungee", system-ui, sans-serif; letter-spacing: -.02em; }
 .comanda li { display: grid; gap: 2px; align-content: center; min-height: 62px; padding-block: 8px; border-bottom: 1px dashed rgba(26, 1, 1, .35); }
@@ -450,16 +466,17 @@ html:has(.ventana[open]) { overflow: hidden; }
 .comanda li b { font: 400 clamp(1.375rem, 1.85vw, 1.75rem)/1.08 "Swanky and Moo Moo", cursive; color: var(--t); }
 .comanda .t-a { --t: #2f5a8c; } .comanda .t-m { --t: #875200; } .comanda .t-r { --t: #a23450; }
 .muro-c, .letrero { display: none; } .land .escena .letrero { color: #1a0101; font-weight: 400; }
-.escena { --alto: calc(100vh - var(--topbar)); padding: 48px 16px 72px; background: linear-gradient(var(--azul) 0 33.3%, var(--ambar) 0 66.6%, var(--rosa) 0); }
+.escena { --alto: calc(100vh - var(--topbar)); }
 
 @media (min-width: 1100px) {
   .como { display: grid; grid-template-columns: minmax(0, 1fr) 52%; }
   .como-texto { padding: 0 56px 0 max(48px, calc((100vw - 2 * var(--aire) - 1248px) / 2 + 48px)); }
   .como-inicio, .paso { display: flow-root; min-height: calc(100vh - var(--topbar)); align-content: center; padding-block: 48px; }
   .paso { min-height: calc(112vh - var(--topbar)); }
-  .escena { --x0: -54; --x1: -36; --x2: -18; --x3: 0; --cx: 27; position: sticky; top: var(--topbar); height: var(--alto); padding: 0; overflow: clip; background: var(--marco); }
+  .escena { --x0: 100; --x1: 118; --x2: 136; --x3: 100; --cx: 8; position: sticky; top: var(--topbar); height: var(--alto); padding: 0; overflow: clip; background: var(--marco); }
   .muro-c { display: block; position: absolute; inset: 0; clip-path: inset(0 0 0 calc(var(--x) * 1%)); }
-  .muro-azul { --x: var(--x0); background: var(--azul); } .muro-ambar { --x: var(--x1); background: var(--ambar); } .muro-rosa { --x: var(--x2); background: var(--rosa); } .muro-negro { --x: var(--x3); background: var(--marco); }
+  .muro-azul { --x: var(--x0); background: var(--azul); } .muro-ambar { --x: var(--x1); background: var(--ambar); } .muro-rosa { --x: var(--x2); background: var(--rosa); }
+  .cierre { position: absolute; inset: 0; padding: 32px; clip-path: inset(0 0 0 calc(var(--x3) * 1%)); } .cierre svg { width: auto; max-width: 100%; height: min(100%, 46rem); }
   .letrero { --x: var(--x0); display: grid; align-content: center; justify-items: start; position: absolute; top: calc(var(--alto) * .045); left: 0; width: 18%; writing-mode: vertical-rl; text-orientation: upright; color: #1a0101; transform: translateX(calc(var(--x) / 18 * 100%)); font-size: min(calc(var(--alto) * .122), 7.4vw); line-height: 1; letter-spacing: .02em; }
   .l2 { --x: var(--x1); } .l3 { --x: var(--x2); }
   .comanda { position: absolute; inset: 0 auto 0 0; display: grid; align-content: center; width: 46%; padding-inline: 5px 18px; transform: translateX(calc(var(--cx) / 46 * 100%)); }
@@ -468,9 +485,10 @@ html:has(.ventana[open]) { overflow: hidden; }
   .comanda li.escrita b { clip-path: inset(-10% 0 -10% 0); } .comanda li.escrita span { opacity: 1; }
 }
 
-/* En pantallas chicas cada paso lleva sus tres paredes en una tira, y la comanda sale completa al final */
+/* En pantallas chicas cada paso que lleva una de las tres trae sus paredes en una tira. La comanda no sale; el dibujo del cierre, sí */
 @media (max-width: 1099px) {
-  .paso::before { content: ""; display: block; height: 18px; margin-bottom: 22px; background: linear-gradient(90deg, var(--azul) 0 var(--a, 33.3%), var(--ambar) 0 var(--b, 66.6%), var(--rosa) 0); }
+  .comanda { display: none; } .cierre { padding: 40px 16px 48px; }
+  .paso:is([data-lleva="cabeza"], [data-lleva="tripa"], [data-lleva="corazon"])::before { content: ""; display: block; height: 18px; margin-bottom: 22px; background: linear-gradient(90deg, var(--azul) 0 var(--a, 33.3%), var(--ambar) 0 var(--b, 66.6%), var(--rosa) 0); }
   .paso[data-lleva="cabeza"] { --a: 64%; --b: 82%; } .paso[data-lleva="tripa"] { --a: 18%; --b: 82%; } .paso[data-lleva="corazon"] { --a: 18%; --b: 36%; }
 }
 
@@ -515,11 +533,11 @@ html:has(.ventana[open]) { overflow: hidden; }
   .suena { gap: 20px; padding-block: 40px 88px; } .fila-t { gap: 18px; } .fila-t li { width: 15.5rem; padding: 16px 20px; min-height: 6.4em; } .suena h2 { margin-block: 20px 24px; font-size: 12vw; }
   .como-texto { padding-top: 64px; } .paso { padding-block: 40px; }
   .equipo { padding-block: 72px; } .equipo h2 { font-size: 9.4vw; } .equipo-t { grid-template-columns: minmax(0, 1fr); margin-top: 28px; }
-  .rutas > div, .voces > div { grid-template-columns: minmax(0, 1fr); }
+  .rutas > div, .voces > div, .paso .manos { grid-template-columns: minmax(0, 1fr); } .rutas .cab { display: none; }
   .enlaces a { display: inline-flex; align-items: center; min-height: 44px; } .piezas dd a { display: flex; align-items: center; min-height: 44px; margin: 0; }
 }
 @media (min-width: 600px) and (max-width: 1099px) { .como-texto { max-width: 46rem; margin-inline: auto; padding-inline: 32px; } }
-@media (prefers-reduced-motion: reduce) { .fila-t { width: auto; flex-wrap: wrap; justify-content: center; } .fila-t li { flex: 1 1 15rem; } .pieza:hover { transform: none; } .comanda li.comanda li *, .comanda li :is(b, span), .pieza { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { .fila-t { width: auto; flex-wrap: wrap; justify-content: center; } .fila-t li { flex: 1 1 15rem; } .pieza:hover { transform: none; } .comanda li :is(b, span), .pieza { transition: none !important; } }
 
 /* ------------------------------ Movimiento -------------------------------
    La brocha pinta el nombre y las notas se escriben. Después, cada bloque entra al
@@ -566,7 +584,7 @@ html:has(.ventana[open]) { overflow: hidden; }
   .md .fichas li::before { inset-inline: -16px; }
   .l-aside a { display: inline-flex; align-items: center; min-height: 44px; }
   .l-names dd a { display: flex; margin-top: 4px; }
-  .land .e-hero { padding: 92px 0 80px; }
+  .land .e-hero { padding: 132px 0 80px; }
   .rotulo-xl { font-size: 8.3vw; }
   .e-hero h2 { margin-top: 116px; }
   .paredes { grid-template-columns: minmax(0, 1fr); }
@@ -596,3 +614,5 @@ html:has(.ventana[open]) { overflow: hidden; }
   .entra .brocha::after, .entra .nota, .entra .cartel h1 > span, .md .fichas.filtrado li { animation: none; }
 }
 @media print { body { background: none; } .persona-mas[hidden] { display: block !important; content-visibility: visible !important; padding: 0 28px 28px; } .persona-abre { display: none; } .app::before { display: none; } .ver.por-ver { opacity: 1 !important; clip-path: none !important; transform: none !important; } }
+/* Con el editor prendido, los papelitos de ¿Te suena? se acomodan a la vista para poder escribir en todos */
+.ed-activo .fila-t { flex-wrap: wrap; justify-content: center; width: auto; transform: none !important; } .ed-activo .fila-t [aria-hidden] { display: none; }

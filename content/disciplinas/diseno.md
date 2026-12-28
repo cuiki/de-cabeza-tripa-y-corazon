@@ -19,6 +19,7 @@ Lo mínimo para que una función de Diseño de Producto opere bien y pueda crece
 - [Agentic Design System](#/disciplinas/diseno/agentic-design-system). Cómo escribir las decisiones de diseño para que una IA las lea, las revise y ayude a cuidarlas, uses la librería que uses.
 - [Stack de herramientas](#/disciplinas/diseno/stack-de-herramientas). Qué trabajos tiene que resolver, qué herramientas sirven hoy para cada uno, cómo entra y cómo sale una, y tres escenarios de costo (mínimo, recomendado, completo).
 - [Escalera de carrera y rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas). Cuatro niveles IC (Designer I → Designer II → Senior → Lead), con rúbricas en 6 dimensiones de competencia, incluida AI Fluency & Systems Thinking, y qué conviene aprender sin agente.
+- [Reclutamiento](#/disciplinas/diseno/reclutamiento). Cómo se define el perfil, dónde se busca, las cuatro etapas de entrevista y lo que no se le pide a un candidato.
 - [Cultura y liderazgo](#/disciplinas/diseno/cultura-y-liderazgo). Cómo se da feedback, cómo se desarrolla a la gente y cuándo se contrata.
 - [Métricas](#/disciplinas/diseno/metricas). Cómo contribuye Diseño al Outcome del trimestre y cómo se mide la salud de la función.
 - [Roadmap de implementación](#/disciplinas/diseno/roadmap-de-implementacion-del-playbook). El primer trimestre (90 días) y los disparadores para hacer crecer el equipo.
@@ -34,7 +35,7 @@ Si vienes de [otro playbook](#/disciplinas), estas son sus seis secciones comune
 | Método que aporta a Evidencia y a Desarrollo | [Cómo se conecta con Desarrollo y Evidencia](#/disciplinas/diseno/el-metodo-de-diseno-de-producto:como-se-conecta-con-desarrollo-y-evidencia) |
 | Herramientas | [Stack de herramientas](#/disciplinas/diseno/stack-de-herramientas) y [Agentic Design System](#/disciplinas/diseno/agentic-design-system) |
 | Crecimiento profesional | [Escalera de carrera y rúbricas](#/disciplinas/diseno/escalera-de-carrera-y-rubricas) |
-| Reclutamiento | [Reclutamiento](#/disciplinas/diseno/escalera-de-carrera-y-rubricas:reclutamiento) |
+| Reclutamiento | [Reclutamiento](#/disciplinas/diseno/reclutamiento) |
 
 ## Cómo se lleva con el Marco de Desarrollo
 

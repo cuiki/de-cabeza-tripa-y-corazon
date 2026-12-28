@@ -6,14 +6,14 @@
 
 Un dashboard mal diseñado es como un tablero de avión con 80 indicadores donde el piloto no sabe cuál mirar. Estas preguntas te ayudan a encontrar los 5 que importan.
 
-Están pensadas para el administrador, que es el usuario primario. Al final hay adaptaciones para el personal, la mesa directiva y los marchantes.
+Están pensadas para el administrador, que es el usuario primario. Al final hay adaptaciones para el personal, la mesa directiva y los comerciantes.
 
 | Campo | Valor |
 | --- | --- |
 | Fase del [Marco de Desarrollo](#/desarrollo) | D1 · Discover (cuando una iniciativa contempla un dashboard como solución posible) y D2 · Design (refinamiento del Design Spec del dashboard antes del Kick-off). |
 | Quién facilita | PD. Data & Analytics co-facilita si el dashboard tiene una hipótesis cuantitativa fuerte (ej. métricas de activación, retención). |
 | Output esperado | Inputs concretos para definir: (1) qué métricas van en el dashboard, (2) qué decisiones desbloquea, (3) qué nivel de interactividad requiere, (4) qué granularidad temporal manejar. |
-| Tipos de dashboard del producto | (1) Estratégico (administrador): salud del tianguis. (2) Operativo (administrador y personal): pendientes y alertas del día o la semana. (3) Analítico (administrador): tendencias y diagnóstico. (4) Transparencia, a futuro (mesa directiva y marchantes): read-only de operación cumplida. |
+| Tipos de dashboard del producto | (1) Estratégico (administrador): salud del tianguis. (2) Operativo (administrador y personal): pendientes y alertas del día o la semana. (3) Analítico (administrador): tendencias y diagnóstico. (4) Transparencia, a futuro (mesa directiva y comerciantes): read-only de operación cumplida. |
 
 <!-- plantilla -->
 
@@ -62,7 +62,7 @@ _Para el administrador que diagnostica un problema (ej. ¿por qué subió el ade
 #### Contexto general
 
 - Cuéntame de la última vez que usaste alguna métrica.
-- ¿Qué te lleva a meterte a revisar datos? (ej. una asamblea próxima, una queja de un marchante, curiosidad)
+- ¿Qué te lleva a meterte a revisar datos? (ej. una asamblea próxima, una queja de un comerciante, curiosidad)
 - ¿En qué contexto revisarías el dashboard? (¿desde la oficina? ¿en tu celular en el coche? ¿imprimiéndolo para una reunión?)
 - ¿Con qué frecuencia revisas métricas?
 - ¿Cuánto tiempo le dedicas usualmente a revisar números?
@@ -132,9 +132,9 @@ El staff tiene poca conectividad, dispositivos modestos, poco tiempo y poca cost
 
 No le preguntes al staff por tendencias, KPIs o benchmarks.
 
-### C. Para mesa directiva y marchantes (transparencia · futuro)
+### C. Para mesa directiva y comerciantes (transparencia · futuro)
 
-La mesa directiva y los marchantes ven un dashboard de rendición de cuentas. En lugar de "¿qué decisión tomas con esto?", pregunta "¿qué te tranquiliza ver?" o "¿qué te haría dejar de cuestionar al administrador?".
+La mesa directiva y los comerciantes ven un dashboard de rendición de cuentas. En lugar de "¿qué decisión tomas con esto?", pregunta "¿qué te tranquiliza ver?" o "¿qué te haría dejar de cuestionar al administrador?".
 
 **Cambia las preguntas de contexto operativo por:**
 

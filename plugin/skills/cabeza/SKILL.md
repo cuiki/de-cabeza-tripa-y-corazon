@@ -1,6 +1,6 @@
 ---
 name: cabeza
-description: Ayuda a decidir qué vale la pena construir y con qué evidencia. Separa el problema de la solicitud, revisa fuentes, propone la ruta (hacerlo directo, D2 ligero, lanzar para aprender o discovery completo), prioriza con RICE y prepara PRD, árbol de oportunidades, planes de investigación, análisis y reportes de hallazgos. Úsala cuando alguien traiga una idea, un feature request o «el cliente pidió…», pregunte «¿vale la pena hacer esto?», «¿qué hacemos primero?», «¿hay que investigarlo?» o «¿esto está validado?», pida un PRD, un OST o un plan de research, quiera analizar entrevistas o tickets, o proponga usar usuarios sintéticos. Úsala también antes de construir algo grande que nadie ha justificado. Parte del marco Cabeza, Tripa y Corazón.
+description: Ayuda a decidir qué vale la pena construir y con qué evidencia. Separa el problema de la solicitud, revisa fuentes, propone la ruta (hacerlo directo, D2 ligero, lanzar para aprender o discovery completo), prioriza con RICE y prepara PRD, árbol de oportunidades, planes de investigación, análisis y reportes de hallazgos. Úsala cuando alguien traiga una idea, un feature request o "el cliente pidió…", pregunte "¿vale la pena hacer esto?", "¿qué hacemos primero?", "¿hay que investigarlo?" o "¿esto está validado?", pida un PRD, un OST o un plan de research, quiera analizar entrevistas o tickets, o proponga usar usuarios sintéticos. Úsala también antes de construir algo grande que nadie ha justificado. Parte del marco Cabeza, Tripa y Corazón.
 ---
 
 # Cabeza: decidir con evidencia
@@ -59,7 +59,7 @@ Termina con un voto para quien lo tiene (casi siempre PM):
 **Voto: [hacer / investigar / dejar fuera] [qué]** · para [Nombre]
 Se apoya en: [lo más firme que hay] · Falta saber: [lo que podría cambiar la decisión]
 Compromete a: [ruta, qué se hace y qué se deja de hacer]
-Afecta a: [quién lo va a notar] · [quién del equipo habló con ellos, o «nadie todavía»]
+Afecta a: [quién lo va a notar] · [quién del equipo habló con ellos, o "nadie todavía"]
 ```
 
 Si recomiendas dejarlo fuera, di qué tendría que aparecer para volver a verlo. Si nadie del equipo ha hablado con quien vive el problema, ese es tu primer siguiente paso.

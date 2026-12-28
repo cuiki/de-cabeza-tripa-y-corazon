@@ -29,7 +29,7 @@
 - Cuando dices [término], ¿qué estás haciendo concretamente?
 - ¿Cómo defines [término]?
 
-> _Ejemplo:_ un administrador dice "tengo problemas con el cobro de cuotas". Antes de asumir, pregunta: _"¿A qué te refieres con problemas: marchantes que pagan tarde, que no pagan, o que pagan pero no se refleja en el sistema?"_
+> _Ejemplo:_ un administrador dice "tengo problemas con el cobro de cuotas". Antes de asumir, pregunta: _"¿A qué te refieres con problemas: comerciantes que pagan tarde, que no pagan, o que pagan pero no se refleja en el sistema?"_
 
 ## Pensamientos y emociones
 
@@ -48,7 +48,7 @@
 **Cuándo:** quieres dimensionar la magnitud de un problema.
 - ¿Cuántas veces te pasa esto?
 - ¿Cuánto tiempo te tomó completar todo el proceso?
-- ¿De cuántos marchantes / puestos / proveedores estamos hablando?
+- ¿De cuántos comerciantes / puestos / proveedores estamos hablando?
 - ¿Con qué frecuencia ocurre?
 
 > _Ejemplo: "Mencionaste que se pierden notificaciones del módulo de Comunicados. ¿Cada cuánto pasa: una por semana, una por mes, una por trimestre?"_
@@ -61,7 +61,7 @@
 - ¿Qué estaban haciendo otras personas en ese momento?
 - ¿Cómo respondieron los demás a eso?
 
-> _Ejemplo: "Cuando subes una evidencia de mantenimiento, ¿alguien más la revisa? ¿La mesa directiva? ¿Algún marchante activo?"_
+> _Ejemplo: "Cuando subes una evidencia de mantenimiento, ¿alguien más la revisa? ¿La mesa directiva? ¿Algún comerciante activo?"_
 
 ## Variación
 
@@ -72,7 +72,7 @@
 - ¿Qué más podría detonar este proceso?
 - ¿Qué te haría hacerlo de manera distinta?
 
-> _Ejemplo: un administrador describe cómo cobra un recargo por cuota vencida. Variación: "¿Y si el marchante lo disputa? ¿Y si está por traspasar su puesto? ¿Y si es familiar de un miembro de la mesa directiva?"_
+> _Ejemplo: un administrador describe cómo cobra un recargo por cuota vencida. Variación: "¿Y si el comerciante lo disputa? ¿Y si está por traspasar su puesto? ¿Y si es familiar de un miembro de la mesa directiva?"_
 
 ## Redirigir tangentes
 
@@ -89,7 +89,7 @@
 - ¿Quieres compartir algo sobre por qué este tema generó tanta emoción?
 - Si no te molesta compartirlo, ¿qué de este tema te conectó tan fuerte?
 
-> _Regla: en research con administradores, los temas de cobro de cuotas, adeudos y conflictos con marchantes pueden detonar reacciones fuertes (es su trabajo y su credibilidad). Reconócelo. Nunca minimices._
+> _Regla: en research con administradores, los temas de cobro de cuotas, adeudos y conflictos con comerciantes pueden detonar reacciones fuertes (es su trabajo y su credibilidad). Reconócelo. Nunca minimices._
 
 <!-- /plantilla -->
 

@@ -25,7 +25,7 @@
 
 > _Hola [nombre], muchísimas gracias por darnos este tiempo. Yo soy [nombre], voy a llevar la conversación. Aquí también está [colega], que va a tomar notas y va a estar callado durante la sesión._
 >
-> _Estamos haciendo una investigación para entender mejor [tema · ej. "cómo administras la comunicación con los marchantes de tu tianguis"]. Te voy a hacer preguntas sobre tu experiencia con [tema], cómo lo haces hoy, y los retos que te encuentras en el camino._
+> _Estamos haciendo una investigación para entender mejor [tema · ej. "cómo administras la comunicación con los comerciantes de tu tianguis"]. Te voy a hacer preguntas sobre tu experiencia con [tema], cómo lo haces hoy, y los retos que te encuentras en el camino._
 >
 > _No hay respuestas correctas o incorrectas. Queremos entender cómo se ven las cosas desde tu lado, así que entre más franco seas, más nos sirve. Si una pregunta no se entiende, dime y la replanteo._
 >
@@ -59,21 +59,21 @@ Mezcla varios. Una entrevista de puro "cuéntame" se vuelve plana, y una de puro
 - **Relación:** ¿Cómo trabajas con [persona · ej. la mesa directiva, el personal, los proveedores]? ¿Quién más participa en este proceso?
 - **Deseos:** Si tuvieras una varita mágica para mejorar esto, ¿qué cambiarías? Si tuvieras un asistente que pudiera hacer cualquier cosa por ti, ¿qué le delegarías y qué te quedarías?
 
-### Banco de preguntas · Ejemplo: Comunicados administrador ↔ marchantes
+### Banco de preguntas · Ejemplo: Comunicados administrador ↔ comerciantes
 
 _Cambia esta sección por preguntas de tu iniciativa._
 
-**Objetivo:** Identificar oportunidades en cómo el administrador comunica avisos, recordatorios y notificaciones a los marchantes del tianguis.
+**Objetivo:** Identificar oportunidades en cómo el administrador comunica avisos, recordatorios y notificaciones a los comerciantes del tianguis.
 
-- _(Historia)_ Cuéntame del último comunicado importante que enviaste a los marchantes. ¿Qué pasó?
+- _(Historia)_ Cuéntame del último comunicado importante que enviaste a los comerciantes. ¿Qué pasó?
 - _(Acciones)_ ¿Cómo decides qué canales usar para comunicar: WhatsApp, la app, papel, asamblea, otro? ¿Qué te lleva a elegir uno u otro?
 - _(Demo)_ ¿Me puedes mostrar cómo enviaste tu último aviso?
-- _(Comparación)_ ¿Cómo se compara mandar un comunicado por la app vs. por WhatsApp en términos de respuesta de los marchantes?
+- _(Comparación)_ ¿Cómo se compara mandar un comunicado por la app vs. por WhatsApp en términos de respuesta de los comerciantes?
 - _(Problemas)_ Cuéntame una vez que un comunicado no llegó o se entendió mal. ¿Qué pasó después?
 - _(Inventario)_ ¿Cuáles son los tipos de comunicados que más mandas en un mes típico? (ej. cambio de día de plaza, asamblea, recordatorio de cuota, recargos, mantenimiento del corredor…)
 - _(Relación)_ ¿Quién más en el tianguis manda comunicados? ¿La mesa directiva? ¿Tu personal? ¿Cómo coordinan?
 - _(Cambios en el tiempo)_ ¿Cómo comunicabas antes de tener una herramienta digital? ¿Qué cambió?
-- _(Deseos)_ Si pudieras tener una sola cosa nueva para mejorar la comunicación con marchantes, ¿qué pedirías?
+- _(Deseos)_ Si pudieras tener una sola cosa nueva para mejorar la comunicación con comerciantes, ¿qué pedirías?
 
 ### Otros bancos de ejemplo (para referencia rápida)
 
@@ -83,22 +83,22 @@ _Cambia esta sección por preguntas de tu iniciativa._
 - _(Acciones)_ ¿Cómo monitoreas hoy qué puestos están al corriente y cuáles no?
 - _(Demo)_ Muéstrame cómo generas un reporte de cobro para tu siguiente asamblea.
 - _(Problemas)_ ¿En qué parte del proceso de cobro se rompen las cosas más seguido?
-- _(Deseos)_ Si los marchantes pudieran auto-resolver sus dudas de cobro, ¿qué herramienta les darías?
+- _(Deseos)_ Si los comerciantes pudieran auto-resolver sus dudas de cobro, ¿qué herramienta les darías?
 
 #### Accesos QR (administrador + personal de vigilancia)
 
-- _(Historia)_ Cuéntame de la última vez que un marchante se quejó del control de accesos.
-- _(Acciones)_ ¿Cómo le explicas a un marchante nuevo cómo generar un código QR para sus proveedores?
+- _(Historia)_ Cuéntame de la última vez que un comerciante se quejó del control de accesos.
+- _(Acciones)_ ¿Cómo le explicas a un comerciante nuevo cómo generar un código QR para sus proveedores?
 - _(Demo)_ Si yo fuera tu guardia, muéstrame cómo verifico un acceso entrante.
 - _(Problemas)_ ¿Qué pasa cuando alguien llega sin código? ¿Cuál es el flujo manual?
 - _(Inventario)_ ¿Cuáles son todos los tipos de visitantes que tienes? (puntual, recurrente, proveedor…)
 
-#### Reserva de espacios comunes (administrador + marchantes hipotéticos)
+#### Reserva de espacios comunes (administrador + comerciantes hipotéticos)
 
-- _(Historia)_ Cuéntame de un conflicto reciente entre marchantes por un espacio común.
+- _(Historia)_ Cuéntame de un conflicto reciente entre comerciantes por un espacio común.
 - _(Comparación)_ ¿En qué se diferencia apartar un espacio de carga de apartar la zona de descanso?
 - _(Problemas)_ ¿Cuándo bloqueaste un espacio común por mantenimiento y eso afectó apartados existentes?
-- _(Relación)_ ¿Quién resuelve cuando dos marchantes quieren la misma fecha?
+- _(Relación)_ ¿Quién resuelve cuando dos comerciantes quieren la misma fecha?
 
 #### Operación de actividades (staff)
 

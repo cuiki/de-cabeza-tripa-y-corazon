@@ -77,7 +77,7 @@ Cierra el estudio con un veredicto por apuesta y una recomendación. Lo escribe 
 | A3 [Nombre] | [...] |
 | ... |  |
 
-_El detalle de cada apuesta va en «Hallazgos por apuesta»._
+_El detalle de cada apuesta va en "Hallazgos por apuesta"._
 
 #### Lo que el estudio no valida
 

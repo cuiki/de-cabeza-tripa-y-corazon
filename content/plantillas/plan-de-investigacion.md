@@ -136,7 +136,7 @@ Para elegir, ver la [matriz](#/guias/matriz-metodo) y el [catálogo de métodos]
 
 | Dimensión | Criterio |
 | --- | --- |
-| Rol | [ej. Administrador titular / asistente / Personal de plaza / Marchante / Mesa directiva] |
+| Rol | [ej. Administrador titular / asistente / Personal de plaza / Comerciante / Mesa directiva] |
 | Tamaño de operación | [Rango] |
 | Antigüedad como cliente | [Rango. N/A si es prospect] |
 | Nivel de uso | [Activo / Medio / Bajo] |

@@ -54,7 +54,7 @@ _Conecta el problema con el Outcome del trimestre. Sin ella, la iniciativa no en
 
 ## Requerimientos de producto
 
-_Qué debe hacer el sistema, nunca cómo se ve ni cómo se construye. Las seis categorías, con ejemplos, están en [Tipos de requerimientos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/tipos-de-requerimientos-y-separacion-de-dominios). La que no aplique se marca «No aplica»._
+_Qué debe hacer el sistema, nunca cómo se ve ni cómo se construye. Las seis categorías, con ejemplos, están en [Tipos de requerimientos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/tipos-de-requerimientos-y-separacion-de-dominios). La que no aplique se marca "No aplica"._
 
 | ID | Categoría | Requerimiento |
 | --- | --- | --- |

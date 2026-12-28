@@ -17,7 +17,7 @@ Una prueba de usabilidad es como dejar que alguien maneje tu coche por primera v
 
 | Campo | Valor |
 | --- | --- |
-| Iniciativa | [Nombre · ej. Reserva de espacios comunes v2 (administrador + flujo marchante piloto)] |
+| Iniciativa | [Nombre · ej. Reserva de espacios comunes v2 (administrador + flujo comerciante piloto)] |
 | Versión | 1.0 (DD/MM/AAAA) |
 | Participante | [Nombre · perfil] |
 | Facilita | [Nombre · rol] |
@@ -47,7 +47,7 @@ Una prueba de usabilidad es como dejar que alguien maneje tu coche por primera v
 - ¿Cómo se ve un día típico entre semana?
 - ¿Qué te gusta hacer cuando no estás trabajando?
 - ¿Tienes alguna app o página web favorita?
-- ¿Has usado alguna herramienta para [contexto, ej. "administrar tu tianguis" / "controlar accesos como vigilante" / "reservar un espacio como marchante"]? ¿Cuáles?
+- ¿Has usado alguna herramienta para [contexto, ej. "administrar tu tianguis" / "controlar accesos como vigilante" / "reservar un espacio como comerciante"]? ¿Cuáles?
 
 ## Setup
 
@@ -61,11 +61,11 @@ Una prueba de usabilidad es como dejar que alguien maneje tu coche por primera v
 
 _Adáptalo a tu prototipo. Que sea corto y aterrizado._
 
-**Ejemplo:** Eres administradora de un tianguis de 60 puestos en Iztapalapa, CDMX. Acabas de recibir la solicitud de un marchante para apartar un espacio extra de carga el próximo sábado. Quieres revisar disponibilidad, confirmar el apartado y notificar al marchante.
+**Ejemplo:** Eres administradora de un tianguis de 60 puestos en Iztapalapa, CDMX. Acabas de recibir la solicitud de un comerciante para apartar un espacio extra de carga el próximo sábado. Quieres revisar disponibilidad, confirmar el apartado y notificar al comerciante.
 
 ### Tarea 1
 
-> _Usando esta herramienta,_ **revisa la disponibilidad del espacio de carga para este sábado y confirma un apartado a nombre del marchante Juan Pérez del puesto 304.**
+> _Usando esta herramienta,_ **revisa la disponibilidad del espacio de carga para este sábado y confirma un apartado a nombre del comerciante Juan Pérez del puesto 304.**
 
 #### Preguntas de seguimiento (post-tarea)
 
@@ -75,13 +75,13 @@ _Adáptalo a tu prototipo. Que sea corto y aterrizado._
 
 #### Notas para el moderador
 
-**Camino esperado:** Inicio → Espacios comunes → Espacio de carga → Calendario → Seleccionar fecha → "Apartar" → Llenar datos del marchante → Confirmar.
+**Camino esperado:** Inicio → Espacios comunes → Espacio de carga → Calendario → Seleccionar fecha → "Apartar" → Llenar datos del comerciante → Confirmar.
 
 ##### Cosas que observar:
 
 - ¿La administradora entendió que "Espacios comunes" es donde se reservan los lugares? (vs. "Zonas" o "Actividades")
 - ¿Notó si la fecha del sábado entra en conflicto con un mantenimiento programado?
-- ¿Pudo asignar el apartado a un marchante específico sin fricción?
+- ¿Pudo asignar el apartado a un comerciante específico sin fricción?
 
 ##### Prompts (cuando la persona se queda callada)
 
@@ -102,16 +102,16 @@ _(Aplica los mismos seguimientos / camino esperado / prompts.)_
 
 ### Tarea 3 · Ejemplo alternativo (módulo de Cobro de cuotas · administrador)
 
-> **Escenario:** _Eres administrador. Hay tres marchantes con cuota vencida a más de 60 días. Necesitas mandarles un recordatorio formal antes de la asamblea del próximo viernes._
+> **Escenario:** _Eres administrador. Hay tres comerciantes con cuota vencida a más de 60 días. Necesitas mandarles un recordatorio formal antes de la asamblea del próximo viernes._
 >
-> **Tarea:** _Genera y envía el comunicado de recordatorio de adeudo_ **solo a los tres marchantes que están a más de 60 días**_._
+> **Tarea:** _Genera y envía el comunicado de recordatorio de adeudo_ **solo a los tres comerciantes que están a más de 60 días**_._
 _(Aplica los mismos seguimientos / camino esperado / prompts.)_
 
 ### Tarea 4 · Ejemplo alternativo (módulo de Accesos QR · guardia)
 
 > **Escenario:** Eres guardia del acceso. Llega un proveedor para el puesto 12B sin código QR previo.
 >
-> **Tarea:** Genera un acceso temporal para este proveedor, valida con el marchante, y registra la entrada.
+> **Tarea:** Genera un acceso temporal para este proveedor, valida con el comerciante, y registra la entrada.
 _(Aplica los mismos seguimientos / camino esperado / prompts.)_
 
 ## Preguntas retrospectivas

@@ -221,7 +221,7 @@
 <path d="M40 80L46 85L40 90" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M48 291L22 291" fill="none" stroke="#a23450" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
 <g transform="translate(12 190) rotate(-90)">
-<text x="0" y="0" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">con un «no pasa», otra vez todos</text>
+<text x="0" y="0" text-anchor="middle" fill="#a23450" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">con un “no pasa”, otra vez todos</text>
 </g>
 </g>
 </svg>
