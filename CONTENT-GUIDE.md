@@ -22,7 +22,7 @@ Si transcribes un documento que ya existe, respeta su texto. Pulirlo es otro pas
 | Desarrollo | Marco de Desarrollo | La tripa |
 | Disciplinas | Playbooks de Disciplina | El corazón |
 
-El marco se llama «De Cabeza, Tripa y Corazón», completo y con esas mayúsculas. «Producto» no es parte del nombre: es un complemento que puede ir antes, más chico o en otro tono, y algún día cambiarse por otra área. La relación con las tres piezas se cuenta en la portada, en El sistema y en Acerca, y en ningún otro lado. Las skills (`mesa`, `cabeza`, `tripa`, `corazon`) son la excepción: así se llaman.
+El marco se llama «Cabeza, Tripa y Corazón», completo y con esas mayúsculas. «Producto» no es parte del nombre: es un complemento que puede ir antes, más chico o en otro tono, y algún día cambiarse por otra área. La relación con las tres piezas se cuenta en la portada, en El sistema y en Acerca, y en ningún otro lado. Las skills (`mesa`, `cabeza`, `tripa`, `corazon`) son la excepción: así se llaman.
 
 ## Palabras que se usan siempre igual
 
@@ -75,7 +75,7 @@ Uno o dos párrafos: qué es y para qué sirve.
 ```
 
 - Un solo `#` por página. Las secciones numeradas llevan punto medio: `## 6.4 · Nombre`.
-- No pongas versión, estado ni audiencia. El estado se maneja en el manifest.
+- No pongas versión, estado ni audiencia. El estado es una nota interna y va en el manifest.
 - No pongas migas de pan ni índice: la app los arma.
 - Los rangos van con "a": 6 a 8 sesiones.
 - Antes de una lista deja una línea en blanco si el texto anterior es un párrafo.
@@ -117,16 +117,16 @@ Lee la fuente completa antes de escribir: el artículo o la transcripción. La d
 
 ## Estado de una página
 
-Va en `estado`, en `assets/manifest.js`. Las páginas de adentro lo heredan.
+Va en `estado`, en `assets/manifest.js`, y las páginas de adentro lo heredan. Es una nota para quien mantiene el sitio: quien lee no ve ninguna etiqueta.
 
-| Valor | Cuándo | Qué se ve |
-| --- | --- | --- |
-| `"probado"` | Un equipo real ya trabajó con eso | "Probado" en la página |
-| `"validar"` | La base se usó con equipos reales y se le agregó algo que todavía no | "Por validar", y qué falta |
-| `"nuevo"` | Nadie lo ha usado todavía | "Por validar" |
-| `"revision"` | Está escrito y falta que lo revise su autor | "En revisión" en el menú y en la página |
-| `"inactivo"` | Falta quien lo complete | "Por completar" y una invitación a escribir |
-| `null` | No aplica, como un glosario | Nada |
+| Valor | Cuándo |
+| --- | --- |
+| `"probado"` | Un equipo real ya trabajó con eso |
+| `"validar"` | La base se usó con equipos reales y se le agregó algo que todavía no |
+| `"nuevo"` | Nadie lo ha usado todavía |
+| `"revision"` | Está escrito y falta que lo revise su autor |
+| `"inactivo"` | Falta quien lo complete. Es el único que cambia la página: le pone una invitación a escribir |
+| `null` | No aplica, como un glosario |
 
 Marca como probado solo lo que de verdad se usó con un equipo. Si a una página probada le cambias una regla, pásala a `"validar"`.
 

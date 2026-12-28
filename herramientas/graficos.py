@@ -330,7 +330,7 @@ def rutas():
 
 # ------------------------------------------- 7b · El marco, Fiel y Ephemeris
 def pinza():
-    P = [("De Cabeza, Tripa y Corazón", "Cómo se decide y quién vota."), ("Fiel", "Qué se decidió, quién y por qué."), ("Ephemeris", "Qué pasó, junto a lo que se había planeado.")]
+    P = [("Cabeza, Tripa y Corazón", "Cómo se decide y quién vota."), ("Fiel", "Qué se decidió, quién y por qué."), ("Ephemeris", "Qué pasó, junto a lo que se había planeado.")]
     F = ["el plan y el voto", "el contexto para todos"]
     def cel(g, x, y, w, h, a, b):
         g.caja(x, y, w, h, "g-n", 12); la, lb = partir(a, w - 28, "heading-xs"), partir(b, w - 32); alto = len(la) * 25 + 4 + len(lb) * 18; yy = y + (h - alto) / 2 + 19

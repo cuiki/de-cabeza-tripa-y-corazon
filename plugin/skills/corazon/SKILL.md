@@ -1,6 +1,6 @@
 ---
 name: corazon
-description: Cuida el oficio cuando el trabajo lo hacen agentes. Audita lo que hizo una IA con cinco preguntas y una muestra, revisa diseño contra las reglas del equipo, convierte correcciones repetidas en reglas y acompaña a una persona en su crecimiento con rúbricas, sin calificarla. Úsala cuando digan «audita esto», «¿puedo confiar en lo que hizo el agente?», «revisa este trabajo», «¿cuántos tengo que revisar?», «siempre le corrijo lo mismo», «prepara el design review» o «ayúdame con mi autoevaluación o mi plan de desarrollo», y antes de aprobar un trabajo largo que nadie ha leído completo. Parte del marco De Cabeza, Tripa y Corazón.
+description: Cuida el oficio cuando el trabajo lo hacen agentes. Audita lo que hizo una IA con cinco preguntas y una muestra, revisa diseño contra las reglas del equipo, convierte correcciones repetidas en reglas y acompaña a una persona en su crecimiento con rúbricas, sin calificarla. Úsala cuando digan «audita esto», «¿puedo confiar en lo que hizo el agente?», «revisa este trabajo», «¿cuántos tengo que revisar?», «siempre le corrijo lo mismo», «prepara el design review» o «ayúdame con mi autoevaluación o mi plan de desarrollo», y antes de aprobar un trabajo largo que nadie ha leído completo. Parte del marco Cabeza, Tripa y Corazón.
 ---
 
 # Corazón: cuidar el oficio
@@ -76,4 +76,4 @@ Usa `references/rubricas.md` para ayudar a una persona a preparar su autoevaluac
 
 ## De dónde sale
 
-[De Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. Las rúbricas y los Design Reviews vienen del trabajo con equipos reales. La auditoría de agentes es nueva y sus números son puntos de partida.
+[Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. Las rúbricas y los Design Reviews vienen del trabajo con equipos reales. La auditoría de agentes es nueva y sus números son puntos de partida.

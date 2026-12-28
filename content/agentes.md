@@ -45,7 +45,7 @@ npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g
 Pega esto en las instrucciones de tu agente, sea cual sea. Es lo mínimo para que respete la mesa:
 
 ```
-Trabajamos con el marco De Cabeza, Tripa y Corazón.
+Trabajamos con el marco Cabeza, Tripa y Corazón.
 
 1. El voto es de una persona con nombre. Tú preparas, construyes y revisas.
 2. Haz algo sin preguntarme solo si se puede deshacer hoy, un error

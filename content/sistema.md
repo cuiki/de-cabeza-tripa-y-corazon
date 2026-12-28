@@ -141,7 +141,7 @@ Un marco escrito dice cómo decidir. Hay dos cosas que no puede hacer solo: acor
 - **[Fiel](https://github.com/cuiki/fiel) es la memoria.** Guarda cada decisión con quién la tomó, en qué se apoya y hasta cuándo vale, para que la lea cualquier persona o agente que llegue al proyecto. Ya se puede usar.
 - **Ephemeris es el espejo.** Pone lo planeado junto a lo que pasó y mide qué tanto se separaron. A esa diferencia le digo **deriva**. Está en construcción.
 
-![El ciclo de las tres piezas. De Cabeza, Tripa y Corazón dice cómo se decide y quién vota. El plan y el voto pasan a Fiel, que guarda qué se decidió, quién y por qué, y lleva ese contexto a cada persona y agente. Ephemeris muestra qué pasó junto a lo que se había planeado, y la deriva regresa al marco como evidencia.](assets/graficos/tres-piezas.svg)
+![El ciclo de las tres piezas. Cabeza, Tripa y Corazón dice cómo se decide y quién vota. El plan y el voto pasan a Fiel, que guarda qué se decidió, quién y por qué, y lleva ese contexto a cada persona y agente. Ephemeris muestra qué pasó junto a lo que se había planeado, y la deriva regresa al marco como evidencia.](assets/graficos/tres-piezas.svg)
 
 Las tres se pasan lo mismo de mano en mano: el plan, la decisión y la deriva.
 

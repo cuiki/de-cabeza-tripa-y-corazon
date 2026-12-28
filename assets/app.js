@@ -53,16 +53,6 @@
     return chain;
   };
 
-  /* ---- Estado de una página: campo «estado» en manifest.js. Sin estado, no se marca nada ----
-     En el menú solo se señala lo que no está listo; lo probado se dice en su página. */
-  const STATES = {
-    probado: { label: "Probado", note: "Un equipo real ya trabajó con esto." },
-    validar: { label: "Por validar", note: "La base se usó con equipos reales. Lo que trata de agentes es nuevo y todavía no tiene resultados." },
-    nuevo: { label: "Por validar", note: "Es nuevo. Todavía no hay un equipo que lo haya usado." },
-    revision: { label: "En revisión", note: "Viene de X-Workflow y puede cambiar: falta que lo revise su autor.", off: true },
-    inactivo: { label: "Por completar", off: true },
-  };
-
   /* ---- Menú ----
      Se arma una vez. Al navegar solo cambia la página activa y se abre su rama:
      lo que la persona abrió o cerró se queda como estaba. El nombre navega y el
@@ -99,11 +89,6 @@
     const link = row.appendChild(el("a", "nav-link style-body-s", '<span class="label">' + esc(node.navLabel || node.title) + "</span>"));
     link.href = "#/" + node.id;
     link.dataset.id = node.id;
-    const state = STATES[node.estado];
-    if (state && state.off) {
-      row.classList.add("off");
-      link.appendChild(el("span", "state style-body-s", state.label));
-    }
     NODES[node.id] = { row, link };
     if (!node.children) return item;
 
@@ -206,7 +191,11 @@
     const box = el("div", "cartel");
     h1.replaceWith(box);
     box.appendChild(h1);
+    // el rótulo mide lo que deja su palabra más larga: así ninguna se parte
+    const wide = (text, less) => Math.max(...text.split(/\s+/).map((w) => [...w.toLowerCase()].reduce((n, c) => n + (WIDTHS[c] || .85) - less, 0)));
+    h1.style.setProperty("--ancho", Math.max(wide(name, .04) + .04, .7 * (wide(pre || "", .12) || 0)).toFixed(2));
   }
+  const WIDTHS = { c: .73, e: .75, é: .75, f: .72, i: .7, í: .7, m: .95, p: .78, s: .75, t: .76, w: .93, z: .76 };   // ancho de cada letra de Bungee Shade, en em
   function applyType(md, id) {
     STYLES.forEach(([sel, style]) => md.querySelectorAll(sel).forEach((n) => n.classList.add("style-" + style)));
     md.querySelectorAll("td").forEach((td) => {
@@ -376,7 +365,15 @@
   }
 
   /* ---- En esta página ---- */
-  let tocItems = [];
+  let tocItems = [], wallEye;
+  /* La pared llega a la orilla de la hoja y el índice empieza debajo de ella */
+  function wallHeight() {
+    const wall = $("#content .cartel"), app = $("#app");
+    wallEye?.disconnect();
+    const set = () => app.style.setProperty("--pared", (wall ? Math.round(wall.getBoundingClientRect().bottom - $(".main").getBoundingClientRect().top) : 0) + "px");
+    set();
+    if (wall && window.ResizeObserver) (wallEye = new ResizeObserver(set)).observe(wall);
+  }
   function buildToc(body) {
     const toc = $("#toc");
     toc.innerHTML = "";
@@ -433,6 +430,7 @@
       main.replaceChildren(...content);
       main.removeAttribute("aria-busy");
       buildToc(body);
+      wallHeight();
       markOverflow();
       busy = false;
       if (body && goToHeading(body, drawn)) return;
@@ -476,7 +474,7 @@
     if (reqId !== currentReq) return;
     const page = el("div", "page");
     page.appendChild(body);
-    body.querySelectorAll("[data-contacto]").forEach((n) => { n.outerHTML = contact("De Cabeza, Tripa y Corazón"); });
+    body.querySelectorAll("[data-contacto]").forEach((n) => { n.outerHTML = contact("Cabeza, Tripa y Corazón"); });
     page.insertAdjacentHTML("beforeend", (MENU[id] ? buildPageNav(id) : "") + footer(node));
     if (id.startsWith("plantillas/")) wrapTemplate(body);
     placeCards(body);
@@ -486,12 +484,12 @@
     main.replaceChildren(page);                            // los diagramas se miden ya dentro del documento
     finish([page], body, postProcess(body));
     if (!body.querySelector(".split")) $(".crumbbar").appendChild(splitButton(node, md));
+    reveal(page, PAGE, scrollY);
   }
 
-  /* ---- Portada: botones que bajan a una sección, plantillas que se ven y se copian, y espacios de muestra ---- */
-  const PREVIEW = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) || !!window.VISTA_PREVIA;
+  /* ---- Portada: botones que bajan a una sección, plantillas que se ven y se copian, y los testimonios, que no salen mientras estén pendientes ---- */
   function wireLanding(land) {
-    land.querySelectorAll("[data-muestra]").forEach((s) => { if (!PREVIEW && /Testimonio pendiente/.test(s.textContent)) s.remove(); });
+    land.querySelectorAll("[data-muestra]").forEach((s) => { if (/Testimonio pendiente/.test(s.textContent)) s.remove(); });
     land.querySelectorAll('a[href^="http"]').forEach((a) => { a.target = "_blank"; a.rel = "noopener noreferrer"; });
     land.querySelectorAll("[data-ir]").forEach((b) => b.addEventListener("click", () => {
       const to = land.querySelector("#" + b.dataset.ir), h = to.querySelector("h2");
@@ -500,7 +498,7 @@
       to.scrollIntoView();
     }));
 
-    reveal(land);
+    reveal(land, LAND, scrollY);
 
     const tabs = [...land.querySelectorAll("[role=tab]")], panel = land.querySelector("[role=tabpanel]");
     const cache = {};
@@ -539,24 +537,30 @@
     return choose(tabs[0]);
   }
 
-  /* ---- Entrada de la portada: se ve una vez por visita. Solo se esconde lo que queda más abajo
-     de la pantalla, y aparece al llegar. Al volver, o con menos movimiento, todo está puesto. ---- */
-  let shown = false;
-  function reveal(land) {
-    if (shown || calm.matches || !window.IntersectionObserver) return;
-    shown = true;
-    land.classList.add("entra");
-    setTimeout(() => land.classList.remove("entra"), 2000);
-    const parts = [...land.querySelectorAll("section:not(.e-hero) :is(.pared, .l-ways > li, .lane, .platillos > li, .l-sheet)")].filter((n) => n.getBoundingClientRect().top > innerHeight);
-    const show = (n) => { n.classList.remove("por-ver"); eye.unobserve(n); setTimeout(() => n.classList.remove("ver"), 1500); };
-    const eye = new IntersectionObserver((list) => list.forEach((x) => { if (x.isIntersecting || x.boundingClientRect.top < 0) show(x.target); }), { rootMargin: "0px 0px -10% 0px" });
+  /* ---- Entradas: lo que queda más abajo de la pantalla aparece al llegar a él, una vez por visita a
+     la página. No corre con «reducir movimiento», al volver atrás ni mientras se edita. ---- */
+  function reveal(root, sel, y) {
+    if (calm.matches || y || !window.IntersectionObserver || document.querySelector(".ed-editar[aria-pressed=true]")) return;
+    const land = root.matches(".land");
+    root.classList.add("entra");
+    setTimeout(() => root.classList.remove("entra"), 2400);
+    const parts = [...root.querySelectorAll(sel)].filter((n) => n.getBoundingClientRect().top > innerHeight * .95);
+    const show = (n) => { n.classList.remove("por-ver"); eye.unobserve(n); setTimeout(() => { n.classList.remove("ver"); n.style.removeProperty("--i"); }, 1800); };
+    const eye = new IntersectionObserver((list) => list.forEach((x) => { if (x.isIntersecting || x.boundingClientRect.top < 0) show(x.target); }), { rootMargin: land ? "0px 0px -16% 0px" : "0px 0px -6% 0px" });
+    const steps = new Map();                                       // los hermanos entran uno tras otro
     parts.forEach((n) => {
-      if (n.matches("li, .pared")) n.style.setProperty("--i", innerWidth < 900 || n.matches(".platillos > li") ? 0 : [...n.parentElement.children].indexOf(n));
+      const k = steps.get(n.parentElement) || 0;
+      steps.set(n.parentElement, k + 1);
+      if (land && n.matches("li, .pared, p, dl > div, figure") && innerWidth >= 900) n.style.setProperty("--i", Math.min(k, 4));
       n.classList.add("ver", "por-ver");
       eye.observe(n);
     });
-    land.addEventListener("focusin", (e) => { const n = e.target.closest(".por-ver"); if (n) show(n); });
+    const end = () => { if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) parts.forEach(show); };   // al fondo ya no hay a dónde bajar
+    addEventListener("scroll", end, { passive: true });
+    root.addEventListener("focusin", (e) => { const n = e.target.closest(".por-ver"); if (n) show(n); });
   }
+  const LAND = "section:not(.e-hero) :is(h2, .l-head > p, .l-two > p, .l-pains > li, .pared, .l-ways > li, .lane, .l-lanes li > :not(.lane), .platillos > li, .l-roles > li, .l-tabs, .l-sheet, .l-skills > li, .l-names > div, .l-team, .l-quotes > *, .l-faq > div, .l-pair > div, .l-more, .l-acts)";
+  const PAGE = ".md > :is(h2, h3, p, ul, ol, blockquote, .table-wrap, .grafico, .mermaid, .sheet, pre), .fichas li, .page-nav a";
 
   /* ---- Pie del sitio, igual en todas las páginas ---- */
   function buildFooter() {
@@ -568,7 +572,7 @@
       col("Recursos", [["Para tus agentes", "#/agentes"], ["Plantillas", "#/plantillas"], ["Guías de proceso", "#/guias"], ["Craft", "#/craft"]]) +
       col("El proyecto", [["Acerca", "#/acerca"], ["Licencia", "#/acerca", "Licencia"], ["Contribuir", "#/acerca", "Escríbeme"]]) +
       col("Escríbeme", [[correo, correo && "mailto:" + correo], ["LinkedIn", linkedin], ["GitHub", github]]) +
-      '</nav><p class="style-body-m">De Cabeza, Tripa y Corazón, por <a href="#/acerca">Darío Muñoz</a>. Úsalo y adáptalo <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">dando crédito</a>.</p></div>';
+      '</nav><p class="style-body-m">Cabeza, Tripa y Corazón, por <a href="#/acerca">Darío Muñoz</a>. Úsalo y adáptalo <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">dando crédito</a>.</p></div>';
     $("#sitefoot").addEventListener("click", (e) => {
       const a = e.target.closest("a[href^='#/']");
       if (!a) return;
@@ -578,10 +582,9 @@
     });
   }
 
-  /* ---- Bajo el título: estado de la página y salidas de la plantilla.
+  /* ---- Bajo el título: la invitación a completar la página y las salidas de la plantilla.
      En las demás páginas, las salidas van en la línea de la ruta. ---- */
   function placeTools(body, node, md) {
-    const state = STATES[node.estado];
     const tpl = node.id.startsWith("plantillas/") ? templateOf(md) : null;
     if (node.estado === "inactivo") {
       const call = el("div", "invite",
@@ -590,10 +593,9 @@
         contact("Quiero contribuir: " + node.title));
       (body.querySelector("h1 + .meta") || body.querySelector("h1")).after(call);
     }
-    if (!(state && state.note) && !tpl) return;
+    if (!tpl) return;
     const box = el("div", "tools");
-    if (tpl) box.appendChild(splitButton(node, md, tpl));
-    if (state && state.note) box.appendChild(el("p", "state-note style-body-s", '<span class="state style-body-s">' + state.label + "</span> " + state.note));
+    box.appendChild(splitButton(node, md, tpl));
     const meta = body.querySelector("h1 + .meta");
     (meta || body.querySelector("h1")).after(box);
   }
@@ -836,92 +838,120 @@
     return true;
   }
 
+  /* ---- Buscador: una ventana con el campo arriba y los resultados debajo, como las paletas de
+     comandos. Vacía, ofrece a dónde ir y qué hacer; al escribir, busca en todo el wiki. ---- */
   function wireSearch() {
-    const input = $("#search"), panel = $("#results");
+    const input = $("#search"), panel = $("#results"), box = $("#palette"), say = $("#paletteStatus");
     const mac = /Mac|iPhone|iPad/.test(navigator.platform);
     $("#searchKey").textContent = mac ? "⌘K" : "Ctrl K";
-    let items = [], on = -1, turn = 0;
+    let items = [], on = -1, turn = 0, shut;
 
-    let shut;
-    const show = (open) => {
-      clearTimeout(shut);
-      if (open) {
-        const was = panel.hidden;
-        panel.hidden = false;
-        if (was) void panel.offsetHeight;                  // para que la entrada se anime
-        panel.classList.remove("is-closing");
-        panel.classList.add("is-open");
-      } else if (panel.classList.contains("is-open")) {
-        panel.classList.replace("is-open", "is-closing");
-        shut = setTimeout(() => { panel.hidden = true; panel.classList.remove("is-closing"); }, wait("--dropdown-close-dur"));
-      }
-      input.setAttribute("aria-expanded", String(open));
-      if (!open) { on = -1; input.removeAttribute("aria-activedescendant"); }
-    };
-    const isOpen = () => panel.classList.contains("is-open");
-    const pick = (i) => {
-      if (!items.length) return;
+    const pick = (i, quiet) => {
+      if (!items.length) { on = -1; return input.removeAttribute("aria-activedescendant"); }
       on = (i + items.length) % items.length;
       items.forEach((a, k) => a.setAttribute("aria-selected", String(k === on)));
-      items[on].scrollIntoView({ block: "nearest" });
+      if (!quiet) items[on].scrollIntoView({ block: "nearest" });
+      if (!on) panel.scrollTop = 0;                              // con el primero se ve también el título de su grupo
       input.setAttribute("aria-activedescendant", items[on].id);
+    };
+    const open = () => {
+      if (box.open && !box.classList.contains("is-closing")) return input.select();
+      clearTimeout(shut);
+      openNav(false);
+      if (!box.open) box.showModal();
+      box.classList.remove("is-closing");
+      void box.offsetHeight;
+      box.classList.add("is-open");
+      loadIndex();
+      input.focus();
+      input.select();
+      run();
+    };
+    const close = (now) => {
+      if (!box.open || box.classList.contains("is-closing")) return;
+      if (now === true) { box.close(); box.classList.remove("is-open"); input.value = ""; return; }      // se va a otra página: el foco es de ella
+      box.classList.replace("is-open", "is-closing");
+      shut = setTimeout(() => { box.close(); box.classList.remove("is-closing"); input.value = ""; }, calm.matches ? 0 : 150);
+    };
+
+    // cada renglón: ícono, título, dónde está y, si buscó, el fragmento
+    const option = ({ icon, title, where, text, href, act }) => {
+      const a = el(href ? "a" : "div", "hit", '<i class="ph ' + icon + '" aria-hidden="true"></i><span class="ttl style-body-m-semibold">' + title + "</span>" +
+        (where ? '<span class="where style-body-s">' + esc(where) + "</span>" : "") + (text ? '<span class="txt style-body-s">' + text + "</span>" : ""));
+      if (href) a.href = href;
+      a.id = "hit-" + items.length;
+      a.tabIndex = -1;
+      a.setAttribute("role", "option");
+      a.addEventListener("click", (e) => {
+        if (e.metaKey || e.ctrlKey) return;                      // abrir en otra pestaña
+        close(!!href);
+        act && act(e);
+      });
+      const k = items.push(a) - 1;
+      a.addEventListener("pointermove", () => { if (on !== k) pick(k, true); });
+      return a;
+    };
+    const group = (title, list) => {
+      if (!list.length) return;
+      const g = panel.appendChild(el("div", "grupo"));
+      g.setAttribute("role", "group");
+      g.setAttribute("aria-label", title);
+      g.appendChild(el("p", "style-overline", title)).setAttribute("aria-hidden", "true");
+      list.forEach((x) => g.appendChild(option(x)));
+    };
+    const place = (node) => { const up = BY_ID[PARENT[node.id]]; return up ? up.navLabel || up.title : ""; };
+    const start = () => {
+      const now = routeOf(), node = BY_ID[now];
+      const to = (id) => ({ icon: "ph-file-text", title: esc(BY_ID[id].navLabel || BY_ID[id].title), href: "#/" + id });
+      group("Ir a", ["sistema", "personas-y-agentes", "evidencia", "desarrollo", "disciplinas", "plantillas", "guias", "agentes"].filter((id) => BY_ID[id] && id !== now).map(to));
+      const dark = $("#themeToggle").title === "Usar tema claro", copy = $(".crumbbar .split .copy, .md .split .copy");
+      group("Hacer", [
+        copy && node && { icon: "ph-copy", title: copy.textContent.trim(), where: node.navLabel || node.title, act: () => copy.click() },
+        { icon: dark ? "ph-sun" : "ph-moon", title: $("#themeToggle").title, act: () => $("#themeToggle").click() },
+      ].filter(Boolean));
     };
     const run = async () => {
       const q = input.value.trim(), mine = ++turn;
-      if (!q) return show(false);
-      const slow = setTimeout(() => { if (mine === turn) { panel.innerHTML = '<p class="none style-body-s">Buscando…</p>'; items = []; show(true); } }, 150);
+      const reset = () => { panel.innerHTML = ""; items = []; on = -1; };
+      if (!q) { reset(); start(); pick(0); say.textContent = ""; return; }
+      const slow = setTimeout(() => { if (mine === turn) { reset(); panel.innerHTML = '<p class="none style-body-m">Buscando…</p>'; } }, 150);
       const found = find(await loadIndex(), q);
       clearTimeout(slow);
       if (mine !== turn) return;
-      panel.innerHTML = found.length ? "" : '<p class="none style-body-s">Nada con «' + esc(q) + "». Prueba con menos palabras o con otra.</p>";
-      items = found.map(({ s, terms }, k) => {
-        const up = BY_ID[PARENT[s.node.id]];
-        const a = el("a", "hit",
-          '<span class="ttl style-body-s-semibold">' + mark(s.head || s.node.title, terms) + "</span>" +
-          '<span class="where style-body-s">' + esc([up && (up.navLabel || up.title), s.head && s.node.title].filter(Boolean).join(" / ")) + "</span>" +
-          '<span class="txt style-body-s">' + snippet(s, terms) + "</span>");
-        a.href = "#/" + s.node.id;
-        a.id = "hit-" + k;
-        a.tabIndex = -1;
-        a.setAttribute("role", "option");
-        a.setAttribute("aria-selected", "false");
-        a.addEventListener("click", (e) => {
-          if (e.metaKey || e.ctrlKey) return;               // abrir en otra pestaña
+      reset();
+      const row = ({ s, terms }) => ({
+        icon: s.n ? "ph-hash" : "ph-file-text", href: "#/" + s.node.id,
+        title: mark(s.head || s.node.title, terms),
+        where: [place(s.node), s.head && s.node.title].filter(Boolean).join(" / "),
+        text: snippet(s, terms),
+        act: (e) => {
           pending = { id: s.node.id, n: s.n };
-          input.value = "";
-          show(false);
-          input.blur();
-          if (routeOf() === s.node.id) { e.preventDefault(); openNav(false); if (!goToHeading($("#content .md"))) window.scrollTo(0, 0); }
-        });
-        panel.appendChild(a);
-        return a;
+          if (routeOf() === s.node.id) { e.preventDefault(); if (!goToHeading($("#content .md"))) window.scrollTo(0, 0); }
+        },
       });
+      group("Páginas", found.filter((x) => !x.s.n).map(row));
+      group("Dentro de las páginas", found.filter((x) => x.s.n).map(row));
+      if (!items.length) panel.innerHTML = '<p class="none style-body-m">Nada con «' + esc(q) + "». Prueba con menos palabras o con otra.</p>";
+      say.textContent = items.length === 1 ? "1 resultado" : items.length + " resultados";
       panel.scrollTop = 0;
-      show(true);
-      if (items.length) pick(0);
+      pick(0);
     };
 
     document.addEventListener("keydown", (e) => {
-      if ((mac ? e.metaKey : e.ctrlKey) && e.key.toLowerCase() === "k") {
-        e.preventDefault();
-        openSearch();
-      }
+      if ((mac ? e.metaKey : e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); box.classList.contains("is-open") ? close() : open(); }
     });
-    const openSearch = () => {
-      if (small.matches) openNav(true);
-      input.focus();
-      input.select();
-    };
-    $("#searchToggle").addEventListener("click", openSearch);
-    input.addEventListener("focus", () => { loadIndex(); if (input.value.trim()) run(); });
+    $("#searchToggle").addEventListener("click", open);
+    $("#paletteClose").addEventListener("click", close);
+    box.addEventListener("cancel", (e) => { e.preventDefault(); close(); });
+    box.addEventListener("pointerdown", (e) => { if (e.target === box) close(); });
     input.addEventListener("input", run);
     input.addEventListener("keydown", (e) => {
+      if (e.isComposing) return;
       if (e.key === "ArrowDown") { e.preventDefault(); pick(on + 1); }
       else if (e.key === "ArrowUp") { e.preventDefault(); pick(on - 1); }
-      else if (e.key === "Enter" && isOpen() && items[on]) { e.preventDefault(); items[on].click(); }
-      else if (e.key === "Escape" && isOpen()) { e.preventDefault(); e.stopPropagation(); show(false); }
+      else if (e.key === "Enter" && items[on]) { e.preventDefault(); items[on].click(); }
+      else if (e.key === "Escape") { e.preventDefault(); close(); }
     });
-    document.addEventListener("pointerdown", (e) => { if (!e.target.closest(".search, #results")) show(false); });
   }
 
   /* ---- Ancho del menú: se arrastra el borde derecho o se ajusta con las flechas ---- */

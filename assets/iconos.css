@@ -10,7 +10,9 @@
 .ph-check::before { content: "\e182"; }
 .ph-copy::before { content: "\e1ca"; }
 .ph-envelope-simple::before { content: "\e218"; }
+.ph-file-text::before { content: "\e23a"; }
 .ph-github-logo::before { content: "\e576"; }
+.ph-hash::before { content: "\e2a2"; }
 .ph-linkedin-logo::before { content: "\e2ee"; }
 .ph-list::before { content: "\e2f0"; }
 .ph-magnifying-glass::before { content: "\e30c"; }

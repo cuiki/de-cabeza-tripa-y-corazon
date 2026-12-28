@@ -6,8 +6,9 @@
    - portada   → true: no lleva menú lateral y su texto vive en content/<id>.html
    - menu      → parte del menú de arriba a la que pertenece ("marco" | "recursos").
                  El menú lateral muestra solo las páginas de esa parte
-   - estado    → "probado" | "validar" | "nuevo" | "revision" | "inactivo" (textos en app.js). Los hijos
-                 lo heredan; con estado: null la página no lleva marca. "hijos"
+   - estado    → "probado" | "validar" | "nuevo" | "revision" | "inactivo". Nota interna: no se ve
+                 en el sitio, salvo "inactivo", que invita a escribir la página. Los hijos
+                 lo heredan; con estado: null, no aplica. "hijos"
                  fija el estado de las páginas de adentro sin marcar al padre.
    - va        → [id, encabezado]: el recurso vive en una sección de otra página
                  y el menú lleva directo ahí. No lleva archivo .md
@@ -15,7 +16,7 @@
    Para AÑADIR una página nueva: agrega el nodo aquí y crea su .md en content/.
    =========================================================================== */
 window.WIKI = {
-  title: "De Cabeza, Tripa y Corazón",
+  title: "Cabeza, Tripa y Corazón",
   complemento: "Producto",            // va junto al nombre, en chico. Vacío: no se muestra
   home: "inicio",
   // Menú de arriba, en orden. "menu" abre una parte; sin él, es una página suelta

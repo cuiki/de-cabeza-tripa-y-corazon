@@ -11,7 +11,7 @@ Por eso hay un playbook por disciplina. Todos responden las mismas preguntas: ¿
 | Playbook | Estado | Qué falta |
 | --- | --- | --- |
 | [Diseño de Producto](#/disciplinas/diseno) | Completo | Nada |
-| [Ingeniería](#/disciplinas/ingenieria) | En revisión con el autor de X-Workflow | Todo el detalle; por ahora está el índice |
+| [Ingeniería](#/disciplinas/ingenieria) | Tiene el índice | Todo el detalle |
 | [Customer Success](#/disciplinas/soporte) | Tiene el núcleo | Secciones 2, 4, 5 y 6 |
 | [Growth y Data](#/disciplinas/growth-data) | Tiene el núcleo | Secciones 2, 4, 5 y 6 |
 | [Producto](#/disciplinas/producto) | Tiene el núcleo | Secciones 2, 4, 5 y 6 |

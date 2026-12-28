@@ -1,4 +1,4 @@
-# De Cabeza, Tripa y Corazón para agentes
+# Cabeza, Tripa y Corazón para agentes
 
 Cuatro skills en español para que tus agentes trabajen con el mismo marco que tu equipo: sirven para una persona sola y para un equipo completo.
 

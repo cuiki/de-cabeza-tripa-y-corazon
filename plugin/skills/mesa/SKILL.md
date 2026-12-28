@@ -1,6 +1,6 @@
 ---
 name: mesa
-description: Define y consulta quién decide qué cuando una persona o un equipo trabaja con agentes de IA. Dice qué puede hacer un agente solo, qué lleva el voto de una persona, cómo pedir ese voto y dónde queda el registro. Úsala al empezar un proyecto con agentes, cuando alguien pregunte «¿puedes hacerlo sin preguntarme?», «¿quién decide esto?», «dame reglas para mis agentes», «RACI con IA» o «todo se atora en aprobaciones», cuando dos agentes o dos áreas no coincidan, y antes de hacer algo que no se pueda deshacer, que pueda afectar a mucha gente o que toque dinero, datos personales o algo legal. Parte del marco De Cabeza, Tripa y Corazón.
+description: Define y consulta quién decide qué cuando una persona o un equipo trabaja con agentes de IA. Dice qué puede hacer un agente solo, qué lleva el voto de una persona, cómo pedir ese voto y dónde queda el registro. Úsala al empezar un proyecto con agentes, cuando alguien pregunte «¿puedes hacerlo sin preguntarme?», «¿quién decide esto?», «dame reglas para mis agentes», «RACI con IA» o «todo se atora en aprobaciones», cuando dos agentes o dos áreas no coincidan, y antes de hacer algo que no se pueda deshacer, que pueda afectar a mucha gente o que toque dinero, datos personales o algo legal. Parte del marco Cabeza, Tripa y Corazón.
 ---
 
 # La mesa
@@ -105,4 +105,4 @@ Los cambios a la mesa también llevan voto.
 
 ## De dónde sale
 
-[De Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. El reparto con agentes es nuevo y todavía no tiene resultados que lo respalden. Los números (cinco votos, diez auditorías) son puntos de partida: ajústalos con lo que veas y anota por qué.
+[Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. El reparto con agentes es nuevo y todavía no tiene resultados que lo respalden. Los números (cinco votos, diez auditorías) son puntos de partida: ajústalos con lo que veas y anota por qué.

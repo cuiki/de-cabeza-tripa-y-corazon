@@ -1,5 +1,5 @@
 /* ===========================================================================
-   De Cabeza, Tripa y Corazón · wiki
+   Cabeza, Tripa y Corazón · wiki
    Aquí viven color, espacio y estructura. La tipografía (familia, tamaño,
    peso, interlínea) vive en tipo.css y se aplica con sus clases .style-*:
    para cambiarla, se exporta de nuevo desde Tipo y se reemplaza ese archivo
@@ -225,7 +225,7 @@ a { color: var(--accent-text); text-underline-offset: 3px; text-decoration-thick
   padding: 0 16px 0 24px;
   background: var(--bg); border-bottom: 1px solid var(--line);
 }
-.menu-toggle, .search-toggle { display: none; }
+.menu-toggle { display: none; }
 .brand { color: var(--head); text-decoration: none; white-space: nowrap; }
 .complement { margin-left: -4px; color: var(--muted); }      /* «Producto»: el mismo nombre, en otro tono */
 .topnav { display: flex; gap: 2px; margin-left: 20px; }
@@ -233,28 +233,34 @@ a { color: var(--accent-text); text-underline-offset: 3px; text-decoration-thick
 .topnav a:hover { background: var(--sunk); color: var(--head); }
 .topnav a[aria-current] { background: var(--tint); color: var(--accent-text); }
 
-.search {
-  display: flex; align-items: center; gap: 10px;
-  width: 260px; height: 40px; margin-left: auto; padding: 0 8px 0 14px;
-  background: var(--surface); box-shadow: 0 0 0 1px var(--line); border-radius: var(--radius); color: var(--muted);
-}
-.search:focus-within { outline: 2px solid var(--accent-text); }
-.search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--head); }
-.search input::-webkit-search-cancel-button { filter: grayscale(1); cursor: pointer; }
-.search:focus-within kbd { visibility: hidden; }
-.search input::placeholder { color: var(--muted); opacity: 1; }
-.search kbd { padding: 0 7px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--text); }
+.search { display: flex; align-items: center; gap: 10px; margin: 0; border: 0; font: inherit; cursor: pointer; }
+.search span { flex: 1; text-align: left; }
 
-.results {
-  position: absolute; top: calc(100% - 6px); right: 64px; z-index: 50; transform-origin: top right;
-  width: min(600px, calc(100vw - 128px)); max-height: min(70vh, 640px); overflow-y: auto; padding: 8px;
-  background: var(--surface); border-radius: 16px; box-shadow: var(--lift), 0 16px 40px -12px rgba(26, 14, 8, .25);
-}
-.hit { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 16px; padding: 10px 12px; border-radius: var(--radius); color: var(--text); text-decoration: none; }
-.hit:hover, .hit[aria-selected="true"] { background: var(--sunk); }
+/* Buscador: una ventana arriba de la página */
+.paleta { width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: min(14vh, 120px) 24px 24px; border: 0; background: none; color: var(--text); overflow: hidden; }
+.paleta::backdrop { background: var(--scrim); opacity: 0; transition: opacity var(--duration-fast) ease-out; }
+.paleta.is-open::backdrop { opacity: 1; }
+.paleta-caja { display: flex; flex-direction: column; width: min(680px, 100%); max-height: min(100%, 640px); margin: 0 auto; background: var(--surface); overflow: hidden; opacity: 0; transform: translateY(-8px) scale(var(--scale-large, .96)); transform-origin: top; }
+.paleta.is-open .paleta-caja { opacity: 1; transform: none; transition: opacity var(--duration-fast) var(--ease-smooth-out), transform var(--duration-fast) var(--ease-smooth-out); }
+.paleta.is-closing .paleta-caja { transition: opacity var(--duration-quick) var(--ease-smooth-out), transform var(--duration-quick) var(--ease-smooth-out); }
+.paleta-campo { flex: none; display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 20px; border-bottom: 1px solid var(--line); }
+.paleta-campo > .ph { font-size: 22px; color: var(--muted); }
+.paleta-campo input { flex: 1; min-width: 0; height: 48px; border: 0; outline: 0; background: none; color: var(--head); -webkit-appearance: none; appearance: none; }
+.paleta-campo input::-webkit-search-cancel-button { display: none; }
+.paleta-campo input::placeholder { color: var(--muted); opacity: 1; }
+.results { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 8px; }
+.grupo + .grupo { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+.grupo > p { margin: 0; padding: 8px 12px 6px; color: var(--muted); }
+.paleta-pie { flex: none; display: flex; gap: 20px; margin: 0; padding: 10px 20px; border-top: 1px solid var(--line); color: var(--muted); }
+.paleta-pie kbd { display: inline-block; min-width: 22px; margin-right: 4px; padding: 0 5px; border-radius: 4px; background: var(--sunk); color: var(--text); text-align: center; font: inherit; }
+.solo-lector { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+html:has(.paleta[open]) { overflow: hidden; }
+.hit { display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; align-items: center; gap: 2px 12px; cursor: pointer; padding: 10px 12px; border-radius: var(--radius); color: var(--text); text-decoration: none; }
+.hit > .ph { font-size: 20px; color: var(--muted); }
+.hit[aria-selected="true"] { background: var(--sunk); }
 .hit .ttl { color: var(--head); }
 .hit .where { color: var(--muted); max-width: 16rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.hit .txt { grid-column: 1 / -1; color: var(--muted); }
+.hit .txt { grid-column: 2 / -1; color: var(--muted); }
 .hit mark { background: none; color: var(--accent-text); }
 .results .none { margin: 0; padding: 12px; color: var(--muted); }
 
@@ -276,11 +282,9 @@ body.resizing { cursor: col-resize; user-select: none; }
 .nav-link { display: flex; min-width: 0; gap: 8px; padding: 7px 12px 7px 32px; border-radius: inherit; color: inherit; text-decoration: none; }
 .nav-link:focus-visible { outline-offset: -2px; }
 .nav-link .label { flex: 1; min-width: 0; }
-.nav-link .state { align-self: center; color: var(--muted); white-space: nowrap; }
 .nav-row:hover { background: var(--sunk); color: var(--head); }
 .nav-children .nav-row { color: var(--muted); }
 .nav-children .nav-row:hover { color: var(--head); }
-.nav-row.off { color: var(--muted); }
 #nav .nav-row.active { background: var(--tint); color: var(--accent-text); }
 /* La flecha va antes del nombre, en el mismo lugar en todos los niveles */
 .marker-chev {
@@ -344,8 +348,6 @@ body.resizing { cursor: col-resize; user-select: none; }
 .md .lead { margin-bottom: 24px; color: var(--muted); }
 
 .md .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 20px 0 40px; }
-.md .state-note { margin: 0; color: var(--muted); }
-.state-note .state { margin-right: 6px; padding: 3px 9px; border-radius: 99px; background: var(--sunk); color: var(--head); }
 
 /* Copiar y, en la flecha, las otras salidas */
 .split { position: relative; display: inline-flex; border-radius: var(--radius); background: var(--surface); color: var(--head); box-shadow: 0 0 0 1px var(--line), 0 1px 2px rgba(26, 14, 8, .06); }
@@ -653,8 +655,6 @@ body.resizing { cursor: col-resize; user-select: none; }
 @media (min-width: 900px) and (max-width: 1099px) {
   .topnav { margin-left: 4px; }
   .topnav a { padding-inline: 9px; }
-  .search { width: 210px; }
-  .search kbd { display: none; }
 }
 @media (max-width: 899px) {
   .app { grid-template: auto 1fr auto / minmax(0, 1fr); grid-template-areas: "top" "main" "foot"; }
@@ -687,20 +687,16 @@ body.resizing { cursor: col-resize; user-select: none; }
   .sitefoot .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sitefoot li a { padding-block: 10px; }
   .topbar { flex-wrap: wrap; align-content: start; gap: 8px; height: var(--topbar); padding: 10px 12px; }
-  .nav-open .topbar { height: calc(var(--topbar) + 52px); }
-  .menu-toggle, .search-toggle { display: grid; }
-  .search-toggle { margin-left: auto; }
+  .menu-toggle { display: grid; }
   .theme-toggle { margin-left: -8px; }
-  .search input { font-size: max(16px, var(--style-body-m-font-size)); }   /* con menos de 16 px, el iPhone acerca la página al escribir */
   html:has(.nav-open) { overflow: hidden; }
   .iconbtn { width: 44px; height: 44px; }
   .brand { flex: 1 1 0; width: auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-  .search { display: none; order: 9; width: 100%; height: 44px; }
-  .search kbd { display: none; }
-  .nav-open .search { display: flex; }
-  .results { position: fixed; inset: calc(var(--topbar) + 52px) 0 0; width: auto; max-height: none; border: 0; border-radius: 0; box-shadow: none; }
-  .hit { grid-template-columns: minmax(0, 1fr); padding: 12px; }
-  .hit .where { max-width: none; }
+  .paleta { padding: 8px; }
+  .paleta-caja { max-height: 100%; }
+  .paleta-pie { display: none; }
+  .hit { grid-template-columns: 20px minmax(0, 1fr); padding: 12px; }
+  .hit .where { grid-column: 2; max-width: none; }
   .contact a { min-height: 44px; }
   .main { padding: 8px 20px 72px; }
   .md > .sheet { margin-inline: -8px; padding: 24px 20px 28px; border-radius: 16px; }

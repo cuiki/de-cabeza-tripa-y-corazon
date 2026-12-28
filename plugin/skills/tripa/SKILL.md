@@ -1,6 +1,6 @@
 ---
 name: tripa
-description: Lleva una iniciativa de producto de principio a fin con agentes. Dice en qué fase está, qué falta para avanzar, qué puede adelantar un agente y qué necesita una firma. Prepara el Initiative Spec, el Kick-off, el Product Jam, RFC, ADR, el release por pasos, el Impact Report, el Post Mortem y el cierre de ciclo que compara lo planeado con lo que pasó. Úsala cuando pregunten «¿qué sigue?», «¿ya podemos lanzar?», «¿qué falta para el kick-off?» o «¿esto sigue o se retira?», al arrancar o retomar una iniciativa, al preparar un standup, un release o una retrospectiva, cuando haya una urgencia en producción y al cerrar un sprint o un ciclo. Parte del marco De Cabeza, Tripa y Corazón.
+description: Lleva una iniciativa de producto de principio a fin con agentes. Dice en qué fase está, qué falta para avanzar, qué puede adelantar un agente y qué necesita una firma. Prepara el Initiative Spec, el Kick-off, el Product Jam, RFC, ADR, el release por pasos, el Impact Report, el Post Mortem y el cierre de ciclo que compara lo planeado con lo que pasó. Úsala cuando pregunten «¿qué sigue?», «¿ya podemos lanzar?», «¿qué falta para el kick-off?» o «¿esto sigue o se retira?», al arrancar o retomar una iniciativa, al preparar un standup, un release o una retrospectiva, cuando haya una urgencia en producción y al cerrar un sprint o un ciclo. Parte del marco Cabeza, Tripa y Corazón.
 ---
 
 # Tripa: llevarlo hasta el final
@@ -74,4 +74,4 @@ Si el proyecto lleva sus decisiones con Fiel (`DECISIONS.md`, `PROJECT-STATE.md`
 
 ## De dónde sale
 
-[De Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. Las fases y los controles vienen de equipos reales. Las cuatro rutas, el release por pasos y el trabajo con agentes son nuevos y todavía no tienen resultados.
+[Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. Las fases y los controles vienen de equipos reales. Las cuatro rutas, el release por pasos y el trabajo con agentes son nuevos y todavía no tienen resultados.

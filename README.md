@@ -1,4 +1,4 @@
-# De Cabeza, Tripa y Corazón
+# Cabeza, Tripa y Corazón
 
 Un marco para que personas y agentes construyan producto en la misma mesa: qué se lanza, qué se investiga antes, qué se queda fuera y quién lo decide. Está publicado como wiki: <https://cuiki.github.io/de-cabeza-tripa-y-corazon/>
 

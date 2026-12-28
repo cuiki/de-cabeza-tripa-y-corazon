@@ -1,6 +1,6 @@
 ---
 name: cabeza
-description: Ayuda a decidir qué vale la pena construir y con qué evidencia. Separa el problema de la solicitud, revisa fuentes, propone la ruta (hacerlo directo, D2 ligero, lanzar para aprender o discovery completo), prioriza con RICE y prepara PRD, árbol de oportunidades, planes de investigación, análisis y reportes de hallazgos. Úsala cuando alguien traiga una idea, un feature request o «el cliente pidió…», pregunte «¿vale la pena hacer esto?», «¿qué hacemos primero?», «¿hay que investigarlo?» o «¿esto está validado?», pida un PRD, un OST o un plan de research, quiera analizar entrevistas o tickets, o proponga usar usuarios sintéticos. Úsala también antes de construir algo grande que nadie ha justificado. Parte del marco De Cabeza, Tripa y Corazón.
+description: Ayuda a decidir qué vale la pena construir y con qué evidencia. Separa el problema de la solicitud, revisa fuentes, propone la ruta (hacerlo directo, D2 ligero, lanzar para aprender o discovery completo), prioriza con RICE y prepara PRD, árbol de oportunidades, planes de investigación, análisis y reportes de hallazgos. Úsala cuando alguien traiga una idea, un feature request o «el cliente pidió…», pregunte «¿vale la pena hacer esto?», «¿qué hacemos primero?», «¿hay que investigarlo?» o «¿esto está validado?», pida un PRD, un OST o un plan de research, quiera analizar entrevistas o tickets, o proponga usar usuarios sintéticos. Úsala también antes de construir algo grande que nadie ha justificado. Parte del marco Cabeza, Tripa y Corazón.
 ---
 
 # Cabeza: decidir con evidencia
@@ -81,4 +81,4 @@ Si recomiendas dejarlo fuera, di qué tendría que aparecer para volver a verlo.
 
 ## De dónde sale
 
-[De Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. Su base se usó con equipos reales. Las cuatro rutas y el trabajo con agentes son nuevos y todavía no tienen resultados.
+[Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. Su base se usó con equipos reales. Las cuatro rutas y el trabajo con agentes son nuevos y todavía no tienen resultados.

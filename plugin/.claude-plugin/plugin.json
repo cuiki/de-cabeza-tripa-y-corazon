@@ -1,7 +1,7 @@
 {
   "name": "cabeza-tripa-corazon",
   "version": "0.1.0",
-  "description": "De Cabeza, Tripa y Corazón para agentes: quién decide qué, qué vale la pena construir, cómo se lleva hasta el final y cómo se audita. Cuatro skills en español para personas solas y equipos de producto.",
+  "description": "Cabeza, Tripa y Corazón para agentes: quién decide qué, qué vale la pena construir, cómo se lleva hasta el final y cómo se audita. Cuatro skills en español para personas solas y equipos de producto.",
   "author": { "name": "Darío Muñoz (Cuiki)", "url": "https://github.com/cuiki" },
   "homepage": "https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/agentes",
   "repository": "https://github.com/cuiki/de-cabeza-tripa-y-corazon",
