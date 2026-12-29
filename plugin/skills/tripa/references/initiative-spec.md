@@ -4,22 +4,22 @@
 
 *Plantilla de todo el equipo · fases D1 a D5*
 
-La Especificación de Iniciativa es **un solo documento por iniciativa**. Nace cuando la iniciativa se aprueba en el Mapeo de Oportunidades y se llena por partes. Un agente puede adelantar borradores; cada sub-página vale cuando la firma quien tiene el voto. Por qué funciona así está en [La Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec).
+La Especificación de Iniciativa es **un solo documento por iniciativa**. Nace cuando la iniciativa se aprueba en el Mapeo de Oportunidades y se llena por partes. Un agente puede adelantar borradores; cada sub-página vale cuando la firma quien tiene el voto. Por qué funciona así está en [La Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-especificacion-de-iniciativa/).
 
 Esta plantilla trae la página raíz y los registros que no tienen documento propio. Lo demás tiene su propia plantilla y aquí solo se enlaza.
 
 | Sub-página | Qué contiene | Quién la llena | Cuándo se activa |
 | --- | --- | --- | --- |
 | Raíz | Resumen, metadatos, anclaje, RICE, bitácora y estado | PM | Aprobación en el Mapeo de Oportunidades |
-| D1 · Descubrir | [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/prd) | PM, con Data y Analítica y PD | Aprobación en el Mapeo de Oportunidades |
-| D2 · Diseñar | [Resumen de Diseño](product-design-brief.md), [Plan de Investigación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/plan-de-investigacion), [Reporte de Hallazgos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/reporte-de-hallazgos), [RFC](rfc.md), [Especificación de Diseño](product-design-spec.md) y los registros de D2 | PD y EM | Compuerta D1 → D2 |
+| D1 · Descubrir | [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/prd/) | PM, con Data y Analítica y PD | Aprobación en el Mapeo de Oportunidades |
+| D2 · Diseñar | [Resumen de Diseño](product-design-brief.md), [Plan de Investigación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/plan-de-investigacion/), [Reporte de Hallazgos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/reporte-de-hallazgos/), [RFC](rfc.md), [Especificación de Diseño](product-design-spec.md) y los registros de D2 | PD y EM | Compuerta D1 → D2 |
 | D3 · Desarrollar | Registros de D3 y [ADR](adr.md) si aplica | EM | Compuerta D2 → D3 |
 | D4 · Desplegar | [Lista de Lanzamiento](release-checklist.md) | EM, Data y Analítica, Customer Success y PD | Compuerta D3 → D4 |
 | D5 · Demostrar | [Reporte de Impacto](impact-report.md) y [Post Mortem](post-mortem.md) si aplica | Data y Analítica y PM | Compuerta D4 → D5 |
 
 > **Regla:** una sub-página que no aplica se marca "No aplica" y se dice por qué. Si solo se deja vacía o no aparece, se confunde con un olvido.
 
-> **Lo que va por la ruta Directo no lleva Especificación de Iniciativa.** Le basta una línea en la bitácora del equipo. Las rutas están en [La Bifurcación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/la-bifurcacion-discovery-vs-delivery).
+> **Lo que va por la ruta Directo no lleva Especificación de Iniciativa.** Le basta una línea en la bitácora del equipo. Las rutas están en [La Bifurcación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-bifurcacion/).
 
 ## Página raíz
 
@@ -59,7 +59,7 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 
 **Justificación breve:** [una línea por variable. Di qué dato la sostiene.]
 
-_Las escalas de cada variable están en el [Árbol de Oportunidades](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/opportunity-solution-tree), en la parte del puntaje RICE._
+_Las escalas de cada variable están en el [Árbol de Oportunidades](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/arbol-de-oportunidades/), en la parte del puntaje RICE._
 
 ### Bitácora y decisiones tomadas
 
@@ -86,7 +86,7 @@ _Lo que necesita saber alguien que no estuvo en ninguna junta._
 
 ## D1 · Descubrir
 
-El contenido es el [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/prd), que incluye la compuerta D1 → D2.
+El contenido es el [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/prd/), que incluye la compuerta D1 → D2.
 
 ## D2 · Diseñar
 
@@ -101,8 +101,8 @@ _Los borradores se pueden escribir al mismo tiempo. Las firmas van en orden: Res
 | Documento | Exploración completa | Lanzar para aprender | D2 ligero |
 | --- | --- | --- | --- |
 | [Resumen de Diseño](product-design-brief.md) | Obligatorio | No aplica | No aplica |
-| [Plan de Investigación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/plan-de-investigacion) | Obligatorio | Corto: grupo, umbral y fecha de cierre | No aplica |
-| [Reporte de Hallazgos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/reporte-de-hallazgos) | Obligatorio | Corto: veredicto y decisión | No aplica |
+| [Plan de Investigación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/plan-de-investigacion/) | Obligatorio | Corto: grupo, umbral y fecha de cierre | No aplica |
+| [Reporte de Hallazgos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/reporte-de-hallazgos/) | Obligatorio | Corto: veredicto y decisión | No aplica |
 | [RFC](rfc.md) | Obligatorio | Solo qué se toca y cómo se regresa | Obligatorio |
 | [Especificación de Diseño](product-design-spec.md) | Obligatorio | No aplica hasta que pase | Obligatorio |
 
@@ -186,7 +186,7 @@ _Cada cambio de alcance se documenta aquí **antes** de ejecutarse. Solo PM lo a
 - **Resultado:** [Aprobado / Requiere iteración]
 - **Observaciones finales:** [lista o "Ninguna"]
 
-_Cómo se conducen: [Cómo llevar una revisión de diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/design-review)._
+_Cómo se conducen: [Cómo llevar una revisión de diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/guias/revision-de-diseno/)._
 
 ### Definición de listo · compuerta D3 → D4
 

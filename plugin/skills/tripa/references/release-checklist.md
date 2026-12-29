@@ -6,11 +6,11 @@
 
 ## ¿Qué es la Lista de Lanzamiento?
 
-Es la lista de lo que tiene que estar hecho antes de un lanzamiento a producción. Qué es la función ya está explicado en la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec).
+Es la lista de lo que tiene que estar hecho antes de un lanzamiento a producción. Qué es la función ya está explicado en la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-especificacion-de-iniciativa/).
 
 Un agente puede correr las revisiones, juntar la evidencia y dejar listos los borradores de las guías. Las confirmaciones las da una persona.
 
-**Lo que va por la ruta [Directo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/la-bifurcacion-discovery-vs-delivery) no usa esta lista.** Le basta su línea en la bitácora y su muestra de auditoría.
+**Lo que va por la ruta [Directo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-bifurcacion/) no usa esta lista.** Le basta su línea en la bitácora y su muestra de auditoría.
 
 ## Cómo se clasifica el lanzamiento
 
@@ -50,7 +50,7 @@ Todo lanzamiento se abre por pasos: primero al equipo, luego a un grupo chico y 
 | **Qué se espera antes del paso 3** | Que el grupo haya completado la tarea y no haya errores graves | Lo mismo, más un ciclo de cobro completo con los números revisados |
 | **Paso 3 · A todos** | Lo aprueba PM. En lanzamiento silencioso basta EM | Lo aprueba PM, con las confirmaciones de EM y Data y Analítica |
 
-Cuánta gente es un grupo chico está en [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/la-mesa).
+Cuánta gente es un grupo chico está en [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/la-mesa/).
 
 ## Información General del lanzamiento
 
@@ -178,7 +178,7 @@ Solo después de recibir las confirmaciones documentadas de EM y Data y Analíti
 | Hito | Tiempo sugerido |
 | --- | --- |
 | Definición de Nivel de Lanzamiento y Clasificación de Riesgo | Arranque de D4, antes de producir materiales |
-| Punto de control 1 [revisión de diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/design-review) (PD) | En el Taller de Producto, a más tardar a la mitad del Sprint |
+| Punto de control 1 [revisión de diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/guias/revision-de-diseno/) (PD) | En el Taller de Producto, a más tardar a la mitad del Sprint |
 | Punto de control 2 revisión de diseño (PD) | Semana 3 del Sprint (antes de entrar a D4) |
 | Despliegue al ambiente de pruebas + URL registrada en la herramienta de gestión por EM | En cuanto pasa el punto de control 2 |
 | Confirmaciones de EM y de Data y Analítica, con evidencia | Al mismo tiempo, cuando el paso 2 terminó bien |

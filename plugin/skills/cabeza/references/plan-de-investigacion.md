@@ -2,9 +2,9 @@
 
 # Plan de Investigación
 
-*Plantilla de investigación (práctica del [Motor de Evidencia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia)) · fases D1 a D3*
+*Plantilla de investigación (práctica del [Motor de Evidencia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/)) · fases D1 a D3*
 
-El Plan dice qué se va a investigar, con qué apuestas, con qué método y con qué umbrales de decisión, **antes** de ejecutar nada. Va acompañado de la [Ficha de Prueba](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/research-brief), la [Estrategia de Análisis](estrategia-de-analisis.md) y el [Reporte de Hallazgos](reporte-de-hallazgos.md).
+El Plan dice qué se va a investigar, con qué apuestas, con qué método y con qué umbrales de decisión, **antes** de ejecutar nada. Va acompañado de la [Ficha de Prueba](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/ficha-de-prueba/), la [Estrategia de Análisis](estrategia-de-analisis.md) y el [Reporte de Hallazgos](reporte-de-hallazgos.md).
 
 Se escribe cuando aparece la duda y se firma antes de reclutar. Un agente puede preparar el borrador. Qué decisión bloquea lo escribe una persona.
 
@@ -97,7 +97,7 @@ Cada apuesta se escribe antes de la prueba, con su observable y su umbral de dec
 
 > **Veredicto global:** **Verde** → ≥[N] apuestas pasan → Construir. **Ámbar** → [N rango] apuestas pasan → Cambio acotado. **Rojo** → ≤[N] apuestas pasan → Descartar, regresar al espacio del problema.
 
-Más detalle en [el lenguaje de las hipótesis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/anatomia-del-plan-de-investigacion:el-lenguaje-de-las-hipotesis) y [el veredicto](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/comunicacion:veredicto-explicito).
+Más detalle en [el lenguaje de las hipótesis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/anatomia-del-plan-de-investigacion/#el-lenguaje-de-las-hipotesis) y [el veredicto](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/comunicacion/#veredicto-explicito).
 
 > **Convención.** Cada apuesta se identifica con un **nombre corto** y un **código** (A1, A2, …). El código sirve para marcar notas y agrupar hallazgos. Al mencionarla, usa los dos: *"A1 · [nombre]"*.
 
@@ -128,7 +128,7 @@ Más detalle en [el lenguaje de las hipótesis](https://cuiki.github.io/de-cabez
 
 [Qué métodos se consideraron y por qué se descartaron. Así nadie lo vuelve a preguntar después.]
 
-Para elegir, ver la [matriz](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/matriz-metodo) y el [catálogo de métodos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/craft/catalogo-metodos).
+Para elegir, ver la [matriz](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/metodos-disponibles/#matriz-de-decision-como-elegir-metodo) y el [catálogo de métodos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/metodos-disponibles/#catalogo-de-metodos).
 
 ### Perfiles y reclutamiento
 
@@ -155,7 +155,7 @@ Para elegir, ver la [matriz](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#
 
 #### Cuotas adicionales
 
-[Si hay cuotas por tamaño, geografía, etc., listarlas aquí. Mínimo 30% del cupo a perfiles de uso medio o bajo ([por qué](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/anatomia-del-plan-de-investigacion:reclutamiento)).]
+[Si hay cuotas por tamaño, geografía, etc., listarlas aquí. Mínimo 30% del cupo a perfiles de uso medio o bajo ([por qué](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/anatomia-del-plan-de-investigacion/#reclutamiento)).]
 
 #### Canales de reclutamiento
 
@@ -171,7 +171,7 @@ Para elegir, ver la [matriz](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#
 
 ### Tareas y escenarios
 
-[Si el método requiere prototipo o flujos específicos, listar las tareas/escenarios de alto nivel aquí. El guion y los prompts van en la [Ficha de Prueba](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/research-brief).]
+[Si el método requiere prototipo o flujos específicos, listar las tareas/escenarios de alto nivel aquí. El guion y los prompts van en la [Ficha de Prueba](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/ficha-de-prueba/).]
 
 | Escenario | Apuesta(s) que activa | Duración estimada |
 | --- | --- | --- |
@@ -223,7 +223,7 @@ Para elegir, ver la [matriz](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#
 | --- | --- | --- | --- |
 | Visto bueno se atrasa más de [N] días | Alto | [Media/Alta/Baja] | [Acción concreta] |
 | Reclutamiento queda en N < [umbral] | Alto | [...] | [Acción concreta] |
-| Sesgo del facilitador (si es autor del prototipo) | Medio | Alta | Observador silente en ≥[N] de [N] sesiones. [Análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/analisis-ciegas) en D[#]. Revisión cruzada con [par]. |
+| Sesgo del facilitador (si es autor del prototipo) | Medio | Alta | Observador silente en ≥[N] de [N] sesiones. [Análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/analisis/#analisis-a-ciegas) en D[#]. Revisión cruzada con [par]. |
 | El análisis lo hace un agente y nadie lo comprueba | Alto | [...] | Seguir tres hallazgos al azar hasta la cita original. Leer completas al menos dos transcripciones. |
 | Prototipo falla técnicamente en sesión | Medio | Baja | Probar prototipo en piloto. URL de respaldo. Cambiar a preguntas verbales si falla. |
 

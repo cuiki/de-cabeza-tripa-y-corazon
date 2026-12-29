@@ -4,14 +4,14 @@
 
 *A Product template · phase D1*
 
-The PRD (Product Requirements Document) defines **the problem and what the solution has to achieve**. It's the D1 subpage of the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/initiative-spec). Without an approved PRD, nobody commits to a design.
+The PRD (Product Requirements Document) defines **the problem and what the solution has to achieve**. It's the D1 subpage of the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/initiative-spec/). Without an approved PRD, nobody commits to a design.
 
 | | |
 | --- | --- |
 | Who approves it | PM, who is also its main author |
 | Who contributes | Data and Analytics helps write it · PD and Customer Success bring evidence · EM reports technical limits · an agent can prepare the draft |
 | When it's written | When the initiative gets approved in [Opportunity Mapping](opportunity-solution-tree.md) |
-| What it sets off | The [Design Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/product-design-brief), or the [RFC](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/rfc) and the [Design Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/product-design-spec) if uncertainty is low |
+| What it sets off | The [Design Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/design-brief/), or the [RFC](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/rfc/) and the [Design Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/design-spec/) if uncertainty is low |
 
 > **Rule:** the PRD describes the problem, and the solution stays out. If it mentions UI components, screens or technologies, it's stepping into PD's or EM's domain. Check it more carefully if an agent wrote it, because they tend to get to the solution by the second paragraph.
 
@@ -32,7 +32,7 @@ _The job the user is trying to get done, in Alan Klement's format._
 
 ## Evidence
 
-_Every source is a person, a record or a measurement. What an AI generates doesn't go in this table. The labels for how solid something is are in [Analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/analisis:how-solid-is-what-we-know)._
+_Every source is a person, a record or a measurement. What an AI generates doesn't go in this table. The labels for how solid something is are in [Analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/analysis/#how-solid-is-what-we-know)._
 
 | Source | Type | Specific data | Date | How solid |
 | --- | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ _It connects the problem with the outcome for the quarter. Without it, the initi
 
 ## Product requirements
 
-_What the system has to do, never how it looks or how it's built. The six categories, with examples, are in [Types of requirements](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/tipos-de-requerimientos-y-separacion-de-dominios). If one doesn't apply, mark it "Not applicable."_
+_What the system has to do, never how it looks or how it's built. The six categories, with examples, are in [Types of requirements](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/types-of-requirements/). If one doesn't apply, mark it "Not applicable."_
 
 | ID | Category | Requirement |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ _What the system has to do, never how it looks or how it's built. The six catego
 
 **Out:** [what someone might expect and won't be done, with the reason.]
 
-_After the kick-off, every scope change goes through the Scope change log in the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/initiative-spec)._
+_After the kick-off, every scope change goes through the Scope change log in the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/initiative-spec/)._
 
 ## Critical assumptions
 
@@ -87,7 +87,7 @@ _What we take as true without having checked it. It's critical if, being false, 
 | --- | --- | --- | --- | --- |
 | [What has to happen] | [How it's measured] | `[event_name]` | [Value and date] | [Value and date] |
 
-> **Rule:** these criteria get copied word for word into the [Impact Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/impact-report). They aren't redefined after seeing the data.
+> **Rule:** these criteria get copied word for word into the [Impact Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/impact-report/). They aren't redefined after seeing the data.
 
 ### Counter-metric
 

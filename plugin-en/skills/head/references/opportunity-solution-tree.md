@@ -226,7 +226,7 @@ For each candidate solution, PM defines the track and the route with two questio
 
 Each route is explained in [The Fork](routes.md).
 
-This decision is recorded in each initiative's [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/el-initiative-spec), and it can change. If significant uncertainty shows up while you're building, the initiative can go back to discovery.
+This decision is recorded in each initiative's [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/), and it can change. If significant uncertainty shows up while you're building, the initiative can go back to discovery.
 
 ## What comes out of the session
 

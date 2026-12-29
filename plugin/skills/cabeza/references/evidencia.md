@@ -107,12 +107,12 @@ Antes de ejecutar el Plan, revisa:
 
 Antes de declarar hallazgos, revisa:
 
-- **Análisis a ciegas ejecutado.** Si el facilitador también diseñó la solución, ¿se hizo [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/analisis-ciegas) con observador o tercero?
+- **Análisis a ciegas ejecutado.** Si el facilitador también diseñó la solución, ¿se hizo [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/analisis/#analisis-a-ciegas) con observador o tercero?
 - **Regla del N≥3 respetada.** ¿Todos los hallazgos reportados aparecen en ≥3 fuentes independientes? Las observaciones aisladas se reportan como tal.
 - **Triangulación documentada.** ¿Cada hallazgo principal tiene al menos una fuente alternativa que lo confirme (Customer Success, analítica, demos previas)?
 - **Regla del salto respetada.** ¿Cada aprendizaje se puede reconstruir hacia abajo hasta el dato crudo? Si no se puede, es una opinión.
 - **Hallazgos contradictorios incluidos.** ¿El análisis incluye hallazgos que contradicen las hipótesis iniciales, o solo los que las confirman?
-- **Fuentes de verdad.** ¿Cada fuente es una persona, un registro o una medición? Lo que genera una IA [no cuenta](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/fundamentos:lo-que-genera-una-ia-no-es-evidencia).
+- **Fuentes de verdad.** ¿Cada fuente es una persona, un registro o una medición? Lo que genera una IA [no cuenta](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/fundamentos/#lo-que-genera-una-ia-no-es-evidencia).
 - **Muestra abierta.** Si un agente hizo el análisis, ¿alguien siguió tres hallazgos al azar hasta la cita original?
 
 ## Tamaños de muestra
@@ -136,19 +136,19 @@ Con menos del mínimo, el estudio no se hace. El recomendado es el rango con mej
 | Investigación que empieza por la solución | El plan describe la solución antes que la pregunta. La investigación "valida" lo ya decidido. | Forzar que la pregunta de investigación se escriba antes de mencionar cualquier diseño. |
 | Objetivo vago | "Queremos saber qué piensan los usuarios." Eso es un deseo. | Aplicar la prueba del objetivo: "…y según lo que descubramos, vamos a decidir si X o Y." |
 | Reclutamiento sesgado | Los participantes son los amigos del equipo o los usuarios expertos que siempre contestan. | Definir cuotas por nivel de uso y antigüedad como cliente. Reservar ≥30% del cupo a perfiles de uso medio o bajo. |
-| Método antes del objetivo | "Vamos a hacer entrevistas" antes de saber qué se quiere averiguar. | El método se elige al final de la planeación, después de las [cuatro preguntas de planeación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/anatomia-del-plan-de-investigacion:las-cuatro-preguntas-de-planeacion). |
+| Método antes del objetivo | "Vamos a hacer entrevistas" antes de saber qué se quiere averiguar. | El método se elige al final de la planeación, después de las [cuatro preguntas de planeación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/anatomia-del-plan-de-investigacion/#las-cuatro-preguntas-de-planeacion). |
 | Saltarse el Plan | Estudio que arranca sin documento aprobado. | Regla de oro: ninguna prueba sin Plan firmado. |
-| El Plan que nadie pensó | Un agente lo escribió completo y se firmó tal cual. Se oye muy bien y no nombra ninguna decisión. | Una persona contesta la cuarta [pregunta de planeación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/anatomia-del-plan-de-investigacion:las-cuatro-preguntas-de-planeacion) con sus palabras antes de firmar. |
+| El Plan que nadie pensó | Un agente lo escribió completo y se firmó tal cual. Se oye muy bien y no nombra ninguna decisión. | Una persona contesta la cuarta [pregunta de planeación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/anatomia-del-plan-de-investigacion/#las-cuatro-preguntas-de-planeacion) con sus palabras antes de firmar. |
 
 ## Anti-patrones en el análisis y reporte
 
 | Anti-patrón | Síntoma | Mitigación |
 | --- | --- | --- |
-| Escoger citas a modo | Reportar solo las citas que confirman lo que se quería confirmar. | Reportar también los hallazgos que contradicen las hipótesis iniciales. El [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/analisis:analisis-a-ciegas) lo previene. |
+| Escoger citas a modo | Reportar solo las citas que confirman lo que se quería confirmar. | Reportar también los hallazgos que contradicen las hipótesis iniciales. El [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/analisis/#analisis-a-ciegas) lo previene. |
 | Generalizar desde N=1 | "Los usuarios piensan que…" cuando solo un participante lo dijo. | Nunca usar plurales sin ≥3 confirmaciones. Si es observación aislada relevante: "Un participante mencionó…" |
-| Saltarse el hallazgo | Reportar la interpretación como si fuera el dato. | La [regla del salto](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/analisis:la-piramide-datos-hallazgos-aprendizajes): cada aprendizaje se tiene que poder reconstruir hacia abajo hasta el dato crudo. |
-| Mandar el reporte sin presentarlo | Mandar el Reporte por Slack y esperar que el equipo lo lea. Nadie lo lee. | [Presentación en vivo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/comunicacion:presentacion-en-vivo) de 30 min, con discusión y registro de decisiones. |
-| Citar a la IA | La fuente de un hallazgo es la respuesta de un modelo, o un usuario sintético. | Solo cuentan personas, registros y mediciones. Lo demás [se etiqueta como simulado](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos). |
+| Saltarse el hallazgo | Reportar la interpretación como si fuera el dato. | La [regla del salto](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/analisis/#la-piramide-datos-hallazgos-aprendizajes): cada aprendizaje se tiene que poder reconstruir hacia abajo hasta el dato crudo. |
+| Mandar el reporte sin presentarlo | Mandar el Reporte por Slack y esperar que el equipo lo lea. Nadie lo lee. | [Presentación en vivo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/comunicacion/#presentacion-en-vivo) de 30 min, con discusión y registro de decisiones. |
+| Citar a la IA | La fuente de un hallazgo es la respuesta de un modelo, o un usuario sintético. | Solo cuentan personas, registros y mediciones. Lo demás [se etiqueta como simulado](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/analisis/#que-tan-firme-es-lo-que-sabemos). |
 | El resumen del resumen | Un agente resumió las sesiones, otro resumió ese resumen, y el matiz que importaba se perdió en el camino. | Todo análisis parte de las transcripciones. Un resumen nunca es la fuente de otro. |
-| No conectar con la decisión | Reporte que describe lo que pasó pero no recomienda qué hacer. | Cada hallazgo termina en "Recomendación: …" explícita. [Veredicto](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/comunicacion:veredicto-explicito) por apuesta. |
-| Decidir desde la silla del investigador | El investigador concluye construir / cambiar / descartar y lo presenta como decisión tomada. | El reporte recomienda, el equipo discute y [PM firma](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/comunicacion:quien-decide). |
+| No conectar con la decisión | Reporte que describe lo que pasó pero no recomienda qué hacer. | Cada hallazgo termina en "Recomendación: …" explícita. [Veredicto](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/comunicacion/#veredicto-explicito) por apuesta. |
+| Decidir desde la silla del investigador | El investigador concluye construir / cambiar / descartar y lo presenta como decisión tomada. | El reporte recomienda, el equipo discute y [PM firma](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/comunicacion/#quien-decide). |

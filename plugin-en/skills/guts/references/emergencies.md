@@ -2,7 +2,7 @@
 
 # Emergency protocol
 
-Every initiative comes in through Opportunity Mapping. Emergencies are the exception, and they get handled right away. Small adjustments that fit the [Direct route](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/la-bifurcacion-discovery-vs-delivery) don't go through there either, because they aren't big enough to be an initiative.
+Every initiative comes in through Opportunity Mapping. Emergencies are the exception, and they get handled right away. Small adjustments that fit the [Direct route](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-fork/) don't go through there either, because they aren't big enough to be an initiative.
 
 ## What counts as an emergency?
 
@@ -33,7 +33,7 @@ It's an emergency if it meets at least one of these criteria:
 An agent that watches the system usually finds out before anyone else. It can do three things without waiting:
 
 - **Alert** EM and PM, with what it sees and since when.
-- **Go back to the previous version**, if going back is written in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/la-mesa) as something it does solo.
+- **Go back to the previous version**, if going back is written in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/) as something it does solo.
 - **Gather the evidence** for the Post Mortem while the team works on it.
 
 Declaring the emergency, touching data and telling users is up to a person.

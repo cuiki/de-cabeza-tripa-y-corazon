@@ -2,7 +2,7 @@
 
 # Analysis Strategy
 
-*A research template (practice from the [Evidence Engine](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia)) · phases D1 to D3*
+*A research template (practice from the [Evidence Engine](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/)) · phases D1 to D3*
 
 It defines how the study's data is going to be processed. You write it as soon as you finish running the sessions, before you tag anything. It's an attachment to the [Research Plan](research-plan.md), and PD writes it.
 
@@ -16,7 +16,7 @@ It defines how the study's data is going to be processed. You write it as soon a
 | What an agent does | [Nothing / Sort and tag / Second coder / Draft of the report] |
 | Sessions to analyze | [N] |
 | Analysis window | [Start date to end date · typically 2 days] |
-| Expected deliverable | [Findings Report](findings-report.md) attached to the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/el-initiative-spec) D[#] |
+| Expected deliverable | [Findings Report](findings-report.md) attached to the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/) D[#] |
 | Version | [v1.0] |
 
 ### Base model
@@ -29,7 +29,7 @@ The analysis follows the **Data → Findings → Insights** model (Adrián Solca
 
 > **The no-skip rule:** you have to be able to trace every insight back down to the raw data. If you can't, it's an opinion.
 
-More details in [Analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/analisis).
+More details in [Analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/analysis/).
 
 ### The four steps of the analysis
 
@@ -81,7 +81,7 @@ Each observation has five fields: Type, Bet, Valence, Descriptor and timestamp. 
 >
 > **If there's no observer:** do a self-review 24 hours later. Code everything without looking at the notes you took in the session, then compare.
 >
-> **If the second coder is an agent:** give it the transcripts and the code definitions. Don't tell it who designed the solution, what you're hoping to find or how you tagged. Ask it to mark what doesn't fit in any code. The reason is in [blind analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/analisis:blind-analysis).
+> **If the second coder is an agent:** give it the transcripts and the code definitions. Don't tell it who designed the solution, what you're hoping to find or how you tagged. Ask it to mark what doesn't fit in any code. The reason is in [blind analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/analysis/#blind-analysis).
 
 #### Deliverable for Step 2
 

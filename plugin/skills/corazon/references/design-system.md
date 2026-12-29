@@ -13,7 +13,7 @@ Hay dos niveles. El primero ya sirve por sí mismo, y un equipo se puede quedar 
 
 En los dos, lo que se puede contar lo cuenta un script, y las decisiones llevan el nombre de una persona.
 
-Los dos niveles vienen de Cristian Morales Achiardi, que publicó cómo armó el suyo. Este documento se apoya en su trabajo. Qué es de él y qué agregamos aquí está en [Qué tan probado está](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/sistema-de-diseno/que-tan-probado-esta).
+Los dos niveles vienen de Cristian Morales Achiardi, que publicó cómo armó el suyo. Este documento se apoya en su trabajo. Qué es de él y qué agregamos aquí está en [Qué tan probado está](https://cuiki.github.io/de-cabeza-tripa-y-corazon/sistema-de-diseno/que-tan-probado-esta/).
 
 ## En qué caso estás
 
@@ -29,10 +29,10 @@ Contesta con sí, a medias o no. Si no programas, pídele a Ingeniería o a un a
 
 | Si contestaste | Tu caso | Sigue por aquí |
 | --- | --- | --- |
-| No a la 1 y a la 2 | No hay sistema. Una librería instalada, sin decisiones propias, también cae aquí | [Empezar de cero](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/sistema-de-diseno/empezar-de-cero) |
-| No o a medias a alguna de las tres primeras | Hay uno y se quedó corto | [Ponerlo al día](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/sistema-de-diseno/ponerlo-al-dia) |
-| Sí a las tres primeras | Es robusto, y falta que lo lean los agentes | [Volverlo agéntico](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/sistema-de-diseno/volverlo-agentico) |
-| Sí a las cinco | Ya es agéntico | [Revisar y corregir](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/sistema-de-diseno/revisar-y-corregir) |
+| No a la 1 y a la 2 | No hay sistema. Una librería instalada, sin decisiones propias, también cae aquí | [Empezar de cero](https://cuiki.github.io/de-cabeza-tripa-y-corazon/sistema-de-diseno/empezar-de-cero/) |
+| No o a medias a alguna de las tres primeras | Hay uno y se quedó corto | [Ponerlo al día](https://cuiki.github.io/de-cabeza-tripa-y-corazon/sistema-de-diseno/ponerlo-al-dia/) |
+| Sí a las tres primeras | Es robusto, y falta que lo lean los agentes | [Volverlo agéntico](https://cuiki.github.io/de-cabeza-tripa-y-corazon/sistema-de-diseno/volverlo-agentico/) |
+| Sí a las cinco | Ya es agéntico | [Revisar y corregir](https://cuiki.github.io/de-cabeza-tripa-y-corazon/sistema-de-diseno/revisar-y-corregir/) |
 
 Si dudas entre dos, toma la de más arriba. Lo que falte ahí le va a estorbar a la siguiente.
 
@@ -41,7 +41,7 @@ Si dudas entre dos, toma la de más arriba. Lo que falte ahí le va a estorbar a
 1. **La decisión va antes que el componente.** Primero se escribe qué tiene que pasar y por qué. El componente es la forma que toma en tu tecnología, y esa cambia.
 2. **Una cosa lleva un solo nombre.** El mismo en diseño, en código y en las instrucciones del agente.
 3. **Lo que se puede contar lo cuenta un script.** Da lo mismo cada vez que corre. El agente decide cuándo correrlo y lee el resultado.
-4. **Uno manda: el código o Figma.** El otro se actualiza a partir de él. Cómo escoger está en [Las cuatro capas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/sistema-de-diseno/las-cuatro-capas:manda-el-codigo-o-manda-figma).
+4. **Uno manda: el código o Figma.** El otro se actualiza a partir de él. Cómo escoger está en [Las cuatro capas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/sistema-de-diseno/las-cuatro-capas/#manda-el-codigo-o-manda-figma).
 5. **Seguir una regla va solo. Cambiarla lleva voto.** Es la misma división de [Personas y agentes](reglas.md).
 6. **Se empieza por una parte del producto.** Se mide, y con eso se decide si vale la pena la siguiente.
 
@@ -190,8 +190,8 @@ Cada excepción lleva qué regla no sigue, por qué, quién la aprobó y cuándo
 | --- | --- |
 | En cada cambio | La revisión corre sola |
 | Cada semana | PD audita una [muestra](auditar-a-un-agente.md) de lo que los agentes hicieron solos. Lo que corrige por segunda vez se vuelve regla |
-| En la semana de cierre | La [Revisión de Deuda de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/design-debt-review) ve las excepciones, lo retirado que sigue en uso y lo que apareció más de una vez |
-| Cada trimestre | Se le hacen al agente las [diez preguntas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/sistema-de-diseno/volverlo-agentico:paso-1-mide-como-le-va-hoy-a-un-agente) otra vez, y se quitan las reglas que ya no hacen falta |
+| En la semana de cierre | La [Revisión de Deuda de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/guias/revision-de-deuda-de-diseno/) ve las excepciones, lo retirado que sigue en uso y lo que apareció más de una vez |
+| Cada trimestre | Se le hacen al agente las [diez preguntas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/sistema-de-diseno/volverlo-agentico/#paso-1-mide-como-le-va-hoy-a-un-agente) otra vez, y se quitan las reglas que ya no hacen falta |
 
 ### Cómo sabes que sirve
 
@@ -200,7 +200,7 @@ Cada excepción lleva qué regla no sigue, por qué, quién la aprobó y cuándo
 - Ingeniería avanza sin preguntar por consistencia visual.
 - El sistema cubre más pantallas.
 
-Cómo se mide cada una está en las [métricas de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/disciplinas/diseno/metricas).
+Cómo se mide cada una está en las [métricas de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/disciplinas/diseno-de-producto/metricas/).
 
 ## El reparto por tema
 

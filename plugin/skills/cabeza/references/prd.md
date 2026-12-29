@@ -4,14 +4,14 @@
 
 *Plantilla de Producto · fase D1*
 
-El PRD (Product Requirements Document, o documento de requerimientos de producto) define **el problema y qué debe lograr la solución**. Es la sub-página D1 de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/initiative-spec). Sin PRD aprobado no se compromete ningún diseño.
+El PRD (Product Requirements Document, o documento de requerimientos de producto) define **el problema y qué debe lograr la solución**. Es la sub-página D1 de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/especificacion-de-iniciativa/). Sin PRD aprobado no se compromete ningún diseño.
 
 | | |
 | --- | --- |
 | Quién lo aprueba | PM, que también es su autor principal |
 | Quién aporta | Data y Analítica ayuda a redactarlo · PD y Customer Success llevan evidencia · EM informa límites técnicos · un agente puede preparar el borrador |
 | Cuándo se escribe | Al aprobarse la iniciativa en el [Mapeo de Oportunidades](opportunity-solution-tree.md) |
-| Qué dispara | El [Resumen de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/product-design-brief), o el [RFC](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/rfc) y la [Especificación de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/product-design-spec) si la incertidumbre es baja |
+| Qué dispara | El [Resumen de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/resumen-de-diseno/), o el [RFC](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/rfc/) y la [Especificación de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/especificacion-de-diseno/) si la incertidumbre es baja |
 
 > **Regla:** el PRD describe el problema, y la solución se queda fuera. Si menciona componentes de UI, pantallas o tecnologías, está invadiendo el dominio de PD o de EM. Revísalo con más cuidado si lo escribió un agente, que suele llegar a la solución en el segundo párrafo.
 
@@ -32,7 +32,7 @@ _El trabajo que el usuario intenta resolver, en el formato de Alan Klement._
 
 ## Evidencia
 
-_Cada fuente es una persona, un registro o una medición. Lo que genera una IA no va en esta tabla. Las etiquetas de firmeza están en [Análisis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos)._
+_Cada fuente es una persona, un registro o una medición. Lo que genera una IA no va en esta tabla. Las etiquetas de firmeza están en [Análisis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/analisis/#que-tan-firme-es-lo-que-sabemos)._
 
 | Fuente | Tipo | Dato concreto | Fecha | Firmeza |
 | --- | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ _Conecta el problema con el resultado del trimestre. Sin ella, la iniciativa no 
 
 ## Requerimientos de producto
 
-_Qué debe hacer el sistema, nunca cómo se ve ni cómo se construye. Las seis categorías, con ejemplos, están en [Tipos de requerimientos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/tipos-de-requerimientos-y-separacion-de-dominios). La que no aplique se marca "No aplica"._
+_Qué debe hacer el sistema, nunca cómo se ve ni cómo se construye. Las seis categorías, con ejemplos, están en [Tipos de requerimientos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/tipos-de-requerimientos/). La que no aplique se marca "No aplica"._
 
 | ID | Categoría | Requerimiento |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ _Qué debe hacer el sistema, nunca cómo se ve ni cómo se construye. Las seis c
 
 **Fuera:** [lo que alguien podría esperar y no se hará, con su razón.]
 
-_Después del arranque, todo cambio de alcance pasa por el Registro de cambios de alcance de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/initiative-spec)._
+_Después del arranque, todo cambio de alcance pasa por el Registro de cambios de alcance de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/especificacion-de-iniciativa/)._
 
 ## Supuestos críticos
 
@@ -87,7 +87,7 @@ _Lo que damos por cierto sin haberlo comprobado. Es crítico si, al ser falso, t
 | --- | --- | --- | --- | --- |
 | [Qué tiene que pasar] | [Cómo se mide] | `[nombre_del_evento]` | [Valor y fecha] | [Valor y fecha] |
 
-> **Regla:** estos criterios se copian tal cual al [Reporte de Impacto](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/impact-report). No se redefinen después de ver los datos.
+> **Regla:** estos criterios se copian tal cual al [Reporte de Impacto](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/reporte-de-impacto/). No se redefinen después de ver los datos.
 
 ### Contramétrica
 

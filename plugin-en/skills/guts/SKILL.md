@@ -76,4 +76,4 @@ If the project uses Fiel, copy "What was planned" from the opening snapshot, in 
 
 ## Where it comes from
 
-[Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en), by Darío Muñoz (Cuiki), under CC BY 4.0. The phases and the gates come from real teams. The four routes, releasing in steps and the work with agents are new and have no results yet.
+[Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/), by Darío Muñoz (Cuiki), under CC BY 4.0. The phases and the gates come from real teams. The four routes, releasing in steps and the work with agents are new and have no results yet.

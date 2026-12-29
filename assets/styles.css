@@ -325,7 +325,9 @@ body.resizing { cursor: col-resize; user-select: none; }
 :is(.md, .sheet) > :is(h1, h2, h3, h4, .tools, .sheet, .invite, .table-wrap, .mermaid, blockquote, pre) { max-width: none; }
 /* Lo que no cabe en la columna sale parejo por los dos lados */
 .md > :is(.grafico, .table-wrap.dense) { --w: max(100%, min(100cqw, var(--breakout))); width: var(--w); max-width: none; margin-inline: calc((100% - var(--w)) / 2); }
-.md :is(p, li, td, blockquote) { text-wrap: pretty; }
+.md :is(p, blockquote) { text-wrap: pretty; }
+/* A las listas y las tablas, Safari les agrega renglones con pretty. Es el único que entiende hanging-punctuation, y así se le deja fuera */
+@supports not (hanging-punctuation: first) { .md :is(li, td), .land :is(li, dd) { text-wrap: pretty; } }
 .md h1, .md h2, .md h3, .md h4 { color: var(--head); text-wrap: balance; }
 .md h1 { margin: 24px 0 16px; }
 .md h2 { margin: 80px 0 16px; }
@@ -528,7 +530,7 @@ body.resizing { cursor: col-resize; user-select: none; }
 .land :is(h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote) { margin: 0; }
 .land :is(ul, ol) { padding: 0; list-style: none; }
 .land :is(h1, h2, h3, dt, b) { color: var(--head); text-wrap: balance; }
-.land :is(p, li, dd) { text-wrap: pretty; }
+.land p { text-wrap: pretty; }
 .land section { scroll-margin-top: var(--topbar); }
 .land > .l-wrap { padding-block: 120px; }
 .land > .l-wrap + .l-wrap { padding-top: 0; }
@@ -654,6 +656,13 @@ body.resizing { cursor: col-resize; user-select: none; }
   .l-team dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .l-team .duo { grid-template-columns: minmax(0, 1fr); }
 }
+/* El texto que trae cada página publicada, antes de que assets/app.js la dibuje. Lo leen los buscadores
+   y quien llega sin JavaScript. Con JavaScript espera sin verse; si en 4 segundos nadie lo reemplazó, aparece. */
+.previo:not(:has(> section)) { max-width: 72ch; margin: 0 auto; padding: 96px 24px; line-height: 1.6; }
+.js .previo { visibility: hidden; animation: previo 0s 4s forwards; }
+:root:not(.js) .main:has(.previo) { visibility: visible; }
+@keyframes previo { to { visibility: visible; } }
+
 /* Con menos movimiento: nada se desplaza ni crece; los cambios de color se quedan. */
 @media (prefers-reduced-motion: reduce) {
   .t-dropdown, .t-icon-swap .t-icon, .t-text-swap, .t-acc > .t-acc-panel, .t-acc > .t-acc-panel > .t-acc-panel-inner,

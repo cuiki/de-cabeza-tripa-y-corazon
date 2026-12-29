@@ -116,4 +116,4 @@ Changes to the table need a call too.
 
 ## Where it comes from
 
-[Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en), by Darío Muñoz (Cuiki), under CC BY 4.0. The split with agents is new and has no results behind it yet. The numbers (five calls, ten audits) are starting points: adjust them with what you see, and write down why.
+[Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/), by Darío Muñoz (Cuiki), under CC BY 4.0. The split with agents is new and has no results behind it yet. The numbers (five calls, ten audits) are starting points: adjust them with what you see, and write down why.

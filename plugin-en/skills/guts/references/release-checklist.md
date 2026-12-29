@@ -6,11 +6,11 @@
 
 ## What is the Release Checklist?
 
-It's the list of what has to be done before something is released to production. What the feature is has already been explained in the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/el-initiative-spec).
+It's the list of what has to be done before something is released to production. What the feature is has already been explained in the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/).
 
 An agent can run the checks, gather the evidence and get the drafts of the guides ready. The confirmations come from a person.
 
-**Whatever takes the [Direct](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/la-bifurcacion-discovery-vs-delivery) route doesn't use this checklist.** Its line in the log and its audit sample are enough.
+**Whatever takes the [Direct](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-fork/) route doesn't use this checklist.** Its line in the log and its audit sample are enough.
 
 ## How a release gets classified
 
@@ -50,7 +50,7 @@ Every release opens in steps: first to the team, then to a small group and final
 | **What you wait for before step 3** | The group completed the task and there are no serious errors | The same, plus a full billing cycle with the numbers checked |
 | **Step 3 · To everyone** | PM approves it. In a silent release, EM is enough | PM approves it, with confirmation from EM and from Data and Analytics |
 
-How many people make a small group is in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/la-mesa).
+How many people make a small group is in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/).
 
 ## General information about the release
 
@@ -178,7 +178,7 @@ PM can approve the release only after getting the documented confirmations from 
 | Milestone | Suggested time |
 | --- | --- |
 | Defining the release level and the risk classification | Start of D4, before making any materials |
-| Checkpoint 1 [design review](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/guias/design-review) (PD) | In the Product Jam, halfway through the Sprint at the latest |
+| Checkpoint 1 [design review](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/guides/design-review/) (PD) | In the Product Jam, halfway through the Sprint at the latest |
 | Checkpoint 2 design review (PD) | Week 3 of the Sprint (before going into D4) |
 | Deployment to staging + URL recorded in the project management tool by EM | As soon as checkpoint 2 passes |
 | Confirmations from EM and from Data and Analytics, with evidence | At the same time, when step 2 ended well |

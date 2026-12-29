@@ -8,7 +8,7 @@ You can already have several agents researching, designing and building at the s
 
 An agent has a place at the table. It brings data, prepares options, builds and reviews. The **call** belongs to a person.
 
-Making the call is deciding something with your name on it: which problem gets attention, what ships, who gets it, what gets retired. In the [responsibility matrix](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/matriz-de-responsabilidades-raci-por-fase), the call is the A, for accountable. An agent does fit in the other three letters.
+Making the call is deciding something with your name on it: which problem gets attention, what ships, who gets it, what gets retired. In the [responsibility matrix](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/raci-responsibility-matrix/), the call is the A, for accountable. An agent does fit in the other three letters.
 
 The reason is practical. When a decision goes wrong, someone faces the user, pays for the fix and changes course. Whoever carries that has to be the one who decided.
 
@@ -57,11 +57,11 @@ With three yeses, the agent goes solo. With one no, it needs a call. If it touch
 
 The second question is about harm. Everybody sees a corrected piece of copy, and if it comes out wrong, hardly anyone is hurt by it: that's a yes. A payment reminder that reaches the wrong vendor hurts every person who gets it: that's a no.
 
-Each team defines how many is "few people" in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/la-mesa), along with who makes which call.
+Each team defines how many is "few people" in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/), along with who makes which call.
 
 ### Where it gets written down: The table
 
-[The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/la-mesa) is a sheet with three things: who's on the team, who decides each topic and what an agent can do solo. You fill it in before you give an agent any work. The agent reads it every time it starts, and when something needs a call, it can see whose call it is.
+[The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/) is a sheet with three things: who's on the team, who decides each topic and what an agent can do solo. You fill it in before you give an agent any work. The agent reads it every time it starts, and when something needs a call, it can see whose call it is.
 
 ## The twelve rules
 
@@ -80,7 +80,7 @@ Each team defines how many is "few people" in [The table](https://cuiki.github.i
 | 11 | There's a limit to pending calls | With more than you can read, you sign without reading | Once you hit the limit, nobody starts work that needs another call |
 | 12 | Everything that ships has an owner and a date to decide if it stays, gets adjusted or gets retired | Building it was cheap, and you pay to maintain it every month | Nothing is in production without those two facts |
 
-The numbers are a starting point: five pending calls per person, one session per quarter and the samples in the [audit guide](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/guias/auditar-a-un-agente). Change them based on what you see in your team, and write down why.
+The numbers are a starting point: five pending calls per person, one session per quarter and the samples in the [audit guide](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/guides/audit-an-agent/). Change them based on what you see in your team, and write down why.
 
 ## Phase by phase
 
@@ -104,7 +104,7 @@ You run the app that managers use to collect the market fees, by yourself. It's 
 - **Another one is preparing two ways to show who's behind on payments.** It goes solo up to the prototype. Showing it to five managers is up to you.
 - **The third wants to fix how late fees are calculated.** That's money. It prepares the change, tests it and waits for your call.
 
-By noon there's one call waiting for you. The other two jobs carried on without you. On Friday, you open one in five of the ones that went out solo and [audit](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/guias/auditar-a-un-agente) them.
+By noon there's one call waiting for you. The other two jobs carried on without you. On Friday, you open one in five of the ones that went out solo and [audit](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/guides/audit-an-agent/) them.
 
 When you work on your own, every call is yours, and the risk is making all of them wearing the same hat. Before you make one, say out loud which hat you're deciding from: product, design or engineering.
 
@@ -125,19 +125,19 @@ An agent wasn't in yesterday's meeting. Before you give it work, make sure it ca
 3. **Where its limit is.** What it does solo, what needs a call and whose.
 4. **Where it leaves a record.** What it did, what it decided without asking and what it left out.
 
-The first two are in the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/el-initiative-spec) and the other two in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/la-mesa). If several people or several agents work on the same thing, have just one of them write the shared records, and let the others suggest changes. That way they don't step on each other.
+The first two are in the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/) and the other two in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/). If several people or several agents work on the same thing, have just one of them write the shared records, and let the others suggest changes. That way they don't step on each other.
 
-[Fiel](https://github.com/cuiki/fiel) helps get all of that into every conversation and every tool. How they work side by side is in the [Overview](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/sistema).
+[Fiel](https://github.com/cuiki/fiel) helps get all of that into every conversation and every tool. How they work side by side is in the [Overview](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/system/).
 
 ## How to start
 
-1. **Fill in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/la-mesa).** Who makes which call, what the limits are and where the record goes. A small team can do it in one sitting.
-2. **[Take the system to your agents](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/agentes).** It's four skills that carry these rules and the templates.
+1. **Fill in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/).** Who makes which call, what the limits are and where the record goes. A small team can do it in one sitting.
+2. **[Take the system to your agents](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/for-your-agents/).** It's four skills that carry these rules and the templates.
 3. **Give an agent a single task to do solo.** Audit all of it the first few times. When you stop finding anything, move on to reviewing a sample and give it the next one.
 
 ## How tested it is and where it comes from
 
-The oldest part of the system comes from real teams that worked without agents. The split on this page is new: no team has run it from end to end yet, and there are no results to show. If you try it, [tell me](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/acerca) what worked and what didn't.
+The oldest part of the system comes from real teams that worked without agents. The split on this page is new: no team has run it from end to end yet, and there are no results to show. If you try it, [tell me](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/about/) what worked and what didn't.
 
 This is what others have already found, and where it matters here:
 
@@ -147,4 +147,4 @@ This is what others have already found, and where it matters here:
 | AI amplifies what the team was already doing, good and bad. More gets delivered, and more breaks too | [DORA 2025 report](https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf), from Google | Rules 6 and 12 |
 | They compared 12 first-click tests with 3,431 people against a model's answers. In 53% of the tasks, the clicks were significantly different | [Kuric, Demcak and Krajcovic, 2026](https://arxiv.org/abs/2605.18302) (preprint) | Rule 9 |
 | Building got cheaper, and taking something to production and keeping it running still costs | [Teresa Torres and Petra Wille](https://www.producttalk.org/delivery-isnt-free-all-things-product-podcast-with-teresa-torres-petra-wille), on their podcast | Rule 12 |
-| People who handed all of the code to AI learned less about what they were using | [Shen and Tamkin, 2026](https://arxiv.org/abs/2601.20245) (preprint) | [Growing when an agent can do the task](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/disciplinas/diseno/escalera-de-carrera-y-rubricas:growing-when-an-agent-can-do-the-task) |
+| People who handed all of the code to AI learned less about what they were using | [Shen and Tamkin, 2026](https://arxiv.org/abs/2601.20245) (preprint) | [Growing when an agent can do the task](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/disciplines/product-design/career-ladder-and-rubrics/#growing-when-an-agent-can-do-the-task) |

@@ -12,7 +12,7 @@
    README.md y plugin.json. Los dos plugins llevan el mismo número de versión. */
 
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
-const RAIZ = path.join(__dirname, ".."), SITIO = "https://cuiki.github.io/de-cabeza-tripa-y-corazon/";
+const { RAIZ, SITIO, ruta } = require("./direcciones.js");
 const lee = (p) => fs.readFileSync(path.join(RAIZ, p), "utf8");
 
 /* Cada referencia es una página completa ("evidencia/x") o varias secciones.
@@ -120,9 +120,9 @@ const SKILLS_EN = {
 };
 
 const IDIOMAS = [
-  { plugin: "plugin", content: "content", sitio: SITIO + "#/", skills: SKILLS, zip: "cabeza-tripa-corazon.zip", grafico: "Gráfico",
+  { plugin: "plugin", content: "content", en: false, skills: SKILLS, zip: "cabeza-tripa-corazon.zip", grafico: "Gráfico",
     aviso: (de) => `Copia de ${de}. Se genera con herramientas/skills.js: los cambios van en el wiki.` },
-  { plugin: "plugin-en", content: "content/en", sitio: SITIO + "#/en/", skills: SKILLS_EN, zip: "head-guts-heart.zip", grafico: "Drawing",
+  { plugin: "plugin-en", content: "content/en", en: true, skills: SKILLS_EN, zip: "head-guts-heart.zip", grafico: "Drawing",
     aviso: (de) => `Copy of ${de}. It's generated with herramientas/skills.js: changes go in the wiki.` },
 ];
 
@@ -144,7 +144,7 @@ function limpia(texto, vecinas, L) {
     .replace(/^<!-- \/?tarjetas -->\n?|^!\[\]\(assets\/portadas\/[^)]*\)\n?/gm, "")
     .replace(/!\[([^\]]*)\]\(assets\/[^)]*\)/g, (_, alt) => `*${L.grafico}: ${alt}*`)
     .replace(/<br>/g, " · ")
-    .replace(/\]\(#\/([^)]*)\)/g, (_, id) => vecinas[id.replace(/:.*$/, "")] ? `](${vecinas[id.replace(/:.*$/, "")]})` : `](${L.sitio}${id})`)
+    .replace(/\]\(#\/([^):]*)(?::([^)]*))?\)/g, (_, id, sec) => `](${vecinas[id] || SITIO + ruta(id, sec, L.en)})`)
     .replace(/\n{3,}/g, "\n\n").trim();
 }
 const baja = (t) => t.split("\n").reduce((o, l) => { if (l.startsWith("```")) o.b = !o.b; o.r.push(!o.b && nivel(l) ? "#" + l : l); return o; }, { r: [], b: false }).r.join("\n");

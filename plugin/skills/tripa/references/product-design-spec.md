@@ -4,7 +4,7 @@
 
 *Plantilla de Diseño · fase D2*
 
-Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se escribe después del [Reporte de Hallazgos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/reporte-de-hallazgos), solo con las apuestas que pasaron. La escribe PD; EM aporta el [RFC](rfc.md).
+Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se escribe después del [Reporte de Hallazgos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/reporte-de-hallazgos/), solo con las apuestas que pasaron. La escribe PD; EM aporta el [RFC](rfc.md).
 
 ## [Nombre y versión de la iniciativa]
 
@@ -17,9 +17,9 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 | Fecha | [Mes Año] |
 | Versión | [1.0] |
 | Estado | [Borrador · Aprobado en el arranque] |
-| Basado en | PRD · sub-página D1 · Resumen · sub-página D2 · [Reporte de Hallazgos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/reporte-de-hallazgos) |
+| Basado en | PRD · sub-página D1 · Resumen · sub-página D2 · [Reporte de Hallazgos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/reporte-de-hallazgos/) |
 | Audiencia | Ingeniería, QA, Diseño |
-| Sub-página | [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) · D2 (cierre) |
+| Sub-página | [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-especificacion-de-iniciativa/) · D2 (cierre) |
 
 ### Resumen ejecutivo
 
@@ -203,6 +203,6 @@ Estas cosas no van en la Especificación, porque ya están en otro documento:
 - Por qué se eligió esta solución: Resumen (apuestas) y Reporte de Hallazgos.
 - Hipótesis de valor, principios de diseño y tensiones abiertas: Resumen.
 - Problema, JTBD y contexto de negocio: PRD.
-- Metodología de investigación: [Plan de Investigación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/plan-de-investigacion) ([Motor de Evidencia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia)).
+- Metodología de investigación: [Plan de Investigación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/plan-de-investigacion/) ([Motor de Evidencia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/)).
 
 En la Especificación todas las decisiones están cerradas. Lo que siga abierto al cierre de D2 es deuda del Resumen.

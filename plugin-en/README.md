@@ -16,7 +16,7 @@ Four skills in English so your agents work with the same system your team does. 
 /plugin install head-guts-heart@de-cabeza-tripa-y-corazon
 ```
 
-For the Claude app and other agents, the steps are in the [wiki](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/agentes).
+For the Claude app and other agents, the steps are in the [wiki](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/for-your-agents/).
 
 Start with `the-table`. The other three work without it, and work better once it exists.
 
@@ -36,4 +36,4 @@ The foundation was used with real teams. The split between people and agents is 
 
 Darío Muñoz (Cuiki), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en). You can use it and adapt it, in paid work too, as long as you give credit and say what you changed.
 
-The whole wiki: https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en
+The whole wiki: https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/

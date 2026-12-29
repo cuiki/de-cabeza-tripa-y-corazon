@@ -4,7 +4,7 @@
 
 *A Design template · phase D2*
 
-It closes phase D2 and it's what Engineering receives, whether that's people or agents. You write it after the [Findings Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/reporte-de-hallazgos), only with the bets that passed. PD writes it; EM contributes the [RFC](rfc.md).
+It closes phase D2 and it's what Engineering receives, whether that's people or agents. You write it after the [Findings Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/findings-report/), only with the bets that passed. PD writes it; EM contributes the [RFC](rfc.md).
 
 ## [Initiative name and version]
 
@@ -17,9 +17,9 @@ It closes phase D2 and it's what Engineering receives, whether that's people or 
 | Date | [Month Year] |
 | Version | [1.0] |
 | Status | [Draft · Approved in the kick-off] |
-| Based on | PRD · D1 subpage · Design Brief · D2 subpage · [Findings Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/reporte-de-hallazgos) |
+| Based on | PRD · D1 subpage · Design Brief · D2 subpage · [Findings Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/findings-report/) |
 | Audience | Engineering, QA, Design |
-| Subpage | [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/el-initiative-spec) · D2 (closing) |
+| Subpage | [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/) · D2 (closing) |
 
 ### Executive summary
 
@@ -203,6 +203,6 @@ These things don't go in the Spec, because they're already in another document:
 - Why this solution was chosen: Design Brief (bets) and Findings Report.
 - Value hypothesis, design principles and open tensions: Design Brief.
 - Problem, JTBD and business context: PRD.
-- Research method: [Research Plan](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/plan-de-investigacion) ([Evidence Engine](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia)).
+- Research method: [Research Plan](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/research-plan/) ([Evidence Engine](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/)).
 
 In the Spec, every decision is closed. Whatever is still open at the end of D2 is debt from the Brief.

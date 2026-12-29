@@ -1,0 +1,61 @@
+# Publica el sitio cada vez que main cambia en GitHub.
+# Arma una página con su propia dirección por cada una del wiki (herramientas/paginas.js) y la sube.
+# Pide que en Settings → Pages → Source diga «GitHub Actions». Si todavía dice «Deploy from a branch»,
+# de aquí no sale nada: GitHub sigue publicando la carpeta tal cual, con # en las direcciones.
+name: Publicar el sitio
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  armar:
+    runs-on: ubuntu-latest
+    outputs:
+      fuente: ${{ steps.fuente.outputs.fuente }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0      # con toda la historia se sabe qué día cambió cada página
+
+      - name: Ver desde dónde publica GitHub
+        id: fuente
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          fuente=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type || true)
+          echo "fuente=$fuente" >> "$GITHUB_OUTPUT"
+          if [ "$fuente" = legacy ]; then
+            echo "::warning title=Falta un paso::En Settings → Pages → Source, escoge GitHub Actions. Después vuelve aquí y presiona Run workflow."
+          fi
+
+      - id: sitio
+        uses: actions/configure-pages@v6
+
+      - name: Armar las páginas
+        run: node herramientas/paginas.js _site "${{ steps.sitio.outputs.base_url }}"
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  publicar:
+    needs: armar
+    if: needs.armar.outputs.fuente != 'legacy'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.sube.outputs.page_url }}
+    steps:
+      - id: sube
+        uses: actions/deploy-pages@v5

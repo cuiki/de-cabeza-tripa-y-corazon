@@ -2,7 +2,7 @@
 
 # Estrategia de Análisis
 
-*Plantilla de investigación (práctica del [Motor de Evidencia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia)) · fases D1 a D3*
+*Plantilla de investigación (práctica del [Motor de Evidencia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/)) · fases D1 a D3*
 
 Define cómo se van a procesar los datos del estudio. Se escribe apenas termina la ejecución, antes de etiquetar nada. Es un anexo del [Plan de Investigación](plan-de-investigacion.md) y la escribe PD.
 
@@ -16,7 +16,7 @@ Define cómo se van a procesar los datos del estudio. Se escribe apenas termina 
 | Qué hace un agente | [Nada / Ordenar y etiquetar / Segundo codificador / Borrador del reporte] |
 | Sesiones a analizar | [N] |
 | Ventana de análisis | [Fecha inicio a fecha fin · típicamente 2 días] |
-| Entregable esperado | [Reporte de Hallazgos](reporte-de-hallazgos.md) anexado a la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) D[#] |
+| Entregable esperado | [Reporte de Hallazgos](reporte-de-hallazgos.md) anexado a la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-especificacion-de-iniciativa/) D[#] |
 | Versión | [v1.0] |
 
 ### Modelo base
@@ -29,7 +29,7 @@ El análisis sigue el modelo **Datos → Hallazgos → Aprendizajes** (Adrián S
 
 > **Regla del salto:** cada aprendizaje se tiene que poder reconstruir hacia abajo hasta el dato crudo. Si no, es una opinión.
 
-Más detalle en [Análisis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/analisis).
+Más detalle en [Análisis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/analisis/).
 
 ### Los cuatro pasos del análisis
 
@@ -81,7 +81,7 @@ Cada observación lleva cinco campos: Tipo, Apuesta, Valencia, Descriptor y marc
 >
 > **Si no hay observador:** haz una auto-revisión a las 24 horas. Codifica todo sin ver las notas que tomaste en la sesión y luego compara.
 >
-> **Si el segundo codificador es un agente:** dale las transcripciones y las definiciones de los códigos. No le digas quién diseñó la solución, qué esperan encontrar ni cómo etiquetaste tú. Pídele que marque lo que no cabe en ningún código. El porqué está en [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/analisis:analisis-a-ciegas).
+> **Si el segundo codificador es un agente:** dale las transcripciones y las definiciones de los códigos. No le digas quién diseñó la solución, qué esperan encontrar ni cómo etiquetaste tú. Pídele que marque lo que no cabe en ningún código. El porqué está en [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/analisis/#analisis-a-ciegas).
 
 #### Entregable del Paso 2
 

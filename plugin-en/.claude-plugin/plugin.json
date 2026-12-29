@@ -1,9 +1,9 @@
 {
   "name": "head-guts-heart",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "Head, Guts & Heart for agents: who decides what, what's worth building, how to take it all the way and how to audit it. Four skills in English for people on their own and for product teams.",
   "author": { "name": "Darío Muñoz (Cuiki)", "url": "https://github.com/cuiki" },
-  "homepage": "https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/agentes",
+  "homepage": "https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/for-your-agents/",
   "repository": "https://github.com/cuiki/de-cabeza-tripa-y-corazon",
   "license": "CC-BY-4.0",
   "keywords": ["product", "product management", "agents", "discovery", "design", "research", "RACI", "english"]

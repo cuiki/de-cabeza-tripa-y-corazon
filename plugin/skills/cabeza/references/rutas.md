@@ -28,11 +28,11 @@ Ya sabemos qué es correcto y, si sale mal, se regresa el mismo día sin que cas
 - **Qué pide:** una línea en la bitácora con qué cambió, contra qué regla se revisó y cómo se regresa.
 - **Quién lo hace:** quien lo vea primero, o un agente solo.
 
-No lleva Especificación de Iniciativa ni arranque, y tampoco espera al Mapeo de Oportunidades. Después se [audita una muestra](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/auditar-a-un-agente).
+No lleva Especificación de Iniciativa ni arranque, y tampoco espera al Mapeo de Oportunidades. Después se [audita una muestra](https://cuiki.github.io/de-cabeza-tripa-y-corazon/guias/auditar-a-un-agente/).
 
 ## D2 ligero
 
-Ya sabemos qué hacer, y un error costaría caro. Como no hay apuestas que validar, no se escribe Resumen de Diseño ni se hace investigación. Sí hacen falta el [RFC](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/rfc) y la [Especificación de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/product-design-spec), aprobados en el arranque. Se omite la investigación, pero la solución sí se define.
+Ya sabemos qué hacer, y un error costaría caro. Como no hay apuestas que validar, no se escribe Resumen de Diseño ni se hace investigación. Sí hacen falta el [RFC](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/rfc/) y la [Especificación de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/especificacion-de-diseno/), aprobados en el arranque. Se omite la investigación, pero la solución sí se define.
 
 ## Lanzar para aprender
 
@@ -52,7 +52,7 @@ El día del cierre, el equipo discute construir, cambiar o descartar y PM firma.
 
 ## Exploración completa
 
-Sabemos poco y equivocarse cuesta caro. Es el camino largo: [Resumen de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/product-design-brief) con sus apuestas, [investigación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia) y Especificación de Diseño, antes de construir para producción. En este recorrido los agentes ayudan a preparar, ordenar y cruzar. Hablar con los usuarios y escoger las apuestas le toca a una persona.
+Sabemos poco y equivocarse cuesta caro. Es el camino largo: [Resumen de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/resumen-de-diseno/) con sus apuestas, [investigación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/) y Especificación de Diseño, antes de construir para producción. En este recorrido los agentes ayudan a preparar, ordenar y cruzar. Hablar con los usuarios y escoger las apuestas le toca a una persona.
 
 ## Quién decide la ruta
 

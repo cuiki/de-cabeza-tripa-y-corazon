@@ -60,11 +60,11 @@ These numbers are to get you going. If you find nothing in a month, open fewer. 
 
 ## Where you write it down
 
-One line per audit in the log of the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/initiative-spec), or on [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/la-mesa) sheet if the work doesn't belong to an initiative:
+One line per audit in the log of the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/initiative-spec/), or on [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/) sheet if the work doesn't belong to an initiative:
 
 > [Date] · [job] · [who audited it] · [pass / pass with a fix / fail] · [what turned up] · [new rule, if there was one]
 
-In the [Cycle Close](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/cierre-de-ciclo) you count them and decide which sample each task gets in the next cycle.
+In the [Cycle Close](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/cycle-close/) you count them and decide which sample each task gets in the next cycle.
 
 ## Anti-patterns to avoid
 

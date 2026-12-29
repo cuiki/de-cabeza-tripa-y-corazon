@@ -83,4 +83,4 @@ If you recommend leaving it out, say what would have to turn up to look at it ag
 
 ## Where it comes from
 
-[Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en), by Darío Muñoz (Cuiki), under CC BY 4.0. Its foundation was used with real teams. The four routes and the work with agents are new and have no results yet.
+[Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/), by Darío Muñoz (Cuiki), under CC BY 4.0. Its foundation was used with real teams. The four routes and the work with agents are new and have no results yet.

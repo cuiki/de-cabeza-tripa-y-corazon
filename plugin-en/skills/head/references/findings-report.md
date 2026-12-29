@@ -2,7 +2,7 @@
 
 # Findings Report
 
-*A research template (practice from the [Evidence Engine](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia)) · phases D2, D3 and D5*
+*A research template (practice from the [Evidence Engine](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/)) · phases D2, D3 and D5*
 
 It closes the study with a verdict per bet and a recommendation. PD writes it and presents it live, in a 30-minute session where the team discusses it and PM signs the decision. If an agent prepared the draft, it's still presented by a person who can defend it without reading from it.
 
@@ -12,12 +12,12 @@ It closes the study with a verdict per bet and a recommendation. PD writes it an
 | --- | --- |
 | Study | [Name] |
 | Initiative | [Name] |
-| Phase of the [Development Framework](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo) | D[#] |
+| Phase of the [Development Framework](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/) | D[#] |
 | Report owner | [Name] |
 | Analysis prepared by | [Person or agent · who reviewed it] |
 | Closing date | [Date] |
 | Audience | [Team · roles] |
-| Attached to | [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/el-initiative-spec) D[#] · [Subpage] |
+| Attached to | [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/) D[#] · [Subpage] |
 | Version | [v1.0 · Final] |
 
 ### Executive summary
@@ -110,7 +110,7 @@ If there were significant deviations from the original Plan, mention them here.]
 Answer four questions and be specific about the limits. Readers trust a study whose limits they know more than one that seems to be hiding something.
 
 - **Is the sample representative?** Compare the actual composition with the quotas planned in the Research Brief. If there were imbalances (e.g., fewer prospects than planned), say so.
-- **How solid is each main finding?** Confirmed, supported or directional. The definitions are in [Analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/analisis:how-solid-is-what-we-know).
+- **How solid is each main finding?** Confirmed, supported or directional. The definitions are in [Analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/analysis/#how-solid-is-what-we-know).
 - **Are the findings triangulated?** For each main finding, which other source confirms it (Customer Success, analytics, previous demos). If a finding only comes from the sessions, mark it _"not triangulated, medium confidence."_
 - **Were there factors that compromise the data?** Sessions cut short, technical problems, facilitator biases spotted during the analysis.
 
@@ -213,14 +213,14 @@ _You fill it in at the end of the presentation session._
 - **Transcripts:** [link]
 - **Finished notes template:** [link to the Sheets file with tagged observations]
 - **[Research Plan](research-plan.md):** [link]
-- **[Research Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/research-brief):** [link]
+- **[Research Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/research-brief/):** [link]
 - **Signed consent forms:** [link, accessible only to the study owner]
 
 #### Glossary of terms
 
 Include it if someone from outside the team is going to read the report. If not, delete this section.
 
-[Common terms to define if they apply: Bet · Observable · Valence · Triangulation · N=X · Discovery track · Initiative Spec D[#]. The definitions are in the [glossary](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/glosario).]
+[Common terms to define if they apply: Bet · Observable · Valence · Triangulation · N=X · Discovery track · Initiative Spec D[#]. The definitions are in the [glossary](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/glossary/).]
 
 #### Changes to the original plan
 

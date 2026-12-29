@@ -203,7 +203,7 @@ def usan_las_skills(rutas):
         t = (RAIZ / "herramientas" / "skills.js").read_text("utf-8")
     except OSError:
         return []
-    return [r for r in rutas if '"' + re.sub(r"^content/|\.\w+$", "", r) + '"' in t]
+    return [r for r in rutas if '"' + re.sub(r"^content/(en/)?|\.\w+$", "", r) + '"' in t]
 
 
 def alto():
@@ -240,7 +240,7 @@ def firma():
 
 def al_dia_las_skills(rutas):
     """Vuelve a sacar las copias que llevan las skills. Regresa lo que cambió."""
-    carpetas = ("plugin", "dist")
+    carpetas = ("plugin", "plugin-en", "dist")
     if not usan_las_skills(rutas) or not shutil.which("node") or cambiados(*carpetas):
         return []
     try:

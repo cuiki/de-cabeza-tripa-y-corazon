@@ -13,7 +13,7 @@ Todo este wiki también está empacado para que lo lean tus agentes. Son cuatro 
 
 Empieza por **mesa**. Las otras tres funcionan sin ella y trabajan mejor cuando ya existe.
 
-También están en inglés, con sus nombres en inglés. Cómo se instalan esas está en [esta misma página, en inglés](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/agentes).
+También están en inglés, con sus nombres en inglés. Cómo se instalan esas está en [esta misma página, en inglés](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/for-your-agents/).
 
 ## Cómo se instalan
 

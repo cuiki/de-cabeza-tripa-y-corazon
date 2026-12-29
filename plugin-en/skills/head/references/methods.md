@@ -63,7 +63,7 @@ You show the user a prototype or an artifact that gets an idea across, and you m
 | Sample | 5 to 8 participants, with the customer/prospect mix from the Plan. |
 | Setup | Moderated, on Zoom. Prototype loaded in the right tool. Silent observer required. |
 
-The structure of the session (script, scripted scenarios, prompts) is in the [Research Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/research-brief).
+The structure of the session (script, scripted scenarios, prompts) is in the [Research Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/research-brief/).
 
 ### Usability test
 

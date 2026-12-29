@@ -98,7 +98,18 @@ Uno o dos párrafos: qué es y para qué sirve.
 - A otra página: `[Marco de Desarrollo](#/desarrollo)`. El `id` tiene que existir en `assets/manifest.js`.
 - A una sección, el título en minúsculas, sin acentos y con guiones, después de dos puntos: `[análisis a ciegas](#/evidencia/analisis:analisis-a-ciegas)`. Si cambias ese título, cambia los enlaces: `node herramientas/enlaces.js` dice cuáles quedaron rotos.
 - Un recurso que es una sección de otra página no lleva archivo propio. Se declara en el manifest con `va: ["id", "inicio del encabezado"]` y el menú lleva ahí. Si cambias ese encabezado, cambia también el `va`.
-- Si una página cambia de dirección, anota la de antes en `mudanzas`, en el manifest. Así un enlace viejo sigue llegando.
+- Si un archivo cambia de nombre, anota el de antes en `mudanzas`, en el manifest. Así un enlace viejo sigue llegando.
+
+## La dirección y la frase de cada página
+
+Ya publicada, cada página tiene su propia dirección en cada idioma: la de `#/evidencia/analisis` es `/evidencia/analisis/` y, en inglés, `/en/evidence/analysis/`. Están en `assets/rutas.js`.
+
+- Se escribe como se busca: las palabras del título, en minúsculas, sin acentos y con guiones.
+- **Una dirección publicada no se cambia**, aunque cambie el título. Alguien ya la guardó o la compartió, y Google también.
+- En las páginas, los enlaces se siguen escribiendo `#/evidencia/analisis`. El sitio los cambia solo.
+- Fuera de las páginas (el README, una skill, un correo) va la dirección completa, sin `#`. Un agente que abre una con `#` solo recibe la portada.
+
+Google y quien recibe un enlace ven tres cosas: el título, una frase y una imagen. La frase es el primer párrafo de la página. Si ese párrafo no alcanza para saber de qué va, escríbela en `herramientas/frases.js`, en los dos idiomas y con 160 caracteres o menos. Dice qué se encuentra ahí, sin prometer nada.
 
 ## Plantillas que se copian
 
@@ -172,7 +183,7 @@ Lee la fuente completa antes de escribir: el artículo o la transcripción. La d
 
 ## El sitio en inglés
 
-En inglés se llama **Head, Guts & Heart**. Cada página traducida es un archivo aparte, con la misma ruta dentro de `content/en/`: la de `content/sistema.md` es `content/en/sistema.md`. Su dirección lleva `en/`: `#/en/sistema`.
+En inglés se llama **Head, Guts & Heart**. Cada página traducida es un archivo aparte, con la misma ruta dentro de `content/en/`: la de `content/sistema.md` es `content/en/sistema.md`. Su dirección lleva `en/`: `#/en/sistema` en tu computadora y `/en/system/` ya publicada.
 
 Todas las páginas están en los dos idiomas. **Si cambias una, cambia las dos.** El inglés no cambia solo; si se te olvida, `node herramientas/enlaces.js` te dice cuáles quedaron atrás. Una página nueva que todavía no se traduce se lee en español dentro del sitio en inglés, con un aviso.
 
@@ -181,7 +192,7 @@ Para traducir una página nueva:
 1. Copia el archivo a `content/en/` y tradúcelo completo. Deja los mismos títulos, en el mismo orden: el botón de idioma lleva a la misma sección.
 2. Los enlaces se quedan igual, sin `en/`: `[Evidence Engine](#/evidencia)`. La app les pone el idioma. Si llevan a una sección, usa su título en inglés.
 3. Si trae gráficos, pon sus textos en `EN`, en `herramientas/graficos_en.py`, córrelo y enlaza el de `assets/graficos/en/`. Si una palabra se dice distinto en un solo gráfico, va en `SOLO`. Si una portada lleva letras en español, como FODA, dibuja la suya en `herramientas/portadas.py`.
-4. En `assets/en.js`, agrega su `id` a `paginas` y su nombre a `titulos`. Si es un atajo a una sección (`va`, en el manifest), agrega a `secciones` cómo empieza ese título en inglés.
+4. En `assets/en.js`, agrega su `id` a `paginas` y su nombre a `titulos`. Si es un atajo a una sección (`va`, en el manifest), agrega a `secciones` cómo empieza ese título en inglés. Su dirección en inglés va en `assets/rutas.js`.
 5. Si la usa una skill, corre `node herramientas/skills.js`.
 6. Corre `node herramientas/enlaces.js --al-dia`. Revisa los enlaces y anota que el inglés ya dice lo mismo que el español.
 

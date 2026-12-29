@@ -6,9 +6,9 @@
 
 ## ¿Qué es el Reporte de Impacto?
 
-Es el documento que cierra el ciclo de una iniciativa. Lanzar no es terminar: en el [Marco de Desarrollo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo), una iniciativa está "Terminada" cuando podemos responder con datos si resolvió el problema que la originó y si el resultado del trimestre se movió hacia donde esperábamos.
+Es el documento que cierra el ciclo de una iniciativa. Lanzar no es terminar: en el [Marco de Desarrollo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/), una iniciativa está "Terminada" cuando podemos responder con datos si resolvió el problema que la originó y si el resultado del trimestre se movió hacia donde esperábamos.
 
-Va en la sub-página D5 de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) de cada iniciativa y termina con un voto: lo que lanzamos **sigue, se ajusta o se retira**.
+Va en la sub-página D5 de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-especificacion-de-iniciativa/) de cada iniciativa y termina con un voto: lo que lanzamos **sigue, se ajusta o se retira**.
 
 ## ¿Quién lo produce?
 
@@ -103,7 +103,7 @@ _Aprendizajes de Customer Success: qué dicen los administradores sobre la funci
 - **¿Se cumplió la hipótesis?** Sí / Parcialmente / No
 - **¿Qué recomienda este reporte?** Que siga / que se ajuste (en qué y cuándo) / que se retire
 - **¿Qué cuesta sostenerlo?** Horas de personas al mes en soporte, arreglos y mantenimiento
-- **¿Genera nuevas oportunidades en el OST?** Si el análisis revela un problema no anticipado o una oportunidad nueva, se agrega como nodo en el [Árbol de Oportunidades](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/opportunity-solution-tree) del trimestre. PM decide si entra al siguiente Mapeo de Oportunidades.
+- **¿Genera nuevas oportunidades en el OST?** Si el análisis revela un problema no anticipado o una oportunidad nueva, se agrega como nodo en el [Árbol de Oportunidades](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/arbol-de-oportunidades/) del trimestre. PM decide si entra al siguiente Mapeo de Oportunidades.
 - **Aprendizaje clave para futuros PRDs:**
 - **¿Aplica [Post Mortem](post-mortem.md)?** Sí / No. Aplica si una iniciativa de impacto no movió la métrica de éxito del PRD.
 

@@ -9,9 +9,9 @@ It puts what you said you were going to do next to what happened. What someone d
 | | |
 | --- | --- |
 | Who prepares it | An agent can fill in "What was planned and what happened," "Calls" and "Agents" with what's in the records |
-| Who closes it | PM, with the team, in the [Results Retrospective](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/la-cadencia-sprint-cooldown) |
+| Who closes it | PM, with the team, in the [Results Retrospective](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-cadence/) |
 | How long it takes | 45 minutes, with the draft already read |
-| What it feeds | The next Sprint, and [Opportunity Mapping](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/opportunity-solution-tree) if a quarter is starting |
+| What it feeds | The next Sprint, and [Opportunity Mapping](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/opportunity-solution-tree/) if a quarter is starting |
 
 > **Rule:** the "What was planned" column gets copied from what was written when the cycle opened. If it wasn't written down, you put "It wasn't written down." Rebuilding it from memory defeats the purpose.
 

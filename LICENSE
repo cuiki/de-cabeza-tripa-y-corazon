@@ -11,7 +11,8 @@ No cubre:
 - Las obras y autores citados, que conservan sus propios derechos.
 - Las fuentes de assets/fonts/, que llevan ahí su propia licencia.
 - El logo y las ilustraciones: assets/logo.svg, assets/logo/, assets/dibujos/,
-  assets/portadas/ y assets/escenas/. Se ven en el sitio y no se reusan.
+  assets/portadas/, assets/escenas/ y assets/compartir/. Se ven en el sitio y
+  no se reusan.
   Los gráficos de assets/graficos/ sí se comparten.
 
 -----------------------------------------------------------------------

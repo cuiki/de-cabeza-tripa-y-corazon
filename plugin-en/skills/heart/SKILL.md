@@ -80,4 +80,4 @@ Use `references/rubrics.md` to help a person prepare their self-evaluation or th
 
 ## Where it comes from
 
-[Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en), by Darío Muñoz (Cuiki), under CC BY 4.0. The rubrics and the design reviews come from work with real teams. Auditing agents is new, and its numbers are starting points.
+[Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/), by Darío Muñoz (Cuiki), under CC BY 4.0. The rubrics and the design reviews come from work with real teams. Auditing agents is new, and its numbers are starting points.

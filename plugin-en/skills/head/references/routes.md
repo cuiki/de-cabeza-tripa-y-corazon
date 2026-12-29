@@ -28,11 +28,11 @@ We already know what's correct and, if it goes wrong, it's undone the same day a
 - **What it asks for:** one line in the log with what changed, which rule it was checked against and how to go back.
 - **Who does it:** whoever sees it first, or an agent solo.
 
-It doesn't need an Initiative Spec or a kick-off, and it doesn't wait for Opportunity Mapping either. Afterwards, [you audit a sample](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/guias/auditar-a-un-agente).
+It doesn't need an Initiative Spec or a kick-off, and it doesn't wait for Opportunity Mapping either. Afterwards, [you audit a sample](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/guides/audit-an-agent/).
 
 ## Light D2
 
-We already know what to do, and a mistake would be expensive. Since there are no bets to validate, you don't write a Design Brief or do research. You do need the [RFC](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/rfc) and the [Design Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/product-design-spec), approved in the kick-off. You skip the research, and you still define the solution.
+We already know what to do, and a mistake would be expensive. Since there are no bets to validate, you don't write a Design Brief or do research. You do need the [RFC](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/rfc/) and the [Design Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/design-spec/), approved in the kick-off. You skip the research, and you still define the solution.
 
 ## Ship to learn
 
@@ -52,7 +52,7 @@ On the end date, the team discusses build, pivot or no build, and PM signs. If i
 
 ## Full discovery
 
-We know little, and being wrong is expensive. This is the long way: a [Design Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/product-design-brief) with its bets, [research](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia) and a Design Spec, before you build for production. Along the way, agents help prepare, sort and cross-check. Talking with users and choosing the bets is up to a person.
+We know little, and being wrong is expensive. This is the long way: a [Design Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/design-brief/) with its bets, [research](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/) and a Design Spec, before you build for production. Along the way, agents help prepare, sort and cross-check. Talking with users and choosing the bets is up to a person.
 
 ## Who decides the route
 

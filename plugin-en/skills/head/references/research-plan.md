@@ -2,9 +2,9 @@
 
 # Research Plan
 
-*A research template (practice from the [Evidence Engine](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia)) · phases D1 to D3*
+*A research template (practice from the [Evidence Engine](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/)) · phases D1 to D3*
 
-The Plan says what's going to be researched, with which bets, with which method and with which decision thresholds, **before** you run anything. It goes with the [Research Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/research-brief), the [Analysis Strategy](analysis-strategy.md) and the [Findings Report](findings-report.md).
+The Plan says what's going to be researched, with which bets, with which method and with which decision thresholds, **before** you run anything. It goes with the [Research Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/research-brief/), the [Analysis Strategy](analysis-strategy.md) and the [Findings Report](findings-report.md).
 
 You write it when the question comes up and sign it before you recruit. An agent can prepare the draft. A person writes which decision it's holding up.
 
@@ -97,7 +97,7 @@ You write each bet before the test, with its observable and its decision thresho
 
 > **Overall verdict:** **Green** → ≥[N] bets pass → Build. **Amber** → [N range] bets pass → A contained pivot. **Red** → ≤[N] bets pass → No build, back to the problem space.
 
-More details in [the language of hypotheses](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/anatomia-del-plan-de-investigacion:the-language-of-hypotheses) and [the verdict](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/comunicacion:an-explicit-verdict).
+More details in [the language of hypotheses](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/anatomy-of-a-research-plan/#the-language-of-hypotheses) and [the verdict](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/sharing-findings/#an-explicit-verdict).
 
 > **Convention.** Each bet is identified by a **short name** and a **code** (A1, A2, …). The code is for marking notes and grouping findings. When you mention it, use both: *"A1 · [name]."*
 
@@ -128,7 +128,7 @@ More details in [the language of hypotheses](https://cuiki.github.io/de-cabeza-t
 
 [Which methods you considered and why you ruled them out. That way nobody asks again later.]
 
-To choose, see the [matrix](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/guias/matriz-metodo) and the [catalog of methods](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/craft/catalogo-metodos).
+To choose, see the [matrix](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/available-methods/#decision-matrix-how-to-choose-a-method) and the [catalog of methods](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/available-methods/#catalog-of-methods).
 
 ### Profiles and recruiting
 
@@ -155,7 +155,7 @@ To choose, see the [matrix](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/
 
 #### Additional quotas
 
-[If there are quotas by size, geography, etc., list them here. At least 30% of the spots for people with medium or low usage ([why](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/anatomia-del-plan-de-investigacion:recruiting)).]
+[If there are quotas by size, geography, etc., list them here. At least 30% of the spots for people with medium or low usage ([why](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/anatomy-of-a-research-plan/#recruiting)).]
 
 #### Recruiting channels
 
@@ -171,7 +171,7 @@ To choose, see the [matrix](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/
 
 ### Tasks and scenarios
 
-[If the method needs a prototype or specific flows, list the high-level tasks/scenarios here. The script and the prompts go in the [Research Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/research-brief).]
+[If the method needs a prototype or specific flows, list the high-level tasks/scenarios here. The script and the prompts go in the [Research Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/research-brief/).]
 
 | Scenario | Bet(s) it activates | Estimated length |
 | --- | --- | --- |
@@ -223,7 +223,7 @@ To choose, see the [matrix](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/
 | --- | --- | --- | --- |
 | The go-ahead is delayed by more than [N] days | High | [Medium/High/Low] | [Concrete action] |
 | Recruiting ends up at N < [threshold] | High | [...] | [Concrete action] |
-| Facilitator's bias (if they're the author of the prototype) | Medium | High | A silent observer in ≥[N] of [N] sessions. [Blind analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/guias/analisis-ciegas) on D[#]. Cross-review with [peer]. |
+| Facilitator's bias (if they're the author of the prototype) | Medium | High | A silent observer in ≥[N] of [N] sessions. [Blind analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/analysis/#blind-analysis) on D[#]. Cross-review with [peer]. |
 | An agent does the analysis and nobody checks it | High | [...] | Follow three random findings to the original quote. Read at least two full transcripts. |
 | The prototype fails technically during a session | Medium | Low | Test the prototype in the pilot. A backup URL. Switch to verbal questions if it fails. |
 

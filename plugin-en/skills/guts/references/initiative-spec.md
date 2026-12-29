@@ -4,22 +4,22 @@
 
 *A template for the whole team · phases D1 to D5*
 
-The Initiative Spec is **a single document per initiative**. It's born when the initiative gets approved in Opportunity Mapping, and it's filled in by parts. An agent can get ahead on drafts; each subpage counts once whoever has the call signs it. Why it works this way is in [The Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/el-initiative-spec).
+The Initiative Spec is **a single document per initiative**. It's born when the initiative gets approved in Opportunity Mapping, and it's filled in by parts. An agent can get ahead on drafts; each subpage counts once whoever has the call signs it. Why it works this way is in [The Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/).
 
 This template has the root page and the records that don't have a document of their own. Everything else has its own template and is only linked here.
 
 | Subpage | What it holds | Who fills it in | When it opens |
 | --- | --- | --- | --- |
 | Root | Summary, metadata, strategic anchor, RICE, log and status | PM | Approval in Opportunity Mapping |
-| D1 · Discover | [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/prd) | PM, with Data and Analytics and PD | Approval in Opportunity Mapping |
-| D2 · Design | [Design Brief](design-brief.md), [Research Plan](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/plan-de-investigacion), [Findings Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/reporte-de-hallazgos), [RFC](rfc.md), [Design Spec](design-spec.md) and the D2 records | PD and EM | D1 → D2 gate |
+| D1 · Discover | [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/prd/) | PM, with Data and Analytics and PD | Approval in Opportunity Mapping |
+| D2 · Design | [Design Brief](design-brief.md), [Research Plan](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/research-plan/), [Findings Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/findings-report/), [RFC](rfc.md), [Design Spec](design-spec.md) and the D2 records | PD and EM | D1 → D2 gate |
 | D3 · Develop | D3 records and [ADR](adr.md) if it applies | EM | D2 → D3 gate |
 | D4 · Deploy | [Release Checklist](release-checklist.md) | EM, Data and Analytics, Customer Success and PD | D3 → D4 gate |
 | D5 · Demonstrate | [Impact Report](impact-report.md), and [Post Mortem](post-mortem.md) if it applies | Data and Analytics and PM | D4 → D5 gate |
 
 > **Rule:** a subpage that doesn't apply gets marked "Not applicable," and you say why. If you just leave it blank or it isn't there, it looks like someone forgot.
 
-> **Whatever takes the Direct route doesn't have an Initiative Spec.** One line in the team's log is enough. The routes are in [The Fork](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/la-bifurcacion-discovery-vs-delivery).
+> **Whatever takes the Direct route doesn't have an Initiative Spec.** One line in the team's log is enough. The routes are in [The Fork](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-fork/).
 
 ## Root page
 
@@ -59,7 +59,7 @@ This template has the root page and the records that don't have a document of th
 
 **Brief justification:** [one line per variable. Say which piece of data backs it up.]
 
-_The scale for each variable is in the [Opportunity Solution Tree](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/opportunity-solution-tree), in the part about the RICE score._
+_The scale for each variable is in the [Opportunity Solution Tree](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/opportunity-solution-tree/), in the part about the RICE score._
 
 ### Log and decisions made
 
@@ -86,7 +86,7 @@ _What someone who wasn't in any meeting needs to know._
 
 ## D1 · Discover
 
-The content is the [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/prd), which includes the D1 → D2 gate.
+The content is the [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/prd/), which includes the D1 → D2 gate.
 
 ## D2 · Design
 
@@ -101,8 +101,8 @@ _The drafts can be written at the same time. The signatures go in order: Design 
 | Document | Full discovery | Ship to learn | Light D2 |
 | --- | --- | --- | --- |
 | [Design Brief](design-brief.md) | Required | Not applicable | Not applicable |
-| [Research Plan](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/plan-de-investigacion) | Required | Short: group, threshold and end date | Not applicable |
-| [Findings Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/reporte-de-hallazgos) | Required | Short: verdict and decision | Not applicable |
+| [Research Plan](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/research-plan/) | Required | Short: group, threshold and end date | Not applicable |
+| [Findings Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/findings-report/) | Required | Short: verdict and decision | Not applicable |
 | [RFC](rfc.md) | Required | Only what gets touched and how to go back | Required |
 | [Design Spec](design-spec.md) | Required | Not applicable until it passes | Required |
 
@@ -186,7 +186,7 @@ _Every scope change is documented here **before** it's carried out. Only PM appr
 - **Result:** [Approved / Needs another iteration]
 - **Final observations:** [list or "None"]
 
-_How to run them: [How to run a design review](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/guias/design-review)._
+_How to run them: [How to run a design review](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/guides/design-review/)._
 
 ### Definition of ready · D3 → D4 gate
 

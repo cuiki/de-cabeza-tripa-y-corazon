@@ -16,7 +16,7 @@ Cuatro skills en español para que tus agentes trabajen con el mismo sistema que
 /plugin install cabeza-tripa-corazon@de-cabeza-tripa-y-corazon
 ```
 
-Para la app de Claude y otros agentes, los pasos están en el [wiki](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/agentes).
+Para la app de Claude y otros agentes, los pasos están en el [wiki](https://cuiki.github.io/de-cabeza-tripa-y-corazon/para-tus-agentes/).
 
 Empieza con `mesa`. Las otras tres funcionan sin ella y trabajan mejor cuando ya existe.
 

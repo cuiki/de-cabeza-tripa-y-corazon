@@ -2,7 +2,7 @@
 
 # Reporte de Hallazgos
 
-*Plantilla de investigación (práctica del [Motor de Evidencia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia)) · fases D2, D3 y D5*
+*Plantilla de investigación (práctica del [Motor de Evidencia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/)) · fases D2, D3 y D5*
 
 Cierra el estudio con un veredicto por apuesta y una recomendación. Lo escribe PD y lo presenta en vivo, en una sesión de 30 minutos donde el equipo discute y PM firma la decisión. Si el borrador lo preparó un agente, lo presenta de todos modos una persona que pueda defenderlo sin leerlo.
 
@@ -12,12 +12,12 @@ Cierra el estudio con un veredicto por apuesta y una recomendación. Lo escribe 
 | --- | --- |
 | Estudio | [Nombre] |
 | Iniciativa | [Nombre] |
-| Fase del [Marco de Desarrollo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo) | D[#] |
+| Fase del [Marco de Desarrollo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/) | D[#] |
 | Responsable del reporte | [Nombre] |
 | Preparó el análisis | [Persona o agente · quién lo revisó] |
 | Fecha de cierre | [Fecha] |
 | Audiencia | [Equipo · roles] |
-| Anexa a | [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) D[#] · [Sub-página] |
+| Anexa a | [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-especificacion-de-iniciativa/) D[#] · [Sub-página] |
 | Versión | [v1.0 · Final] |
 
 ### Resumen ejecutivo
@@ -110,7 +110,7 @@ Si hubo desviaciones significativas del Plan original, mencionarlas aquí.]
 Responde cuatro preguntas y sé específico con los límites. El lector confía más en un estudio cuyos límites conoce que en uno que parece esconder algo.
 
 - **¿La muestra es representativa?** Comparar la composición real contra las cuotas planeadas en la Ficha de Prueba. Si hubo desbalances (ej. menos prospectos de los planeados), declararlo.
-- **¿Qué tan firme es cada hallazgo principal?** Confirmado, respaldado o direccional. Las definiciones están en [Análisis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos).
+- **¿Qué tan firme es cada hallazgo principal?** Confirmado, respaldado o direccional. Las definiciones están en [Análisis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/analisis/#que-tan-firme-es-lo-que-sabemos).
 - **¿Los hallazgos están triangulados?** Para cada hallazgo principal, qué fuente alternativa lo confirma (Customer Success, analítica, demos previas). Si un hallazgo solo viene de las sesiones, marcarlo como _"no triangulado, confianza media"_.
 - **¿Hubo factores que comprometen los datos?** Sesiones acortadas, problemas técnicos, sesgos del facilitador identificados durante el análisis.
 
@@ -213,14 +213,14 @@ _Se llena al terminar la sesión de presentación._
 - **Transcripciones:** [enlace]
 - **Plantilla de notas finalizada:** [enlace al Sheets con observaciones etiquetadas]
 - **[Plan de Investigación](plan-de-investigacion.md):** [enlace]
-- **[Ficha de Prueba](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/research-brief):** [enlace]
+- **[Ficha de Prueba](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/ficha-de-prueba/):** [enlace]
 - **Consentimientos firmados:** [enlace, solo accesible para responsable del estudio]
 
 #### Glosario de términos
 
 Inclúyelo si alguien de fuera del equipo va a leer el reporte. Si no, borra esta sección.
 
-[Términos comunes a definir si aplica: Apuesta · Observable · Valencia · Triangulación · N=X · Carril de exploración · Especificación de Iniciativa D[#]. Las definiciones están en el [glosario](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/glosario).]
+[Términos comunes a definir si aplica: Apuesta · Observable · Valencia · Triangulación · N=X · Carril de exploración · Especificación de Iniciativa D[#]. Las definiciones están en el [glosario](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/glosario/).]
 
 #### Cambios al plan original
 

@@ -107,12 +107,12 @@ Before you run the Plan, check:
 
 Before you declare any findings, check:
 
-- **Blind analysis done.** If the facilitator also designed the solution, did you do a [blind analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/guias/analisis-ciegas) with an observer or a third party?
+- **Blind analysis done.** If the facilitator also designed the solution, did you do a [blind analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/analysis/#blind-analysis) with an observer or a third party?
 - **The N≥3 rule respected.** Does every reported finding show up in ≥3 independent sources? Isolated observations get reported as isolated.
 - **Documented triangulation.** Does each main finding have at least one other source that confirms it (Customer Success, analytics, previous demos)?
 - **The no-skip rule respected.** Can you trace every insight back down to the raw data? If you can't, it's an opinion.
 - **Contradictory findings included.** Does the analysis include findings that contradict the initial hypotheses, or only the ones that confirm them?
-- **Real sources.** Is each source a person, a record or a measurement? What an AI generates [doesn't count](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/fundamentos:what-an-ai-generates-isn-t-evidence).
+- **Real sources.** Is each source a person, a record or a measurement? What an AI generates [doesn't count](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/fundamentals/#what-an-ai-generates-isn-t-evidence).
 - **An open sample.** If an agent did the analysis, did someone follow three random findings all the way to the original quote?
 
 ## Sample sizes
@@ -136,19 +136,19 @@ With less than the minimum, you don't do the study. The recommended range gives 
 | Research that starts with the solution | The plan describes the solution before the question. The research "validates" what's already decided. | Make people write the research question before they mention any design. |
 | Vague objective | "We want to know what users think." That's a wish. | Test the objective: "…and depending on what we find, we'll decide whether to do X or Y." |
 | Biased recruiting | The participants are the team's friends, or the power users who always answer. | Define quotas by usage level and by how long they've been customers. Save ≥30% of the spots for people with medium or low usage. |
-| Method before objective | "Let's do interviews" before knowing what you want to find out. | You choose the method at the end of planning, after the [four planning questions](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/anatomia-del-plan-de-investigacion:the-four-planning-questions). |
+| Method before objective | "Let's do interviews" before knowing what you want to find out. | You choose the method at the end of planning, after the [four planning questions](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/anatomy-of-a-research-plan/#the-four-planning-questions). |
 | Skipping the Plan | A study that starts without an approved document. | Golden rule: no test without a signed Plan. |
-| The Plan nobody thought through | An agent wrote all of it and it got signed as is. It sounds great and doesn't name a single decision. | A person answers the fourth [planning question](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/anatomia-del-plan-de-investigacion:the-four-planning-questions) in their own words before signing. |
+| The Plan nobody thought through | An agent wrote all of it and it got signed as is. It sounds great and doesn't name a single decision. | A person answers the fourth [planning question](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/anatomy-of-a-research-plan/#the-four-planning-questions) in their own words before signing. |
 
 ## Analysis and reporting anti-patterns
 
 | Anti-pattern | Symptom | Mitigation |
 | --- | --- | --- |
-| Cherry-picking quotes | Reporting only the quotes that confirm what you wanted to confirm. | Report the findings that contradict the initial hypotheses too. [Blind analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/analisis:blind-analysis) prevents it. |
+| Cherry-picking quotes | Reporting only the quotes that confirm what you wanted to confirm. | Report the findings that contradict the initial hypotheses too. [Blind analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/analysis/#blind-analysis) prevents it. |
 | Generalizing from N=1 | "Users think that…" when only one participant said it. | Never use plurals without ≥3 confirmations. If it's an isolated observation that matters: "One participant mentioned…" |
-| Skipping the finding | Reporting the interpretation as if it were the data. | The [no-skip rule](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/analisis:the-data-findings-insights-pyramid): you have to be able to trace every insight back down to the raw data. |
-| Sending the report without presenting it | Sending the Report over Slack and hoping the team reads it. Nobody reads it. | A 30 min [live presentation](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/comunicacion:live-presentation), with discussion and a record of the decisions. |
-| Quoting the AI | The source of a finding is a model's answer, or a synthetic user. | Only people, records and measurements count. The rest [gets labeled as simulated](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/analisis:how-solid-is-what-we-know). |
+| Skipping the finding | Reporting the interpretation as if it were the data. | The [no-skip rule](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/analysis/#the-data-findings-insights-pyramid): you have to be able to trace every insight back down to the raw data. |
+| Sending the report without presenting it | Sending the Report over Slack and hoping the team reads it. Nobody reads it. | A 30 min [live presentation](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/sharing-findings/#live-presentation), with discussion and a record of the decisions. |
+| Quoting the AI | The source of a finding is a model's answer, or a synthetic user. | Only people, records and measurements count. The rest [gets labeled as simulated](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/analysis/#how-solid-is-what-we-know). |
 | The summary of the summary | One agent summarized the sessions, another one summarized that summary, and the nuance that mattered got lost along the way. | Every analysis starts from the transcripts. A summary is never the source of another one. |
-| Not connecting to the decision | A report that describes what happened but doesn't recommend what to do. | Each finding ends in an explicit "Recommendation: …". A [verdict](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/comunicacion:an-explicit-verdict) per bet. |
-| Deciding from the researcher's chair | The researcher concludes build / pivot / no build and presents it as a decision that's already made. | The report recommends, the team discusses and [PM signs](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/comunicacion:who-decides). |
+| Not connecting to the decision | A report that describes what happened but doesn't recommend what to do. | Each finding ends in an explicit "Recommendation: …". A [verdict](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/sharing-findings/#an-explicit-verdict) per bet. |
+| Deciding from the researcher's chair | The researcher concludes build / pivot / no build and presents it as a decision that's already made. | The report recommends, the team discusses and [PM signs](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/sharing-findings/#who-decides). |

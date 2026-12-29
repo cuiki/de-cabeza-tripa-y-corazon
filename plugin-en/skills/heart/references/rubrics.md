@@ -88,7 +88,7 @@ Asking the right questions, choosing the right method, running the research with
 | Senior PD | Designs complete studies: defines the question, chooses the method, recruits participants, runs them, synthesizes. Uses at least three different methods with good judgment (when to interview, when to run an unmoderated test, when to analyze behavior in the product). Spots bias in their own research before presenting it. Knows how to use an agent as a second coder without telling it what they're hoping to find. Their research reports change the team's decisions in a way you can trace. |
 | Lead PD | Defines the product's research strategy: what gets researched, when, how and who takes part. Builds the team's research muscle, including in people who aren't designers (Data and Analytics, Customer Success). Spots when the organization is making decisions without evidence and confronts it constructively. Connects research findings with business decisions that move metrics. Defines how solid the evidence has to be for each type of decision. |
 
-Which method to use, how to reduce bias and how to analyze blind are in the Evidence Engine: [methods](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/metodos-disponibles), [reducing bias](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/evidencia/ejecucion) and [blind analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/guias/analisis-ciegas).
+Which method to use, how to reduce bias and how to analyze blind are in the Evidence Engine: [methods](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/available-methods/), [reducing bias](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/running-the-research/) and [blind analysis](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/analysis/#blind-analysis).
 
 ### Collaboration and Influence
 
@@ -148,7 +148,7 @@ With the rubrics and the evaluations you put together each designer's **Personal
 - For someone who just joined, the first PDP is built in the first 2 weeks, based on what was observed in the interview process and their first days on the team.
 - If there's an external mentor, they help keep the PDPs consistent with the rubrics and the principles, and support the leader with calibration.
 
-For an evaluation that's more complete than the quarterly one, see [how to put together a formal evaluation sheet](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/disciplinas/diseno/cultura-y-liderazgo:how-to-put-together-a-formal-evaluation-sheet).
+For an evaluation that's more complete than the quarterly one, see [how to put together a formal evaluation sheet](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/disciplines/product-design/culture-and-leadership/#how-to-put-together-a-formal-evaluation-sheet).
 
 ## Growing when an agent can do the task
 

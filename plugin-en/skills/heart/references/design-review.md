@@ -11,7 +11,7 @@
 
 ## What gets reviewed before the session
 
-All through the Sprint, an agent compares every change against the written rules: the review rules in the [Design Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/product-design-spec) and the ones in the [design system](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/sistema-de-diseno). It leaves a list with what deviated, where, and from which rule.
+All through the Sprint, an agent compares every change against the written rules: the review rules in the [Design Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/design-spec/) and the ones in the [design system](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/design-system/). It leaves a list with what deviated, where, and from which rule.
 
 PD shows up having gone through that list, with every item already marked: fix it, accept it as debt or discuss it. The session is for what no rule can reach: whether people understand it, whether it feels right, whether it solves the problem.
 
@@ -42,12 +42,12 @@ PD shows up having gone through that list, with every item already marked: fix i
 - If the deviations run deep and put the hypothesis at risk, escalate to Leadership and consider going back to D2.
 
 **Checkpoint 2 (formal gate):**
-- **Approved:** the feature moves to D4 (deployment). PD completes the design review in the [Release Checklist](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/release-checklist).
+- **Approved:** the feature moves to D4 (deployment). PD completes the design review in the [Release Checklist](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/release-checklist/).
 - **Not approved:** the feature **doesn't go into deployment** until it's resolved. Another design review in [N] days.
 
 ## What comes out of the design review
 
-- Session notes published in the D3 subpage of the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/el-initiative-spec).
+- Session notes published in the D3 subpage of the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/).
 - A list of agreed actions with an owner + a due date.
 - The checkpoint's formal decision (approved / conditionally approved / not approved).
 

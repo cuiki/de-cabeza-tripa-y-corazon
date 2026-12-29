@@ -20,13 +20,13 @@ Every initiative goes through five validation milestones. The 5Ds tell the team 
 
 The work of two phases can overlap. While the D2 research is under way, one agent can be testing if the idea is technically feasible, and another can prepare the measurement events. If the verdict goes against it, you throw those drafts away and they cost very little.
 
-The decisions do go in order: first, which problem gets attention; then, which bets get tested; after that, what gets built and who gets it; and at the end, if it stays. Each one has its [gate](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/mecanismos-de-validacion-y-control) and someone who signs it.
+The decisions do go in order: first, which problem gets attention; then, which bets get tested; after that, what gets built and who gets it; and at the end, if it stays. Each one has its [gate](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/validation-and-control/) and someone who signs it.
 
 What an agent does and what a person does in each phase is in [People and agents](rules.md).
 
 ## Validation and control
 
-*Section of [Development Framework](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo)*
+*Section of [Development Framework](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/)*
 
 Between one D and the next there's a gate: the moment when someone puts their name on it. If it isn't met, the initiative doesn't move forward.
 
@@ -38,7 +38,7 @@ The gate holds back commitments: taking up the team's time, promising something 
 - **D2 → D3 gate:** you don't build for production without going through the kick-off, which requires D2's four artifacts to be published: Design Brief (with signed bets), Findings Report (from the research that validated the bets), RFC and Design Spec. The drafts can be written at the same time. The signatures go in order: the signed Brief sets off the research, the published Report sets off the final Spec, and the Spec and the RFC get approved in the kick-off.
     - **Light D2:** the kick-off only requires two artifacts, the RFC and the Design Spec. There's no Brief or Findings Report, because there are no bets to validate.
     - **Ship to learn:** the gate is PM's signature on the experiment plan, with its group, its threshold and its end date.
-    - **Direct:** it doesn't go through this gate. It's checked against its rule, and you audit a sample. The four routes are in [The Fork](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/la-bifurcacion-discovery-vs-delivery).
+    - **Direct:** it doesn't go through this gate. It's checked against its rule, and you audit a sample. The four routes are in [The Fork](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-fork/).
 - **D3 → D4 gate (a double design review):**
     - **Checkpoint 1, in the Product Jam:** with the first version people can use, PD and the team see what no rule manages to check. Deviations get fixed before moving on.
     - **Checkpoint 2, at the end of D3:** this is the way out. If the design isn't respected, the feature doesn't go into deployment.
@@ -107,7 +107,7 @@ If you work on your own, it's five minutes with your list of pending calls.
 Two things get done when they come up, without waiting for the cooldown week:
 
 - **The research plan.** You write it when the question comes up, in any week. An agent can have the draft that same day; PM and PD sign it before anyone recruits.
-- **Small debt.** You pay it on the spot if it fits within the limits that EM (for technical debt) and PD (for design debt) left written in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/la-mesa): which parts you can touch, how big the change can be and with which test. Whatever falls outside waits for the cooldown week.
+- **Small debt.** You pay it on the spot if it fits within the limits that EM (for technical debt) and PD (for design debt) left written in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/): which parts you can touch, how big the change can be and with which test. Whatever falls outside waits for the cooldown week.
 
 ## What gets closed every cooldown week
 
@@ -115,7 +115,7 @@ With agents at work, some deliveries went by during the Sprint without anyone se
 
 *Drawing: A whiteboard with four notes: audit the sample, turn it into a rule, decide what stays and clear the pending calls. All four lead to the Cycle Close.*
 
-1. **Audit the sample.** Whoever has the call on each topic reviews their part with the [audit guide](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/guias/auditar-a-un-agente).
+1. **Audit the sample.** Whoever has the call on each topic reviews their part with the [audit guide](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/guides/audit-an-agent/).
 2. **Turn what you corrected twice into a rule.** Write it where the agent reads it.
 3. **Decide what stays and what goes.** Everything that reached its review date gets a call: it stays, gets adjusted or gets retired.
 4. **Clear the pending calls.** If one has been there the whole Sprint, ask if you still need it.

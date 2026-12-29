@@ -14,7 +14,7 @@ It's required if at least one of these is true:
 - [ ] A new technology gets adopted
 - [ ] It changes how services communicate with each other
 
-If none of them is true, you mark it "Not applicable" in the Initiative Spec. The full criteria are in [Technical memory](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/protocolos-de-memoria-tecnica).
+If none of them is true, you mark it "Not applicable" in the Initiative Spec. The full criteria are in [Technical memory](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/technical-memory/).
 
 ## [Title of the decision]
 

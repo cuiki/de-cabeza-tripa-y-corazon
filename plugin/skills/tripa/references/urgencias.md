@@ -2,7 +2,7 @@
 
 # Protocolo de Urgencias
 
-Toda iniciativa entra por el Mapeo de Oportunidades. Las urgencias son la excepción y se atienden de inmediato. Los ajustes chicos que caben en la [ruta Directo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/la-bifurcacion-discovery-vs-delivery) tampoco pasan por ahí, porque no llegan a ser una iniciativa.
+Toda iniciativa entra por el Mapeo de Oportunidades. Las urgencias son la excepción y se atienden de inmediato. Los ajustes chicos que caben en la [ruta Directo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-bifurcacion/) tampoco pasan por ahí, porque no llegan a ser una iniciativa.
 
 ## ¿Qué califica como urgencia?
 
@@ -33,7 +33,7 @@ Es urgencia si cumple al menos uno de estos criterios:
 Un agente que vigila el sistema suele enterarse antes que nadie. Puede hacer tres cosas sin esperar:
 
 - **Avisar** a EM y a PM, con lo que ve y desde cuándo.
-- **Regresar a la versión anterior**, si ese regreso está escrito en [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/la-mesa) como algo que hace solo.
+- **Regresar a la versión anterior**, si ese regreso está escrito en [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/la-mesa/) como algo que hace solo.
 - **Juntar la evidencia** para el Post Mortem mientras el equipo resuelve.
 
 Declarar la urgencia, tocar datos y avisarle a los usuarios le toca a una persona.

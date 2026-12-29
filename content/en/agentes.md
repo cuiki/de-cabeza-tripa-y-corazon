@@ -13,7 +13,7 @@ This whole wiki is also packed so your agents can read it. It's four **skills**:
 
 Start with **the-table**. The other three work without it, and work better once it exists.
 
-They're also available in Spanish, with their Spanish names. How to install those is on [this same page, in Spanish](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/agentes).
+They're also available in Spanish, with their Spanish names. How to install those is on [this same page, in Spanish](https://cuiki.github.io/de-cabeza-tripa-y-corazon/para-tus-agentes/).
 
 ## How to install them
 

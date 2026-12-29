@@ -9,9 +9,9 @@ Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. Lo que alguien 
 | | |
 | --- | --- |
 | Quién la prepara | Un agente puede llenar "Lo planeado y lo que pasó", "Votos" y "Agentes" con lo que está en los registros |
-| Quién la cierra | PM, con el equipo, en la [Retrospectiva de Resultados](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/la-cadencia-sprint-cooldown) |
+| Quién la cierra | PM, con el equipo, en la [Retrospectiva de Resultados](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-cadencia/) |
 | Cuánto toma | 45 minutos con el borrador ya leído |
-| Qué alimenta | El siguiente Sprint, y el [Mapeo de Oportunidades](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/opportunity-solution-tree) si empieza un trimestre |
+| Qué alimenta | El siguiente Sprint, y el [Mapeo de Oportunidades](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/arbol-de-oportunidades/) si empieza un trimestre |
 
 > **Regla:** la columna "Lo planeado" se copia de lo que se escribió al abrir el ciclo. Si no se escribió, se pone "No se escribió". Reconstruirlo de memoria le quita el sentido.
 

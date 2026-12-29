@@ -2,11 +2,11 @@
 
 Un sistema para que personas y agentes construyan producto en la misma mesa: qué se lanza, qué se investiga antes, qué se queda fuera y quién lo decide. Está publicado como wiki: <https://cuiki.github.io/de-cabeza-tripa-y-corazon/>
 
-*In English it's called [Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en). The whole site is in both languages, and so are the skills: `the-table`, `head`, `guts` and `heart`. [How to install them](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/agentes).*
+*In English it's called [Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/). The whole site is in both languages, and so are the skills: `the-table`, `head`, `guts` and `heart`. [How to install them](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/for-your-agents/).*
 
 ## Llévalo a tus agentes
 
-Son cuatro skills con las mismas reglas y plantillas del wiki: `mesa`, `cabeza`, `tripa` y `corazon`. Qué hace cada una está en [Para tus agentes](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/agentes).
+Son cuatro skills con las mismas reglas y plantillas del wiki: `mesa`, `cabeza`, `tripa` y `corazon`. Qué hace cada una está en [Para tus agentes](https://cuiki.github.io/de-cabeza-tripa-y-corazon/para-tus-agentes/).
 
 - **Claude (web y escritorio):** descarga [cabeza-tripa-corazon.zip](https://github.com/cuiki/de-cabeza-tripa-y-corazon/raw/main/dist/cabeza-tripa-corazon.zip) y súbelo en Plugins › Add › Upload plugin.
 - **Claude Code:**
@@ -24,7 +24,7 @@ Hace equipo con [Fiel](https://github.com/cuiki/fiel), que guarda las decisiones
 
 ## El sitio
 
-Este repositorio es el sitio. El contenido está en Markdown y el navegador lo convierte en páginas. No hay que compilar nada ni instalar dependencias.
+Este repositorio es el sitio. El contenido está en Markdown y el navegador lo convierte en páginas. En tu computadora no hay que compilar nada ni instalar dependencias.
 
 ## Verlo en tu computadora
 
@@ -55,7 +55,16 @@ python3 herramientas/editor/editor.py
 
 ## Publicarlo
 
-GitHub Pages sirve la rama `main` desde la raíz (Settings → Pages → Deploy from a branch). Lo que llega a `main` queda público en uno o dos minutos. Las rutas son relativas, así que funciona en un subdirectorio.
+Lo que llega a `main` queda público en uno o dos minutos. GitHub arma el sitio con `herramientas/paginas.js`: cada página del wiki sale con su propia dirección, en los dos idiomas, con su texto adentro para que la lean los buscadores y los agentes, y con la imagen, el título y la frase que se ven al compartirla. Cómo va cada publicación se ve en la pestaña Actions del repositorio.
+
+Hace falta un ajuste, una sola vez: en Settings → Pages → Source, "GitHub Actions".
+
+En tu computadora y en el editor las direcciones llevan `#` (`#/evidencia/analisis`). Ya publicadas, son como cualquiera (`/evidencia/analisis/`), y las que llevan `#` siguen llegando. Para ver el sitio igual que publicado:
+
+```bash
+node herramientas/paginas.js _site http://localhost:8000
+python3 -m http.server 8000 -d _site
+```
 
 ## Qué hay en cada carpeta
 
@@ -66,6 +75,7 @@ assets/
   manifest.js           el mapa del sitio: menú de arriba, menú lateral, estados y contacto
   app.js                navegación, buscador, copiar plantilla, diagramas
   en.js                 qué páginas ya están en inglés, sus nombres y los textos de la interfaz
+  rutas.js              la dirección de cada página, en español y en inglés
   styles.css            espacio, estructura y movimiento
   rotulo.css            el estilo rótulo: color, letreros y botones, claro y oscuro
   tipo.css              tipografía exportada de Tipo; no se edita a mano
@@ -80,6 +90,7 @@ assets/
   portadas/             los dibujos de las tarjetas de Guías y Especialidad, en SVG
   escenas/              la mesa y la barra vistas desde arriba, en SVG
   brocha/               el color pintado sobre el nombre de la portada
+  compartir/            la imagen que sale al compartir un enlace, una por cada parte del sitio
 content/                una página por archivo .md; la portada es inicio.html
 content/en/             las mismas páginas, en inglés, con la misma ruta
 plugin/                 el plugin con las cuatro skills
@@ -88,7 +99,12 @@ plugin-en/              el mismo plugin, en inglés
   skills/*/references/  se generan desde content/; no se editan aquí
 .claude-plugin/         lo que lee Claude Code para encontrar los dos plugins
 dist/                   los ZIP para subir a Claude, en los dos idiomas
+.github/workflows/      lo que corre GitHub para publicar el sitio
 herramientas/
+  paginas.js            arma el sitio que se publica; lo corre GitHub
+  direcciones.js        qué dirección le toca a cada página; lo usan paginas.js, skills.js y enlaces.js
+  frases.js             la frase de cada página en Google y al compartirla, cuando su texto no alcanza
+  compartir.py          genera las imágenes de assets/compartir/ a partir del sitio
   skills.js             arma las referencias de las skills y los ZIP, en los dos idiomas
   trazo.py              el trazo: la línea, los colores, el brillo y la sombra de todos los dibujos
   piezas.py             cada pieza dibujada con ese trazo; de aquí toman todos los que siguen
@@ -102,7 +118,7 @@ herramientas/
   iconos.py             genera la fuente de íconos
   ilustraciones/        dibujos de versiones anteriores; ya no se usan
   editor/               el editor del wiki; solo corre en tu computadora
-  enlaces.js            revisa enlaces y archivos, y avisa qué páginas en inglés quedaron atrás
+  enlaces.js            revisa enlaces, archivos y direcciones, y avisa qué páginas en inglés quedaron atrás
   ingles.json           cómo estaba el español cuando se tradujo; lo escribe enlaces.js
   estilo.js             marca las muletillas que evita la guía de contenido
 ```
@@ -116,7 +132,8 @@ Mermaid es lo único que viene de fuera (jsDelivr) y solo se carga si una págin
 - **La portada:** edita `content/inicio.html`. El texto va entre las etiquetas. Lo que se mueve con el scroll está en `scrollScenes`, en `assets/app.js`. Los testimonios que digan "Testimonio pendiente" solo se ven en tu computadora.
 - **El menú de arriba, el botón de GitHub y la palabra junto al nombre:** `menu`, `repo` y `complemento`, en `assets/manifest.js`.
 - **Una página en inglés:** los pasos y las palabras están en [CONTENT-GUIDE.md](CONTENT-GUIDE.md), en "El sitio en inglés". Los textos de la interfaz están en `assets/en.js`.
-- **Una página nueva:** agrega su nodo en `assets/manifest.js` y crea `content/<id>.md`. El menú y la navegación se actualizan solos.
+- **Una página nueva:** agrega su nodo en `assets/manifest.js`, crea `content/<id>.md` y dale su dirección en `assets/rutas.js`. El menú y la navegación se actualizan solos.
+- **Lo que se ve al compartir un enlace:** la frase sale del primer párrafo de la página o de `herramientas/frases.js`. Si cambia el color o el título de una de las partes, corre `python3 herramientas/compartir.py` para rehacer su imagen.
 - **La tipografía:** exporta de nuevo desde Tipo, reemplaza `assets/tipo.css` y quítale la línea `@import`. `app.js` le pone a cada elemento su clase `.style-*`. Si cambian las fuentes, cámbialas también en `herramientas/graficos.py` y vuelve a generar los gráficos.
 - **Los colores:** son variables al inicio de `assets/rotulo.css`. Los de los dibujos están en `COLOR`, en `herramientas/trazo.py`.
 - **Un dibujo:** cambia la pieza en `herramientas/piezas.py` y corre `logo.py`, `dibujos.py`, `portadas.py`, `graficos.py`, `graficos_en.py` y `escenas.py`. Todos usan las mismas piezas, así que el cambio llega a todos lados.

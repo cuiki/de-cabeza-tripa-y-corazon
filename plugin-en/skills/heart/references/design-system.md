@@ -13,7 +13,7 @@ There are two levels. The first one is already useful on its own, and a team can
 
 At both levels, a script counts whatever can be counted, and decisions carry a person's name.
 
-The two levels come from Cristian Morales Achiardi, who published how he put his together. This document builds on his work. What's his and what we added here is in [How proven it is](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/sistema-de-diseno/que-tan-probado-esta).
+The two levels come from Cristian Morales Achiardi, who published how he put his together. This document builds on his work. What's his and what we added here is in [How proven it is](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/design-system/how-proven-it-is/).
 
 ## Which case are you in
 
@@ -29,10 +29,10 @@ Answer yes, partly or no. If you don't code, ask Engineering or an agent to go t
 
 | If you answered | Your case | Go here |
 | --- | --- | --- |
-| No to 1 and 2 | There's no system. An installed library with no decisions of your own also counts | [Start from scratch](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/sistema-de-diseno/empezar-de-cero) |
-| No or partly to any of the first three | There is one, and you outgrew it | [Bring it up to date](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/sistema-de-diseno/ponerlo-al-dia) |
-| Yes to the first three | It's solid, and agents still can't read it | [Make it agentic](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/sistema-de-diseno/volverlo-agentico) |
-| Yes to all five | It's already agentic | [Review and fix](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/sistema-de-diseno/revisar-y-corregir) |
+| No to 1 and 2 | There's no system. An installed library with no decisions of your own also counts | [Start from scratch](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/design-system/start-from-scratch/) |
+| No or partly to any of the first three | There is one, and you outgrew it | [Bring it up to date](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/design-system/bring-it-up-to-date/) |
+| Yes to the first three | It's solid, and agents still can't read it | [Make it agentic](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/design-system/make-it-agentic/) |
+| Yes to all five | It's already agentic | [Review and fix](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/design-system/review-and-fix/) |
 
 If you're torn between two, take the one higher up. Whatever's missing there is going to get in the way of the next one.
 
@@ -41,7 +41,7 @@ If you're torn between two, take the one higher up. Whatever's missing there is 
 1. **The decision comes before the component.** First you write what has to happen and why. The component is the shape it takes in your technology, and that changes.
 2. **One thing has one name.** The same one in design, in code and in the agent's instructions.
 3. **A script counts what can be counted.** It gives the same result every time it runs. The agent decides when to run it and reads the result.
-4. **One of them leads: the code or Figma.** The other one gets updated from it. How to choose is in [The four layers](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/sistema-de-diseno/las-cuatro-capas:does-the-code-lead-or-does-figma).
+4. **One of them leads: the code or Figma.** The other one gets updated from it. How to choose is in [The four layers](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/design-system/the-four-layers/#does-the-code-lead-or-does-figma).
 5. **Following a rule is solo. Changing it needs a call.** It's the same split as in [People and agents](rules.md).
 6. **You start with one part of the product.** You measure it, and with that you decide if the next one is worth it.
 
@@ -190,8 +190,8 @@ Each exception says which rule it doesn't follow, why, who approved it and when 
 | --- | --- |
 | On every change | The review runs by itself |
 | Every week | PD audits a [sample](audit-an-agent.md) of what the agents did solo. What they correct for the second time becomes a rule |
-| In the cooldown week | The [Design Debt Review](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/guias/design-debt-review) looks at the exceptions, what's retired and still in use, and what came up more than once |
-| Every quarter | You ask the agent the [ten questions](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/sistema-de-diseno/volverlo-agentico:step-1-measure-how-an-agent-does-today) again, and remove the rules that are no longer needed |
+| In the cooldown week | The [Design Debt Review](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/guides/design-debt-review/) looks at the exceptions, what's retired and still in use, and what came up more than once |
+| Every quarter | You ask the agent the [ten questions](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/design-system/make-it-agentic/#step-1-measure-how-an-agent-does-today) again, and remove the rules that are no longer needed |
 
 ### How you know it's working
 
@@ -200,7 +200,7 @@ Each exception says which rule it doesn't follow, why, who approved it and when 
 - Engineering moves ahead without asking about visual consistency.
 - The system covers more screens.
 
-How each one is measured is in [Design's metrics](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/disciplinas/diseno/metricas).
+How each one is measured is in [Design's metrics](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/disciplines/product-design/metrics/).
 
 ## The split by topic
 

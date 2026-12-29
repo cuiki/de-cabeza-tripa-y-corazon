@@ -20,13 +20,13 @@ Cada iniciativa pasa por cinco hitos de validación. Las 5Ds le dicen al equipo 
 
 El trabajo de dos fases se puede traslapar. Mientras la investigación de D2 está en marcha, un agente puede ir probando si la idea es viable técnicamente, y otro puede preparar los eventos de medición. Si el veredicto sale en contra, esos borradores se tiran y costaron poco.
 
-Las decisiones sí llevan orden: primero qué problema se atiende, luego qué apuestas se prueban, después qué se construye, a quién se le abre y al final si se queda. Cada una tiene su [control](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/mecanismos-de-validacion-y-control) y alguien que la firma.
+Las decisiones sí llevan orden: primero qué problema se atiende, luego qué apuestas se prueban, después qué se construye, a quién se le abre y al final si se queda. Cada una tiene su [control](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/validacion-y-control/) y alguien que la firma.
 
 Qué hace un agente y qué hace una persona en cada fase está en [Personas y agentes](reglas.md).
 
 ## Mecanismos de Validación y Control
 
-*Sección de [Marco de Desarrollo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo)*
+*Sección de [Marco de Desarrollo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/)*
 
 Entre una D y la siguiente hay un control: el momento en que alguien pone su nombre. Si no se cumple, la iniciativa no avanza.
 
@@ -38,7 +38,7 @@ El control detiene los compromisos: ocupar al equipo, prometerle algo a un usuar
 - **Control D2 → D3:** no se construye para producción sin haber pasado el arranque, que requiere que los cuatro artefactos de D2 estén publicados: Resumen de Diseño (con apuestas firmadas), Reporte de Hallazgos (de la investigación que validó las apuestas), RFC y Especificación de Diseño. Los borradores se pueden escribir al mismo tiempo. Las firmas van en orden: el Resumen firmado dispara la investigación, el Reporte publicado dispara la Especificación definitiva, y la Especificación y el RFC se aprueban en el arranque.
     - **D2 ligero:** el arranque requiere solo dos artefactos, el RFC y la Especificación de Diseño. No hay Resumen ni Reporte de Hallazgos porque no hay apuestas que validar.
     - **Lanzar para aprender:** el control es la firma de PM en el plan del experimento, con su grupo, su umbral y su fecha de cierre.
-    - **Directo:** no pasa por este control. Se revisa contra su regla y se audita una muestra. Las cuatro rutas están en [La Bifurcación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/la-bifurcacion-discovery-vs-delivery).
+    - **Directo:** no pasa por este control. Se revisa contra su regla y se audita una muestra. Las cuatro rutas están en [La Bifurcación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-bifurcacion/).
 - **Control D3 → D4 (revisión de diseño doble):**
     - **Punto de control 1, en el Taller de Producto:** con la primera versión que se puede usar, PD y el equipo ven lo que ninguna regla alcanza a revisar. Las desviaciones se corrigen antes de continuar.
     - **Punto de control 2, al cierre de D3:** es la compuerta de salida. Si el diseño no está respetado, la función no entra a despliegue.
@@ -107,7 +107,7 @@ Si trabajas en solitario, son cinco minutos con tu lista de votos en espera.
 Hay dos cosas que se hacen cuando aparecen, sin esperar a la semana de cierre:
 
 - **El plan de investigación.** Se escribe cuando aparece la duda, en cualquier semana. Un agente puede tener el borrador ese mismo día; PM y PD lo firman antes de reclutar.
-- **La deuda chica.** Se paga en el momento si cabe en los límites que EM (la técnica) y PD (la de diseño) dejaron escritos en [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/la-mesa): qué partes se pueden tocar, de qué tamaño y con qué prueba. Lo que se sale de ahí espera a la semana de cierre.
+- **La deuda chica.** Se paga en el momento si cabe en los límites que EM (la técnica) y PD (la de diseño) dejaron escritos en [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/la-mesa/): qué partes se pueden tocar, de qué tamaño y con qué prueba. Lo que se sale de ahí espera a la semana de cierre.
 
 ## Lo que se cierra en cada semana de cierre
 
@@ -115,7 +115,7 @@ Con agentes trabajando, hay entregas que nadie vio durante el Sprint. Esta seman
 
 *Gráfico: Un pizarrón con cuatro notas: auditen la muestra, vuélvanlo regla, decidan qué se queda y vacíen los votos. Las cuatro llevan al Cierre de ciclo.*
 
-1. **Auditen la muestra.** Quien tiene el voto de cada tema revisa lo suyo con la [guía de auditoría](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/auditar-a-un-agente).
+1. **Auditen la muestra.** Quien tiene el voto de cada tema revisa lo suyo con la [guía de auditoría](https://cuiki.github.io/de-cabeza-tripa-y-corazon/guias/auditar-a-un-agente/).
 2. **Vuelvan regla lo que corrigieron dos veces.** Queda escrita donde el agente la lee.
 3. **Decidan qué se queda y qué se va.** Todo lo que llegó a su fecha de revisión recibe un voto: sigue, se ajusta o se retira.
 4. **Vacíen los votos en espera.** Si uno lleva todo el Sprint ahí, pregunten si todavía hace falta.

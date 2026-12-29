@@ -6,7 +6,7 @@
 
 The RFC (Request for Comments) is the initiative's **technical proposal**. It turns product and design requirements into a solution you can build. EM writes it, it goes in the D2 subpage of the [Initiative Spec](initiative-spec.md) and it's approved in the kick-off. An agent can prepare the draft, and it can also test if the idea works before you propose it.
 
-> **Rule:** the RFC doesn't redefine the scope. If a capability shows up that isn't in the [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/prd), EM informs and PM decides.
+> **Rule:** the RFC doesn't redefine the scope. If a capability shows up that isn't in the [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/prd/), EM informs and PM decides.
 
 | Field | Value |
 | --- | --- |

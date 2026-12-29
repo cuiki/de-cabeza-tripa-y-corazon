@@ -226,7 +226,7 @@ Por cada solución candidata, PM define el carril y la ruta con dos preguntas: q
 
 Cada ruta se explica en [La Bifurcación](rutas.md).
 
-Esta decisión se registra en la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) de cada iniciativa y se puede cambiar. Si durante construcción aparece incertidumbre importante, la iniciativa puede volver a exploración.
+Esta decisión se registra en la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-especificacion-de-iniciativa/) de cada iniciativa y se puede cambiar. Si durante construcción aparece incertidumbre importante, la iniciativa puede volver a exploración.
 
 ## Entregable de la sesión
 

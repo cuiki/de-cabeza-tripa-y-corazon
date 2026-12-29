@@ -13,7 +13,7 @@ It's required if at least one of these is true:
 - [ ] A security incident
 - [ ] A financial incident: duplicate charges, wrong calculations or transaction errors
 - [ ] A system outage longer than 10 minutes
-- [ ] A high-impact initiative that didn't move the success metric defined in the [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/prd)
+- [ ] A high-impact initiative that didn't move the success metric defined in the [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/prd/)
 - [ ] An agent did something that needed a call and didn't ask for it
 - [ ] An emergency was carried out: the short version is enough
 
@@ -103,5 +103,5 @@ _Each action goes into the backlog with its owner. A Post Mortem with no actions
 
 - [ ] The whole team read the document and had the chance to correct it
 - [ ] The actions are in the backlog, with an owner and a date
-- [ ] What was learned got to where it's useful: opportunity tree, [red flags](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/red-flags), templates, monitoring or the rules in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/la-mesa)
+- [ ] What was learned got to where it's useful: opportunity tree, [red flags](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/red-flags/), templates, monitoring or the rules in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/)
 - [ ] There's a date scheduled to check that the actions got done

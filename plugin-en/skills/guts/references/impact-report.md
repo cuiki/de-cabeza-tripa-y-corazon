@@ -6,9 +6,9 @@
 
 ## What is the Impact Report?
 
-It's the document that closes an initiative's cycle. Releasing isn't finishing: in the [Development Framework](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo), an initiative is "Done" when we can answer with data whether it solved the problem it came from and whether the outcome for the quarter moved the way we expected.
+It's the document that closes an initiative's cycle. Releasing isn't finishing: in the [Development Framework](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/), an initiative is "Done" when we can answer with data whether it solved the problem it came from and whether the outcome for the quarter moved the way we expected.
 
-It goes in the D5 subpage of each initiative's [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/desarrollo/el-initiative-spec), and it ends with a call: what we released **stays, gets adjusted or gets retired**.
+It goes in the D5 subpage of each initiative's [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/), and it ends with a call: what we released **stays, gets adjusted or gets retired**.
 
 ## Who produces it?
 
@@ -103,7 +103,7 @@ _Insights from Customer Success: what managers say about the feature in their ow
 - **Did the hypothesis hold?** Yes / Partly / No
 - **What does this report recommend?** That it stays / that it gets adjusted (in what and when) / that it gets retired
 - **What does it cost to maintain?** People's hours per month in support, fixes and maintenance
-- **Does it create new opportunities in the OST?** If the analysis reveals a problem nobody anticipated or a new opportunity, it's added as a node in the quarter's [Opportunity Solution Tree](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/en/plantillas/opportunity-solution-tree). PM decides if it goes into the next Opportunity Mapping.
+- **Does it create new opportunities in the OST?** If the analysis reveals a problem nobody anticipated or a new opportunity, it's added as a node in the quarter's [Opportunity Solution Tree](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/opportunity-solution-tree/). PM decides if it goes into the next Opportunity Mapping.
 - **Key lesson for future PRDs:**
 - **Does a [Post Mortem](post-mortem.md) apply?** Yes / No. It applies if a high-impact initiative didn't move the PRD's success metric.
 

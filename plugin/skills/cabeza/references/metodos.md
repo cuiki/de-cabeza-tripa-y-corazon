@@ -63,7 +63,7 @@ Se le presenta al usuario un prototipo o artefacto que comunica una idea, y se m
 | Muestra | 5 a 8 participantes con la mezcla cliente/prospecto del Plan. |
 | Modalidad | Moderada en Zoom. Prototipo cargado en la herramienta correcta. Observador silente obligatorio. |
 
-La estructura de la sesión (guion, escenarios con guion, prompts) está en la [Ficha de Prueba](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/research-brief).
+La estructura de la sesión (guion, escenarios con guion, prompts) está en la [Ficha de Prueba](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/ficha-de-prueba/).
 
 ### Prueba de usabilidad
 

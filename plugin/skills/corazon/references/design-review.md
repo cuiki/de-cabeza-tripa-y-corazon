@@ -11,7 +11,7 @@
 
 ## Qué se revisa antes de la sesión
 
-Durante todo el Sprint, un agente compara cada cambio contra las reglas escritas: las de revisión de la [Especificación de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/product-design-spec) y las del [sistema de diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/sistema-de-diseno). Deja una lista con lo que se desvió, dónde y contra qué regla.
+Durante todo el Sprint, un agente compara cada cambio contra las reglas escritas: las de revisión de la [Especificación de Diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/especificacion-de-diseno/) y las del [sistema de diseño](https://cuiki.github.io/de-cabeza-tripa-y-corazon/sistema-de-diseno/). Deja una lista con lo que se desvió, dónde y contra qué regla.
 
 PD llega con esa lista vista y con cada punto ya marcado: se corrige, se acepta como deuda o se discute. En la sesión se habla de lo que ninguna regla alcanza: si se entiende, si se siente bien, si resuelve el problema.
 
@@ -42,12 +42,12 @@ PD llega con esa lista vista y con cada punto ya marcado: se corrige, se acepta 
 - Si las desviaciones son de fondo y comprometen la hipótesis, escalar a Liderazgo y considerar volver a D2.
 
 **Punto de control 2 (compuerta formal):**
-- **Aprobado:** la función pasa a D4 (despliegue). PD completa la revisión de diseño de la [Lista de Lanzamiento](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/release-checklist).
+- **Aprobado:** la función pasa a D4 (despliegue). PD completa la revisión de diseño de la [Lista de Lanzamiento](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/lista-de-lanzamiento/).
 - **No aprobado:** la función **no entra a despliegue** hasta resolver. Otra revisión de diseño en [N] días.
 
 ## Entregable de la revisión de diseño
 
-- Notas de sesión publicadas en la sub-página D3 de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec).
+- Notas de sesión publicadas en la sub-página D3 de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-especificacion-de-iniciativa/).
 - Lista de acciones acordadas con responsable + fecha límite.
 - Decisión formal del punto de control (aprobado / aprobado condicional / no aprobado).
 

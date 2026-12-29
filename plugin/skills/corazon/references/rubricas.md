@@ -88,7 +88,7 @@ Hacer las preguntas correctas, escoger el método adecuado, conducir la investig
 | Senior PD | Diseña estudios completos: define la pregunta, escoge el método, recluta participantes, conduce, sintetiza. Usa al menos tres métodos distintos con criterio (cuándo entrevista, cuándo prueba no moderada, cuándo análisis de comportamiento en producto). Detecta sesgos en su propia investigación antes de presentarla. Sabe usar un agente como segundo codificador sin contarle qué espera encontrar. Sus reportes de investigación cambian decisiones del equipo de forma trazable. |
 | Lead PD | Define la estrategia de investigación del producto: qué se investiga, cuándo, cómo y quién participa. Construye el músculo de investigación del equipo, incluyendo el de personas no-diseñadoras (Data y Analítica, Customer Success). Identifica cuando la organización está tomando decisiones sin evidencia y la confronta constructivamente. Conecta hallazgos de investigación con decisiones de negocio que mueven métricas. Define qué tan firme tiene que ser la evidencia para cada tipo de decisión. |
 
-Qué método usar, cómo mitigar el sesgo y cómo analizar a ciegas está en el Motor de Evidencia: [métodos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/metodos-disponibles), [mitigación de sesgo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/evidencia/ejecucion) y [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/analisis-ciegas).
+Qué método usar, cómo mitigar el sesgo y cómo analizar a ciegas está en el Motor de Evidencia: [métodos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/metodos-disponibles/), [mitigación de sesgo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/ejecucion/) y [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/analisis/#analisis-a-ciegas).
 
 ### Colaboración e Influencia
 
@@ -148,7 +148,7 @@ Con las rúbricas y las evaluaciones se arma el **Plan de Desarrollo Individual 
 - Para quien acaba de entrar, el primer PDP se construye en las primeras 2 semanas, basado en lo observado en el proceso de entrevistas y los primeros días en el equipo.
 - Si hay un mentor externo, ayuda a que los PDP sean consistentes con las rúbricas y los principios, y apoya al líder en la calibración.
 
-Para una evaluación más completa que la trimestral, mira [cómo se arma una hoja de evaluación formal](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/disciplinas/diseno/cultura-y-liderazgo:como-se-arma-una-hoja-de-evaluacion-formal).
+Para una evaluación más completa que la trimestral, mira [cómo se arma una hoja de evaluación formal](https://cuiki.github.io/de-cabeza-tripa-y-corazon/disciplinas/diseno-de-producto/cultura-y-liderazgo/#como-se-arma-una-hoja-de-evaluacion-formal).
 
 ## Crecer cuando un agente puede hacer la tarea
 

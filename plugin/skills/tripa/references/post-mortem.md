@@ -13,7 +13,7 @@ Es obligatorio si se cumple al menos uno:
 - [ ] Incidente de seguridad
 - [ ] Incidente financiero: cobros duplicados, cálculos incorrectos o errores en transacciones
 - [ ] Caída del sistema de más de 10 minutos
-- [ ] Iniciativa de impacto que no movió la métrica de éxito definida en el [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/prd)
+- [ ] Iniciativa de impacto que no movió la métrica de éxito definida en el [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/prd/)
 - [ ] Un agente hizo algo que llevaba voto y no lo pidió
 - [ ] Se ejecutó una urgencia: basta la versión breve
 
@@ -103,5 +103,5 @@ _Cada acción entra a los pendientes (*backlog*) con su responsable. Un Post Mor
 
 - [ ] Todo el equipo leyó el documento y pudo corregirlo
 - [ ] Las acciones están en los pendientes, con responsable y fecha
-- [ ] Lo aprendido llegó a donde sirve: árbol de oportunidades, [señales de alerta](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/red-flags), plantillas, monitoreo o las reglas de [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/la-mesa)
+- [ ] Lo aprendido llegó a donde sirve: árbol de oportunidades, [señales de alerta](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/senales-de-alerta/), plantillas, monitoreo o las reglas de [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/la-mesa/)
 - [ ] Se agendó la fecha para revisar que las acciones se cumplieron

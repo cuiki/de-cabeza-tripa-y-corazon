@@ -8,7 +8,7 @@ Ya puedes tener a varios agentes investigando, diseñando y construyendo al mism
 
 Un agente tiene lugar en la mesa. Trae datos, prepara opciones, construye y revisa. El **voto** es de una persona.
 
-Votar es decidir algo con tu nombre: qué problema se atiende, qué se lanza, a quién le llega, qué se retira. En la [matriz de responsabilidades](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/matriz-de-responsabilidades-raci-por-fase) el voto es la A, la autoridad. En las otras tres letras sí cabe un agente.
+Votar es decidir algo con tu nombre: qué problema se atiende, qué se lanza, a quién le llega, qué se retira. En la [matriz de responsabilidades](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/matriz-de-responsabilidades-raci/) el voto es la A, la autoridad. En las otras tres letras sí cabe un agente.
 
 La razón es práctica. Cuando una decisión sale mal, alguien le da la cara al usuario, paga el arreglo y cambia el rumbo. Quien carga con eso tiene que ser quien decidió.
 
@@ -80,7 +80,7 @@ Cuánta es "poca gente" lo define cada equipo en [La mesa](la-mesa.md), junto co
 | 11 | Los votos en espera tienen límite | Con más de los que alcanzas a leer, firmas sin leer | Al llegar al límite, nadie abre trabajo que necesite otro voto |
 | 12 | Todo lo que se lanza tiene responsable y fecha para decidir si sigue, se ajusta o se retira | Construirlo fue barato y mantenerlo se paga cada mes | Nada está en producción sin esos dos datos |
 
-Los números son un punto de partida: cinco votos en espera por persona, una sesión por trimestre y las muestras de la [guía de auditoría](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/auditar-a-un-agente). Cámbialos con lo que veas en tu equipo y anota por qué.
+Los números son un punto de partida: cinco votos en espera por persona, una sesión por trimestre y las muestras de la [guía de auditoría](https://cuiki.github.io/de-cabeza-tripa-y-corazon/guias/auditar-a-un-agente/). Cámbialos con lo que veas en tu equipo y anota por qué.
 
 ## Fase por fase
 
@@ -104,7 +104,7 @@ Llevas por tu cuenta la app con la que los administradores cobran las cuotas del
 - **Otro prepara dos formas de ver los adeudos.** Va solo hasta el prototipo. Enseñárselo a cinco administradores te toca a ti.
 - **El tercero quiere corregir cómo se calcula el recargo.** Es dinero. Prepara el cambio, lo prueba y espera tu voto.
 
-A mediodía te espera un voto. Los otros dos trabajos siguieron sin ti. El viernes abres uno de cada cinco de los que salieron solos y los [auditas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/guias/auditar-a-un-agente).
+A mediodía te espera un voto. Los otros dos trabajos siguieron sin ti. El viernes abres uno de cada cinco de los que salieron solos y los [auditas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/guias/auditar-a-un-agente/).
 
 Cuando trabajas en solitario todos los votos son tuyos, y el riesgo es firmarlos con el mismo sombrero. Antes de votar, di en voz alta desde cuál estás decidiendo: producto, diseño o ingeniería.
 
@@ -125,19 +125,19 @@ Un agente no estuvo en la junta de ayer. Antes de darle trabajo, asegúrate de q
 3. **Cuál es su límite.** Qué hace solo, qué lleva voto y de quién.
 4. **Dónde deja registro.** Qué hizo, qué decidió sin preguntar y qué dejó fuera.
 
-Las dos primeras están en la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/desarrollo/el-initiative-spec) y las otras dos en [La mesa](la-mesa.md). Si varias personas o varios agentes trabajan en lo mismo, que uno solo escriba los registros compartidos y los demás le propongan los cambios. Así no se pisan.
+Las dos primeras están en la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-especificacion-de-iniciativa/) y las otras dos en [La mesa](la-mesa.md). Si varias personas o varios agentes trabajan en lo mismo, que uno solo escriba los registros compartidos y los demás le propongan los cambios. Así no se pisan.
 
-Para que todo eso llegue a cada conversación y a cada herramienta sirve [Fiel](https://github.com/cuiki/fiel). Cómo se acompañan está en el [Panorama](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/sistema).
+Para que todo eso llegue a cada conversación y a cada herramienta sirve [Fiel](https://github.com/cuiki/fiel). Cómo se acompañan está en el [Panorama](https://cuiki.github.io/de-cabeza-tripa-y-corazon/sistema/).
 
 ## Cómo empezar
 
 1. **Llena [La mesa](la-mesa.md).** Quién vota qué, cuáles son los límites y dónde queda el registro. En un equipo chico sale en una sentada.
-2. **[Llévate el sistema a tus agentes](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/agentes).** Son cuatro skills que traen estas reglas y las plantillas.
+2. **[Llévate el sistema a tus agentes](https://cuiki.github.io/de-cabeza-tripa-y-corazon/para-tus-agentes/).** Son cuatro skills que traen estas reglas y las plantillas.
 3. **Dale una sola tarea para que la haga solo.** Audítala completa las primeras veces. Cuando ya no encuentres nada, pasa a revisar una muestra y dale la siguiente.
 
 ## Qué tan probado está y de dónde sale
 
-La parte más vieja del sistema viene de equipos reales que trabajaron sin agentes. El reparto de esta página es nuevo: todavía no hay un equipo que lo haya corrido completo y no hay resultados que enseñar. Si lo pruebas, [cuéntame](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/acerca) qué te funcionó y qué no.
+La parte más vieja del sistema viene de equipos reales que trabajaron sin agentes. El reparto de esta página es nuevo: todavía no hay un equipo que lo haya corrido completo y no hay resultados que enseñar. Si lo pruebas, [cuéntame](https://cuiki.github.io/de-cabeza-tripa-y-corazon/acerca/) qué te funcionó y qué no.
 
 Esto es lo que otros ya encontraron, y dónde pesa aquí:
 
@@ -147,4 +147,4 @@ Esto es lo que otros ya encontraron, y dónde pesa aquí:
 | La IA amplifica lo que el equipo ya hacía, lo bueno y lo malo. Se entrega más y también se rompe más | [Reporte DORA 2025](https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf), de Google | Reglas 6 y 12 |
 | Compararon 12 pruebas de primer clic de 3,431 personas con las respuestas de un modelo. En 53% de las tareas los clics fueron significativamente distintos | [Kuric, Demcak y Krajcovic, 2026](https://arxiv.org/abs/2605.18302) (preprint) | Regla 9 |
 | Construir se abarató, y llevar algo a producción y sostenerlo todavía cuesta | [Teresa Torres y Petra Wille](https://www.producttalk.org/delivery-isnt-free-all-things-product-podcast-with-teresa-torres-petra-wille), en su podcast | Regla 12 |
-| Quien le delegó todo el código a la IA aprendió menos de lo que estaba usando | [Shen y Tamkin, 2026](https://arxiv.org/abs/2601.20245) (preprint) | [Crecer cuando un agente puede hacer la tarea](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/disciplinas/diseno/escalera-de-carrera-y-rubricas:crecer-cuando-un-agente-puede-hacer-la-tarea) |
+| Quien le delegó todo el código a la IA aprendió menos de lo que estaba usando | [Shen y Tamkin, 2026](https://arxiv.org/abs/2601.20245) (preprint) | [Crecer cuando un agente puede hacer la tarea](https://cuiki.github.io/de-cabeza-tripa-y-corazon/disciplinas/diseno-de-producto/escalera-de-carrera-y-rubricas/#crecer-cuando-un-agente-puede-hacer-la-tarea) |

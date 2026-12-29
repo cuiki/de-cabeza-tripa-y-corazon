@@ -60,11 +60,11 @@ Son números para arrancar. Si en un mes no encuentras nada, abre menos. Si cada
 
 ## Dónde se anota
 
-Una línea por auditoría en la bitácora de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/initiative-spec), o en la hoja de [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/la-mesa) si el trabajo no es de una iniciativa:
+Una línea por auditoría en la bitácora de la [Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/especificacion-de-iniciativa/), o en la hoja de [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/la-mesa/) si el trabajo no es de una iniciativa:
 
 > [Fecha] · [trabajo] · [quién auditó] · [pasa / pasa con ajuste / no pasa] · [qué se encontró] · [regla nueva, si hubo]
 
-En el [Cierre de ciclo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/cierre-de-ciclo) se cuentan y se decide qué muestra le toca a cada tarea el siguiente ciclo.
+En el [Cierre de ciclo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/cierre-de-ciclo/) se cuentan y se decide qué muestra le toca a cada tarea el siguiente ciclo.
 
 ## Anti-patrones a evitar
 

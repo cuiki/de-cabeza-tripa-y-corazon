@@ -1,6 +1,6 @@
 /* ===========================================================================
    app.js — motor del wiki
-   Router por hash · menú · Markdown · buscador · gráficos · tema
+   Direcciones · menú · Markdown · buscador · gráficos · tema
    =========================================================================== */
 (function () {
   "use strict";
@@ -31,8 +31,8 @@
 
   /* ---- Idioma ----
      El inglés está en assets/en.js: los nombres, los textos de la interfaz y la lista de páginas que
-     ya se tradujeron, que van en content/en/. Su dirección lleva en/ (#/en/sistema). Una página que
-     falta se lee en español, con un aviso arriba. ---- */
+     ya se tradujeron, que van en content/en/. Su dirección lleva en/. Una página que falta se lee en
+     español, con un aviso arriba. ---- */
   const X = window.WIKI_EN || { paginas: [], titulos: {}, secciones: {}, textos: {} };
   let EN = false, READ = false;                             // el idioma del sitio, que lo dice la dirección, y el de la página abierta
   const say = (on, es, vals) => { let i = 0; return (on && X.textos[es] || es).replace(/\{\}/g, () => vals[i++]); };
@@ -40,10 +40,7 @@
   const hasEn = (id) => X.paginas.includes(id);
   const nameOf = (n, short) => { const x = EN && X.titulos[n.id]; return x ? [].concat(x)[short ? 1 : 0] || [].concat(x)[0] : short && n.navLabel || n.title; };
   const soloName = (id) => { const m = W.menu.find((x) => x.va === id); return m ? txt(m.title) : nameOf(BY_ID[id], true); };      // lejos de su menú, "Panorama" no dice de qué: va el nombre del menú de arriba
-  const url = (id) => "#/" + (EN ? "en/" : "") + id;
-  const idOf = (hash) => hash.replace(/^#?\/?(en(\/|$))?/, "").replace(/:.*$/, "");
   const fileOf = (id, ext) => "content/" + (EN && hasEn(id) ? "en/" : "") + id + (ext || ".md");
-  const localize = (box) => { if (EN) box.querySelectorAll('a[href^="#/"]').forEach((a) => { const h = a.getAttribute("href"); if (!/^#\/en(\/|$)/.test(h)) a.setAttribute("href", "#/en/" + h.slice(2)); }); };
   /* Lo que está escrito en index.html: se anota una vez, en español, y se vuelve a escribir en el idioma que toque */
   const FIXED = [];
   function shell() {
@@ -54,7 +51,7 @@
     FIXED.forEach((f) => f());
   }
   function setLang(first) {
-    const en = /^#\/?en(\/|:|$)/.test(location.hash);
+    const en = here().en;
     if (en === EN && !first) return;
     EN = en;
     document.documentElement.lang = EN ? "en" : "es";
@@ -74,15 +71,6 @@
     return e;
   };
   const slug = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-  const sectionOf = (hash) => { const i = hash.indexOf(":"); return i < 0 ? "" : hash.slice(i + 1); };      // #/pagina:seccion
-  const routeOf = () => {
-    let h = location.hash.replace(/:.*$/, "").replace(/^#\/?/, "").replace(/\/+$/, "").trim();
-    try { h = decodeURIComponent(h); } catch (e) { /* dirección mal escrita: se busca tal cual */ }
-    h = h.replace(/^en(\/|$)/, "");
-    h = h.replace(/^(cabeza|tripa|corazon)(?=\/|$)/, (old) => ({ cabeza: "evidencia", tripa: "desarrollo", corazon: "disciplinas" })[old]);   // direcciones de antes
-    h = (W.mudanzas || {})[h] || h;
-    return h || HOME;
-  };
   const ancestors = (id) => {
     const chain = [];
     let cur = id;
@@ -92,6 +80,65 @@
     }
     return chain;
   };
+
+  /* ---- Direcciones ----
+     En tu computadora, en el editor y en la vista previa, una página es #/evidencia/analisis y una
+     de sus secciones, #/evidencia/analisis:apofenia. Ya publicada, cada página tiene la suya:
+     /evidencia/analisis/#apofenia y, en inglés, /en/evidence/analysis/. Las arma
+     herramientas/paginas.js, que deja en window.SITIO dónde empieza el sitio; cómo se llama cada
+     una está en assets/rutas.js. Las que llevan #/ siguen llegando. ---- */
+  const SITE = window.SITIO, PATHS = window.RUTAS || {}, FROM = [{}, {}];      // FROM: de una dirección a su página, en español y en inglés
+  if (SITE) for (const id in PATHS) PATHS[id].forEach((p, i) => { FROM[i][p] = id; });
+  function url(id, sec, en = EN) {
+    if (!SITE) return "#/" + (en ? "en/" : "") + id + (sec ? ":" + sec : "");
+    const va = BY_ID[id]?.va;                               // un atajo va directo a su sección
+    if (va) return url(va[0], (SITE.atajos[id] || [])[+en], en);
+    return SITE.base + (en ? "en/" : "") + (id === HOME ? "" : (PATHS[id]?.[+en] || id) + "/") + (sec ? "#" + sec : "");
+  }
+  function read(hash) {                                     // #/en/pagina:seccion
+    const en = /^#?\/?en(?=\/|:|$)/.test(hash), [page, ...sec] = hash.replace(/^#?\/?(en(?=\/|:|$))?\/?/, "").split(":");
+    let id = page.replace(/\/+$/, "").trim();
+    try { id = decodeURIComponent(id); } catch (e) { /* dirección mal escrita: se busca tal cual */ }
+    id = id.replace(/^(cabeza|tripa|corazon)(?=\/|$)/, (old) => ({ cabeza: "evidencia", tripa: "desarrollo", corazon: "disciplinas" })[old]);   // direcciones de antes
+    return { id: (W.mudanzas || {})[id] || id || HOME, en, sec: sec.join(":") };
+  }
+  function goal(a) {                                        // a qué página del sitio lleva un enlace: { id, en, sec }, o nada si sale de él
+    if (!SITE) return a === location ? read(a.hash) : /^#\//.test(a.getAttribute("href")) ? read(a.getAttribute("href")) : null;
+    if (a.origin !== location.origin || !a.pathname.startsWith(SITE.base)) return null;
+    if (/^#\//.test(a.hash)) return read(a.hash);          // una dirección de antes
+    let p = a.pathname.slice(SITE.base.length).replace(/(^|\/)index\.html$/, "").replace(/\/+$/, "");
+    try { p = decodeURIComponent(p); } catch (e) { /* dirección mal escrita: se busca tal cual */ }
+    if (a !== location && /\.\w+$/.test(p)) return null;    // un archivo
+    const en = /^en(\/|$)/.test(p);
+    if (en) p = p.slice(3);
+    return { id: p ? FROM[+en][p] || FROM[+!en][p] || (W.mudanzas || {})[p] || p : HOME, en, sec: a.hash.slice(1) };
+  }
+  const here = () => goal(location) || { id: HOME, en: false, sec: "" }, routeOf = () => here().id;
+  const idOf = (a) => a.dataset.id || (goal(a) || {}).id || "";
+  function localize(box) {                                  // los enlaces de una página se escriben #/pagina, en los dos idiomas
+    if (EN || SITE) box.querySelectorAll('a[href^="#/"]').forEach((a) => {
+      const { id, en, sec } = read(a.getAttribute("href"));
+      if (SITE) a.dataset.id = id;
+      a.setAttribute("href", url(id, sec, en || EN));
+    });
+  }
+  /* Para lo que se copia: los enlaces y los dibujos llevan su dirección completa, y así sirven fuera del wiki */
+  const root = () => SITE ? location.origin + SITE.base : location.href.split("#")[0].replace(/[^/]*$/, "");
+  const full = (id, sec) => (SITE ? location.origin : root()) + url(id, sec);
+  const outside = (md) => md.replace(/\]\(#\/([^):\s]*)(?::([^)\s]*))?\)/g, (_, id, sec) => "](" + full(id, sec) + ")").replace(/\]\(assets\//g, "](" + root() + "assets/");
+  /* Los archivos se piden con el número de la versión publicada: así nadie recibe unos nuevos y otros viejos */
+  const asset = (file) => SITE && /^(assets|content)\//.test(file) ? SITE.base + file + "?v=" + SITE.v : file;
+  const get = (file, how) => fetch(asset(file), how);
+  const dated = (html) => SITE ? html.replace(/(<img [^>]*?src=")(assets\/[^"]+)"/g, (_, a, file) => a + asset(file) + '"') : html;
+  /* El botón de compartir del teléfono no lee la barra de direcciones: lee esto */
+  function paintHead(id) {
+    const put = (sel, attr, v) => document.head.querySelector(sel)?.setAttribute(attr, v);
+    if (!SITE || !BY_ID[id]) return;
+    put('link[rel="canonical"]', "href", full(id));
+    put('meta[property="og:url"]', "content", full(id));
+    put('meta[property="og:title"]', "content", document.title);
+    document.head.querySelectorAll("link[hreflang]").forEach((l) => { l.href = location.origin + url(id, "", l.hreflang === "en"); });
+  }
 
   /* ---- Menú ----
      Se arma una vez. Al navegar solo cambia la página activa y se abre su rama:
@@ -117,7 +164,7 @@
   }
   function markMenu(id) {
     const on = MENU[id] || id, app = $("#app");
-    document.querySelectorAll("#topnav a").forEach((a) => a.dataset.menu === on ? a.setAttribute("aria-current", id === idOf(a.hash) ? "page" : "true") : a.removeAttribute("aria-current"));
+    document.querySelectorAll("#topnav a").forEach((a) => a.dataset.menu === on ? a.setAttribute("aria-current", id === idOf(a) ? "page" : "true") : a.removeAttribute("aria-current"));
     document.querySelectorAll(".nav-group").forEach((g) => g.classList.toggle("on", g.dataset.menu === on));
     const pieza = id.split("/")[0];
     document.documentElement.dataset.pieza = BY_ID[id]?.color || (/^(evidencia|desarrollo|disciplinas)$/.test(pieza) ? pieza : MENU[id] ? "neutra" : "");
@@ -240,7 +287,7 @@
 
   /* ---- Markdown ---- */
   function renderMarkdown(src) {
-    return marked.parse(src, { gfm: true, breaks: false });
+    return dated(marked.parse(src, { gfm: true, breaks: false }));
   }
 
   /* ---- Tipografía: cada elemento recibe su estilo de Tipo (tipo.css) ---- */
@@ -303,7 +350,7 @@
      tarjetas y se filtra por la última columna, que lleva sus valores separados con « · » ---- */
   const logoOf = (name) => {
     const file = W.logos[name.trim()];
-    return el("span", "logo" + (file ? "" : " letra"), file ? '<img src="assets/logos/' + file + '" alt="" loading="lazy" decoding="async" />' : esc(name.trim()[0]));
+    return el("span", "logo" + (file ? "" : " letra"), file ? '<img src="' + asset("assets/logos/" + file) + '" alt="" loading="lazy" decoding="async" />' : esc(name.trim()[0]));
   };
   function placeCards(body) {
     [...body.childNodes].filter((n) => n.nodeType === 8 && n.data.trim() === "herramientas").forEach((mark) => {
@@ -381,7 +428,7 @@
       head.appendChild(btn);
     }
     [...box.children].forEach((c) => {
-      const quote = people && c.more.querySelector(":scope > blockquote"), photo = c.more.querySelector(people ? "img" : 'img[src^="assets/portadas/"]');
+      const quote = people && c.more.querySelector(":scope > blockquote"), photo = c.more.querySelector(people ? "img" : 'img[src*="assets/portadas/"]');
       if (quote) c.btn.before(quote);
       if (!people) {                                                // la portada, el dato en cursivas y el primer párrafo se quedan a la vista
         if (photo) { put(photo, c.firstChild); (photo.closest("p") || photo).remove(); }
@@ -492,15 +539,15 @@
 
     // disciplina: su nombre, sus plantillas y lo que falta por escribir
     const crafts = single ? [...new Set([...tables[0].tBodies[0].rows].map((x) => x.cells[2].textContent.trim()))].map((name) => ({
-      name, ids: [...tables[0].tBodies[0].rows].filter((x) => x.cells[2].textContent.trim() === name).map((x) => idOf(x.querySelector("a").hash)),
+      name, ids: [...tables[0].tBodies[0].rows].filter((x) => x.cells[2].textContent.trim() === name).map((x) => idOf(x.querySelector("a"))),
     })) : [...tables[1].tBodies[0].rows].map(({ cells: [name, all] }) => ({
-      name: name.textContent.split(" (")[0].trim(), ids: [...all.querySelectorAll("a")].map((a) => idOf(a.hash)),
+      name: name.textContent.split(" (")[0].trim(), ids: [...all.querySelectorAll("a")].map(idOf),
       falta: (TODO.exec(all.textContent.trim()) || [])[1],
     }));
     const craftOf = (id) => (crafts.find((c) => c.ids.includes(id)) || { name: "" }).name;
     const PHASES = ["D1", "D2", "D3", "D4", "D5"], names = Object.fromEntries(["D1 · Descubrir", "D2 · Diseñar", "D3 · Desarrollar", "D4 · Desplegar", "D5 · Demostrar"].map((x) => [x.slice(0, 2), txp(x)]));
     const cards = [...tables[0].tBodies[0].rows].map((row, n) => {
-      const [phase, name, what] = single ? [1, 0, 3].map((i) => row.cells[i]) : row.cells, id = idOf(name.querySelector("a").hash), craft = craftOf(id);
+      const [phase, name, what] = single ? [1, 0, 3].map((i) => row.cells[i]) : row.cells, id = idOf(name.querySelector("a")), craft = craftOf(id);
       const text = phase.textContent.trim(), [from, to] = text.match(/D\d/g) || [];
       if (/^D\d · .+$/.test(text)) names[from] = text;
       const phases = ALL.test(text) ? PHASES : !from ? [text] : / (a|to) /.test(text) ? PHASES.slice(PHASES.indexOf(from), PHASES.indexOf(to) + 1) : [from, to].filter(Boolean);
@@ -601,12 +648,13 @@
   const size = window.ResizeObserver && new ResizeObserver((l) => l.forEach((x) => x.target.style.setProperty("--s", x.contentRect.width / 560)));
   async function fillSheet(sheet, id) {
     const page = sheet.firstElementChild;
-    const res = await fetch(fileOf(id)), md = await res.text(), tpl = templateOf(md);
+    const res = await get(fileOf(id)), md = await res.text(), tpl = templateOf(md);
     if (!res.ok) throw res.status;
     const art = !tpl && /\((assets\/graficos\/[^)]+)\)/.exec(md);
     if (art) { page.innerHTML = await getGraphic(art[1]); page.classList.add("con-grafico"); return tpl; }
     page.innerHTML = renderMarkdown(tpl ? tpl.rich ? tpl.text.replace(/^# .+\n+/, "") : tpl.text.replace(/<(?!!--)/g, "&lt;") : md);     // ahí <esto> es un hueco por llenar, no HTML: <title> se comía la hoja
     [...page.children].slice(16).forEach((n) => n.remove());
+    localize(page);
     page.prepend(el("p", "hoja-titulo", esc(nameOf(BY_ID[id]))));
     applyType(page, id);
     postProcess(page);
@@ -649,10 +697,10 @@
 
   /* ---- Gráficos: el SVG se inserta en la página para que siga al tema y a la tipografía ---- */
   const graphics = {};
-  const getGraphic = (src) => graphics[src] ||= fetch(src).then((r) => r.ok ? r.text() : Promise.reject(r.status))
+  const getGraphic = (src) => graphics[src] ||= get(src).then((r) => r.ok ? r.text() : Promise.reject(r.status))
     .catch((e) => { delete graphics[src]; throw e; });
   async function placeGraphics(body) {
-    await Promise.all([...body.querySelectorAll('img[src^="assets/graficos/"]')].map(async (img) => {
+    await Promise.all([...body.querySelectorAll('img[src*="assets/graficos/"]')].map(async (img) => {
       const src = img.getAttribute("src");
       try {
         const both = await Promise.all([getGraphic(src), getGraphic(src.replace(".svg", "-vertical.svg"))]);
@@ -770,7 +818,7 @@
     const reqId = ++currentReq;
     const main = $("#content");
 
-    const sec = sectionOf(location.hash);
+    const { sec } = here();
     if (sec && !pending && !(history.state && history.state.y)) pending = { id, slug: sec };
     if (node && node.va) {                       // el recurso vive en una sección de otra página
       pending = { id: node.va[0], text: EN && hasEn(node.va[0]) && X.secciones[id] || node.va[1] };
@@ -788,6 +836,7 @@
       document.title = (node ? (id === HOME ? "" : nameOf(node) + " · ") : txt("Página no encontrada") + " · ") + txt(W.title);
       if (EN && !READ && node) main.lang = "es"; else main.removeAttribute("lang");
       paintLang(id);
+      paintHead(id);
       main.replaceChildren(...content);
       main.removeAttribute("aria-busy");
       buildToc(body);
@@ -808,11 +857,11 @@
     };
 
     READ = EN && hasEn(id);
-    if (!node) return message(txt("Página no encontrada"), txt("No hay nada en {}. Búscala arriba o empieza por el {}.", "<code>#/" + esc(id) + "</code>", '<a href="' + url("sistema") + '">' + txt("Panorama") + "</a>"));
+    if (!node) return message(txt("Página no encontrada"), txt("No hay nada en {}. Búscala arriba o empieza por el {}.", "<code>" + esc(SITE ? location.pathname : "#/" + id) + "</code>", '<a href="' + url("sistema") + '">' + txt("Panorama") + "</a>"));
 
     let md, status = 0;
     try {
-      const res = await fetch(fileOf(id, node.portada ? ".html" : ".md"), { cache: "no-cache" });
+      const res = await get(fileOf(id, node.portada ? ".html" : ".md"), SITE ? {} : { cache: "no-cache" });
       status = res.status;
       if (res.ok) md = await res.text();
     } catch (e) { /* sin conexión */ }
@@ -825,7 +874,7 @@
     }
 
     if (node.portada) {
-      const land = el("div", "land", md);
+      const land = el("div", "land", dated(md));
       localize(land);
       await placeGraphics(land);
       if (reqId !== currentReq) return;
@@ -1095,9 +1144,8 @@
     if (footWired) return;
     footWired = true;
     $("#sitefoot").addEventListener("click", (e) => {
-      const a = e.target.closest("a[href^='#/']");
-      if (!a) return;
-      const id = idOf(a.hash);
+      const a = e.target.closest("a[href]"), id = a && goal(a)?.id;
+      if (!id) return;
       if (a.dataset.encabezado) pending = { id, text: a.dataset.encabezado };
       if (routeOf() === id) { e.preventDefault(); if (!goToHeading($("#content .md"))) window.scrollTo(0, 0); }
     });
@@ -1115,11 +1163,10 @@
 
   /* Botón de copiar y, en su flecha, las otras salidas de la página */
   function splitButton(node, md, tpl) {
-    const base = location.href.split("#")[0].replace(/[^/]*$/, "");
-    const file = base + fileOf(node.id);
+    const file = root() + fileOf(node.id);
     const ask = encodeURIComponent(txt("Lee {} y ayúdame a usarlo con mi equipo. Empieza por preguntarme lo que necesites saber.", file));
-    const clean = md.replace(/<!--[\s\S]*?-->\n?/g, "").replace(/<div data-contacto><\/div>\n?/g, "").replace(/\]\(#\//g, "](" + base + url("")).replace(/\]\(assets\//g, "](" + base + "assets/");
-    const page = txt("Fuente: {}", base + url(node.id)) + "\n\n" + clean;
+    const clean = outside(md.replace(/<!--[\s\S]*?-->\n?/g, "").replace(/<div data-contacto><\/div>\n?/g, ""));
+    const page = txt("Fuente: {}", full(node.id)) + "\n\n" + clean;
     const label = txt(tpl ? "Copiar plantilla" : "Copiar página");
 
     const box = el("div", "split" + (tpl ? " main-action" : ""));
@@ -1210,8 +1257,7 @@
   }
   async function copyTemplate({ text, rich }) {
     if (!rich || !window.ClipboardItem) return navigator.clipboard.writeText(text);
-    // los enlaces internos se vuelven direcciones completas para que sirvan fuera del wiki
-    text = text.replace(/\]\(#\//g, "](" + location.href.split("#")[0] + url(""));
+    text = outside(text);
     const doc = el("div", null, renderMarkdown(text));
     doc.querySelectorAll("table").forEach((t) => { t.border = "1"; });
     doc.querySelectorAll("li > input[type=checkbox]").forEach((c) => c.replaceWith(c.checked ? "☑" : "☐"));   // muchos editores descartan las casillas
@@ -1276,7 +1322,7 @@
   function loadIndex() {
     return index ||= Promise.all(FLAT.map(async (node) => {
       let md = "";
-      try { const r = EN && !hasEn(node.id) ? null : await fetch(fileOf(node.id)); if (r?.ok) md = await r.text(); } catch (e) { /* sin conexión: queda el título */ }
+      try { const r = EN && !hasEn(node.id) ? null : await get(fileOf(node.id)); if (r?.ok) md = await r.text(); } catch (e) { /* sin conexión: queda el título */ }
       const out = [{ node, n: 0, head: "", body: "" }];
       let fence = false, n = -1;
       md.split("\n").forEach((line) => {
@@ -1516,7 +1562,8 @@
     });
     // cerrar al navegar — solo enlaces reales, no el chevron
     document.addEventListener("click", (e) => {
-      if (e.target.closest("a[href^='#/']")) openNav(false);
+      const a = e.target.closest("a[href]");
+      if (a && goal(a)) openNav(false);
     });
     $(".skip").addEventListener("click", (e) => {
       e.preventDefault();                                  // «#content» no es una ruta del wiki
@@ -1530,8 +1577,8 @@
       markToc();
       paintBar();
       clearTimeout(t);
-      const at = location.hash;
-      t = setTimeout(() => { if (!busy && at === location.hash) history.replaceState({ y: Math.round(scrollY) }, ""); }, 120);
+      const at = location.href;
+      t = setTimeout(() => { if (!busy && at === location.href) history.replaceState({ y: Math.round(scrollY) }, ""); }, 120);
     }, { passive: true });
     window.addEventListener("resize", () => { markOverflow(); markToc(); paintBar(); });
   }
@@ -1564,7 +1611,7 @@
     const b = $("#lang"), label = EN ? "Leer en español" : "Read in English";
     if (!X.paginas.length) return b.remove();
     b.hidden = false;
-    b.href = "#/" + (EN ? "" : "en/") + id;
+    b.href = url(id, "", !EN);
     b.lang = b.hreflang = EN ? "es" : "en";
     b.setAttribute("aria-label", (EN ? "ES: " : "EN: ") + label);
     b.firstElementChild.textContent = EN ? "ES" : "EN";
@@ -1584,7 +1631,14 @@
   /* ---- Arranque ---- */
   function start() {
     history.scrollRestoration = "manual";
-    try { if (/^#?\/?$/.test(location.hash) && localStorage.getItem("idioma") === "en" && X.paginas.length) history.replaceState(null, "", "#/en"); } catch (e) { /* sin almacenamiento */ }
+    const door = SITE ? location.pathname === SITE.base && !location.hash : /^#?\/?$/.test(location.hash);      // llega a la portada, sin pedir idioma
+    try { if (door && localStorage.getItem("idioma") === "en" && X.paginas.length) history.replaceState(null, "", SITE ? url(HOME, "", true) : "#/en"); } catch (e) { /* sin almacenamiento */ }
+    const tidy = () => {                                     // una dirección de antes se cambia por la suya
+      const { id, en, sec } = here(), to = url(id, sec, en);
+      if (SITE && BY_ID[id] && location.pathname + location.hash !== to) history.replaceState(history.state, "", to);
+    };
+    const move = () => { tidy(); setLang(); render(routeOf()); };
+    tidy();
     document.querySelectorAll("[data-swap]").forEach((b) => { b.innerHTML = iconSwap(...b.dataset.swap.split(" ")); });
     wireSearch();
     wireResize();
@@ -1592,14 +1646,25 @@
     wireTheme();
     wireLang();
     setLang(true);
-    window.addEventListener("hashchange", () => { setLang(); render(routeOf()); });
     $("#content").addEventListener("click", (e) => {         // un enlace a otra sección de esta misma página solo baja hasta ahí
-      const a = e.target.closest("a[href^='#/'][href*=':']");
-      if (!a || a.isContentEditable || idOf(a.hash) !== routeOf()) return;
+      const a = e.target.closest("a[href]"), to = a && !a.isContentEditable && goal(a);
+      if (!to || !to.sec || to.id !== routeOf()) return;
       e.preventDefault();
-      pending = { id: routeOf(), slug: sectionOf(a.hash) };
+      pending = { id: to.id, slug: to.sec };
       goToHeading($("#content .md"));
     });
+    if (SITE) {                                              // cada página ya viene armada, y de una a otra solo cambia el contenido
+      addEventListener("popstate", move);
+      document.addEventListener("click", (e) => {
+        const a = e.target.closest("a[href]");
+        if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || /^_blank$/.test(a.target) || !goal(a)) return;
+        if (performance.now() > 18e5) return;                // lleva media hora abierta: se carga completa, por si ya hay otra versión
+        e.preventDefault();
+        if (a.href === location.href) return;
+        history.pushState(null, "", a.href);
+        move();
+      });
+    } else addEventListener("hashchange", move);
     markMenu(routeOf());                                    // la forma de la página, antes de pedir el contenido
     render(routeOf(), true);
     requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add("ready")));   // la carga inicial no se anima

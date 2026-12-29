@@ -6,7 +6,7 @@
 
 El RFC (Request for Comments, o petición de comentarios) es la **propuesta técnica** de la iniciativa. Traduce los requerimientos de producto y de diseño a una solución que se puede construir. Lo escribe EM, va en la sub-página D2 de la [Especificación de Iniciativa](initiative-spec.md) y se aprueba en el arranque. Un agente puede preparar el borrador y también probar si la idea funciona antes de proponerla.
 
-> **Regla:** el RFC no redefine el alcance. Si aparece una capacidad que no está en el [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/#/plantillas/prd), EM informa y PM decide.
+> **Regla:** el RFC no redefine el alcance. Si aparece una capacidad que no está en el [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/prd/), EM informa y PM decide.
 
 | Campo | Valor |
 | --- | --- |
