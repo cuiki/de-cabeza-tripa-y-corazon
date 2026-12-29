@@ -19,13 +19,15 @@ También están en inglés, con sus nombres en inglés. Cómo se instalan esas e
 
 ### En Claude, en la web o en la computadora
 
-1. [Descarga el ZIP](https://github.com/cuiki/de-cabeza-tripa-y-corazon/raw/main/dist/cabeza-tripa-corazon.zip) y no lo descomprimas.
-2. En Claude, abre **Plugins** en el menú de la izquierda. Según tu cuenta, puede estar dentro de **Explore** o llamarse **Customize**.
-3. Pulsa **Add** y escoge **Upload plugin**.
-4. Escoge el archivo que descargaste. Quedan instaladas las cuatro.
+1. En Claude, abre **Plugins** en el menú de la izquierda. Según tu cuenta, puede estar dentro de **Explore** o llamarse **Customize**. En la web puedes entrar directo a [Plugins](https://claude.ai/customize/plugins).
+2. Pulsa **Add** y escoge **Add marketplace**.
+3. Escoge **Add from a repository** y pega `cuiki/de-cabeza-tripa-y-corazon`.
+4. Aparecen dos plugins: `cabeza-tripa-corazon`, en español, y `head-guts-heart`, en inglés. Abre el tuyo y pulsa **Add**. Quedan instaladas las cuatro.
 5. En un chat nuevo escribe `/` y busca `mesa`, o pídeselo con tus palabras.
 
-Si la cuenta es de tu empresa, puede que esa opción la tenga que activar quien la administra.
+Para traer una versión nueva, regresa a **Plugins**, busca `de-cabeza-tripa-y-corazon` entre tus marketplaces y pulsa **Check for updates**.
+
+Si la cuenta es de tu empresa, puede que esa opción la tenga que activar quien la administra. Si no te sale, [descarga el ZIP](https://github.com/cuiki/de-cabeza-tripa-y-corazon/raw/main/dist/cabeza-tripa-corazon.zip), no lo descomprimas y súbelo con **Add** y **Upload plugin**. Esa copia se queda en la versión que subiste: para cambiarla, sube el ZIP otra vez.
 
 ### En Claude Code
 
@@ -34,12 +36,26 @@ Si la cuenta es de tu empresa, puede que esa opción la tenga que activar quien 
 /plugin install cabeza-tripa-corazon@de-cabeza-tripa-y-corazon
 ```
 
+Para traer una versión nueva, pega esto en tu Terminal y vuelve a abrir Claude Code:
+
+```
+claude plugin update cabeza-tripa-corazon@de-cabeza-tripa-y-corazon
+```
+
+También puede hacerlo solo. Escribe `/plugin`, entra a **Marketplaces**, abre `de-cabeza-tripa-y-corazon` y enciende **auto-update**.
+
 ### En Codex, Grok Build (antes Cursor) y otros agentes
 
 Con [skills.sh](https://skills.sh). Te pregunta en qué agentes las quieres:
 
 ```
 npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g --skill mesa cabeza tripa corazon
+```
+
+Para traer una versión nueva:
+
+```
+npx skills@latest update mesa cabeza tripa corazon -g
 ```
 
 ### Sin instalar nada

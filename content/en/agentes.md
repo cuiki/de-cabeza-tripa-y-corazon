@@ -19,13 +19,15 @@ They're also available in Spanish, with their Spanish names. How to install thos
 
 ### In Claude, on the web or on your computer
 
-1. [Download the ZIP](https://github.com/cuiki/de-cabeza-tripa-y-corazon/raw/main/dist/head-guts-heart.zip) and don't unzip it.
-2. In Claude, open **Plugins** in the menu on the left. Depending on your account, it may be inside **Explore** or be called **Customize**.
-3. Press **Add** and choose **Upload plugin**.
-4. Choose the file you downloaded. All four get installed.
+1. In Claude, open **Plugins** in the menu on the left. Depending on your account, it may be inside **Explore** or be called **Customize**. On the web you can go straight to [Plugins](https://claude.ai/customize/plugins).
+2. Press **Add** and choose **Add marketplace**.
+3. Choose **Add from a repository** and paste `cuiki/de-cabeza-tripa-y-corazon`.
+4. Two plugins show up: `head-guts-heart`, in English, and `cabeza-tripa-corazon`, in Spanish. Open yours and press **Add**. All four get installed.
 5. In a new chat, type `/` and look for `the-table`, or ask for it in your own words.
 
-If the account belongs to your company, whoever manages it may have to turn that option on.
+To get a new version, go back to **Plugins**, find `de-cabeza-tripa-y-corazon` among your marketplaces and press **Check for updates**.
+
+If the account belongs to your company, whoever manages it may have to turn that option on. If you don't see it, [download the ZIP](https://github.com/cuiki/de-cabeza-tripa-y-corazon/raw/main/dist/head-guts-heart.zip), don't unzip it, and upload it with **Add** and **Upload plugin**. That copy stays on the version you uploaded: to change it, upload the ZIP again.
 
 ### In Claude Code
 
@@ -34,12 +36,26 @@ If the account belongs to your company, whoever manages it may have to turn that
 /plugin install head-guts-heart@de-cabeza-tripa-y-corazon
 ```
 
+To get a new version, paste this into your Terminal and open Claude Code again:
+
+```
+claude plugin update head-guts-heart@de-cabeza-tripa-y-corazon
+```
+
+It can also do it on its own. Type `/plugin`, go to **Marketplaces**, open `de-cabeza-tripa-y-corazon` and turn on **auto-update**.
+
 ### In Codex, Grok Build (formerly Cursor) and other agents
 
 With [skills.sh](https://skills.sh). It asks which agents you want them in:
 
 ```
 npx skills@latest add cuiki/de-cabeza-tripa-y-corazon -g --skill the-table head guts heart
+```
+
+To get a new version:
+
+```
+npx skills@latest update the-table head guts heart -g
 ```
 
 ### Without installing anything

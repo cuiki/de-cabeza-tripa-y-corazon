@@ -8,7 +8,7 @@ Un sistema para que personas y agentes construyan producto en la misma mesa: qu�
 
 Son cuatro skills con las mismas reglas y plantillas del wiki: `mesa`, `cabeza`, `tripa` y `corazon`. Qué hace cada una está en [Para tus agentes](https://cuiki.github.io/de-cabeza-tripa-y-corazon/para-tus-agentes/).
 
-- **Claude (web y escritorio):** descarga [cabeza-tripa-corazon.zip](https://github.com/cuiki/de-cabeza-tripa-y-corazon/raw/main/dist/cabeza-tripa-corazon.zip) y súbelo en Plugins › Add › Upload plugin.
+- **Claude (web y escritorio):** en Plugins › Add › Add marketplace › Add from a repository, pega `cuiki/de-cabeza-tripa-y-corazon` y agrega `cabeza-tripa-corazon`.
 - **Claude Code:**
 
   ```
