@@ -39,6 +39,8 @@
   const txt = (es, ...vals) => say(EN, es, vals), txp = (es, ...vals) => say(READ, es, vals);   // txt: la interfaz. txp: lo que va dentro de la página
   const hasEn = (id) => X.paginas.includes(id);
   const nameOf = (n, short) => { const x = EN && X.titulos[n.id]; return x ? [].concat(x)[short ? 1 : 0] || [].concat(x)[0] : short && n.navLabel || n.title; };
+  /* En la pestaña, en Google y al compartir: si otra página se llama igual, dice de qué parte es. Son las mismas cuentas que en herramientas/paginas.js */
+  const tabName = (n) => nameOf(n) + (PARENT[n.id] && Object.values(BY_ID).some((o) => o !== n && !o.va && nameOf(o) === nameOf(n)) ? " · " + nameOf(BY_ID[PARENT[n.id]], true) : "");
   const soloName = (id) => { const m = W.menu.find((x) => x.va === id); return m ? txt(m.title) : nameOf(BY_ID[id], true); };      // lejos de su menú, "Panorama" no dice de qué: va el nombre del menú de arriba
   const fileOf = (id, ext) => "content/" + (EN && hasEn(id) ? "en/" : "") + id + (ext || ".md");
   /* Lo que está escrito en index.html: se anota una vez, en español, y se vuelve a escribir en el idioma que toque */
@@ -833,7 +835,7 @@
       markMenu(node ? id : HOME === id ? id : "");
       $("#crumbbar .split")?.remove();
       buildCrumbs(id);
-      document.title = (node ? (id === HOME ? "" : nameOf(node) + " · ") : txt("Página no encontrada") + " · ") + txt(W.title);
+      document.title = (node ? (id === HOME ? "" : tabName(node) + " · ") : txt("Página no encontrada") + " · ") + txt(W.title);
       if (EN && !READ && node) main.lang = "es"; else main.removeAttribute("lang");
       paintLang(id);
       paintHead(id);

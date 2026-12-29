@@ -10,6 +10,7 @@ const SALE = path.resolve(process.argv[2] || "_site"), SITIO = (process.argv[3] 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const di = (es, en) => en && X.textos[es] || es;
 const nombre = (id, en, corto) => { const n = N[id], x = en && X.titulos[id]; return x ? [].concat(x)[corto ? 1 : 0] || [].concat(x)[0] : corto && n.navLabel || n.title; };
+const nombreCompleto = (id, en) => nombre(id, en) + (PADRE[id] && Object.keys(N).some((x) => x !== id && nombre(x, en) === nombre(id, en)) ? " · " + nombre(PADRE[id], en, true) : "");      // si otra página se llama igual, dice de qué parte es. Son las mismas cuentas que tabName(), en assets/app.js
 const llano = (html) => html.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 const url = (id, sec, en) => BASE + ruta(id, sec, en);
 const enlaza = (html, en) => html.replace(/href="#\/(en(?=[/:"])\/?)?([^":]*)(?::([^"]*))?"/g, (_, e, id, sec) => 'href="' + url(id || W.home, sec, en || !!e) + '"');
@@ -58,7 +59,7 @@ const numera = (html, n) => html.replace(/(href|src)="(assets\/[^"?]+)"/g, (_, a
 const cambia = (t, a, b) => { if (!t.includes(a)) throw new Error("index.html cambió y no encuentro: " + a); return t.replace(a, () => b); };
 function pagina(id, en) {
   const falta = id === null, hay = !falta && (lee(id, en) || en && lee(id)), suya = !falta && (!en || !!lee(id, true) || !lee(id));      // suya: está en ese idioma
-  const sitio = di(W.title, en), titulo = falta ? di("Página no encontrada", en) + " · " + sitio : (id === W.home ? "" : nombre(id, en) + " · ") + sitio;
+  const sitio = di(W.title, en), titulo = falta ? di("Página no encontrada", en) + " · " + sitio : (id === W.home ? "" : nombreCompleto(id, en) + " · ") + sitio;
   const dice = falta || !hay ? "" : N[id].portada ? di(DICE, en) : FRASES[id]?.[+(en && suya)] || frase(hay.texto), aqui = falta ? "" : new URL(url(id, "", en && suya), SITIO).href;
   const dibujo = SITIO + "assets/compartir/" + (falta ? "inicio" : parte(id)) + (en ? "-en" : "") + ".png";
   const cabeza = [
