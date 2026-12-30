@@ -4,6 +4,8 @@
 module.exports = {
   "sistema": ["Un sistema para construir producto con visión y con evidencia, para una persona sola o para un equipo completo, con agentes en la misma mesa.",
     "A system for building product with vision and with evidence, for one person or a full team, with agents at the same table."],
+  "lo-que-no-cambia": ["Qué conservar del sistema si tu equipo trabaja con Shape Up, con Scrum o a su propio ritmo, y por dónde empezar si todavía no decides tú.",
+    "What to keep from the system if your team works with Shape Up, Scrum or its own rhythm, and where to start if you don't get to decide yet."],
   "evidencia/tipos-de-research": ["Qué tipos de investigación con usuarios hay, qué contesta cada uno y cómo elegir el correcto con unas cuantas preguntas en orden.",
     "The types of user research, what each one answers, and how to choose the right one with a few questions in order."],
   "evidencia/anatomia-del-plan-de-investigacion": ["Las preguntas que un plan de investigación tiene que contestar, cómo se escriben sus hipótesis y qué partes lleva.",
@@ -30,6 +32,8 @@ module.exports = {
     "The Development Framework is the table where every discipline sits down to build product, sprint after sprint."],
   "desarrollo/la-jerarquia-de-metricas": ["Cómo se conectan la Métrica Norte, el resultado del trimestre y las oportunidades. Quién define cada nivel y cada cuándo se revisa.",
     "How the North Star Metric, the outcome for the quarter and the opportunities connect. Who defines each level and how often it gets reviewed."],
+  "desarrollo/iniciativas": ["Los cuatro tipos de iniciativa: qué pregunta contesta cada uno, qué trabajo lleva, sus subtipos y cómo reacomodar con ellos lo que ya tienes.",
+    "The four types of initiative: the question each one answers, the work it takes, its subtypes and how to rearrange what you already have with them."],
   "desarrollo/la-cadencia-sprint-cooldown": ["Cómo se reparte un trimestre: tres ciclos mensuales, cada uno con tres semanas de Sprint y una semana de cierre. Qué pasa en cada parte.",
     "How a quarter gets split: three monthly cycles, each with three weeks of Sprint and a cooldown week. What happens in each part."],
   "desarrollo/el-ciclo-de-las-5ds": ["Los cinco hitos por los que pasa una iniciativa: Descubrir, Diseñar, Desarrollar, Desplegar y Demostrar. Qué se hace y qué se entrega en cada uno.",

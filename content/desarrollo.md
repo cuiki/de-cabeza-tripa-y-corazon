@@ -22,10 +22,11 @@ De la visión de la compañía a lo que llega a manos del usuario, y de regreso.
 
 ## Contenido
 
-El Marco de Desarrollo tiene catorce secciones, cada una en su página:
+El Marco de Desarrollo tiene quince secciones, cada una en su página:
 
 - [La mentalidad: dos carriles a la vez](#/desarrollo/el-mindset-dual-track-agile)
 - [La jerarquía de métricas](#/desarrollo/la-jerarquia-de-metricas)
+- [Iniciativas](#/desarrollo/iniciativas)
 - [La cadencia: Sprint y semana de cierre](#/desarrollo/la-cadencia-sprint-cooldown)
 - [El Ciclo de las 5Ds](#/desarrollo/el-ciclo-de-las-5ds)
 - [La bifurcación: exploración y construcción](#/desarrollo/la-bifurcacion-discovery-vs-delivery)

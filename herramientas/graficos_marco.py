@@ -396,10 +396,10 @@ def g21():
         for c in C: g.d(f"M{x + 18} {yy - 12}h14v14h-14Z", AMC, stroke=T, stroke_width=2.2); yy = g.t(x + 44, yy, c, w=w - 60) + 26
     g = L(840); lista(g, 6, 0, 316, 230); g.linea([(332, 70), (396, 70)]); g.t(360, 60, "sí", "fuerte", a="middle"); g.linea([(332, 196), (396, 196)]); g.t(360, 186, "no", "fuerte", "r", "middle")
     for i, (a, b) in enumerate(P_): x = 406 + i % 2 * 222; y = i // 2 * 72; g.nodo(x, y, 206, 56, "o" if i < 3 else "q", f"{i + 1}. {a}", b)
-    caja(g, 406, 152, 428, 78, AZC, None, ("Entra al siguiente Mapeo de Oportunidades", "fuerte"), "Aunque un cliente presione, o alguien lo quiera para una fecha."); g.guarda("es-urgencia", "¿Es urgencia?", "sirena")
+    caja(g, 406, 152, 428, 78, AZC, None, ("Quien tiene el voto decide si entra", "fuerte"), "Aunque un cliente presione, o alguien lo quiera para una fecha."); g.guarda("es-urgencia", "¿Es urgencia?", "sirena")
     g = L(350); lista(g, 6, 0, 340, 212); g.linea([(100, 222), (100, 250)]); g.t(112, 242, "sí", "fuerte"); g.linea([(272, 222), (272, 250)]); g.t(284, 242, "no", "fuerte", "r")
     for i, (a, b) in enumerate(P_): y = 256 + i * 74; g.nodo(6, y, 190, 56, "o" if i < 3 else "q", f"{i + 1}. {a}", b); (g.linea([(101, y + 63), (101, y + 71)]) if i < 3 else None)
-    caja(g, 212, 256, 134, 278, AZC, None, ("Entra al siguiente Mapeo de Oportunidades", "fuerte"), "Aunque un cliente presione, o alguien lo quiera para una fecha."); g.guarda("es-urgencia-vertical", "¿Es urgencia?", "sirena")
+    caja(g, 212, 256, 134, 278, AZC, None, ("Quien tiene el voto decide si entra", "fuerte"), "Aunque un cliente presione, o alguien lo quiera para una fecha."); g.guarda("es-urgencia-vertical", "¿Es urgencia?", "sirena")
 
 # ------------------------------------------------------------ G22 · Lo que se cierra en la semana de cierre
 def g22():
@@ -547,6 +547,41 @@ def ciclo_ds():
         if i < 4: g.linea([(194, y + 95), (194, y + 106)])
     g.linea([(34, 492), (16, 492), (16, 44), (34, 44)], dash=True); g.o.append('<g transform="translate(7 268) rotate(-90)">'); g.t(0, 0, "y se vuelve a revisar", "fuerte", "r", "middle"); g.o.append("</g>"); g.guarda("ciclo-del-sistema-vertical", "Revisar\ny corregir")
 
+# ------------------------------------------------------------ La vida de una decisión: lo que no cambia
+def vida():
+    N = [("Prepárala", "El contexto y la evidencia, con qué tan firme es.", "carpeta", AZC), ("Ponle meta", "Qué la daría por buena y qué te haría parar.", "diana", B), ("Vótala", "Una persona, con su nombre y tres renglones.", "comanda", AM),
+         ("Recuérdala", "Qué se decidió, por qué y qué se descartó.", "libreta", B), ("Compruébala", "Lo que pasó, junto a lo que esperabas.", "balanza", ROC)]
+    vuelta, ritmo = "lo que pasó prepara la siguiente", "Cada equipo escoge el ritmo, los nombres y las herramientas."
+    g = L(840); w, h = 154, 164
+    for i, (a, b, d, c) in enumerate(N):
+        x = 4 + i * 169.5; g.tabla(x, 0, w, h, c, 6, 2.6); dib(g, d, x + w / 2, 12, 44); g.letra(x + w / 2, 86, a, 17); g.t(x + w / 2, 109, b, a="middle", w=w - 16)
+        if i < 4: g.linea([(x + w + 2, h / 2), (x + 165, h / 2)])
+    x0, x4 = 4 + w / 2, 4 + 4 * 169.5 + w / 2
+    g.linea([(x4, h + 12), (x4, h + 40), (x0, h + 40), (x0, h + 14)], dash=True); g.sobre(420, h + 40, vuelta); g.t(420, h + 82, ritmo, "fuerte", a="middle"); g.guarda("vida-de-una-decision", "Cómo vive una decisión", px=42)
+    g = L(350)
+    for i, (a, b, d, c) in enumerate(N):
+        y = i * 104; g.tabla(42, y, 304, 82, c, 5, 2.5); dib(g, d, 84, y + 20, 40); g.t(122, y + 30, a, "heading-xs"); g.t(122, y + 52, b, w=214)
+        if i < 4: g.linea([(194, y + 88), (194, y + 99)])
+    g.linea([(34, 457), (16, 457), (16, 41), (34, 41)], dash=True); g.o.append('<g transform="translate(7 249) rotate(-90)">'); g.t(0, 0, vuelta, "fuerte", "r", "middle"); g.o.append("</g>")
+    g.t(194, 526, "\n".join(partir(ritmo, 300, "fuerte")), "fuerte", a="middle"); g.guarda("vida-de-una-decision-vertical", "Cómo vive\nuna decisión")
+
+# ------------------------------------------------------------ Los cuatro tipos de iniciativa y la pregunta que contesta cada uno
+def iniciativas():
+    N = [("Producto", "¿Qué problema de quién resolvemos, y qué resultado se mueve?", "ventana", AM), ("Infraestructura", "¿Qué nos va a costar menos hacer?", "herramientas", AZC),
+         ("Deuda y mantenimiento", "¿Qué deja de fallar o de costar?", "llave", ROC), ("Apoyo a otras áreas", "¿A quién le sirve y para qué?", "burbuja", B)]
+    pie = "Todo lo que hace el equipo pertenece a una."
+    g = L(840); w, h, s = 199, 204, 13.3
+    for i, (a, b, d, c) in enumerate(N):
+        x = 4 + i * (w + s); g.tabla(x, 0, w, h, c, 6, 2.6); dib(g, d, x + w / 2, 14, 58); ls = partir(a, w - 20, "heading-xs"); y = 104 if len(ls) > 1 else 115
+        for l in ls: g.letra(x + w / 2, y, l, 16.6); y += 21
+        g.t(x + w / 2, 152, b, a="middle", w=w - 24)
+    g.t(420, h + 38, pie, "fuerte", a="middle"); g.guarda("tipos-de-iniciativa", "¿De qué tipo es?", px=42)
+    g = L(350); y = 0
+    for a, b, d, c in N:
+        ls = partir(a, 236, "heading-xs"); m = len(partir(b, 236)); h = 30 + len(ls) * 22 + m * 18; k = max(h, 84); g.tabla(4, y, 342, k, c, 5, 2.5); dib(g, d, 50, y + k / 2 - 26, 52)
+        yy = y + (k - h) / 2 + 30; g.t(98, yy, "\n".join(ls), "heading-xs"); g.t(98, yy + len(ls) * 22 - 1, b, w=236); y += k + 14
+    g.t(175, y + 20, pie, "fuerte", a="middle"); g.guarda("tipos-de-iniciativa-vertical", "¿De qué\ntipo es?")
+
 # ------------------------------------------------------------ El cierre de la portada: las tres piezas y la comanda que da la vuelta.
 # Va sin marco ni versión vertical. Las piezas (pz) y las flechas (fl) entran con rotulo.css; la comanda (viaja) la mueve el scroll, con app.js
 def cierre():
@@ -571,4 +606,4 @@ def cierre():
     g.o.append('<g class="viaja" style="offset-path:path(\'M470 110H556V384L470 487H362L278 487H170L84 384V110H170\');offset-rotate:0deg">'); g.p.pieza("M-18 -23H18V21L12 16L6 21L0 16L-6 21L-12 16L-18 21Z", "papel", luz=0, sombra=0); g.renglones(-10, -12, 20, 3, 8.5, RO, 2.8); g.o.append("</g>")
     with open(os.path.join(RAIZ, SALE["carpeta"], "cierra-la-pinza.svg"), "w", encoding="utf8") as f: f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 0 656 606">\n' + "\n".join(g.o) + "\n</svg>\n")
 
-TODOS = (g1, g2, g3, g4, g5, g6, g7, g8, g9, g10, g11, g12, g13, g14, g15, g16, g17, g18, g19, g20, g21, g22, g23, g24, g25, g26, mesa, partes, tres_rutas, regla, ciclo_ds, cierre)
+TODOS = (g1, g2, g3, g4, g5, g6, g7, g8, g9, g10, g11, g12, g13, g14, g15, g16, g17, g18, g19, g20, g21, g22, g23, g24, g25, g26, mesa, partes, tres_rutas, regla, ciclo_ds, cierre, vida, iniciativas)

@@ -58,21 +58,23 @@ Comportamiento del sistema que difiere de lo que el PRD o el RFC especificaron c
 
 - **Quién lo reporta:** Cualquier persona del equipo o usuario
 - **Quién lo valida:** EM confirma si es un error real o comportamiento esperado
-- **Cómo entra al proceso:** Directo a los pendientes técnicos (*backlog*) de Ingeniería. No pasa por el Mapeo de Oportunidades.
+- **Cómo entra al proceso:** Directo a los pendientes técnicos (*backlog*) de Ingeniería, dentro de la iniciativa en curso o de la de Deuda y mantenimiento. No espera al Mapeo de Oportunidades.
 
 *Ejemplo: "Al generar el reporte de cobro de cuotas, los totales no coinciden con la suma de los adeudos individuales." El RFC especificó que los totales deben ser la suma exacta de los registros. Esto es un error.*
 
 *Contraejemplo: "El botón de exportar debería estar más visible." El diseño aprobado no especificó la posición del botón como criterio de aceptación. Esto es una solicitud.*
 
-## Nueva Iniciativa
+## Iniciativa
 
-Una oportunidad de mejora o funcionalidad nueva que requiere PRD y pasa por el proceso completo de las 5Ds. Debe tener evidencia que la respalde y conectarse con el resultado del trimestre.
+Trabajo al que alguien con voto le dijo que sí, y del que después van a querer saber si valió la pena. Todo lo que hace el equipo pertenece a una. Hay cuatro tipos: Producto, Infraestructura, Deuda y mantenimiento, y Apoyo a otras áreas.
 
-- **Quién la propone:** Cualquier persona del equipo
-- **Quién la aprueba:** PM en el Mapeo de Oportunidades
-- **Cómo entra al proceso:** Por el Mapeo de Oportunidades. Sin evidencia ni conexión al resultado del trimestre, es una solicitud.
+- **Quién la propone:** Cualquier persona del equipo, o un agente
+- **Quién la aprueba:** Quien vota el resultado, la prioridad y el alcance en [La mesa](#/plantillas/la-mesa). Casi siempre es PM
+- **Cómo entra al proceso:** Cuando esa persona dice que sí, en el Mapeo de Oportunidades o a medio camino
 
-*Ejemplo: "Customer Success ha recibido cinco solicitudes distintas de administradores que quieren exportar el reporte de cobro de cuotas a PDF para presentarlo a su mesa directiva. Tenemos los tickets que lo respaldan." Hay evidencia, hay un JTBD claro. Esto es una iniciativa.*
+Qué es cada tipo, sus subtipos y qué trae ese sí está en [Iniciativas](#/desarrollo/iniciativas).
+
+*Ejemplo: "Customer Success ha recibido cinco solicitudes distintas de administradores que quieren exportar el reporte de cobro de cuotas a PDF para presentarlo a su mesa directiva. Tenemos los tickets que lo respaldan." Hay evidencia, hay un JTBD claro. Esto puede ser una iniciativa de Producto. Sin evidencia ni conexión con el resultado del trimestre, sería una solicitud.*
 
 ## Solicitud
 
@@ -80,7 +82,7 @@ Una solicitud de usuario o de cualquier área que todavía no tiene evidencia su
 
 - **Quién la recibe:** Cualquier área o canal público de comentarios (ej. un portal donde los usuarios ven el plan del producto)
 - **Dónde va:** A los pendientes de exploración, disponible para el siguiente Mapeo de Oportunidades
-- **Cómo entra al proceso:** Solo entra al plan si en el Mapeo de Oportunidades se decide priorizarla con base en evidencia acumulada
+- **Cómo entra al proceso:** Solo entra al plan si quien vota la prioridad decide atenderla con base en evidencia acumulada, casi siempre en el Mapeo de Oportunidades
 
 *Ejemplo: "Un administrador pidió que el menú lateral tenga un color diferente." No hay evidencia de que esto afecte a más usuarios ni mueva la Métrica Norte. Va a los pendientes de exploración.*
 
@@ -98,7 +100,7 @@ Una IA que recibe un objetivo, hace varios pasos por su cuenta y entrega un resu
 
 ## Ruta
 
-El camino que toma una iniciativa según lo que sabemos y lo que cuesta equivocarse. Son cuatro: Directo y D2 ligero (carril de construcción), Lanzar para aprender y Exploración completa (carril de exploración). Están en [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
+El camino que toma un trabajo según lo que sabemos y lo que cuesta equivocarse. Una iniciativa puede tener partes que van por rutas distintas. Son cuatro: Directo y D2 ligero (carril de construcción), Lanzar para aprender y Exploración completa (carril de exploración). Están en [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
 
 ## Cambio de rumbo
 

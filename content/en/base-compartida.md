@@ -4,6 +4,8 @@ It's what all three parts of the system use, and it doesn't belong to a single o
 
 In the taco, it's the tortilla. Nobody mentions it when they order, and without it there's no taco.
 
+It works with any rhythm. What else you keep when a team adjusts the system is in [What doesn't change](#/lo-que-no-cambia).
+
 ## What's here
 
 | | What it solves | Who looks after it |

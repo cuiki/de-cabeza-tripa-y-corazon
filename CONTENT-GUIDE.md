@@ -119,6 +119,8 @@ Esa misma zona se ve dentro de una hoja blanca. Lo que explica la plantilla (par
 
 Lo que se llena va entre corchetes: `[Nombre · rol]`. Las instrucciones para quien llena van en cursiva o entre corchetes, cortas.
 
+Un mensaje para que alguien lo mande va entre `<!-- mensaje -->` y `<!-- /mensaje -->`. Sale en su hoja, con el botón "Copiar mensaje", y se copia como texto. Va uno por página. Lo que cada quien llena va entre corchetes, y la dirección del sitio va escrita completa.
+
 ## Tarjetas de herramientas
 
 Una tabla de tres columnas con la marca `<!-- herramientas -->` arriba se ve como tarjetas que se filtran por la última columna:

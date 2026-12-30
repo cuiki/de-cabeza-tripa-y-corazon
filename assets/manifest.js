@@ -50,6 +50,7 @@ window.WIKI = {
   tree: [
     { id: "inicio", title: "Inicio", section: "home", portada: true },
     { id: "sistema", title: "Panorama del sistema", navLabel: "Panorama", section: "home", menu: "sistema" },
+    { id: "lo-que-no-cambia", title: "Lo que no cambia", section: "home", menu: "sistema", estado: "nuevo" },
     {
       id: "evidencia",
       title: "Motor de Evidencia",
@@ -84,6 +85,7 @@ window.WIKI = {
       children: [
         { id: "desarrollo/el-mindset-dual-track-agile",                 title: "La mentalidad: dos carriles a la vez",                     section: "desarrollo" },
         { id: "desarrollo/la-jerarquia-de-metricas", estado: "probado",                    title: "La jerarquía de métricas", section: "desarrollo" },
+        { id: "desarrollo/iniciativas", estado: "nuevo",                    title: "Iniciativas", section: "desarrollo" },
         { id: "desarrollo/la-cadencia-sprint-cooldown",                 title: "La cadencia: Sprint y semana de cierre",                  section: "desarrollo" },
         { id: "desarrollo/el-ciclo-de-las-5ds",                         title: "El Ciclo de las 5Ds",                            section: "desarrollo" },
         { id: "desarrollo/la-bifurcacion-discovery-vs-delivery",        title: "La bifurcación: exploración y construcción",         section: "desarrollo" },

@@ -15,4 +15,6 @@ Una iniciativa **no siempre** pasa de exploración a construcción en ciclos seg
 
 Antes hacía falta gente suficiente para tener los dos carriles andando. Con agentes los puede sostener una persona sola: mientras uno ordena las entrevistas de la semana, otro construye lo que ya se decidió.
 
+Si no te alcanza la atención para los dos, llévalos por turnos: una semana averiguas y la siguiente construyes. Lo que [no cambia](#/lo-que-no-cambia) es que los dos existan.
+
 También es más fácil que los carriles se desconecten, porque un agente construye igual de contento algo que nadie ha validado. Por eso el paso de exploración a construcción lleva el voto de una persona, y lo que se aprende al construir regresa como evidencia. El reparto completo está en [Personas y agentes](#/personas-y-agentes).

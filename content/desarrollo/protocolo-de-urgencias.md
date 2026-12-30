@@ -2,11 +2,11 @@
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
-Toda iniciativa entra por el Mapeo de Oportunidades. Las urgencias son la excepción y se atienden de inmediato. Los ajustes chicos que caben en la [ruta Directo](#/desarrollo/la-bifurcacion-discovery-vs-delivery) tampoco pasan por ahí, porque no llegan a ser una iniciativa.
+Una [iniciativa](#/desarrollo/iniciativas) entra cuando alguien con voto dice que sí, en el Mapeo de Oportunidades o a medio camino. Las urgencias son la excepción y se atienden de inmediato. Los ajustes chicos que caben en la [ruta Directo](#/desarrollo/la-bifurcacion-discovery-vs-delivery) tampoco esperan, porque son parte de una iniciativa que ya está aprobada.
 
 ## ¿Qué califica como urgencia?
 
-![Una lista de cuatro criterios. Si cumple al menos uno, es urgencia: EM evalúa, PM autoriza, EM ejecuta y se hace un Post Mortem de 30 minutos. Si no cumple ninguno, entra al siguiente Mapeo de Oportunidades.](assets/graficos/es-urgencia.svg)
+![Una lista de cuatro criterios. Si cumple al menos uno, es urgencia: EM evalúa, PM autoriza, EM ejecuta y se hace un Post Mortem de 30 minutos. Si no cumple ninguno, quien tiene el voto decide si entra.](assets/graficos/es-urgencia.svg)
 
 Es urgencia si cumple al menos uno de estos criterios:
 
@@ -38,4 +38,4 @@ Un agente que vigila el sistema suele enterarse antes que nadie. Puede hacer tre
 
 Declarar la urgencia, tocar datos y avisarle a los usuarios le toca a una persona.
 
-> **Regla:** si el problema no pone en riesgo la operación, los datos o la seguridad, entra al proceso normal en el siguiente Mapeo de Oportunidades.
+> **Regla:** si el problema no pone en riesgo la operación, los datos o la seguridad, sigue el proceso normal: quien tiene el voto decide si entra ahora o en el siguiente Mapeo de Oportunidades.

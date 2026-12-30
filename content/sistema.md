@@ -28,7 +28,7 @@ Producir ya es rápido y barato: en una tarde tienes varios prototipos. Lo que e
 
 Además, buena parte de ese trabajo ya no lo haces tú. Un agente puede estar ordenando entrevistas mientras otro escribe código y un tercero prepara el lanzamiento. Trabajan bien con lo que les das, y si les das una mala decisión, también la ejecutan bien.
 
-El sistema sirve para las dos cosas: decidir con juicio, y que personas y agentes trabajen con las mismas reglas. Puede que en algunas cosas vayas más rápido, y la meta es decidir mejor.
+El sistema sirve para las dos cosas: decidir con juicio, y que personas y agentes trabajen con las mismas reglas. Va con el ritmo que ya tenga tu equipo: en [Lo que no cambia](#/lo-que-no-cambia) está qué conservar y qué ajustar. Puede que en algunas cosas vayas más rápido, y la meta es decidir mejor.
 
 ## Por qué se llama así
 
@@ -162,7 +162,7 @@ Con varias células aparecen dos capas de coordinación:
 
 ## Con qué cierra la pinza: Fiel y Ephemeris
 
-Un sistema escrito dice cómo decidir. Hay dos cosas que no puede hacer solo: acordarse de lo que ya se decidió y ver qué pasó en realidad. Para eso estoy construyendo otras dos piezas.
+Recordar lo que se decidió y compararlo con lo que pasó son parte del sistema. Lo pueden hacer a mano o con lo que ya usan. También estoy construyendo dos piezas para eso.
 
 - **[Fiel](https://github.com/cuiki/fiel) es la memoria.** Guarda cada decisión con quién la tomó, en qué se apoya y hasta cuándo vale, para que la lea cualquier persona o agente que llegue al proyecto. Ya se puede usar.
 - **Ephemeris es el espejo.** Pone lo planeado junto a lo que pasó. Con el registro de Fiel a la mano se ve qué se movió porque alguien lo decidió, que es un **cambio de rumbo**, y qué se movió sin que nadie lo decidiera, que es **deriva**. Está en construcción.
@@ -179,7 +179,7 @@ Las tres se pasan lo mismo de mano en mano: el plan, la decisión y la deriva.
 
 Un plan que cambió porque llegó evidencia nueva cambió bien. Ese es un cambio de rumbo, y trae su voto. La deriva también es información: te dice qué se movió sin que nadie lo decidiera, y nadie sale calificado por ella. Las dos regresan como evidencia al siguiente Mapeo de Oportunidades y el ciclo vuelve a empezar.
 
-El sistema se puede usar sin las otras dos. Mientras Ephemeris está listo, la plantilla de [Cierre de ciclo](#/plantillas/cierre-de-ciclo) hace esa comparación a mano.
+El sistema se puede usar sin las otras dos. Para recordar basta una lista con fecha: qué se decidió, quién, en qué se apoyó y qué se descartó. Para comparar está la plantilla de [Cierre de ciclo](#/plantillas/cierre-de-ciclo).
 
 ## La barra: plantillas, guías y especialidad
 
@@ -205,11 +205,13 @@ Ya leíste esta página. Si trabajas con agentes, lee primero [Personas y agente
 
 Si es la primera vez, empieza con un proyecto y un equipo con quien trabajes de cerca y que puedas gestionar. Llevarlo de golpe a un equipo grande pide mucha más capacidad de decisión y de organización. Empieza chico y ve escalando.
 
+Si en tu equipo decide otra persona, empieza por [lo que puedes hacer sin pedir permiso](#/lo-que-no-cambia:si-todavia-no-decides-tu).
+
 Ve por capas, en este orden:
 
 1. **Pónganse de acuerdo en el método científico.** Antes de cualquier proceso, el equipo acepta que se decide con evidencia e hipótesis. Sin ese acuerdo, lo demás es burocracia.
 2. **Digan quién vota qué.** Llenen [La mesa](#/plantillas/la-mesa). En un equipo chico sale en una sentada, y sin ella los agentes van a adivinar.
-3. **Echa a andar el [Marco de Desarrollo](#/desarrollo).** Las 5Ds, la jerarquía NSM → Resultado → Oportunidad y la cadencia. De ahí se cuelga todo lo demás.
+3. **Echa a andar el [Marco de Desarrollo](#/desarrollo).** Las 5Ds, la jerarquía NSM → Resultado → Oportunidad y la cadencia, o [el ritmo que ya tengan](#/lo-que-no-cambia). De ahí se cuelga todo lo demás.
 4. **Formaliza el [Motor de Evidencia](#/evidencia).** Empieza ligero, con investigación evaluativa, y guarda lo pesado para las apuestas grandes.
 5. **Levanta los [manuales](#/disciplinas), uno por uno.** Empieza por las disciplinas con método más maduro (Diseño, Ingeniería) y deja que las demás crezcan desde su filosofía.
 6. **Activa disciplinas conforme creces.** En un equipo chico, pocas personas cargan varios manuales. Cuando el volumen lo justifique, cada disciplina se vuelve una función propia.
@@ -220,6 +222,9 @@ Ve por capas, en este orden:
 
 **¿Tengo que adoptar todo para que funcione?**
 De golpe, no. Con el método científico y el Marco de Desarrollo puedes empezar. La evidencia y los manuales refuerzan cosas que el Marco de Desarrollo da por hechas, así que el sistema rinde más cuando usas las tres partes.
+
+**Trabajamos con Shape Up, con Scrum o con otro ritmo. ¿Nos sirve?**
+Sí. El ritmo de tres semanas y una de cierre es el que propone el sistema, y lo pueden cambiar. [Lo que no cambia](#/lo-que-no-cambia) dice qué conservar y cómo se ve en cada ritmo.
 
 **¿Y si no trabajo con agentes?**
 Funciona igual. Las reglas de quién vota y qué se puede hacer sin preguntar también sirven entre personas, sobre todo cuando alguien nuevo llega al equipo.

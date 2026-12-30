@@ -4,6 +4,8 @@ Es lo que usan las tres partes del sistema y no le toca a una sola. Evidencia, D
 
 En el taco es la tortilla. Nadie la menciona al pedir uno de cabeza, y sin ella no hay taco.
 
+Sirve con cualquier ritmo de trabajo. Qué más se conserva cuando un equipo ajusta el sistema está en [Lo que no cambia](#/lo-que-no-cambia).
+
 ## Qué hay aquí
 
 | | Qué resuelve | Quién lo cuida |

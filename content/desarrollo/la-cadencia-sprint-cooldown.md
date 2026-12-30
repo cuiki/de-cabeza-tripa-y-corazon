@@ -2,6 +2,8 @@
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
+Este es el ritmo que propone el sistema. Si tu equipo trabaja con otro, como Shape Up o Scrum, en [Lo que no cambia](#/lo-que-no-cambia:las-cinco-decisiones-en-su-ritmo) está cómo se acomodan las mismas decisiones.
+
 Cada trimestre se divide en **3 ciclos mensuales**. Cada ciclo tiene dos etapas:
 
 ![Un trimestre tiene tres ciclos de tres semanas de Sprint y una de cierre. Exploración y construcción corren en paralelo y todo el equipo tiene junta diaria. El Mapeo de Oportunidades del siguiente trimestre ocurre en la segunda semana de cierre, y el punto de control, al inicio del tercer ciclo.](assets/graficos/cadencia.svg)
@@ -11,7 +13,7 @@ Cada trimestre se divide en **3 ciclos mensuales**. Cada ciclo tiene dos etapas:
 | Sprint | Diseño, construcción y refinamiento de soluciones de producto | 3 semanas |
 | Semana de cierre (*cooldown*) | Retrospectiva, auditoría, mantenimiento, deuda técnica y preparación del siguiente ciclo | 1 semana |
 
-Este es el ritmo de las personas: cuándo deciden juntas, cuándo se concentran y cuándo revisan. Los agentes trabajan adentro de él. Uno puede terminar su parte un martes a medianoche, y la decisión de qué sigue espera a que alguien se despierte.
+La cadencia es para las personas: cuándo deciden juntas, cuándo se concentran y cuándo revisan. Los agentes trabajan adentro de ella. Uno puede terminar su parte un martes a medianoche, y la decisión de qué sigue espera a que alguien se despierte.
 
 ## La junta diaria
 
@@ -32,7 +34,7 @@ Si trabajas en solitario, son cinco minutos con tu lista de votos en espera.
 Hay dos cosas que se hacen cuando aparecen, sin esperar a la semana de cierre:
 
 - **El plan de investigación.** Se escribe cuando aparece la duda, en cualquier semana. Un agente puede tener el borrador ese mismo día; PM y PD lo firman antes de reclutar.
-- **La deuda chica.** Se paga en el momento si cabe en los límites que EM (la técnica) y PD (la de diseño) dejaron escritos en [La mesa](#/plantillas/la-mesa): qué partes se pueden tocar, de qué tamaño y con qué prueba. Lo que se sale de ahí espera a la semana de cierre.
+- **La deuda chica.** Se paga en el momento si cabe en los límites que EM (la técnica) y PD (la de diseño) dejaron escritos en [La mesa](#/plantillas/la-mesa): qué partes se pueden tocar, de qué tamaño y con qué prueba. Pertenece a la [iniciativa](#/desarrollo/iniciativas:deuda-y-mantenimiento) de Deuda y mantenimiento, que se aprueba una vez por trimestre con esos límites. Lo que se sale de ahí espera a la semana de cierre.
 
 ## La semana de cierre tiene dos carriles
 

@@ -398,7 +398,7 @@ def rutas():
         g.linea([(x0, y1), (x0, y0)])
         g.linea([(x0, y1), (x1, y1)])
     def vertical(g, x, y, px): g.o.append(f'<g transform="translate({x} {y:g}) rotate(-90)">'); g.letra(0, 0, "Incertidumbre", px); g.o.append("</g>")
-    no = "No mueve el resultado o no hay evidencia."
+    no = "No dice para qué es o no hay evidencia."
     g = Lienzo(840); x, y, w, h, s = 220, 28, 290, 204, 22
     for i in range(4): celda(g, x + i % 2 * (w + s), y + i // 2 * (h + s), w, h, i, 20, 132)
     for i, t in enumerate(("Fácil de arreglar", "Cuesta caro")): g.letra(x + i * (w + s) + w / 2, y - 12, t, 14.5)

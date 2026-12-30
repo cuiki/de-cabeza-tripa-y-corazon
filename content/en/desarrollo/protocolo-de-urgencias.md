@@ -2,11 +2,11 @@
 
 *Section of [Development Framework](#/desarrollo)*
 
-Every initiative comes in through Opportunity Mapping. Emergencies are the exception, and they get handled right away. Small adjustments that fit the [Direct route](#/desarrollo/la-bifurcacion-discovery-vs-delivery) don't go through there either, because they aren't big enough to be an initiative.
+An [initiative](#/desarrollo/iniciativas) comes in when someone with the call says yes, in Opportunity Mapping or midway. Emergencies are the exception, and they get handled right away. Small adjustments that fit the [Direct route](#/desarrollo/la-bifurcacion-discovery-vs-delivery) don't wait either, because they're part of an initiative that's already approved.
 
 ## What counts as an emergency?
 
-![A list of four criteria. If it meets at least one, it's an emergency: EM evaluates, PM authorizes, EM carries it out and there's a 30-minute Post Mortem. If it meets none, it goes into the next Opportunity Mapping.](assets/graficos/en/es-urgencia.svg)
+![A list of four criteria. If it meets at least one, it's an emergency: EM evaluates, PM authorizes, EM carries it out and there's a 30-minute Post Mortem. If it meets none, whoever has the call decides if it comes in.](assets/graficos/en/es-urgencia.svg)
 
 It's an emergency if it meets at least one of these criteria:
 
@@ -38,4 +38,4 @@ An agent that watches the system usually finds out before anyone else. It can do
 
 Declaring the emergency, touching data and telling users is up to a person.
 
-> **Rule:** if the problem doesn't put the operation, the data or security at risk, it goes through the normal process in the next Opportunity Mapping.
+> **Rule:** if the problem doesn't put the operation, the data or security at risk, it goes through the normal process: whoever has the call decides if it comes in now or in the next Opportunity Mapping.

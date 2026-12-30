@@ -683,6 +683,7 @@
       t.style.setProperty("--cols", cols);
       box.classList.toggle("dense", cols >= 6);
       if (cols === 2 && /^(Campo|Elemento|Field|Item|)$/.test(t.rows[0].cells[0].textContent.trim())) t.classList.add("record");
+      if (cols === 2 && t.tBodies[0]?.rows.length && [...t.tBodies[0].rows].every((r) => /^https?:/.test(r.cells[0].querySelector("a")?.getAttribute("href") || ""))) t.classList.add("nombres");   // gente y su enlace: el nombre va completo
       const es = READ && t.rows[0] ? [...t.rows[0].cells].findIndex((c) => /^in Spanish$/i.test(c.textContent.trim())) : -1;
       if (es >= 0) [...t.tBodies[0].rows].forEach((r) => { r.cells[es].lang = "es"; });   // para que un lector de pantalla los diga en español
       t.replaceWith(box);
@@ -893,6 +894,7 @@
     body.querySelectorAll("[data-contacto]").forEach((n) => { n.outerHTML = contact(txt(W.title)); });
     page.insertAdjacentHTML("beforeend", (MENU[id] ? buildPageNav(id) : "") + footer(node));
     if (id.startsWith("plantillas/")) wrapTemplate(body);
+    wrapMessage(body, md);
     placeCards(body);
     placeCatalog(body, id);
     placePeople(body);
@@ -1244,6 +1246,30 @@
     while (sheet.firstElementChild?.matches("hr")) sheet.firstElementChild.remove();
     if (sheet.previousElementSibling?.matches("hr")) sheet.previousElementSibling.remove();
     if (sheet.nextElementSibling?.matches("hr")) sheet.nextElementSibling.remove();
+  }
+
+  /* Un mensaje para mandarle a alguien: va en su hoja y con su botón. Se copia lo que está entre
+     <!-- mensaje --> y <!-- /mensaje -->, como texto. Uno por página */
+  function wrapMessage(body, md) {
+    const text = (md.match(/<!-- mensaje -->([\s\S]*?)<!-- \/mensaje -->/) || [])[1]?.trim();
+    const [start, end] = [...body.childNodes].filter((n) => n.nodeType === 8 && /^\s*\/?mensaje\s*$/.test(n.data));
+    if (!text || !end) return;
+    const sheet = el("section", "sheet mensaje"), inside = [];
+    sheet.setAttribute("aria-label", txp("Mensaje"));
+    for (let n = start.nextSibling; n && n !== end; n = n.nextSibling) inside.push(n);
+    start.before(sheet);
+    const label = txt("Copiar mensaje"), box = el("div", "split main-action");
+    const b = box.appendChild(el("button", "copy style-body-s-semibold", iconSwap("ph-copy", "ph-check") + '<span class="t-text-swap" aria-live="polite">' + label + "</span>"));
+    b.type = "button";
+    box.shut = () => {};
+    let back;
+    b.addEventListener("click", async () => {
+      clearTimeout(back);
+      try { await navigator.clipboard.writeText(text + "\n"); b.firstElementChild.dataset.state = "b"; swapText(b.lastElementChild, txt("Copiado. Pégalo donde lo vayas a mandar")); }
+      catch (e) { swapText(b.lastElementChild, txt("Tu navegador no dejó copiar")); }
+      back = setTimeout(() => { b.firstElementChild.dataset.state = "a"; swapText(b.lastElementChild, label); }, 3500);
+    });
+    sheet.append(...inside, box);
   }
 
   /* La zona que se copia va entre <!-- plantilla --> y <!-- /plantilla --> (o el final).

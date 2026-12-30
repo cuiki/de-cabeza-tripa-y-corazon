@@ -8,7 +8,7 @@ El PRD (Product Requirements Document, o documento de requerimientos de producto
 | --- | --- |
 | Quién lo aprueba | PM, que también es su autor principal |
 | Quién aporta | Data y Analítica ayuda a redactarlo · PD y Customer Success llevan evidencia · EM informa límites técnicos · un agente puede preparar el borrador |
-| Cuándo se escribe | Al aprobarse la iniciativa en el [Mapeo de Oportunidades](#/plantillas/opportunity-solution-tree) |
+| Cuándo se escribe | Al aprobarse la iniciativa, en el [Mapeo de Oportunidades](#/plantillas/opportunity-solution-tree) o a medio camino |
 | Qué dispara | El [Resumen de Diseño](#/plantillas/product-design-brief), o el [RFC](#/plantillas/rfc) y la [Especificación de Diseño](#/plantillas/product-design-spec) si la incertidumbre es baja |
 
 > **Regla:** el PRD describe el problema, y la solución se queda fuera. Si menciona componentes de UI, pantallas o tecnologías, está invadiendo el dominio de PD o de EM. Revísalo con más cuidado si lo escribió un agente, que suele llegar a la solución en el segundo párrafo.

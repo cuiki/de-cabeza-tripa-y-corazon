@@ -189,7 +189,7 @@ Not every initiative calls for formal research in every phase. Apply the Evidenc
 Of the 21 [red flags](#/desarrollo/red-flags) in the Development Framework, four fall directly on Design:
 
 - **Red flag 5:** *"Technical and design debt are always out of scope."* The monthly Design Debt Review gives design debt its own window, so it doesn't compete with features.
-- **Red flag 12:** *"Someone goes straight to another area to ask for changes without going through the process."* PD sends those requests to Opportunity Mapping: *"That's interesting, bring it to the next OST."* You don't accept design work outside an Initiative Spec, except for what fits in the Direct route.
+- **Red flag 12:** *"Someone goes straight to another area to ask for changes without going through the process."* PD sends those requests to Opportunity Mapping: *"That's interesting, bring it to the next OST."* You don't accept design work that doesn't belong to an approved [initiative](#/desarrollo/iniciativas).
 - **Red flag 18:** *"Nobody on the team has listened to a user so far this quarter."* PD facilitates the research, so it's their job to notice it first and schedule the next session.
 - **Red flag 21:** *"An agent has been corrected on the same thing three times."* If it's a design matter, PD writes the missing rule.
 

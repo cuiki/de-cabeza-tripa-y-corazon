@@ -58,21 +58,23 @@ System behavior that differs from what the PRD or the RFC specified as correct.
 
 - **Who reports it:** Anyone on the team, or a user
 - **Who validates it:** EM confirms if it's a real bug or expected behavior
-- **How it enters the process:** Straight into Engineering's technical backlog. It doesn't go through Opportunity Mapping.
+- **How it enters the process:** Straight into Engineering's technical backlog, inside the initiative under way or the one for Debt and maintenance. It doesn't wait for Opportunity Mapping.
 
 *Example: "When I generate the fee collection report, the totals don't match the sum of the individual debts." The RFC specified that the totals should be the exact sum of the records. This is a bug.*
 
 *Counterexample: "The export button should be more visible." The approved design didn't specify the button's position as an acceptance criterion. This is a request.*
 
-## New initiative
+## Initiative
 
-An opportunity for improvement, or a new feature, that needs a PRD and goes through the full 5Ds process. It should have evidence behind it and connect with the outcome for the quarter.
+Work that someone with the call said yes to, and that you'll want to look back on to see if it was worth it. Everything the team does belongs to one. There are four types: Product, Infrastructure, Debt and maintenance, and Support for other areas.
 
-- **Who proposes it:** Anyone on the team
-- **Who approves it:** PM, in Opportunity Mapping
-- **How it enters the process:** Through Opportunity Mapping. Without evidence or a connection to the outcome for the quarter, it's a request.
+- **Who proposes it:** Anyone on the team, or an agent
+- **Who approves it:** Whoever makes the call on outcome, priority and scope in [The table](#/plantillas/la-mesa). It's almost always the PM
+- **How it enters the process:** When that person says yes, in Opportunity Mapping or midway
 
-*Example: "Customer Success has received five separate requests from managers who want to export the fee collection report to PDF so they can present it to their board. We have the tickets to back it up." There's evidence, and there's a clear JTBD. This is an initiative.*
+What each type is, its subtypes and what that yes includes is in [Initiatives](#/desarrollo/iniciativas).
+
+*Example: "Customer Success has received five separate requests from managers who want to export the fee collection report to PDF so they can present it to their board. We have the tickets to back it up." There's evidence, and there's a clear JTBD. This can be a Product initiative. Without evidence or a connection to the outcome for the quarter, it would be a request.*
 
 ## Request
 
@@ -80,7 +82,7 @@ Something a user or any area asks for that doesn't have enough evidence to be an
 
 - **Who receives it:** Any area, or a public feedback channel (e.g., a portal where users see the product roadmap)
 - **Where it goes:** To the discovery backlog, available for the next Opportunity Mapping
-- **How it enters the process:** It only gets into the plan if Opportunity Mapping decides to prioritize it based on the evidence that's built up
+- **How it enters the process:** It only gets into the plan if whoever makes the call on priority decides to take it on, based on the evidence that's built up, almost always in Opportunity Mapping
 
 *Example: "A manager asked for the side menu to be a different color." There's no evidence that this affects more users or moves the North Star Metric. It goes to the discovery backlog.*
 
@@ -98,7 +100,7 @@ An AI that gets a goal, takes several steps on its own and delivers a result. It
 
 ## Route
 
-The path an initiative takes depending on what we know and what it costs to be wrong. There are four: Direct and Light D2 (delivery track), Ship to learn and Full discovery (discovery track). They're in [The Fork](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
+The path a piece of work takes depending on what we know and what it costs to be wrong. An initiative can have parts that take different routes. There are four: Direct and Light D2 (delivery track), Ship to learn and Full discovery (discovery track). They're in [The Fork](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
 
 ## Change of course
 

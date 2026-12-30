@@ -2,14 +2,14 @@
 
 *A template for the whole team · phases D1 to D5*
 
-The Initiative Spec is **a single document per initiative**. It's born when the initiative gets approved in Opportunity Mapping, and it's filled in by parts. An agent can get ahead on drafts; each subpage counts once whoever has the call signs it. Why it works this way is in [The Initiative Spec](#/desarrollo/el-initiative-spec).
+The Initiative Spec is **a single document per initiative**. It's born when the initiative gets approved, in Opportunity Mapping or midway, and it's filled in by parts. An agent can get ahead on drafts; each subpage counts once whoever has the call signs it. Why it works this way is in [The Initiative Spec](#/desarrollo/el-initiative-spec).
 
 This template has the root page and the records that don't have a document of their own. Everything else has its own template and is only linked here.
 
 | Subpage | What it holds | Who fills it in | When it opens |
 | --- | --- | --- | --- |
-| Root | Summary, metadata, strategic anchor, RICE, log and status | PM | Approval in Opportunity Mapping |
-| D1 · Discover | [PRD](#/plantillas/prd) | PM, with Data and Analytics and PD | Approval in Opportunity Mapping |
+| Root | Summary, metadata, strategic anchor, RICE, log and status | PM | Approval of the initiative |
+| D1 · Discover | [PRD](#/plantillas/prd) | PM, with Data and Analytics and PD | Approval of the initiative |
 | D2 · Design | [Design Brief](#/plantillas/product-design-brief), [Research Plan](#/plantillas/plan-de-investigacion), [Findings Report](#/plantillas/reporte-de-hallazgos), [RFC](#/plantillas/rfc), [Design Spec](#/plantillas/product-design-spec) and the D2 records | PD and EM | D1 → D2 gate |
 | D3 · Develop | D3 records and [ADR](#/plantillas/adr) if it applies | EM | D2 → D3 gate |
 | D4 · Deploy | [Release Checklist](#/plantillas/release-checklist) | EM, Data and Analytics, Customer Success and PD | D3 → D4 gate |

@@ -189,7 +189,7 @@ No todas las iniciativas piden investigación formal en cada fase. Aplica el pri
 De las 21 [señales de alerta](#/desarrollo/red-flags) del Marco de Desarrollo, cuatro le tocan directo a Diseño:
 
 - **Señal de alerta 5:** *"La deuda técnica y de diseño están siempre fuera de alcance."* La Revisión de Deuda de Diseño mensual le da a la deuda de diseño su propia ventana, para que no compita con las funciones.
-- **Señal de alerta 12:** *"Alguien va directo a otra área a solicitar cambios sin pasar por el proceso."* PD manda esas solicitudes al Mapeo de Oportunidades: *"Está interesante, llévala al próximo OST."* No se acepta trabajo de diseño fuera de una Especificación de Iniciativa, salvo lo que cabe en la ruta Directo.
+- **Señal de alerta 12:** *"Alguien va directo a otra área a solicitar cambios sin pasar por el proceso."* PD manda esas solicitudes al Mapeo de Oportunidades: *"Está interesante, llévala al próximo OST."* No se acepta trabajo de diseño que no pertenezca a una [iniciativa](#/desarrollo/iniciativas) aprobada.
 - **Señal de alerta 18:** *"Nadie del equipo ha oído a un usuario en lo que va del trimestre."* PD facilita la investigación, así que le toca notarlo primero y agendar la siguiente sesión.
 - **Señal de alerta 21:** *"La misma corrección se le ha hecho a un agente tres veces."* Si es de diseño, la regla que falta la escribe PD.
 

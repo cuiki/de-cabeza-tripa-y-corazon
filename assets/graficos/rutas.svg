@@ -302,9 +302,8 @@
 <path d="M-35 -27Q0 -28.2 35 -27C37.8 -27 40 -24.8 40 -22Q41.2 -20.5 40 -19C40 -16.2 37.8 -14 35 -14Q0 -12.8 -35 -14C-37.8 -14 -40 -16.2 -40 -19Q-41.2 -20.5 -40 -22C-40 -24.8 -37.8 -27 -35 -27Z" fill="none" stroke="#1a0101" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="butt"/>
 </g>
 <text x="121" y="264" text-anchor="middle" fill="#1a0101" style="font:400 20px Bungee,sans-serif;letter-spacing:-.01em">No entra</text>
-<text x="121" y="288" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">No mueve el</text>
-<text x="121" y="306" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">resultado o no hay</text>
-<text x="121" y="324" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">evidencia.</text>
+<text x="121" y="288" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">No dice para qué es</text>
+<text x="121" y="306" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">o no hay evidencia.</text>
 <path d="M26 482L26 20.4" fill="none" stroke="#1a0101" stroke-width="3.04" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M26 14L32.4 23.28L19.6 23.28Z" fill="#1a0101" stroke="#1a0101" stroke-width="1.6" stroke-linejoin="round"/>
 <path d="M26 482L829.6 482" fill="none" stroke="#1a0101" stroke-width="3.04" stroke-linecap="round" stroke-linejoin="round"/>

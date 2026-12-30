@@ -28,7 +28,7 @@ Making things is fast and cheap now: in one afternoon you have several prototype
 
 On top of that, you no longer do a good part of that work yourself. One agent can be sorting interviews while another writes code and a third prepares the launch. They work well with what you give them, and if you give them a bad decision, they'll carry that out well too.
 
-The system helps with both: deciding with judgment, and getting people and agents to work by the same rules. You may go faster at some things. The goal is to decide better.
+The system helps with both: deciding with judgment, and getting people and agents to work by the same rules. It goes with the rhythm your team already has: [What doesn't change](#/lo-que-no-cambia) says what to keep and what to adjust. You may go faster at some things. The goal is to decide better.
 
 ## Why the name
 
@@ -162,7 +162,7 @@ With several cells, two layers of coordination appear:
 
 ## What ties it together: Fiel and Ephemeris
 
-A written system says how to decide. There are two things it can't do by itself: remember what was already decided, and see what really happened. I'm building two more pieces for that.
+Remembering what was decided and comparing it with what happened are part of the system. You can do it by hand or with what you already use. I'm also building two pieces for that.
 
 - **[Fiel](https://github.com/cuiki/fiel) is the memory.** It keeps each decision with who made it, what it's based on and how long it holds, so any person or agent who joins the project can read it. You can use it today.
 - **Ephemeris is the mirror.** It puts what you planned next to what happened. With Fiel's record at hand, you can see what moved because someone decided it, which is a **change of course**, and what moved without anyone deciding it, which is **drift**. It's in the works.
@@ -179,7 +179,7 @@ The three of them hand the same things along: the plan, the decision and the dri
 
 A plan that changed because new evidence came in changed well. That's a change of course, and it carries its call. Drift is information too: it tells you what moved without anyone deciding it, and nobody gets graded on it. Both come back as evidence to the next Opportunity Mapping, and the cycle starts again.
 
-You can use the system without the other two. Until Ephemeris is ready, the [Cycle Close](#/plantillas/cierre-de-ciclo) template does that comparison by hand.
+You can use the system without the other two. To remember, a dated list is enough: what was decided, by whom, what it was based on and what was ruled out. To compare, there's the [Cycle Close](#/plantillas/cierre-de-ciclo) template.
 
 ## The salsa bar: templates, guides and specialties
 
@@ -205,11 +205,13 @@ You've already read this page. If you work with agents, read [People and agents]
 
 If it's your first time, start with one project and a team you work closely with and can manage. Taking it to a big team all at once asks for a lot more decision-making and organizing. Start small and grow from there.
 
+If someone else decides on your team, start with [what you can do without asking for permission](#/lo-que-no-cambia:if-you-don-t-get-to-decide-yet).
+
 Go in layers, in this order:
 
 1. **Agree on the scientific method.** Before any process, the team accepts that decisions are made with evidence and hypotheses. Without that agreement, everything else is bureaucracy.
 2. **Say who makes which call.** Fill in [The table](#/plantillas/la-mesa). A small team can do it in one sitting, and without it your agents will guess.
-3. **Get the [Development Framework](#/desarrollo) going.** The 5Ds, the hierarchy of NSM → Outcome → Opportunity, and the rhythm. Everything else hangs from there.
+3. **Get the [Development Framework](#/desarrollo) going.** The 5Ds, the hierarchy of NSM → Outcome → Opportunity, and the cadence, or [the rhythm you already have](#/lo-que-no-cambia). Everything else hangs from there.
 4. **Make the [Evidence Engine](#/evidencia) official.** Start light, with evaluative research, and save the heavy methods for the big bets.
 5. **Build the [playbooks](#/disciplinas), one by one.** Start with the disciplines that have the most mature method (Design, Engineering) and let the others grow from their philosophy.
 6. **Activate disciplines as you grow.** In a small team, a few people carry several playbooks. When the volume justifies it, each discipline becomes a function of its own.
@@ -220,6 +222,9 @@ Go in layers, in this order:
 
 **Do I have to adopt all of it for it to work?**
 Not all at once. You can start with the scientific method and the Development Framework. Evidence and the playbooks strengthen things the Development Framework takes for granted, so you get more out of the system when you use all three parts.
+
+**We work with Shape Up, with Scrum or with another rhythm. Does it work for us?**
+Yes. Three weeks of work and one to close is the rhythm the system suggests, and you can change it. [What doesn't change](#/lo-que-no-cambia) says what to keep and what it looks like in each rhythm.
 
 **What if I don't work with agents?**
 It works the same. The rules about who makes the call and what can be done without asking also help between people, especially when someone new joins the team.

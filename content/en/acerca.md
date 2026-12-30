@@ -2,17 +2,21 @@
 
 ![A table seen from above, with its chairs. There are three plates of tacos, one blue, one amber and one pink, and at one place there's a laptop](assets/escenas/la-mesa-puesta.svg)
 
+<figure class="frase"><blockquote class="style-display-l">"The cheaper it gets to build the wrong thing, the more expensive it gets to have the wrong people deciding what to build."</blockquote><figcaption class="style-body-m">Marina Krutchinsky, in <a href="https://uxmentor.substack.com/">UX Mentor Diaries</a></figcaption></figure>
+
 ![Darío Muñoz smiling, glasses in hand, in front of a shelf full of books](assets/personas/dario-munoz-libros.webp) *Cuiki*
 
-Hi, I'm Darío Muñoz. Almost everyone calls me Cuiki. I'm a product designer and co-founder, and I've spent years researching and defining how product teams work: in the companies I've started and run, and in others where I got to do it from the inside.
+Hi, I'm Darío Muñoz. Almost everyone calls me Cuiki. I'm a product designer and co-founder of studios and startups. I've spent years researching and defining how product teams work: in the companies I've started and run, and in others where I got to do it from the inside.
 
 This is the latest version of that work. It's free and it's for the community, so that people who work on product teams can move forward and grow doing what they do.
 
 ## Why I made it
 
-The teams I worked with struggled to balance design with delivery. Designers were always short on time and had to choose between doing research and producing deliverables, which put the validity of their decisions at risk. They're under pressure, because what gets built comes from there. Today AI makes those deliverables in minutes, and the problem moved. Now it's easier to ship something without knowing if it's worth it.
+Over my career, many of the teams I worked with struggled to balance the process of designing with the delivery cycles. People who design are often under pressure from the time set to launch. They're forced to choose between doing research and producing deliverables, which puts the validity of their decisions at risk.
 
-Everyone defended user research in conversation, and it was the first thing to get cut. It looked expensive, because research takes time and everybody wants to ship fast.
+People promote user research in conversation, but it's usually the first thing to get cut. It looks expensive, because research takes time and everybody wants to ship fast. Today AI generates deliverables in minutes, and the problem moved. Now it's easier to ship something without knowing if it's worth it. This is an opportunity to balance things out.
+
+Over time, I realized it's the whole product environment that has to change to balance the forces inside it. It has to draw out the value each discipline brings to making great products, and respect its role in the system, its contribution to the shared goals and its room to grow.
 
 I studied other frameworks and kept combining parts of several until I got to the two tracks of the [Development Framework](#/desarrollo). On one, you research and design; on the other, you build and ship. Both move at once and pass information to each other every cycle.
 

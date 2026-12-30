@@ -8,7 +8,7 @@ The PRD (Product Requirements Document) defines **the problem and what the solut
 | --- | --- |
 | Who approves it | PM, who is also its main author |
 | Who contributes | Data and Analytics helps write it · PD and Customer Success bring evidence · EM reports technical limits · an agent can prepare the draft |
-| When it's written | When the initiative gets approved in [Opportunity Mapping](#/plantillas/opportunity-solution-tree) |
+| When it's written | When the initiative gets approved, in [Opportunity Mapping](#/plantillas/opportunity-solution-tree) or midway |
 | What it sets off | The [Design Brief](#/plantillas/product-design-brief), or the [RFC](#/plantillas/rfc) and the [Design Spec](#/plantillas/product-design-spec) if uncertainty is low |
 
 > **Rule:** the PRD describes the problem, and the solution stays out. If it mentions UI components, screens or technologies, it's stepping into PD's or EM's domain. Check it more carefully if an agent wrote it, because they tend to get to the solution by the second paragraph.

@@ -2,6 +2,8 @@
 
 ![Una mesa vista desde arriba, con sus sillas. Hay tres platos de tacos, uno azul, uno ámbar y uno rosa, y en un lugar hay una computadora](assets/escenas/la-mesa-puesta.svg)
 
+<figure class="frase"><blockquote class="style-display-l">"Cuanto más barato es construir algo equivocado, más caro es que las personas equivocadas decidan qué construir."</blockquote><figcaption class="style-body-m">Marina Krutchinsky, en <a href="https://uxmentor.substack.com/">UX Mentor Diaries</a>. Traducida del inglés.</figcaption></figure>
+
 ![Darío Muñoz sonríe, con los lentes en la mano, frente a una repisa llena de libros](assets/personas/dario-munoz-libros.webp) *Cuiki*
 
 Hola, soy Darío Muñoz. Casi todos me dicen Cuiki. Soy diseñador de producto y cofundador de estudios y startups. Llevo años investigando y definiendo cómo se trabaja en equipos de producto: en las empresas que he creado y dirigido, y en otras donde me ha tocado hacerlo desde adentro.
@@ -10,11 +12,11 @@ Esta es la última versión de ese trabajo. Es gratis y es para la comunidad: pa
 
 ## Por qué lo hice
 
-Durante mi carrera, muchos de los equipos con los que trabajé batallaban para equilibrar el proceso de diseñar con los ciclos de entrega. Quienes diseñan con frecuencia están presionadas por el tiempo definido para lanzar. Forzados a elegir entre investigar o producir entregables, arriesgando la validez de sus decisiones.
+Durante mi carrera, muchos de los equipos con los que trabajé batallaban para equilibrar el proceso de diseñar con los ciclos de entrega. Quienes diseñan con frecuencia están presionados por el tiempo definido para lanzar. Tienen que elegir entre investigar o producir entregables, y eso arriesga la validez de sus decisiones.
 
 La investigación con usuarios se promueve en el discurso pero suele ser lo primero que se recorta. Parece cara, porque investigar toma tiempo y todo el mundo quiere lanzar rápido. Hoy la IA genera entregables en minutos y el problema se movió. Ahora es más fácil lanzar algo sin saber si vale la pena. Esto es una oportunidad para equilibrar las cosas.
 
-Con el tiempo, me di cuenta que es el entorno completo de producto el que debe cambiar para poder equilibrar su mecánica de fuerzas. Extrayendo el valor que genera cada disciplina involucrada en hacer grandes productos. Respetar su rol en el sistema, su contribución a los objetivos colectivos y su espacio de crecimiento.
+Con el tiempo, me di cuenta de que es el entorno completo de producto el que debe cambiar para poder equilibrar su mecánica de fuerzas. Tiene que extraer el valor que genera cada disciplina involucrada en hacer grandes productos y respetar su rol en el sistema, su contribución a los objetivos colectivos y su espacio de crecimiento.
 
 Estudié otros marcos y fui combinando partes de varios hasta llegar a los dos carriles del [Marco de Desarrollo](#/desarrollo). En uno se investiga y se diseña; en el otro se construye y se lanza. Los dos avanzan a la vez y se pasan información en cada ciclo.
 

@@ -8,6 +8,7 @@
 window.RUTAS = {
   "inicio": ["", ""],
   "sistema": ["sistema", "system"],
+  "lo-que-no-cambia": ["lo-que-no-cambia", "what-doesnt-change"],
 
   "evidencia": ["evidencia", "evidence"],
   "evidencia/fundamentos": ["evidencia/fundamentos", "evidence/fundamentals"],
@@ -28,6 +29,7 @@ window.RUTAS = {
   "desarrollo": ["desarrollo", "development"],
   "desarrollo/el-mindset-dual-track-agile": ["desarrollo/dos-carriles-a-la-vez", "development/two-tracks-at-once"],
   "desarrollo/la-jerarquia-de-metricas": ["desarrollo/la-jerarquia-de-metricas", "development/the-metrics-hierarchy"],
+  "desarrollo/iniciativas": ["desarrollo/iniciativas", "development/initiatives"],
   "desarrollo/la-cadencia-sprint-cooldown": ["desarrollo/la-cadencia", "development/the-cadence"],
   "desarrollo/el-ciclo-de-las-5ds": ["desarrollo/el-ciclo-de-las-5ds", "development/the-5ds-cycle"],
   "desarrollo/la-bifurcacion-discovery-vs-delivery": ["desarrollo/la-bifurcacion", "development/the-fork"],

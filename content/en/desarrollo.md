@@ -22,10 +22,11 @@ From the company's vision to what reaches the user's hands, and back. Here you s
 
 ## Contents
 
-The Development Framework has fourteen sections, each on its own page:
+The Development Framework has fifteen sections, each on its own page:
 
 - [The mindset: two tracks at once](#/desarrollo/el-mindset-dual-track-agile)
 - [The metrics hierarchy](#/desarrollo/la-jerarquia-de-metricas)
+- [Initiatives](#/desarrollo/iniciativas)
 - [The cadence: Sprint and cooldown week](#/desarrollo/la-cadencia-sprint-cooldown)
 - [The 5Ds cycle](#/desarrollo/el-ciclo-de-las-5ds)
 - [The Fork: discovery and delivery](#/desarrollo/la-bifurcacion-discovery-vs-delivery)

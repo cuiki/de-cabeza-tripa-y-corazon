@@ -1,10 +1,11 @@
-"""Dibuja las dos escenas vistas desde arriba, en assets/escenas/ (SVG), con el trazo de trazo.py.
+"""Dibuja las tres escenas vistas desde arriba, en assets/escenas/ (SVG), con el trazo de trazo.py.
 
 Uso:  python3 herramientas/escenas.py
 
 la-mesa-puesta   el sistema completo en una mesa: los tres platos de tacos (cabeza, tripa y corazón),
                  las tortillas (la base compartida), la comanda, el cuaderno (Fiel), las dos hojas
-                 (Ephemeris) y un lugar para un agente. Cierra la portada y abre Acerca.
+                 (Ephemeris) y un lugar para un agente. Abre Acerca.
+un-lugar-en-la-mesa  la misma mesa con una silla recorrida y un plato limpio. Cierra la portada.
 barra-de-salsas  los recursos en la barra: hojas, mapas, pinceles y fichas entre las salsas,
                  las cebollitas, los frijoles y los limones. Abre la página de Recursos.
 
@@ -15,7 +16,7 @@ import math, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from piezas import Piezas, COLOR, T, caja, n1, ovalo
 
-RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets"); PARED = {"azul": "#6089b8", "rosa": "#cf677d"}   # las paredes del sitio
+RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets"); PARED = {"azul": "#8aa9cb", "rosa": "#cf677d"}   # las paredes del sitio
 
 class Escena(Piezas):
     g = 7
@@ -45,9 +46,11 @@ def feston(x, y, w, h, r, o, paso):
     return (f"M{x + r} {y}" + f"q{px / 2:.2f} {-o} {px:.2f} 0" * nx + f"{e}{X} {y + r}" + f"q{o} {py / 2:.2f} 0 {py:.2f}" * ny + f"{e}{X - r} {Y}"
             + f"q{-px / 2:.2f} {o} {-px:.2f} 0" * nx + f"{e}{x} {Y - r}" + f"q{-o} {-py / 2:.2f} 0 {-py:.2f}" * ny + f"{e}{x + r} {y}Z"), px, py
 
-def la_mesa():
-    g = Escena(2000, 900, "azul"); X, Y, W, H = 246, 182, 1508, 536; sombra = "#4c719c"
-    for x, y, a, c in ((560, 148, 0, "ambar"), (1000, 148, 0, "rosa"), (1440, 148, 0, "ambar"), (212, 450, -90, "rosa"), (1788, 450, 90, "rosa"), (560, 752, 180, "ambar"), (1046, 782, 196, "turquesa"), (1440, 752, 180, "ambar")): g.pon(x, y, "silla", 1.62, a, c)
+def la_mesa(libre=False):
+    """Con libre, una silla queda recorrida y su lugar, con el plato limpio."""
+    g = Escena(2000, 1010 if libre else 900, "azul"); X, Y, W, H = 246, 182, 1508, 536; sombra = "#6f8fb3"
+    if libre: g.o.append('<g transform="translate(0 110)">')
+    for x, y, a, c in ((560, 148, 0, "ambar"), (1000, 38, 14, "turquesa") if libre else (1000, 148, 0, "rosa"), (1440, 148, 0, "ambar"), (212, 450, -90, "rosa"), (1788, 450, 90, "rosa"), (560, 752, 180, "ambar"), (1000, 752, 180, "rosa") if libre else (1046, 782, 196, "turquesa"), (1440, 752, 180, "ambar")): g.pon(x, y, "silla", 1.62, a, c)
     d, px, py = feston(X, Y, W, H, 27, 16, 47); g.cae(d, sombra, 0, 20); g.pieza(d, "crema", luz=0, sombra={"largo": .36, "g": 16}); nx, ny = round((W - 54) / px), round((H - 54) / py)
     for i in range(nx + 1): [g.punto(X + 27 + i * px, y, 5, COLOR[("rosa", "azul", "ambar")[i % 3]][0]) for y in (Y + 16, Y + H - 16)]
     for i in range(1, ny): [g.punto(x, Y + 27 + i * py, 5, COLOR[("rosa", "azul", "ambar")[i % 3]][0]) for x in (X + 16, X + W - 16)]
@@ -66,7 +69,8 @@ def la_mesa():
     sobre(1206, 312, "plato", .9, 0, 60, "turquesa", r=55)
     for x, y, a in ((1185, 298, 20), (1229, 304, 60), (1203, 337, 0)): g.pon(x, y, "limon", .5, a)
     # un lugar por silla
-    sobre(424, 292, "agua", .96, 0, "rosa", 30, r=36); g.pon(676, 288, "telefono", .98, 14); g.pon(1006, 300, "compu", 1.02)
+    sobre(424, 292, "agua", .96, 0, "rosa", 30, r=36); g.pon(676, 288, "telefono", .98, 14); g.pon(552 if libre else 1006, 298 if libre else 300, "compu", .94 if libre else 1.02)
+    if libre: sobre(1000, 302, "plato", .88, 0, 62, "turquesa", r=56)
     sobre(1330, 286, "agua", .96, 0, "yema", -30, r=36); g.pon(1534, 296, "servilletero", 1.06, -5)
     sobre(366, 440, "plato", 1.12, 0, 62, "turquesa", r=72); g.pon(366, 443, "taco", .7, -4); sobre(372, 594, "cafe", .92, 0, "cafe", 40, r=35); g.pon(352, 322, "salero", 1.1)
     g.pon(556, 640, "libreta", 1.36, -5, 104, 80); g.pon(596, 664, "palomita", .52, -5); g.pon(690, 624, "lapiz", 1.0, 38, "ambar")
@@ -75,7 +79,8 @@ def la_mesa():
     g.pon(1286, 636, "corcholata", 1, 0, "ambar"); g.pon(862, 636, "corcholata", 1, 20, "chile"); g.pon(1590, 584, "corcholata", 1, 10, "azul")
     g.nota(56, 54, "yema", 2, -8, 1622, 294); g.nota(56, 54, "rosa-c", 2, 7, 1672, 330); g.nota(56, 54, "azul-c", 2, -4, 1626, 356)
     sobre(1640, 472, "plato", 1.06, 0, 62, "turquesa", r=66); g.pon(1638, 470, "taquito", .92, 10, "tripa"); sobre(1656, 610, "cafe", .92, 0, "cafe", 140, r=35)
-    g.guarda("la-mesa-puesta")
+    if libre: g.o.append("</g>")
+    g.guarda("un-lugar-en-la-mesa" if libre else "la-mesa-puesta")
 
 def la_barra():
     g = Escena(2000, 680, "rosa"); g.r = random.Random(11); y0, y1 = 74, 600
@@ -122,4 +127,4 @@ def la_barra():
     g.pon(1842, F - 8, "servilletero", 1.18, -8); en_barra(1934, F + 42, "salero", 1.24, 27); en_barra(1968, F - 26, "salero", 1.24, 27)
     g.guarda("barra-de-salsas")
 
-if __name__ == "__main__": la_mesa(); la_barra()
+if __name__ == "__main__": la_mesa(); la_mesa(libre=True); la_barra()

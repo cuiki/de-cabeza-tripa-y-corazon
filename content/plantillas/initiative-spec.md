@@ -2,14 +2,14 @@
 
 *Plantilla de todo el equipo · fases D1 a D5*
 
-La Especificación de Iniciativa es **un solo documento por iniciativa**. Nace cuando la iniciativa se aprueba en el Mapeo de Oportunidades y se llena por partes. Un agente puede adelantar borradores; cada sub-página vale cuando la firma quien tiene el voto. Por qué funciona así está en [La Especificación de Iniciativa](#/desarrollo/el-initiative-spec).
+La Especificación de Iniciativa es **un solo documento por iniciativa**. Nace cuando la iniciativa se aprueba, en el Mapeo de Oportunidades o a medio camino, y se llena por partes. Un agente puede adelantar borradores; cada sub-página vale cuando la firma quien tiene el voto. Por qué funciona así está en [La Especificación de Iniciativa](#/desarrollo/el-initiative-spec).
 
 Esta plantilla trae la página raíz y los registros que no tienen documento propio. Lo demás tiene su propia plantilla y aquí solo se enlaza.
 
 | Sub-página | Qué contiene | Quién la llena | Cuándo se activa |
 | --- | --- | --- | --- |
-| Raíz | Resumen, metadatos, anclaje, RICE, bitácora y estado | PM | Aprobación en el Mapeo de Oportunidades |
-| D1 · Descubrir | [PRD](#/plantillas/prd) | PM, con Data y Analítica y PD | Aprobación en el Mapeo de Oportunidades |
+| Raíz | Resumen, metadatos, anclaje, RICE, bitácora y estado | PM | Aprobación de la iniciativa |
+| D1 · Descubrir | [PRD](#/plantillas/prd) | PM, con Data y Analítica y PD | Aprobación de la iniciativa |
 | D2 · Diseñar | [Resumen de Diseño](#/plantillas/product-design-brief), [Plan de Investigación](#/plantillas/plan-de-investigacion), [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos), [RFC](#/plantillas/rfc), [Especificación de Diseño](#/plantillas/product-design-spec) y los registros de D2 | PD y EM | Compuerta D1 → D2 |
 | D3 · Desarrollar | Registros de D3 y [ADR](#/plantillas/adr) si aplica | EM | Compuerta D2 → D3 |
 | D4 · Desplegar | [Lista de Lanzamiento](#/plantillas/release-checklist) | EM, Data y Analítica, Customer Success y PD | Compuerta D3 → D4 |

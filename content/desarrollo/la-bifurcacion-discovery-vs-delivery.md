@@ -2,14 +2,14 @@
 
 *Sección de [Marco de Desarrollo](#/desarrollo)*
 
-El camino de una iniciativa depende de dos preguntas:
+El camino de un trabajo depende de dos preguntas:
 
 1. **¿Qué tanto sabemos?** Hay **baja incertidumbre** si ya tenemos evidencia suficiente (tickets, datos, solicitudes validadas), y **alta incertidumbre** si todavía no entendemos bien el problema o la solución.
 2. **¿Qué pasa si nos equivocamos?** Es **fácil de arreglar** si se deshace el mismo día y el error afecta a poca gente. **Cuesta caro** si les pega a muchos, no tiene regreso, o toca dinero, datos personales o algo legal.
 
 Antes bastaba con la primera, porque construir casi siempre salía caro. Hoy hay cosas que puedes probar con diez personas en lo que organizas la junta para discutirlas, y otras en las que un error cuesta lo mismo que siempre. La segunda pregunta las separa.
 
-![Una matriz de dos ejes: qué tanto sabemos y cuánto cuesta equivocarse. Con alta incertidumbre, si es fácil de arreglar se lanza para aprender, y si cuesta caro va a exploración completa. Con baja incertidumbre, si es fácil de arreglar va directo, y si cuesta caro lleva un D2 ligero. Lo que no mueve el resultado o no tiene evidencia no entra.](assets/graficos/rutas.svg)
+![Una matriz de dos ejes: qué tanto sabemos y cuánto cuesta equivocarse. Con alta incertidumbre, si es fácil de arreglar se lanza para aprender, y si cuesta caro va a exploración completa. Con baja incertidumbre, si es fácil de arreglar va directo, y si cuesta caro lleva un D2 ligero. Lo que no dice para qué es o no tiene evidencia no entra.](assets/graficos/rutas.svg)
 
 | | Fácil de arreglar | Cuesta caro |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ Ya sabemos qué es correcto y, si sale mal, se regresa el mismo día sin que cas
 - **Qué pide:** una línea en la bitácora con qué cambió, contra qué regla se revisó y cómo se regresa.
 - **Quién lo hace:** quien lo vea primero, o un agente solo.
 
-No lleva Especificación de Iniciativa ni arranque, y tampoco espera al Mapeo de Oportunidades. Después se [audita una muestra](#/guias/auditar-a-un-agente).
+No lleva Especificación de Iniciativa ni arranque, y tampoco espera un voto aparte. Pertenece a la iniciativa que esté en curso o, si arregla algo que ya está en uso, a la de [Deuda y mantenimiento](#/desarrollo/iniciativas:deuda-y-mantenimiento). Después se [audita una muestra](#/guias/auditar-a-un-agente).
 
 ## D2 ligero
 
@@ -56,7 +56,7 @@ Sabemos poco y equivocarse cuesta caro. Es el camino largo: [Resumen de Diseño]
 
 ## Quién decide la ruta
 
-El PM decide la ruta de cada iniciativa durante el Mapeo de Oportunidades y la anota en el campo "Carril" de su Especificación de Iniciativa. Un agente puede proponerla, con las dos respuestas y el dato que las sostiene.
+El PM decide la ruta de cada iniciativa al aprobarla, en el Mapeo de Oportunidades o a medio camino, y la anota en el campo "Carril" de su Especificación de Iniciativa. Una iniciativa puede tener partes que van por rutas distintas. Un agente puede proponerla, con las dos respuestas y el dato que las sostiene.
 
 La decisión puede cambiar. Si durante construcción aparece mucha incertidumbre nueva, la iniciativa regresa a exploración. Si algo que iba Directo resulta que toca dinero o que no se puede deshacer, se detiene y pide voto.
 

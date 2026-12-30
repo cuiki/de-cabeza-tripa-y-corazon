@@ -15,4 +15,6 @@ An initiative **doesn't always** go from discovery to delivery in back-to-back c
 
 It used to take enough people to keep both tracks moving. With agents, one person can do it: while one agent sorts the week's interviews, another builds what's already been decided.
 
+If you don't have enough attention for both, take turns: one week you find out, and the next one you build. What [doesn't change](#/lo-que-no-cambia) is that both exist.
+
 It's also easier for the tracks to drift apart, because an agent is just as happy to build something nobody has validated. That's why moving from discovery to delivery needs a person's call, and what you learn while building comes back as evidence. The full split is in [People and agents](#/personas-y-agentes).

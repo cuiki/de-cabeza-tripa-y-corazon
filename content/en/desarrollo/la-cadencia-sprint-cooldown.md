@@ -2,6 +2,8 @@
 
 *Section of [Development Framework](#/desarrollo)*
 
+This is the rhythm the system suggests. If your team works with another one, like Shape Up or Scrum, [What doesn't change](#/lo-que-no-cambia:the-five-decisions-in-your-rhythm) shows how the same decisions fit in.
+
 Each quarter is split into **3 monthly cycles**. Each cycle has two stages:
 
 ![A quarter has three cycles of three Sprint weeks and one cooldown week. Discovery and delivery run in parallel, and the whole team has a daily standup. Opportunity Mapping for the next quarter happens in the second cooldown week, and the checkpoint, at the start of the third cycle.](assets/graficos/en/cadencia.svg)
@@ -11,7 +13,7 @@ Each quarter is split into **3 monthly cycles**. Each cycle has two stages:
 | Sprint | Designing, building and refining product solutions | 3 weeks |
 | Cooldown week | Retrospective, audit, maintenance, technical debt and getting the next cycle ready | 1 week |
 
-This is the rhythm for the people: when they decide together, when they focus and when they review. Agents work inside it. One of them can finish its part on a Tuesday at midnight, and deciding what comes next waits until someone wakes up.
+The cadence is for the people: when they decide together, when they focus and when they review. Agents work inside it. One of them can finish its part on a Tuesday at midnight, and deciding what comes next waits until someone wakes up.
 
 ## The daily standup
 
@@ -32,7 +34,7 @@ If you work on your own, it's five minutes with your list of pending calls.
 Two things get done when they come up, without waiting for the cooldown week:
 
 - **The research plan.** You write it when the question comes up, in any week. An agent can have the draft that same day; PM and PD sign it before anyone recruits.
-- **Small debt.** You pay it on the spot if it fits within the limits that EM (for technical debt) and PD (for design debt) left written in [The table](#/plantillas/la-mesa): which parts you can touch, how big the change can be and with which test. Whatever falls outside waits for the cooldown week.
+- **Small debt.** You pay it on the spot if it fits within the limits that EM (for technical debt) and PD (for design debt) left written in [The table](#/plantillas/la-mesa): which parts you can touch, how big the change can be and with which test. It belongs to the Debt and maintenance [initiative](#/desarrollo/iniciativas:debt-and-maintenance), which gets approved once a quarter with those limits. Whatever falls outside waits for the cooldown week.
 
 ## The cooldown week has two tracks
 

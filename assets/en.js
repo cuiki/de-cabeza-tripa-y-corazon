@@ -9,9 +9,9 @@
    =========================================================================== */
 window.WIKI_EN = {
   paginas: [
-    "inicio", "sistema", "base-compartida", "personas-y-agentes", "plantillas/la-mesa", "recursos", "acerca",
+    "inicio", "sistema", "lo-que-no-cambia", "base-compartida", "personas-y-agentes", "plantillas/la-mesa", "recursos", "acerca",
     "evidencia", "evidencia/fundamentos", "evidencia/tipos-de-research", "evidencia/anatomia-del-plan-de-investigacion", "evidencia/metodos-disponibles", "evidencia/ejecucion", "evidencia/analisis", "evidencia/comunicacion", "evidencia/estandares-de-calidad", "evidencia/anti-patrones-y-red-flags", "evidencia/stack-de-herramientas", "evidencia/conexion-con-el-marco-de-desarrollo", "evidencia/plantillas", "evidencia/recursos-y-referencias", "evidencia/glosario",
-    "desarrollo", "desarrollo/el-mindset-dual-track-agile", "desarrollo/la-jerarquia-de-metricas", "desarrollo/la-cadencia-sprint-cooldown", "desarrollo/el-ciclo-de-las-5ds", "desarrollo/la-bifurcacion-discovery-vs-delivery", "desarrollo/el-initiative-spec", "desarrollo/tipos-de-requerimientos-y-separacion-de-dominios", "desarrollo/matriz-de-responsabilidades-raci-por-fase", "desarrollo/mecanismos-de-validacion-y-control", "desarrollo/responsabilidad", "desarrollo/protocolos-de-memoria-tecnica", "desarrollo/red-flags", "desarrollo/protocolo-de-urgencias", "desarrollo/glosario-operativo",
+    "desarrollo", "desarrollo/el-mindset-dual-track-agile", "desarrollo/la-jerarquia-de-metricas", "desarrollo/iniciativas", "desarrollo/la-cadencia-sprint-cooldown", "desarrollo/el-ciclo-de-las-5ds", "desarrollo/la-bifurcacion-discovery-vs-delivery", "desarrollo/el-initiative-spec", "desarrollo/tipos-de-requerimientos-y-separacion-de-dominios", "desarrollo/matriz-de-responsabilidades-raci-por-fase", "desarrollo/mecanismos-de-validacion-y-control", "desarrollo/responsabilidad", "desarrollo/protocolos-de-memoria-tecnica", "desarrollo/red-flags", "desarrollo/protocolo-de-urgencias", "desarrollo/glosario-operativo",
     "agentes", "plantillas", "plantillas/initiative-spec", "plantillas/opportunity-solution-tree", "plantillas/prd", "plantillas/product-design-brief", "plantillas/plan-de-investigacion", "plantillas/research-brief", "plantillas/notas-de-sesion", "plantillas/debrief-sintesis", "plantillas/estrategia-de-analisis", "plantillas/reporte-de-hallazgos", "plantillas/product-design-spec", "plantillas/rfc", "plantillas/spec-ingenieria", "plantillas/adr", "plantillas/pull-request", "plantillas/diario-de-trabajo", "plantillas/design-review-deck", "plantillas/release-checklist", "plantillas/impact-report", "plantillas/post-mortem", "plantillas/cierre-de-ciclo", "plantillas/probing-questions", "plantillas/guia-de-discusion", "plantillas/script-usabilidad", "plantillas/preguntas-dashboard",
     "guias", "guias/auditar-a-un-agente", "guias/design-review", "guias/design-debt-review", "guias/design-critique", "guias/git-pr-changelog", "craft", "craft/workflows-de-diseno", "craft/ui-motion-microcopy", "craft/biblioteca-recursos",
     "sistema-de-diseno", "sistema-de-diseno/como-se-escribe-una-decision", "sistema-de-diseno/las-cuatro-capas", "sistema-de-diseno/empezar-de-cero", "sistema-de-diseno/ponerlo-al-dia", "sistema-de-diseno/volverlo-agentico", "sistema-de-diseno/revisar-y-corregir", "sistema-de-diseno/quien-hace-que", "sistema-de-diseno/que-tan-probado-esta",
@@ -20,6 +20,7 @@ window.WIKI_EN = {
   titulos: {
     "inicio": "Home",
     "sistema": ["The system at a glance", "Overview"],
+    "lo-que-no-cambia": "What doesn't change",
     "evidencia": ["Evidence Engine", "Evidence"],
     "evidencia/fundamentos": "Fundamentals",
     "evidencia/tipos-de-research": "Types of research",
@@ -38,6 +39,7 @@ window.WIKI_EN = {
     "desarrollo": ["Development Framework", "Development"],
     "desarrollo/el-mindset-dual-track-agile": "The mindset: two tracks at once",
     "desarrollo/la-jerarquia-de-metricas": "The metrics hierarchy",
+    "desarrollo/iniciativas": "Initiatives",
     "desarrollo/la-cadencia-sprint-cooldown": "The cadence: Sprint and cooldown week",
     "desarrollo/el-ciclo-de-las-5ds": "The 5Ds cycle",
     "desarrollo/la-bifurcacion-discovery-vs-delivery": "The Fork: discovery and delivery",
@@ -162,6 +164,7 @@ window.WIKI_EN = {
     "Código que se desplaza hacia los lados": "Code that scrolls sideways", "Tabla que se desplaza hacia los lados": "Table that scrolls sideways", "Diagrama que se desplaza hacia los lados": "Diagram that scrolls sideways",
     "¿Tu equipo ya probó esto? {}.": "Has your team tried this? {}.", "Cuéntame cómo les fue": "Tell me how it went", "Cómo nos fue con: {}": "How it went with: {}",
     // copiar
+    "Copiar mensaje": "Copy message", "Mensaje": "Message", "Copiado. Pégalo donde lo vayas a mandar": "Copied. Paste it wherever you're sending it",
     "Copiar plantilla": "Copy template", "Copiar página": "Copy page", "Copia el texto para pegarlo en una IA o en tus notas": "Copy the text to paste into an AI or your notes",
     "Copiada. Pégala en tu documento": "Copied. Paste it into your document", "Copiada": "Copied", "Tu navegador no dejó copiar": "Your browser blocked copying", "Más formas de llevarte esta página": "More ways to take this page with you",
     "Copiar la página completa": "Copy the whole page", "Página copiada": "Page copied", "Ver en Markdown": "View as Markdown", "Abrir en Claude": "Open in Claude", "Abrir en ChatGPT": "Open in ChatGPT",

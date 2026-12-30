@@ -255,14 +255,13 @@
 <path d="M346.4 331.4c0 3.1 0 12.4 0 18.5c.1 6.2 .1 12.3 .1 18.5c0 6.2 0 12.3 0 18.5c0 6.1 0 12.3 0 18.5c0 6.1 0 12.3 0 18.4c0 6.2 0 12.4-.1 18.5c0 6.2 0 12.3 0 18.5c-.1 6.2-.1 12.3-.1 18.5c0 6.1-.1 12.3-.1 18.5c-.1 6.1 .7 12.6-.1 18.4c-.9 5.9-1.1 13.6-4.9 16.6c-3.9 3-12.2 1.1-18.3 1.4c-6.1 .3-12.3 .2-18.5 .2c-6.1 0-15.4 .1-18.4 .1L286 534.5c3-.2 12.3-.9 18.4-1.2c6.2-.4 12.4-.6 18.3-1c5.8-.4 13.4 1.3 16.8-1.5c3.4-2.8 3.1-9.9 3.6-15.4c.5-5.5-.3-11.6-.4-17.7c0-6-.1-12.3-.1-18.4c0-6.2 0-12.4 0-18.5c0-6.2 .1-12.3 .2-18.5c0-6.1 .1-12.3 .2-18.5c.1-6.1 .3-12.3 .4-18.4c.2-6.2 .3-12.4 .5-18.5c.2-6.2 .4-12.3 .7-18.5c.2-6.1 .4-12.3 .7-18.5c.3-6.1 .9-15.4 1.1-18.5Z" fill="#94b8da"/>
 <path d="M221 256Q279 255 337 256C341.9 256 346 260.1 346 265Q347 395 346 525C346 530 341.9 534 337 534Q279 535 221 534C216.1 534 212 530 212 525Q211 395 212 265C212 260.1 216.1 256 221 256Z" fill="none" stroke="#1a0101" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt"/>
 <path d="M216.1 294.1V269.1Q216.1 260.1 225.1 260.1H261.6Q229.9 262 226.5 262.4Q218.5 262.4 218.5 270.5Q218 273.9 216.1 294.1Z" fill="#ffffff"/>
-<text x="279" y="327.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Entra al</text>
-<text x="279" y="345.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">siguiente</text>
-<text x="279" y="363.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Mapeo de</text>
-<text x="279" y="381.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Oportunidades</text>
-<text x="279" y="404.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Aunque un</text>
-<text x="279" y="422.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">cliente presione,</text>
-<text x="279" y="440.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">o alguien lo</text>
-<text x="279" y="458.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">quiera para una</text>
-<text x="279" y="476.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">fecha.</text>
+<text x="279" y="336.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">Quien tiene el</text>
+<text x="279" y="354.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">voto decide si</text>
+<text x="279" y="372.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:700;letter-spacing:0em">entra</text>
+<text x="279" y="395.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">Aunque un</text>
+<text x="279" y="413.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">cliente presione,</text>
+<text x="279" y="431.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">o alguien lo</text>
+<text x="279" y="449.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">quiera para una</text>
+<text x="279" y="467.5" text-anchor="middle" fill="#1a0101" class="style-caption" style="font-size:14.4px;font-weight:500;letter-spacing:0.004em">fecha.</text>
 </g>
 </svg>
