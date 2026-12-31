@@ -41,7 +41,7 @@ Por qué funciona así está en [Personas y agentes](reglas.md).
 
 - **Última revisión:** [AAAA-MM-DD]
 - **Resultado del trimestre:** [de línea base a meta, con fecha]
-- **Dónde está lo decidido:** [enlace a la bitácora o a las Especificaciones de Iniciativa]
+- **Dónde está lo decidido:** [enlace a la [Bitácora del equipo](bitacora-del-equipo.md) y a las Especificaciones de Iniciativa]
 
 ### Quién se sienta
 
@@ -63,7 +63,9 @@ Por qué funciona así está en [Personas y agentes](reglas.md).
 
 **Si dos temas chocan:** decide [Nombre].
 
-**Si quien vota no está:** [quién lo cubre, o "se espera"].
+**Si quien vota no está:** [Nombre de quien cubre cada tema, que vota con su propio nombre. Si no hay nadie anotado, se espera].
+
+**Los cambios a esta hoja los vota:** [Nombre].
 
 ### Qué puede hacer un agente solo
 
@@ -77,6 +79,14 @@ _Se puede deshacer hoy, un error afecta a poca gente y hay regla escrita. Las tr
 | [Clasificar tickets] | [Enlace a las categorías] | [Todos / 1 de cada 5 / 1 de cada 10] |
 | [Corregir textos] | [Enlace a la guía de tono] | [ ] |
 | [Tarea] | [Regla] | [ ] |
+
+### Permisos con fecha de fin
+
+_Lo que un agente puede hacer solo por un rato, como trabajar de noche. Al vencer, vuelve a pedir voto._
+
+| Qué puede hacer | Hasta cuándo | Cuántas veces | Quién lo permitió |
+| --- | --- | --- | --- |
+| [Tarea, con su límite] | [AAAA-MM-DD hh:mm] | [Número o "sin límite"] | [Nombre] |
 
 ### Qué lleva voto siempre
 
@@ -98,7 +108,7 @@ _Se puede deshacer hoy, un error afecta a poca gente y hay regla escrita. Las tr
 - **Lo que hizo cada agente:** [dónde]
 - **Los votos, con sus tres renglones:** [dónde]
 - **Las auditorías:** [dónde]
-- **Quién escribe los registros compartidos:** [una sola persona o agente]
+- **Quién escribe los registros compartidos:** [una sola persona o agente. Si el lugar avisa cuando dos cambian lo mismo, un agente por persona]
 
 ### Reglas que ya aprendimos
 

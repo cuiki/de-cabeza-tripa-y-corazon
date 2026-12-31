@@ -2,7 +2,7 @@
 
 *Plantilla de todo el equipo · fases D1 a D5*
 
-La Especificación de Iniciativa es **un solo documento por iniciativa**. Nace cuando la iniciativa se aprueba, en el Mapeo de Oportunidades o a medio camino, y se llena por partes. Un agente puede adelantar borradores; cada sub-página vale cuando la firma quien tiene el voto. Por qué funciona así está en [La Especificación de Iniciativa](#/desarrollo/el-initiative-spec).
+La Especificación de Iniciativa es **un solo documento por iniciativa**. Nace cuando la iniciativa se aprueba, en el Mapeo de Oportunidades o a medio camino, y se llena por partes. Un agente puede adelantar borradores; cada sub-página vale cuando la aprueba quien tiene el voto. Por qué funciona así está en [La Especificación de Iniciativa](#/desarrollo/el-initiative-spec).
 
 Esta plantilla trae la página raíz y los registros que no tienen documento propio. Lo demás tiene su propia plantilla y aquí solo se enlaza.
 
@@ -66,7 +66,7 @@ _Las escalas de cada variable están en el [Árbol de Oportunidades](#/plantilla
 
 _Registro cronológico, lo más reciente arriba. Aquí van las decisiones, los cambios de alcance aprobados y los hechos que después expliquen un resultado._
 
-- **[AAAA-MM-DD] · [Qué se decidió].** Se apoya en: [evidencia y qué tan firme es]. Se descartó: [qué, y por qué]. Compromete a: [qué se hace, qué se deja de hacer, cómo se regresa]. Afecta a: [quién lo va a notar y quién habló con ellos]. **Votó:** [Nombre]. Preparó: [persona o agente].
+- **[AAAA-MM-DD] · [Qué se decidió].** Se apoya en: [evidencia y qué tan confiable es]. Se descartó: [qué, y por qué]. Compromete a: [qué se hace, qué se deja de hacer, cómo se regresa]. Afecta a: [quién lo va a notar y quién habló con ellos]. **Votó:** [Nombre]. Preparó: [persona o agente].
 - **[AAAA-MM-DD] · [Qué pasó].** [Un hecho que sirva para entender un resultado después.]
 
 ### Estado actual y próximos pasos
@@ -98,7 +98,7 @@ El contenido es el [PRD](#/plantillas/prd), que incluye la compuerta D1 → D2.
 
 **Objetivo:** definir la solución técnica y la de diseño, y fundirlas en un solo plan aprobado en el arranque.
 
-_Los borradores se pueden escribir al mismo tiempo. Las firmas van en orden: Resumen, Reporte de Hallazgos, y después RFC y Especificación de Diseño._
+_Los borradores se pueden escribir al mismo tiempo. Las aprobaciones van en orden: Resumen, Reporte de Hallazgos, y después RFC y Especificación de Diseño._
 
 ### Documentos de la fase
 
@@ -140,7 +140,7 @@ _Imaginen que la iniciativa ya salió y fracasó. ¿Qué la hizo fallar?_
 ### Definición de listo · compuerta D2 → D3
 
 - [ ] PRD, RFC y Especificación de Diseño aprobados en el arranque
-- [ ] En exploración completa: Resumen firmado y Reporte de Hallazgos publicado
+- [ ] En exploración completa: Resumen aprobado y Reporte de Hallazgos publicado
 - [ ] Revisión cruzada EM ↔ PD documentada y resuelta
 - [ ] Pre-mortem completado y mitigaciones acordadas
 - [ ] Eventos de analítica listados y validados contra el PRD

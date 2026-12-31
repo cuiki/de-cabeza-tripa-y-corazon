@@ -822,7 +822,7 @@
     const main = $("#content");
 
     const { sec } = here();
-    if (sec && !pending && !(history.state && history.state.y)) pending = { id, slug: sec };
+    if (sec && !pending && !(history.state && history.state.y)) pending = { id, slug: (W.secciones || {})[sec] || sec };
     if (node && node.va) {                       // el recurso vive en una sección de otra página
       pending = { id: node.va[0], text: EN && hasEn(node.va[0]) && X.secciones[id] || node.va[1] };
       return location.replace(url(node.va[0]));
@@ -1678,7 +1678,7 @@
       const a = e.target.closest("a[href]"), to = a && !a.isContentEditable && goal(a);
       if (!to || !to.sec || to.id !== routeOf()) return;
       e.preventDefault();
-      pending = { id: to.id, slug: to.sec };
+      pending = { id: to.id, slug: (W.secciones || {})[to.sec] || to.sec };
       goToHeading($("#content .md"));
     });
     if (SITE) {                                              // cada página ya viene armada, y de una a otra solo cambia el contenido

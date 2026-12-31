@@ -10,7 +10,7 @@ The PRD (Product Requirements Document) defines **the problem and what the solut
 | --- | --- |
 | Who approves it | PM, who is also its main author |
 | Who contributes | Data and Analytics helps write it · PD and Customer Success bring evidence · EM reports technical limits · an agent can prepare the draft |
-| When it's written | When the initiative gets approved in [Opportunity Mapping](opportunity-solution-tree.md) |
+| When it's written | When the initiative gets approved, in [Opportunity Mapping](opportunity-solution-tree.md) or midway |
 | What it sets off | The [Design Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/design-brief/), or the [RFC](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/rfc/) and the [Design Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/design-spec/) if uncertainty is low |
 
 > **Rule:** the PRD describes the problem, and the solution stays out. If it mentions UI components, screens or technologies, it's stepping into PD's or EM's domain. Check it more carefully if an agent wrote it, because they tend to get to the solution by the second paragraph.
@@ -23,6 +23,14 @@ The PRD (Product Requirements Document) defines **the problem and what the solut
 ## Context
 
 [1 or 2 paragraphs: what's happening, since when, who it happens to and why it's worth addressing now.]
+
+## Why now
+
+_For someone who decides without having been in the research. How to prepare it is in the [guide to presenting a decision](explain-a-decision.md)._
+
+- **Why it matters to whoever decides:** [what changes in what that person has to achieve this quarter]
+- **What it costs to do nothing:** [how often it happens × what it costs each time] · **how solid it is:** [Confirmed / Supported / Directional / Assumed / Unknown]
+- **The first step with what we already have:** [something you can start this week, with today's people and tools]
 
 ## JTBD
 
@@ -77,9 +85,9 @@ _After the kick-off, every scope change goes through the Scope change log in the
 
 _What we take as true without having checked it. It's critical if, being false, it brings the initiative down._
 
-| Assumption | Critical? | How we validate it |
-| --- | --- | --- |
-| [Assumption] | [Yes / No] | [Method and moment] |
+| Assumption or missing data | Critical? | Who has it | How we validate it |
+| --- | --- | --- | --- |
+| [Assumption] | [Yes / No] | [Name, area or "unknown"] | [Method and moment] |
 
 ## Success criteria we commit to
 
@@ -97,6 +105,14 @@ _What shouldn't get worse while everything else improves._
 - **Analytics event:** `[event_name]`
 - **Alert threshold:** [the value at which we stop and look into it]
 
+### When we stop
+
+_You write it before starting. Later on there's always a reason to go a little further._
+
+- **Signal:** [what we'd have to see, with a number]
+- **Date to check it:** [YYYY-MM-DD]
+- **Who decides to stop:** [Name]
+
 ### Measurement approach
 
 - [ ] **Continuous:** adoption can be measured week by week
@@ -113,7 +129,8 @@ _What shouldn't get worse while everything else improves._
 - [ ] Product requirements and scope defined
 - [ ] Critical assumptions identified, with how they'll be validated
 - [ ] Success criteria with a baseline, a goal and an analytics event
-- [ ] Counter-metric and measurement approach defined
+- [ ] Counter-metric, stopping rule and measurement approach defined
+- [ ] Written down what it costs to do nothing, or that it's unknown
 - [ ] RICE score calculated on the Initiative Spec's root page
 - [ ] PM defines the track and the route, and approves moving to D2
 

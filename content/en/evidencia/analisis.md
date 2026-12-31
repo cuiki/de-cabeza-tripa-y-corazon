@@ -200,6 +200,8 @@ Every piece of data that goes into a PRD, a report or a call carries one of thes
 | Assumed | We take it as true and nobody has checked it | Moving ahead, with the doubt in writing |
 | Simulated | It was made up on purpose: prototype data, a synthetic user's answers | Rehearsing. It's never presented as real |
 
+What you notice when you use your own product counts too, as a single source. Label it directional, write down that it's your own use, and what you're going to check once someone from outside uses it. If the one who notices is the one who decides, say that as well.
+
 When there's no data, you also say which of these it is: it wasn't measured, nobody knows, it doesn't apply or it's zero. Those are four different things, and a blank space mixes them up.
 
 *The names of the labels come from Adrián Solca, [Arquitectura de Contexto](https://doi.org/10.5281/zenodo.23547546) (2026). The definitions are adapted to product work.*

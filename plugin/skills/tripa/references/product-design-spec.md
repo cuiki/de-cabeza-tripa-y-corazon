@@ -23,7 +23,7 @@ Cierra la fase D2 y es lo que recibe Ingeniería, sean personas o agentes. Se es
 
 ### Resumen ejecutivo
 
-[1 párrafo. Qué se construye, para qué problema, qué apuestas del Resumen quedaron validadas y entran como decisiones firmes aquí.]
+[1 párrafo. Qué se construye, para qué problema, qué apuestas del Resumen quedaron validadas y entran aquí como decisiones ya tomadas.]
 
 ### Apuestas validadas
 

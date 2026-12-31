@@ -120,7 +120,7 @@ Al terminar el Paso 3 deberías tener una lista de [12 a 25] hallazgos triangula
 
 #### Entregable del Paso 3
 
-- Cada hallazgo con su firmeza: confirmado, respaldado o direccional.
+- Cada hallazgo con su etiqueta: confirmado, respaldado o direccional.
 - Lista de hallazgos formulados, con N específico y triangulación.
 - Hoja de "Análisis por Apuesta" con conteos cuantitativos.
 

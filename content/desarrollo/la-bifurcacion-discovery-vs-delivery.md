@@ -42,11 +42,18 @@ A veces la manera más honesta de salir de la duda es que la gente use algo de v
 2. **El umbral y la fecha de cierre se escriben antes.** Qué tendríamos que ver para seguir, y qué día se apaga.
 3. **El regreso está listo y ya se probó.**
 4. **Alguien platica con esas personas.** Los datos de uso te dicen qué hicieron. Para saber por qué, habla con al menos tres.
-5. **Nunca con dinero, datos personales o algo legal.** Eso va por exploración completa.
+5. **Nunca con dinero, datos personales o algo legal.** Eso va por exploración completa. Hay una sola excepción, y va aquí abajo.
 
-Lleva un [Plan de Investigación](#/plantillas/plan-de-investigacion) corto, con el objetivo, el grupo, el umbral y la fecha. Lo firma PM.
+**La excepción: una app donde se entra con cuenta.** Siempre guarda datos personales, aunque sea un correo. Puede ir por esta ruta si se cumple todo esto:
 
-El día del cierre, el equipo discute construir, cambiar o descartar y PM firma. Si es construir, la iniciativa pasa a construcción con un D2 ligero para abrirse a todos. Si no, se apaga y se anota lo que enseñó. Dejarlo encendido "mientras vemos" es lanzarlo sin que nadie lo haya decidido.
+- El acceso y los permisos ya se probaron: nadie ve ni cambia algo que no le toca.
+- Cada persona aceptó probar.
+- Alguien del equipo da el sí para cada grupo que entra, con su nombre.
+- El aviso de privacidad ya está listo y se puede leer antes de entrar.
+
+Lleva un [Plan de Investigación](#/plantillas/plan-de-investigacion) corto, con el objetivo, el grupo, el umbral y la fecha. Lo aprueba PM.
+
+El día del cierre, el equipo discute construir, cambiar o descartar y PM decide. Si es construir, la iniciativa pasa a construcción con un D2 ligero para abrirse a todos. Si no, se apaga y se anota lo que enseñó. Dejarlo encendido "mientras vemos" es lanzarlo sin que nadie lo haya decidido.
 
 *Ejemplo: no sabemos si a los administradores les sirve ver los puestos en un mapa. Se arma un mapa sencillo y se abre a ocho mercados que aceptaron probarlo, durante tres semanas. Umbral: que al menos cinco lo abran en tres días de mercado distintos. A la segunda semana, PD platica con cuatro de ellos.*
 

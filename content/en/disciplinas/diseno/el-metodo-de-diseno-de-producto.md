@@ -20,8 +20,8 @@ In D2 there are three Rs, each on their own part. PD is the only author of the B
 
 ### The controls that are PD's
 
-- **D1→D2:** *"You don't commit to a solution without evidence."* Without an approved PRD there's no point in signing the Design Brief. Prototyping to understand the problem is fine.
-- **D2→D3:** Kick-off. The drafts can be written at the same time and the signatures go in order: the signed Brief sets off the research, the published Findings Report sets off the Spec, and the Spec and the RFC get approved in the kick-off. All four have to be published in the D2 subpage before the kick-off. With low uncertainty, the [light D2](#/desarrollo/la-bifurcacion-discovery-vs-delivery) applies: only the RFC and the Spec.
+- **D1→D2:** *"You don't commit to a solution without evidence."* Without an approved PRD there's no point in approving the Design Brief. Prototyping to understand the problem is fine.
+- **D2→D3:** Kick-off. The drafts can be written at the same time and the approvals go in order: the approved Brief sets off the research, the published Findings Report sets off the Spec, and the Spec and the RFC get approved in the kick-off. All four have to be published in the D2 subpage before the kick-off. With low uncertainty, the [light D2](#/desarrollo/la-bifurcacion-discovery-vs-delivery) applies: only the RFC and the Spec.
 - **D3→D4:** Double design review. Between one and the other, an agent compares every change against the written rules. PD looks after what those rules can't see.
 - **D4→D5:** it's "Done" when the data confirms the JTBD. PD declares it when the evidence validates the hypothesis. Handing over the design doesn't count yet.
 
@@ -43,9 +43,9 @@ Almost everything PD documents goes inside the [Initiative Spec](#/desarrollo/el
 
 **PRD (D1).** PD brings evidence, but isn't the author. Their findings go to Data and Analytics before Opportunity Mapping.
 
-**[Design Brief](#/plantillas/product-design-brief) (opens D2).** It's design's strategic document, and it's written before any other in the phase. It defines how to approach the PRD's problem, translates its edges into design language, states the bets the research has to validate and captures principles, tensions and UX risks. When a hard decision comes up, you go back to it. PD is the only author. Without a signed Brief, the Research Plan doesn't get written.
+**[Design Brief](#/plantillas/product-design-brief) (opens D2).** It's design's strategic document, and it's written before any other in the phase. It defines how to approach the PRD's problem, translates its edges into design language, states the bets the research has to validate and captures principles, tensions and UX risks. When a hard decision comes up, you go back to it. PD is the only author. Without an approved Brief, the Research Plan doesn't get written.
 
-**[Design Spec](#/plantillas/product-design-spec) (closes D2).** It's the handoff to Engineering, and it's written after the Findings Report. It takes in, as firm decisions, only the bets that passed the research; the ones that didn't reopen the Brief. It defines entities, state machine, final flows, rules, edge cases, accessibility, components and copy.
+**[Design Spec](#/plantillas/product-design-spec) (closes D2).** It's the handoff to Engineering, and it's written after the Findings Report. It takes in, as decisions already made, only the bets that passed the research; the ones that didn't reopen the Brief. It defines entities, state machine, final flows, rules, edge cases, accessibility, components and copy.
 
 **Design review in the [Release Checklist](#/plantillas/release-checklist) (D4).** PD documents the two design reviews and verifies that the final implementation respects the standard.
 
@@ -57,7 +57,7 @@ The research PD runs produces four documents, and they all belong to the [Eviden
 
 | Document | What it's for | When it's used |
 | --- | --- | --- |
-| [Research Plan](#/plantillas/plan-de-investigacion) | The parent document: objective, methodology, recruiting, logistics and success criteria. | You write it when the question comes up. Without a signed Plan there's no study. |
+| [Research Plan](#/plantillas/plan-de-investigacion) | The parent document: objective, methodology, recruiting, logistics and success criteria. | You write it when the question comes up. Without an approved Plan there's no study. |
 | [Research Brief](#/plantillas/research-brief) | An attachment to the Plan for each session: script, scripted scenarios, prompts and notes template. | Before each test in the Plan. |
 | [Analysis Strategy](#/plantillas/estrategia-de-analisis) | How the data gets processed in 4 steps: review, code, find themes, insights. | As soon as the sessions are done. |
 | [Findings Report](#/plantillas/reporte-de-hallazgos) | Verdict per bet (PASS / AMBIGUOUS / FAIL) and overall (Green / Amber / Red). | It's attached to D2 before the kick-off, or to D3 before checkpoint 2. |
@@ -116,9 +116,9 @@ In total, the rituals take PD between 4 and 5 hours a week, counting the standup
 A design is ready to hand off when:
 
 - [ ] It solves a problem documented in an approved PRD (D1 of the Initiative Spec).
-- [ ] There's a signed Design Brief (D2) that defines the bets that were validated.
+- [ ] There's an approved Design Brief (D2) that defines the bets that were validated.
 - [ ] There's a published Findings Report, with a verdict per bet.
-- [ ] There's a Design Spec (D2) that takes in, as firm decisions, only the bets that passed.
+- [ ] There's a Design Spec (D2) that takes in, as decisions already made, only the bets that passed.
 - [ ] It passes the filter of the seven principles. If one wasn't met, the reason is in writing.
 - [ ] It uses only design system components, or has its exceptions documented as debt.
 - [ ] It has its loading, empty, error and success states defined.
@@ -178,7 +178,7 @@ When the team matures, PD can design Plans for other teams and teach techniques 
 
 Not every initiative calls for formal research in every phase. Apply the Evidence Engine's principle: *"just enough research."*
 
-**When it's done.** You write the Plan when the question comes up and sign it before you recruit. During the Sprint PD runs the studies, and in the cooldown week they go over the findings that have piled up and consolidate insights with Data and Analytics. If the Plan describes the solution before the question, it's research that starts with the solution ([planning anti-pattern](#/evidencia/anti-patrones-y-red-flags:planning-anti-patterns)) and it gets sent back.
+**When it's done.** You write the Plan when the question comes up and get it approved before you recruit. During the Sprint PD runs the studies, and in the cooldown week they go over the findings that have piled up and consolidate insights with Data and Analytics. If the Plan describes the solution before the question, it's research that starts with the solution ([planning anti-pattern](#/evidencia/anti-patrones-y-red-flags:planning-anti-patterns)) and it gets sent back.
 
 **When PD facilitates something they designed**, there's confirmation bias. Three required measures [reduce it](#/evidencia/ejecucion:reducing-the-facilitator-s-bias):
 

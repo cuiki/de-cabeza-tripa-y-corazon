@@ -14,7 +14,7 @@ There are seven things. The last column helps you check if you're missing one.
 | --- | --- | --- |
 | 1 | **[Two tracks](#/desarrollo/el-mindset-dual-track-agile).** Discovery and delivery, at once or in turns | You can say what you're finding out and what you're building |
 | 2 | **[Five decisions, in order](#/desarrollo/el-ciclo-de-las-5ds:the-5ds-are-the-order-of-the-decisions).** Which problem gets attention, which bet gets tested, what gets built, who gets it, and if it stays | None of them was made before the one ahead of it |
-| 3 | **[A call with a name on it](#/personas-y-agentes).** It says what it's based on, what it commits you to and who it affects. An agent prepares it and a person signs it | Every decision has a single signature and its three lines |
+| 3 | **[A call with a name on it](#/personas-y-agentes).** It says what it's based on, what it commits you to and who it affects. An agent prepares it and a person makes it | Every decision has a single name on it and its three lines |
 | 4 | **[Evidence that says how solid it is](#/evidencia/analisis:how-solid-is-what-we-know).** What an AI generates doesn't count as a source | You pick three conclusions at random and each one leads to its data |
 | 5 | **The target, written first.** What makes it good and what makes you stop, with a number and a date | You wrote it before seeing the result, and someone from outside can tell if it was met |
 | 6 | **[The context, written before you ask for the work](#/desarrollo/el-initiative-spec)** | Someone who wasn't in the meeting can start |
@@ -73,7 +73,7 @@ This doesn't give you the call, and it doesn't solve someone holding a project b
 
 ### Take it to your lead
 
-For the whole team to use it, you need someone who can decide that. How to prepare that conversation is in the [guide to explaining a decision](#/guias/explicar-una-decision). Copy this message, fill it in with your case and send it:
+For the whole team to use it, you need someone who can decide that. How to prepare that conversation is in the [guide to presenting a decision](#/guias/explicar-una-decision). Copy this message, fill it in with your case and send it:
 
 <!-- mensaje -->
 

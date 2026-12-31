@@ -23,7 +23,7 @@ It closes phase D2 and it's what Engineering receives, whether that's people or 
 
 ### Executive summary
 
-[1 paragraph. What gets built, for which problem, and which bets from the Brief were validated and come in here as firm decisions.]
+[1 paragraph. What gets built, for which problem, and which bets from the Brief were validated and come in here as decisions already made.]
 
 ### Validated bets
 

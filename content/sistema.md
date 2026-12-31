@@ -46,7 +46,7 @@ Cada decisión importante, que aquí se llama **voto**, se escribe en tres rengl
 
 | | El renglón | Quién lo escribe |
 | --- | --- | --- |
-| Cabeza | **En qué se apoya:** la evidencia y qué tan firme es | Lo puede preparar un agente |
+| Cabeza | **En qué se apoya:** la evidencia y qué tan confiable es | Lo puede preparar un agente |
 | Tripa | **A qué compromete:** qué se empuja, qué se deja de hacer y cómo se regresa | Una persona |
 | Corazón | **A quién afecta:** quién lo va a notar y quién de ustedes habló con ellos | Una persona |
 

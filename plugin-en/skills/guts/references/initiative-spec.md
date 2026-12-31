@@ -4,14 +4,14 @@
 
 *A template for the whole team · phases D1 to D5*
 
-The Initiative Spec is **a single document per initiative**. It's born when the initiative gets approved in Opportunity Mapping, and it's filled in by parts. An agent can get ahead on drafts; each subpage counts once whoever has the call signs it. Why it works this way is in [The Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/).
+The Initiative Spec is **a single document per initiative**. It's born when the initiative gets approved, in Opportunity Mapping or midway, and it's filled in by parts. An agent can get ahead on drafts; each subpage counts once whoever has the call approves it. Why it works this way is in [The Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/).
 
 This template has the root page and the records that don't have a document of their own. Everything else has its own template and is only linked here.
 
 | Subpage | What it holds | Who fills it in | When it opens |
 | --- | --- | --- | --- |
-| Root | Summary, metadata, strategic anchor, RICE, log and status | PM | Approval in Opportunity Mapping |
-| D1 · Discover | [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/prd/) | PM, with Data and Analytics and PD | Approval in Opportunity Mapping |
+| Root | Summary, metadata, strategic anchor, RICE, log and status | PM | Approval of the initiative |
+| D1 · Discover | [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/prd/) | PM, with Data and Analytics and PD | Approval of the initiative |
 | D2 · Design | [Design Brief](design-brief.md), [Research Plan](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/research-plan/), [Findings Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/findings-report/), [RFC](rfc.md), [Design Spec](design-spec.md) and the D2 records | PD and EM | D1 → D2 gate |
 | D3 · Develop | D3 records and [ADR](adr.md) if it applies | EM | D2 → D3 gate |
 | D4 · Deploy | [Release Checklist](release-checklist.md) | EM, Data and Analytics, Customer Success and PD | D3 → D4 gate |
@@ -19,7 +19,7 @@ This template has the root page and the records that don't have a document of th
 
 > **Rule:** a subpage that doesn't apply gets marked "Not applicable," and you say why. If you just leave it blank or it isn't there, it looks like someone forgot.
 
-> **Whatever takes the Direct route doesn't have an Initiative Spec.** One line in the team's log is enough. The routes are in [The Fork](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-fork/).
+> **Whatever takes the Direct route doesn't have an Initiative Spec.** One line in the [team log](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/team-log/) is enough. The routes are in [The Fork](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-fork/).
 
 ## Root page
 
@@ -31,6 +31,7 @@ This template has the root page and the records that don't have a document of th
 
 | Field | Value |
 | --- | --- |
+| Type of initiative | [[Product / Infrastructure / Debt and maintenance / Support for other areas](initiatives.md)] |
 | Product owner (PM) | [Name] |
 | Technical owner (EM) | [Name] |
 | Design owner (PD) | [Name] |
@@ -65,7 +66,7 @@ _The scale for each variable is in the [Opportunity Solution Tree](https://cuiki
 
 _A chronological record, most recent on top. This is where you put decisions, approved scope changes and facts that will help explain a result later._
 
-- **[YYYY-MM-DD] · [What was decided].** Based on: [evidence, and how solid it is]. Commits us to: [what gets done, what stops getting done, how to go back]. Affects: [who's going to notice, and who talked with them]. **Made the call:** [Name]. Prepared by: [person or agent].
+- **[YYYY-MM-DD] · [What was decided].** Based on: [evidence, and how solid it is]. Ruled out: [what, and why]. Commits us to: [what gets done, what stops getting done, how to go back]. Affects: [who's going to notice, and who talked with them]. **Made the call:** [Name]. Prepared by: [person or agent].
 - **[YYYY-MM-DD] · [What happened].** [A fact that will help make sense of a result later.]
 
 ### Current status and next steps
@@ -82,6 +83,9 @@ _What someone who wasn't in any meeting needs to know._
 - **It can do solo:** [tasks, with the rule they're checked against]
 - **Needs a call:** [what, and whose]
 - **Already ruled out:** [what, and why]
+- **If two sources disagree, this one wins:** [which one, with a link]
+- **Left out on purpose:** [what it might think is missing, and why it isn't there]
+- **Not known:** [what, and who has it]
 - **It leaves a record in:** [where it writes down what it did, what it decided without asking and what it left out]
 
 ## D1 · Discover
@@ -94,7 +98,7 @@ The content is the [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/te
 
 **Goal:** define the technical solution and the design solution, and merge them into a single plan approved in the kick-off.
 
-_The drafts can be written at the same time. The signatures go in order: Design Brief, Findings Report, and then the RFC and the Design Spec._
+_The drafts can be written at the same time. The approvals go in order: Design Brief, Findings Report, and then the RFC and the Design Spec._
 
 ### Documents for this phase
 
@@ -136,7 +140,7 @@ _Imagine the initiative already launched and failed. What made it fail?_
 ### Definition of ready · D2 → D3 gate
 
 - [ ] PRD, RFC and Design Spec approved in the kick-off
-- [ ] In full discovery: Design Brief signed and Findings Report published
+- [ ] In full discovery: Design Brief approved and Findings Report published
 - [ ] EM ↔ PD cross-review documented and resolved
 - [ ] Pre-mortem completed and mitigations agreed
 - [ ] Analytics events listed and validated against the PRD

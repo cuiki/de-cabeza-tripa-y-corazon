@@ -24,7 +24,7 @@ Si ya usas [Fiel](https://github.com/cuiki/fiel), esa es tu bitácora: no lleves
 
 ### Decisiones
 
-- **[AAAA-MM-DD] · [Qué se decidió].** Iniciativa: [nombre]. Se apoya en: [evidencia y qué tan firme es]. Se descartó: [qué, y por qué]. La idea salió de: [persona o agente]. **Votó:** [Nombre / No consta].
+- **[AAAA-MM-DD] · [Qué se decidió].** Iniciativa: [nombre]. Se apoya en: [evidencia y qué tan confiable es]. Se descartó: [qué, y por qué]. La idea salió de: [persona o agente]. **Votó:** [Nombre / No consta].
 
 ### Lo que salió por la ruta Directo
 

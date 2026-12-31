@@ -15,7 +15,7 @@ El flujo estándar usa 5 plantillas.
 
 ![El Plan de Investigación es el documento padre de la iniciativa. De él cuelgan la Ficha de Prueba, una por prueba, con sus Notas de Sesión; la Estrategia de Análisis, que dice cómo se procesa el dato, y el Reporte de Hallazgos, que se anexa a la Especificación de Iniciativa.](assets/graficos/plantillas-de-research.svg)
 
-**Regla de oro:** ninguna prueba sin Ficha de Prueba firmada · ningún reporte sin Estrategia · ningún hallazgo a la Especificación de Iniciativa sin presentación al equipo.
+**Regla de oro:** ninguna prueba sin Ficha de Prueba aprobada · ningún reporte sin Estrategia · ningún hallazgo a la Especificación de Iniciativa sin presentación al equipo.
 
 <!-- tarjetas -->
 
@@ -27,7 +27,7 @@ Documento padre por iniciativa. Cubre objetivo, metodología, reclutamiento, log
 
 | Campo | Detalle |
 | --- | --- |
-| Cuándo se usa | En Planeación · al inicio de cada iniciativa de exploración, antes de reclutar. Se redacta cuando aparece la duda y se firma antes de buscar participantes. |
+| Cuándo se usa | En Planeación · al inicio de cada iniciativa de exploración, antes de reclutar. Se redacta cuando aparece la duda y se aprueba antes de buscar participantes. |
 | Fase | D1 (investigación generativa) · D2 (evaluaciones de concepto) · D3 (usabilidad asíncrona). Vive en la sub-página correspondiente de la Especificación de Iniciativa. |
 | Quién la usa | Responsable: PD (redacta y conduce). Visto bueno: PM + PD. Observador: Data y Analítica. Quien recluta: Customer Success. |
 | Cómo se relaciona | Es el padre. Adentro vive la Ficha de Prueba (una o varias), la Estrategia de Análisis, y referencia al Reporte de Hallazgos como entregable. |
@@ -91,7 +91,7 @@ Entregable final del estudio. Resumen ejecutivo con veredicto (Verde / Ámbar / 
 | Cuándo se usa | En Comunicación · al cierre del análisis. Se presenta en vivo al equipo en una sesión de 30 min, sin mandarlo por Slack. |
 | Fase | Se anexa a la sub-página de la Especificación de Iniciativa según fase: D2 (evaluación de concepto, antes del arranque), D3 (usabilidad post-UI, antes del punto de control 2), D5 (después del lanzamiento, en el Reporte de Impacto). |
 | Quién la usa | Responsable: PD (redacta y presenta). Audiencia: equipo completo (decide en sesión). |
-| Cómo se relaciona | Entregable final. Cierra el estudio. La decisión construir / cambiar / descartar se discute con el equipo en la presentación en vivo y la firma PM, con el reporte como insumo. |
+| Cómo se relaciona | Entregable final. Cierra el estudio. La decisión construir / cambiar / descartar se discute con el equipo en la presentación en vivo y la toma PM, con el reporte como insumo. |
 
 [Abrir la plantilla](#/plantillas/reporte-de-hallazgos)
 

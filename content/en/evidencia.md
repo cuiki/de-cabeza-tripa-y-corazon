@@ -72,7 +72,7 @@ This playbook covers the whole practice. On top of that, each initiative has fou
 - **[Analysis Strategy](#/plantillas/estrategia-de-analisis)**, how the data gets processed
 - **[Findings Report](#/plantillas/reporte-de-hallazgos)**, how the verdict gets shared
 
-> **Golden rule:** no test without a signed Research Brief, no report without a Strategy, and no finding goes into the Initiative Spec until it's been presented to the team.
+> **Golden rule:** no test without an approved Research Brief, no report without a Strategy, and no finding goes into the Initiative Spec until it's been presented to the team.
 
 ## Who takes part
 
@@ -92,7 +92,7 @@ An agent can read every ticket from the quarter in the time it takes you to open
 
 | Stage | The agent helps with | Up to a person |
 | --- | --- | --- |
-| Plan | Drafting the Plan, finding a study that already answered something similar, pointing out a bet with no threshold | Choosing the decision you want to make, and signing the Plan |
+| Plan | Drafting the Plan, finding a study that already answered something similar, pointing out a bet with no threshold | Choosing the decision you want to make, and approving the Plan |
 | Run | Scheduling, transcribing, taking notes with the participant's permission | Talking with people and observing |
 | Analyze | Sorting, tagging, counting, looking for what contradicts the hypothesis | Interpreting, and checking that every conclusion leads to its data |
 | Share | Putting together a draft of the Report | Presenting it, discussing it and deciding |

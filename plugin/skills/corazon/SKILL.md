@@ -15,7 +15,9 @@ Si el proyecto usa Fiel (tiene `PROJECT-STATE.md` y `ANSWERS.md`), cambian dos c
 
 Primero, algo que te toca decir: **si ese trabajo lo hiciste tú, en esta sesión o en otra, no lo puedes auditar.** Ofrece preparar el material para que lo revise una persona u otro agente.
 
-Contesta las cinco preguntas con lo que ves. Lo que no puedas comprobar, dilo así.
+Lee antes el encargo. Si lo que se pidió ya traía el error, dilo primero: un trabajo puede cumplir con todo y aun así estar mal. Y si eres quien construye y ves que el encargo está mal, avisa antes de empezar.
+
+Después contesta las cinco preguntas con lo que ves. Lo que no puedas comprobar, dilo así.
 
 | # | Pregunta | Qué haces |
 | --- | --- | --- |
@@ -29,6 +31,7 @@ Entrega esto, en menos de una página:
 
 ```
 **Auditoría: [trabajo]** · [fecha]
+El encargo: [está bien / hay que corregir esto: ...]
 Lo que encontré: [de lo más grave a lo menos, cada punto con dónde se ve]
 Lo que revisé y está bien: [en una línea]
 Lo que no pude comprobar: [...]
@@ -59,7 +62,11 @@ Cuando te corrijan algo por segunda vez, o cuando alguien diga "siempre le digo 
 
 Enséñala a quien tiene el voto de ese tema antes de guardarla. Si contradice otra regla, señala el choque. Si se puede revisar con una prueba automática, propónla: una regla que se revisa sola es una cosa menos que recordar.
 
-## 3. Preparar una revisión de diseño
+## 3. Generar opciones y preparar una revisión de diseño
+
+**Antes de generar opciones de diseño,** pide tres condiciones, o propónlas y espera a que las confirmen: qué tiene que lograr la persona y en qué momento, qué regla no se rompe, y qué descarta una opción de entrada. Escríbelas con su fecha, junto a la exploración, y revisa cada opción contra las tres. Si ninguna cumple, dilo; no escojas la menos mala.
+
+**Para la revisión:**
 
 1. Compara lo construido contra la Especificación de Diseño y las reglas del sistema de diseño. Separa "el valor no existe en el sistema" de "existe y aquí significa otra cosa".
 2. Entrega la lista con dónde está, qué regla rompe y qué tan visible es.
@@ -72,6 +79,7 @@ El formato de la sesión está en `references/design-review.md`, y cómo se escr
 Usa `references/rubricas.md` para ayudar a una persona a preparar su autoevaluación o su plan de desarrollo.
 
 - Pregunta de una en una y pide ejemplos concretos: "¿cuándo fue la última vez que cambiaste de opinión por algo que dijo un usuario?".
+- Apóyate en qué decide cada nivel: una pieza, un problema completo, uno que cruza áreas, o en qué problemas pone Diseño su tiempo. Pregúntale qué decisiones de ese tamaño ha tomado.
 - Señala lo que falta: una dimensión sin ejemplos, un foco del plan que no se ha tocado.
 - **No la califiques ni le digas en qué nivel está**, aunque te lo pida. Eso lo platica con su líder. Puedes decirle qué ejemplos apoyan cada celda y cuáles no tiene.
 - Lo que te cuente es suyo. No lo guardes en documentos compartidos ni lo uses para comparar gente.

@@ -151,7 +151,7 @@ Opening to everyone takes three confirmations documented in the project manageme
 
 EM confirms in the project management tool that every item in the Base technical section is complete, and the Critical Data ones if they apply. The confirmation has to include evidence: screenshots from staging, test results, the record of the rollback plan.
 
-> Without evidence attached, the confirmation isn't valid. An agent can gather it. EM opens it and signs it.
+> Without evidence attached, the confirmation isn't valid. An agent can gather it. EM opens it and approves it.
 
 ### Data and Analytics confirms the materials
 

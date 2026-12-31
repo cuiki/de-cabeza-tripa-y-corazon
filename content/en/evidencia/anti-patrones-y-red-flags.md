@@ -10,8 +10,8 @@
 | Vague objective | "We want to know what users think." That's a wish. | Test the objective: "…and depending on what we find, we'll decide whether to do X or Y." |
 | Biased recruiting | The participants are the team's friends, or the power users who always answer. | Define quotas by usage level and by how long they've been customers. Save ≥30% of the spots for people with medium or low usage. |
 | Method before objective | "Let's do interviews" before knowing what you want to find out. | You choose the method at the end of planning, after the [four planning questions](#/evidencia/anatomia-del-plan-de-investigacion:the-four-planning-questions). |
-| Skipping the Plan | A study that starts without an approved document. | Golden rule: no test without a signed Plan. |
-| The Plan nobody thought through | An agent wrote all of it and it got signed as is. It sounds great and doesn't name a single decision. | A person answers the fourth [planning question](#/evidencia/anatomia-del-plan-de-investigacion:the-four-planning-questions) in their own words before signing. |
+| Skipping the Plan | A study that starts without an approved document. | Golden rule: no test without an approved Plan. |
+| The Plan nobody thought through | An agent wrote all of it and it got approved as is. It sounds great and doesn't name a single decision. | A person answers the fourth [planning question](#/evidencia/anatomia-del-plan-de-investigacion:the-four-planning-questions) in their own words before approving it. |
 
 ## Execution anti-patterns
 
@@ -35,7 +35,7 @@
 | Quoting the AI | The source of a finding is a model's answer, or a synthetic user. | Only people, records and measurements count. The rest [gets labeled as simulated](#/evidencia/analisis:how-solid-is-what-we-know). |
 | The summary of the summary | One agent summarized the sessions, another one summarized that summary, and the nuance that mattered got lost along the way. | Every analysis starts from the transcripts. A summary is never the source of another one. |
 | Not connecting to the decision | A report that describes what happened but doesn't recommend what to do. | Each finding ends in an explicit "Recommendation: …". A [verdict](#/evidencia/comunicacion:an-explicit-verdict) per bet. |
-| Deciding from the researcher's chair | The researcher concludes build / pivot / no build and presents it as a decision that's already made. | The report recommends, the team discusses and [PM signs](#/evidencia/comunicacion:who-decides). |
+| Deciding from the researcher's chair | The researcher concludes build / pivot / no build and presents it as a decision that's already made. | The report recommends, the team discusses and [PM decides](#/evidencia/comunicacion:who-decides). |
 
 ## Structural red flags
 

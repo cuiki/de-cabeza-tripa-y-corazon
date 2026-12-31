@@ -18,7 +18,7 @@ Sirve con cualquier ritmo de trabajo. Qué más se conserva cuando un equipo aju
 
 | | Personas y agentes, y La mesa | Sistema de diseño |
 | --- | --- | --- |
-| [Evidencia](#/evidencia) | Un agente ordena y busca; una persona interpreta y firma | Los prototipos que se prueban ya salen con las reglas puestas |
+| [Evidencia](#/evidencia) | Un agente ordena y busca; una persona interpreta y decide | Los prototipos que se prueban ya salen con las reglas puestas |
 | [Desarrollo](#/desarrollo) | Cada fase dice qué va solo, qué lleva voto y de quién | Lo que se construye se revisa contra reglas escritas |
 | [Disciplinas](#/disciplinas) | Cada oficio escoge qué suelta y qué se queda cuidando | Diseño escribe las decisiones, Ingeniería las vuelve código |
 

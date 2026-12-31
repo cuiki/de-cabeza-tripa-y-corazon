@@ -1,8 +1,8 @@
-# How to explain a decision to whoever signs it
+# How to present a decision to whoever makes it
 
 *A guide for the whole team · across phases*
 
-Often, whoever signs wasn't in the sessions with users. They decide with what you put in front of them and with what they already had in mind. This guide helps you prepare a decision in their language, without inflating the numbers.
+Often, whoever makes the decision wasn't in the sessions with users. They decide with what you put in front of them and with what they already had in mind. This guide helps you prepare a decision in their language, without inflating the numbers.
 
 ## When
 
@@ -10,7 +10,7 @@ Before you ask for a yes from someone who didn't live the work with you: your le
 
 ## Who
 
-Whoever did the work, with someone who has already listened to users. An agent can put the draft together and look for the data. Talking to whoever signs is up to you.
+Whoever did the work, with someone who has already listened to users. An agent can put the draft together and look for the data. Talking to whoever decides is up to you.
 
 ## Step 1. Find out what matters to them
 
@@ -29,7 +29,7 @@ Say what changes for the company when what you saw happens. If nothing gets sold
 
 _Three made-up examples:_
 
-| What you saw | What it tells whoever signs |
+| What you saw | What it tells whoever decides |
 | --- | --- |
 | Managers write payments in a notebook and enter them later | Every payment gets handled twice, and the ones nobody enters get charged again |
 | The vendor doesn't understand the receipt | They call support before paying, and they pay later |
@@ -47,7 +47,7 @@ Say how solid each piece of data is, with the [same labels](#/evidencia/analisis
 
 Two or three, and one can be to do nothing. For each one, say what it commits you to, what you stop doing and how you go back. Say which one you recommend and why.
 
-Make sure any of them could be picked. If you include one just so yours wins, whoever signs will notice and stop believing the others.
+Make sure any of them could be picked. If you include one just so yours wins, whoever decides will notice and stop believing the others.
 
 ## Step 5. Get ready for the no
 

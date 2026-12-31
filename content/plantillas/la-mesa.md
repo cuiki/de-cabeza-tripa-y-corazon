@@ -80,6 +80,14 @@ _Se puede deshacer hoy, un error afecta a poca gente y hay regla escrita. Las tr
 | [Corregir textos] | [Enlace a la guía de tono] | [ ] |
 | [Tarea] | [Regla] | [ ] |
 
+### Permisos con fecha de fin
+
+_Lo que un agente puede hacer solo por un rato, como trabajar de noche. Al vencer, vuelve a pedir voto._
+
+| Qué puede hacer | Hasta cuándo | Cuántas veces | Quién lo permitió |
+| --- | --- | --- | --- |
+| [Tarea, con su límite] | [AAAA-MM-DD hh:mm] | [Número o "sin límite"] | [Nombre] |
+
 ### Qué lleva voto siempre
 
 - [ ] Dinero: cobros, precios, reembolsos, facturas

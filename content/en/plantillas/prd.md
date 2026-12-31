@@ -26,9 +26,9 @@ The PRD (Product Requirements Document) defines **the problem and what the solut
 
 ## Why now
 
-_For someone who signs without having been in the research. How to prepare it is in the [guide to explaining a decision](#/guias/explicar-una-decision)._
+_For someone who decides without having been in the research. How to prepare it is in the [guide to presenting a decision](#/guias/explicar-una-decision)._
 
-- **Why it matters to whoever signs:** [what changes in what that person has to achieve this quarter]
+- **Why it matters to whoever decides:** [what changes in what that person has to achieve this quarter]
 - **What it costs to do nothing:** [how often it happens × what it costs each time] · **how solid it is:** [Confirmed / Supported / Directional / Assumed / Unknown]
 - **The first step with what we already have:** [something you can start this week, with today's people and tools]
 

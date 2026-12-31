@@ -7,7 +7,7 @@ A guide explains, step by step, how to run a session, a review or a calculation.
 | Guide | Phase | Discipline | What it's for |
 | --- | --- | --- | --- |
 | [How to audit an agent's work](#/guias/auditar-a-un-agente) | Across phases | The whole team | Picking a sample and reviewing it in depth, with five questions |
-| [How to explain a decision to whoever signs it](#/guias/explicar-una-decision) | Across phases | The whole team | Preparing a decision for someone who wasn't in the work |
+| [How to present a decision to whoever makes it](#/guias/explicar-una-decision) | Across phases | The whole team | Preparing a decision for someone who wasn't in the work |
 | [Build the tree, step by step](#/guias/ost-paso-a-paso) | D1 | Product | Running the session where you build the Opportunity Solution Tree |
 | [Prioritize with RICE](#/guias/rice) | D1 | Product | Deciding what goes first when several initiatives compete for the same track |
 | [How to run a design review](#/guias/design-review) | D3 and D4 | Design | Reviewing the design as it was built at two checkpoints, while there's time to fix it |

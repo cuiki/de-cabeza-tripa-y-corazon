@@ -25,7 +25,7 @@ Install one language per agent. The Spanish plugin is called `cabeza-tripa-coraz
 ## What they do and what they don't
 
 - They read and write your project's documents with the tools your agent already has. They don't connect to anything or send data anywhere.
-- They don't approve for anyone. They prepare the decision, and a person signs it.
+- They don't approve for anyone. They prepare the decision, and a person makes it.
 - Each skill's `references/` folder is generated from the wiki. If you want to change a rule, change it there.
 
 ## How tested it is

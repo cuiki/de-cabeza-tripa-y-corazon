@@ -36,7 +36,7 @@
 - **Synthetic user:** An AI that answers as if it were your user. It's good for rehearsing, and it [doesn't count as a source](#/evidencia/fundamentos:what-an-ai-generates-isn-t-evidence).
 - **Triangulation:** Confirming a finding with ≥2 independent sources (two qualitative methods, qual + quant, or primary + secondary). When it's time to consolidate, it's up to Data and Analytics.
 - **Valence:** A coding tag: Positive · Negative · Neutral · Friction · Ambiguous. Together with the bet, it defines the full code for each observation.
-- **Verdict:** A classification per bet (PASS / AMBIGUOUS / FAIL) and overall (Green / Amber / Red). Thresholds are defined before anyone sees data. The verdict recommends; the team discusses the decision and PM signs it.
+- **Verdict:** A classification per bet (PASS / AMBIGUOUS / FAIL) and overall (Green / Amber / Red). Thresholds are defined before anyone sees data. The verdict recommends; the team discusses the decision and PM makes it.
 - **No-skip rule:** You have to be able to trace every insight back down to the raw data. Skipping a level is the most common mistake, and the most expensive one.
 - **N≥3 rule:** A pattern only counts as a finding when it shows up in ≥3 independent sources. N=1 or N=2 get reported as isolated observations.
 - **Blind analysis:** Independent coding by the facilitator and the observer, without seeing each other's tags. Matches = reliable code. Differences = ambiguous observation. It's the best defense against confirmation bias.

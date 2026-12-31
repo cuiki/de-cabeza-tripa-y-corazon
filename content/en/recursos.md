@@ -41,7 +41,7 @@ All of it packed into four skills, so an agent works with the same rules and the
 | You're about to work with agents for the first time | [The table](#/plantillas/la-mesa) | The [the-table](#/agentes) skill |
 | Someone asked for something and you don't know if it's worth it | [PRD](#/plantillas/prd) | [Prioritize with RICE](#/guias/rice) |
 | There are plenty of ideas and none of them goes first | [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) | [Build the tree, step by step](#/guias/ost-paso-a-paso) |
-| You need a yes from someone who wasn't in the work | [How to explain a decision to whoever signs it](#/guias/explicar-una-decision) | [PRD](#/plantillas/prd) |
+| You need a yes from someone who wasn't in the work | [How to present a decision to whoever makes it](#/guias/explicar-una-decision) | [PRD](#/plantillas/prd) |
 | You're going to talk with users | [Research Plan](#/plantillas/plan-de-investigacion) | [Method selection matrix](#/guias/matriz-metodo) |
 | You already have interviews and don't know what they say | [Analysis Strategy](#/plantillas/estrategia-de-analisis) | [Analysis techniques](#/craft/tecnicas-analisis) |
 | You're about to launch | [Release Checklist](#/plantillas/release-checklist) | [Release approval chain](#/guias/cadena-release) |

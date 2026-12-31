@@ -4,7 +4,7 @@
 
 El Plan dice qué se va a investigar, con qué apuestas, con qué método y con qué umbrales de decisión, **antes** de ejecutar nada. Va acompañado de la [Ficha de Prueba](#/plantillas/research-brief), la [Estrategia de Análisis](#/plantillas/estrategia-de-analisis) y el [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos).
 
-Se escribe cuando aparece la duda y se firma antes de reclutar. Un agente puede preparar el borrador. Qué decisión bloquea lo escribe una persona.
+Se escribe cuando aparece la duda y se aprueba antes de reclutar. Un agente puede preparar el borrador. Qué decisión bloquea lo escribe una persona.
 
 > **Versión corta.** Para la ruta [Lanzar para aprender](#/desarrollo/la-bifurcacion-discovery-vs-delivery) bastan qué decisión bloquea, la pregunta principal, las apuestas, el perfil, el tamaño de muestra y el calendario, más la fecha en que se apaga y cómo se regresa.
 

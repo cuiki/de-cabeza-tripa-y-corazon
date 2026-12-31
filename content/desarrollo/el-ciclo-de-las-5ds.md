@@ -18,7 +18,7 @@ Cada iniciativa de Producto pasa por cinco hitos de validación. Los otros [tipo
 
 El trabajo de dos fases se puede traslapar. Mientras la investigación de D2 está en marcha, un agente puede ir probando si la idea es viable técnicamente, y otro puede preparar los eventos de medición. Si el veredicto sale en contra, esos borradores se tiran y costaron poco.
 
-Las decisiones sí llevan orden: primero qué problema se atiende, luego qué apuestas se prueban, después qué se construye, a quién se le abre y al final si se queda. Cada una tiene su [control](#/desarrollo/mecanismos-de-validacion-y-control) y alguien que la firma.
+Las decisiones sí llevan orden: primero qué problema se atiende, luego qué apuestas se prueban, después qué se construye, a quién se le abre y al final si se queda. Cada una tiene su [control](#/desarrollo/mecanismos-de-validacion-y-control) y alguien que la toma.
 
 Tu equipo puede cambiar cuántas fases hay y cómo se llaman. El orden de esas cinco decisiones es parte de [lo que no cambia](#/lo-que-no-cambia).
 

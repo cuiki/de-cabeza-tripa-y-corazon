@@ -23,7 +23,7 @@ A project uses Fiel if its instructions say so, or if it has `PROJECT-STATE.md` 
 
 First read whatever is already there: documents, instructions, README, tickets. Don't ask what you can find out. Then ask whatever is missing in a single message, six questions at most:
 
-1. Who are you, and what does each person decide? (priority and scope, design, the technical side, releasing to everyone, what gets retired, what users are told)
+1. Who are you, and what does each person decide? (priority and scope, design, the technical side, releasing to everyone, what gets retired, what users are told) And who covers for whoever is away?
 2. What do you want to move this quarter, and from how much to how much?
 3. How many people can something new reach without it being serious if it goes wrong?
 4. If something goes wrong, how do you go back, and who knows how to do it?
@@ -32,7 +32,7 @@ First read whatever is already there: documents, instructions, README, tickets. 
 
 With that, fill in the template in `references/the-table.md`:
 
-- The "Whose call" column gets a single name per topic. If they answer "the team," ask who signs when they don't agree.
+- The "Whose call" column gets a single name per topic. If they answer "the team," ask who decides when they don't agree.
 - If it's one person on their own, write their name on every topic. When they make a call, they have to know which hat they're wearing.
 - What you don't know stays as "missing." A made-up fact here becomes a false rule for every agent.
 - Under "What an agent can do solo," start with a single task.
@@ -66,6 +66,8 @@ The table still says whose call each one is. If the table or the project's instr
 
 A permission covers what was asked for. If the work changed size, answer all three again.
 
+If you get one for a while, like working overnight, write it down before you use it, under "Permissions with an end date," on the table: what you can do, how many times, until when and who allowed it. When it runs out, you go back to asking for a call.
+
 ## 4. Ask for a call
 
 A good request gets answered in a minute, because it already has everything:
@@ -83,7 +85,8 @@ While you answer: [what stays on hold and what I keep going with]
 - Put the calls together in one message, from the one that blocks the most to the one that blocks the least. One at a time, the person ends up approving without reading.
 - Before you ask for another one, count the ones still pending. If you've reached the table's limit (five per person, if it doesn't say otherwise), don't open work that's going to need one more, and offer to help clear the list. In a project with Fiel, "confirm" lines, the ones drawn for review and the ones "on trial" don't count, because that work is already done. If five "confirm" lines pile up without an answer, say so before you open another block.
 - Silence isn't a yes. Keep going with whatever doesn't depend on that call.
-- Don't sign for anyone, and don't write "approved" without having been told.
+- If the person with the call isn't around, the one the table lists to cover for them makes it, under their own name. If nobody is listed, wait.
+- Don't make a call for anyone, and don't write "approved" without having been told.
 
 ## 5. When two agents disagree
 
@@ -96,13 +99,15 @@ Don't settle it between yourselves, even if the agreement looks obvious. If nobo
 
 ## 6. Leave a record
 
-One line per job, wherever the table says. If it doesn't say, in whatever log the project already has; if there isn't one, in `LOG.md`:
+One line per job, wherever the table says. If it doesn't say, in whatever log the project already has; if there isn't one, in `LOG.md`, with the template in `references/team-log.md`:
 
 ```
 YYYY-MM-DD hh:mm · [job] · Did: [...] · Decided without asking: [... or "nothing"] · Left out: [...] · Checked against: [rule] · Undo it with: [...]
 ```
 
 "Decided without asking" and "Left out" are the first things whoever audits you will read. If you leave them empty out of habit, your work can't be audited and they'll end up reviewing all of it.
+
+When you close a piece of work, suggest the lines for what was decided too: what, what it's based on, what was ruled out and why, who the idea came from and who made the call. The person corrects them. If it isn't written who made the call, put "Not on record" and ask.
 
 **If the project uses Fiel**, don't open another log. Calls that were made go in `DECISIONS.md` with their ID, and the ones waiting for an answer, under "Open decisions" in `PROJECT-STATE.md`. What you've already done and still has to be confirmed goes in that same file, under "To resolve": a single "confirm" line per block of work, with its points numbered and the type of each one (text, interface, data or process). Copy the format of the lines that are already there. If there's a table, it's kept next to those documents.
 
@@ -116,4 +121,4 @@ Changes to the table need a call too.
 
 ## Where it comes from
 
-[Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/), by Darío Muñoz (Cuiki), under CC BY 4.0. The split with agents is new and has no results behind it yet. The numbers (five calls, ten audits) are starting points: adjust them with what you see, and write down why.
+[Head, Guts & Heart](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/), by Darío Muñoz (Cuiki), under CC BY 4.0. The split with agents is new and has no results behind it yet. It was used for three days on one product, with a single person. The numbers (five calls, ten audits) are starting points: adjust them with what you see, and write down why.

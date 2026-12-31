@@ -154,21 +154,21 @@ def g6():
     caja(g, 6, 356, 160, 124, AZ, "Coinciden", "El código es confiable y pasa al hallazgo."); caja(g, 186, 356, 160, 124, ROC, "Difieren", "Es ambiguo. Se reporta así, o sale del veredicto."); g.guarda("analisis-a-ciegas-vertical", "Análisis\na ciegas")
 
 def muro(g, x, y, w, h):
-    """Hiladas de tabique que sostienen lo de arriba: mientras más hay, más firme."""
+    """Hiladas de tabique que sostienen lo de arriba: mientras más hay, más confiable."""
     n = int(h // 17); y += h - n * 17
     for i in range(n):
         g.trazo(f"M{x + 2} {y + i * 17:g}H{x + w - 2}", 1.8)
         for k in range(5): X = x + (22 if i % 2 else 41) + k * 39; (g.trazo(f"M{X} {y + i * 17:g}v17", 1.8) if X < x + w - 6 else None)
 
-# ------------------------------------------------------------ G7 · Qué tan firme es
+# ------------------------------------------------------------ G7 · Qué tan confiable es
 def g7():
     N = [("Confirmado", "Alcanza para comprometerse.", AZ), ("Respaldado", "Para comprometerse con algo que se puede deshacer.", AZC), ("Direccional", "Para decidir qué investigar.", AMC), ("Supuesto", "Para avanzar con la duda escrita.", ROC), ("Simulado", "Para ensayar. Nunca se presenta como real.", "punteada")]
     g = L(840); w = 156; H = (264, 224, 184, 144, 104)
     for i, ((a, b, c), h) in enumerate(zip(N, H)): x = 6 + i * 169; fin = caja(g, x, 264 - h, w, h, c, a, b, arriba=True, m=6) + 14; muro(g, x, fin, w, 262 - fin)
-    g.trazo("M0 274H840", 5); g.t(4, 298, "Más firme", "fuerte"); g.t(836, 298, "Menos firme", "fuerte", a="end"); g.linea([(92, 293), (738, 293)]); g.guarda("que-tan-firme", "¿Qué tan firme es?")
+    g.trazo("M0 274H840", 5); g.t(4, 298, "Más confiable", "fuerte"); g.t(836, 298, "Menos confiable", "fuerte", a="end"); g.linea([(18 + ancho("Más confiable", "fuerte"), 293), (822 - ancho("Menos confiable", "fuerte"), 293)]); g.guarda("que-tan-firme", "¿Qué tan confiable es?")
     g = L(350)
     for i, (a, b, c) in enumerate(N): caja(g, 6, i * 90, 340 - i * 26, 78, c, a, b, a="start", m=10)
-    g.guarda("que-tan-firme-vertical", "¿Qué tan\nfirme es?")
+    g.guarda("que-tan-firme-vertical", "¿Qué tan\nconfiable es?")
 
 # ------------------------------------------------------------ G8 · El expediente
 FASES = [("D1", "Descubrir", ["PRD"], AZC), ("D2", "Diseñar", ["Resumen de Diseño", "Plan de Investigación", "Reporte de Hallazgos", "RFC", "Especificación de Diseño"], AZ), ("D3", "Desarrollar", ["ADR, si aplica"], AMC), ("D4", "Desplegar", ["Lista de Lanzamiento"], AM), ("D5", "Demostrar", ["Reporte de Impacto", "Post Mortem, si aplica"], RO)]
@@ -215,7 +215,7 @@ def caseta(g, x, y, c):
     g.o.append("</g>"); g.bola(0, 4, 5, B, 2.4); g.o.append("</g>")
 def g10():
     K = [("PRD aprobado", "Hay evidencia del problema.", "Vota PM"), ("Arranque", "Resumen, Reporte de Hallazgos, RFC y Especificación publicados.", "Vota PM"), ("Dos revisiones", "Se respetó lo que se diseñó.", "Las conduce PD"), ("Datos de uso", "Lanzar no cierra el proyecto. Los datos dicen si se resolvió.", "Mide Data y Analítica")]
-    A = [("D2 ligero", "Al arranque llegan solo el RFC y la Especificación de Diseño.", AMC), ("Lanzar para aprender", "PM firma el plan: grupo, umbral y fecha de cierre.", AZC), ("Directo", "Sin arranque. Se revisa contra su regla y se audita una muestra.", B)]
+    A = [("D2 ligero", "Al arranque llegan solo el RFC y la Especificación de Diseño.", AMC), ("Lanzar para aprender", "PM aprueba el plan: grupo, umbral y fecha de cierre.", AZC), ("Directo", "Sin arranque. Se revisa contra su regla y se audita una muestra.", B)]
     w = max(92, *(ancho(c[1], "fuerte") + 14 for c in CINCO)); s = (840 - 5 * w) / 4                 # una palabra larga ensancha las cinco casillas
     g = L(840); g.trazo("M10 62H830", 26, T); g.trazo("M10 62H830", 20, "#d9cfbc"); g.o.append(f'<path d="M14 62H826" stroke="{B}" stroke-width="3" stroke-dasharray="12 10" fill="none"/>')
     for i, (n, a, _, _, c) in enumerate(CINCO): x = 4 + i * (w + s); g.tabla(x, 22, w - 1, 78, c, 5, 2.5); g.talla(x + w / 2, 58, n, 27, B, 3); g.t(x + w / 2, 84, a, "fuerte", a="middle")
@@ -549,7 +549,7 @@ def ciclo_ds():
 
 # ------------------------------------------------------------ La vida de una decisión: lo que no cambia
 def vida():
-    N = [("Prepárala", "El contexto y la evidencia, con qué tan firme es.", "carpeta", AZC), ("Ponle meta", "Qué la daría por buena y qué te haría parar.", "diana", B), ("Vótala", "Una persona, con su nombre y tres renglones.", "comanda", AM),
+    N = [("Prepárala", "El contexto y la evidencia, con qué tan confiable es.", "carpeta", AZC), ("Ponle meta", "Qué la daría por buena y qué te haría parar.", "diana", B), ("Vótala", "Una persona, con su nombre y tres renglones.", "comanda", AM),
          ("Recuérdala", "Qué se decidió, por qué y qué se descartó.", "libreta", B), ("Compruébala", "Lo que pasó, junto a lo que esperabas.", "balanza", ROC)]
     vuelta, ritmo = "lo que pasó prepara la siguiente", "Cada equipo escoge el ritmo, los nombres y las herramientas."
     g = L(840); w, h = 154, 164

@@ -186,9 +186,9 @@ Dos equipos pueden leer el mismo hallazgo y sacar aprendizajes distintos según 
 | 4 de 6 administradores expresan preocupación de que su personal de plaza no pueda escanear un QR. | La entrega vía QR asume un nivel de digitalización del personal que no existe en la mayoría de los mercados. Implicación: el QR no puede ser la ruta principal y hay que diseñar otra. |
 | 3 de 6 administradores de mercados pequeños mencionan que el rastro "sería raro" para su personal de confianza. | La narrativa del rastro como protección legal no resuena en mercados pequeños. Implicación: el texto debe contextualizar el rastro según el tamaño del mercado. |
 
-## Qué tan firme es lo que sabemos
+## Qué tan confiable es lo que sabemos
 
-![Cinco muros, del más alto al más bajo: confirmado, respaldado, direccional, supuesto y simulado. Mientras más tabiques, más firme es el dato y a más alcanza. El simulado es solo un contorno: sirve para ensayar.](assets/graficos/que-tan-firme.svg)
+![Cinco muros, del más alto al más bajo: confirmado, respaldado, direccional, supuesto y simulado. Mientras más tabiques, más confiable es el dato y a más alcanza. El simulado es solo un contorno: sirve para ensayar.](assets/graficos/que-tan-firme.svg)
 
 Cada dato que entra a un PRD, a un reporte o a un voto lleva una de estas cinco etiquetas. Así, quien decide sabe sobre qué está parado, y un agente no trata igual una medición que una corazonada.
 
@@ -199,6 +199,8 @@ Cada dato que entra a un PRD, a un reporte o a un voto lleva una de estas cinco 
 | Direccional | Una señal útil y todavía chica | Decidir qué investigar |
 | Supuesto | Lo damos por cierto y nadie lo ha revisado | Avanzar con la duda escrita |
 | Simulado | Se inventó a propósito: datos de un prototipo, respuestas de un usuario sintético | Ensayar. Nunca se presenta como real |
+
+Lo que notas al usar tu propio producto también cuenta, como una sola fuente. Ponle la etiqueta de direccional, anota que es uso propio y qué vas a revisar cuando lo use alguien de fuera. Si quien lo nota es quien decide, dilo también.
 
 Cuando no hay dato, también se dice cuál de estas es: no se midió, no se sabe, no aplica o es cero. Son cuatro cosas distintas y un espacio en blanco las confunde.
 

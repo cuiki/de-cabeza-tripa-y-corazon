@@ -14,8 +14,8 @@ Son siete cosas. La última columna sirve para revisar si les falta alguna.
 | --- | --- | --- |
 | 1 | **[Dos carriles](#/desarrollo/el-mindset-dual-track-agile).** Exploración y construcción, a la vez o por turnos | Pueden decir qué están averiguando y qué están construyendo |
 | 2 | **[Cinco decisiones, en orden](#/desarrollo/el-ciclo-de-las-5ds:las-5ds-son-el-orden-de-las-decisiones).** Qué problema se atiende, qué apuesta se prueba, qué se construye, a quién se le abre y si se queda | Ninguna se tomó antes que la anterior |
-| 3 | **[Un voto con nombre](#/personas-y-agentes).** Dice en qué se apoya, a qué compromete y a quién afecta. Un agente lo prepara y una persona lo firma | Cada decisión tiene una sola firma y sus tres renglones |
-| 4 | **[Evidencia que dice qué tan firme es](#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos).** Lo que genera una IA no cuenta como fuente | Escogen tres conclusiones al azar y cada una llega a su dato |
+| 3 | **[Un voto con nombre](#/personas-y-agentes).** Dice en qué se apoya, a qué compromete y a quién afecta. Un agente lo prepara y una persona lo da | Cada decisión lleva un solo nombre y sus tres renglones |
+| 4 | **[Evidencia que dice qué tan confiable es](#/evidencia/analisis:que-tan-confiable-es-lo-que-sabemos).** Lo que genera una IA no cuenta como fuente | Escogen tres conclusiones al azar y cada una llega a su dato |
 | 5 | **La meta escrita antes.** Qué la daría por buena y qué los haría parar, con número y fecha | La escribieron antes de ver el resultado, y alguien de fuera puede decir si se cumplió |
 | 6 | **[El contexto escrito antes de pedir el trabajo](#/desarrollo/el-initiative-spec)** | Alguien que no estuvo en la junta puede empezar |
 | 7 | **[Lo decidido, a la mano, y junto a lo que pasó](#/plantillas/cierre-de-ciclo)** | Encuentran una decisión de hace un mes sin preguntarle a nadie |
@@ -50,7 +50,7 @@ Es una lectura de las guías de cada método, y ningún equipo la ha probado tod
 | **Si se queda,** en el voto de cierre | Falta: pónganle fecha | Falta: pónganle fecha | El viernes |
 | **Comparar con el plan,** en la semana de cierre | Las dos semanas de pausa | Revisión y retrospectiva | El viernes, 15 minutos |
 
-**Con Shape Up** ya tienen cuándo parar: lo que no salió en su ciclo no se extiende solo. Súmenle qué tan firme es la evidencia del *pitch* y una fecha para decidir si lo lanzado se queda.
+**Con Shape Up** ya tienen cuándo parar: lo que no salió en su ciclo no se extiende solo. Súmenle qué tan confiable es la evidencia del *pitch* y una fecha para decidir si lo lanzado se queda.
 
 **Con Scrum** ya tienen quien ordena el trabajo. Súmenle un lugar para la exploración, porque la guía no le da uno propio, y una fecha para decidir si lo lanzado se queda.
 
@@ -66,14 +66,14 @@ Quizá en tu empresa otra persona decide qué se construye. Hay cuatro cosas que
 
 1. **Escribe tus propias decisiones con los tres renglones.** En qué se apoya, a qué compromete y a quién afecta.
 2. **Antes de empezar, anota tu meta.** Qué lo daría por bueno y qué te haría parar.
-3. **Di qué tan firme es cada dato.** Si te falta uno, anota quién lo tiene.
+3. **Di qué tan confiable es cada dato.** Si te falta uno, anota quién lo tiene.
 4. **Cuando algo cierre, enséñaselo completo a quien vota.** Qué dijiste que iba a pasar y qué pasó.
 
 Esto no te da el voto ni resuelve que alguien frene un proyecto por otros intereses. Deja a la vista qué se decidió y con qué razón.
 
 ### Llévaselo a tu líder
 
-Para que lo use todo el equipo hace falta alguien que pueda decidirlo. Cómo se prepara esa plática está en la [guía para explicar una decisión](#/guias/explicar-una-decision). Copia este mensaje, llénalo con tu caso y mándaselo:
+Para que lo use todo el equipo hace falta alguien que pueda decidirlo. Cómo se prepara esa plática está en la [guía para presentar una decisión](#/guias/explicar-una-decision). Copia este mensaje, llénalo con tu caso y mándaselo:
 
 <!-- mensaje -->
 

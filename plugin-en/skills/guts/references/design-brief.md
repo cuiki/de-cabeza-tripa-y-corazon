@@ -4,7 +4,7 @@
 
 *A Design template · phase D2*
 
-It opens phase D2. This is where Design says how it's going to approach the problem in the [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/prd/) and which bets the research has to validate. PD writes it and PM signs it.
+It opens phase D2. This is where Design says how it's going to approach the problem in the [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/prd/) and which bets the research has to validate. PD writes it and PM approves it.
 
 ## [Initiative name and version]
 
@@ -131,5 +131,5 @@ _It's more specific than the PRD's value hypothesis. It connects with the design
 - **7 bets at most.** If you have more, they're written as features. Go up a level of abstraction.
 - **No sketches, mockups or data entities.** All of that goes in the Design Spec.
 - **Bets written as testable hypotheses.** In the form "we believe that X because Y. We'll know if Z." Otherwise, research can't test them.
-- **In order.** The signed Brief sets off the [Research Plan](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/research-plan/), and the [Findings Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/findings-report/) sets off the Design Spec.
+- **In order.** The approved Brief sets off the [Research Plan](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/research-plan/), and the [Findings Report](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/findings-report/) sets off the Design Spec.
 - **PD chooses the bets.** An agent can propose twenty in a minute. The work is in keeping the five that, if they go wrong, change the decision.

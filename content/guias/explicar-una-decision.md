@@ -1,8 +1,8 @@
-# Cómo explicarle una decisión a quien la firma
+# Cómo presentarle una decisión a quien la toma
 
 *Guía de todo el equipo · transversal*
 
-Muchas veces, quien firma no estuvo en las sesiones con usuarios. Decide con lo que le pones enfrente y con lo que ya traía en la cabeza. Con esta guía preparas una decisión en su idioma, sin inflar los números.
+Muchas veces, quien toma la decisión no estuvo en las sesiones con usuarios. Decide con lo que le pones enfrente y con lo que ya traía en la cabeza. Con esta guía preparas una decisión en su idioma, sin inflar los números.
 
 ## Cuándo
 
@@ -10,7 +10,7 @@ Antes de pedirle un sí a alguien que no vivió el trabajo contigo: tu direcció
 
 ## Quién
 
-Quien hizo el trabajo, con quien ya oyó a los usuarios. Un agente puede armar el borrador y buscar los datos. Hablar con quien firma te toca a ti.
+Quien hizo el trabajo, con quien ya oyó a los usuarios. Un agente puede armar el borrador y buscar los datos. Hablar con quien decide te toca a ti.
 
 ## Paso 1. Averigua qué le importa
 
@@ -29,7 +29,7 @@ Di qué cambia para la empresa cuando pasa lo que viste. Si donde trabajas no se
 
 _Tres ejemplos inventados:_
 
-| Lo que viste | Lo que le dice a quien firma |
+| Lo que viste | Lo que le dice a quien decide |
 | --- | --- |
 | Los administradores apuntan los pagos en una libreta y luego los capturan | Cada pago se trabaja dos veces, y los que no se capturan se cobran de nuevo |
 | El comerciante no entiende el recibo | Llama a soporte antes de pagar, y paga más tarde |
@@ -41,13 +41,13 @@ Es fácil saltarse esta pregunta. La respuesta sale de dos datos: **cuántas vec
 
 _Ejemplo inventado: 40 pagos mal registrados al mes, y arreglar cada uno toma 20 minutos. Son unas 13 horas de una persona, cada mes._
 
-Di qué tan firme es cada dato, con las [mismas etiquetas](#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos) de siempre. Si falta uno, escribe "no se sabe" y quién lo tiene. Un número inventado que alguien descubre se lleva todo lo demás.
+Di qué tan confiable es cada dato, con las [mismas etiquetas](#/evidencia/analisis:que-tan-confiable-es-lo-que-sabemos) de siempre. Si falta uno, escribe "no se sabe" y quién lo tiene. Un número inventado que alguien descubre se lleva todo lo demás.
 
 ## Paso 4. Lleva opciones de verdad
 
 Dos o tres, y una puede ser no hacer nada. De cada una di a qué compromete, qué se deja de hacer y cómo se regresa. Di cuál recomiendas y por qué.
 
-Que todas se puedan escoger. Si pones una solo para que gane la tuya, quien firma lo nota y deja de creerle a las demás.
+Que todas se puedan escoger. Si pones una solo para que gane la tuya, quien decide lo nota y deja de creerle a las demás.
 
 ## Paso 5. Prepárate para el no
 
@@ -72,9 +72,9 @@ Un mensaje que cabe en una hoja. Se lee antes de la junta y se puede contestar s
 
 **Por qué te importa:** [qué cambia en lo que tienes que lograr este trimestre]
 
-**Qué cuesta no hacerlo:** [cuántas veces pasa × cuánto cuesta cada vez] · [qué tan firme es]
+**Qué cuesta no hacerlo:** [cuántas veces pasa × cuánto cuesta cada vez] · [qué tan confiable es]
 
-**En qué me apoyo:** [dos o tres datos, con su fuente y qué tan firmes son]
+**En qué me apoyo:** [dos o tres datos, con su fuente y qué tan confiables son]
 
 | Opción | A qué compromete | Qué se deja de hacer | Cómo se regresa |
 | --- | --- | --- | --- |

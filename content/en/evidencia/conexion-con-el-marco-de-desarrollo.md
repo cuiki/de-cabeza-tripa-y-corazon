@@ -25,9 +25,9 @@ The [Development Framework](#/desarrollo) organizes work in cycles of **3 weeks 
 | Sprint (3 weeks) | Active initiatives in D1/D2. Concept tests with a prototype, moderated sessions, analysis. | Evaluative and descriptive (concept tests). Analysis of finished studies. |
 | Cooldown week (1 week) | Getting the next cycle ready. Going through the feedback that's piled up. A review of the open Plans and an audit of what the agents analyzed. | Generative (exploratory interviews). Triangulating Customer Success tickets with metrics from Data and Analytics. Consolidating insights. |
 
-**Working rule:** the Research Plan gets written when the question comes up, in any week, and it's signed before you recruit. Waiting for the cooldown week made sense when writing it took days.
+**Working rule:** the Research Plan gets written when the question comes up, in any week, and it's approved before you recruit. Waiting for the cooldown week made sense when writing it took days.
 
-What does give away research that starts with the solution (a [planning anti-pattern](#/evidencia/anti-patrones-y-red-flags:planning-anti-patterns)) is a Plan that describes the solution before the question. That can happen in any week, and it's the first thing you check when you sign.
+What does give away research that starts with the solution (a [planning anti-pattern](#/evidencia/anti-patrones-y-red-flags:planning-anti-patterns)) is a Plan that describes the solution before the question. That can happen in any week, and it's the first thing you check when you approve it.
 
 ## RACI: who does what in each study
 
@@ -39,7 +39,7 @@ The [Development Framework](#/desarrollo) defines the RACI by phase. For researc
 | Data and Analytics (Growth) | R in D1 (quantitative layer). Brings behavioral data and triangulates the qualitative with the quantitative for the facilitator. Takes the consolidated insights to Opportunity Mapping. Under Product-Led Growth, connects measured behavior with qualitative evidence. |
 | Customer Success | C in formal research. It's the channel for the voice of the customer: gathers ongoing qualitative feedback, sorts tickets along ethnographic dimensions and recruits the participants. Presents customers' friction in Opportunity Mapping. |
 | EM / Engineering | C in D1, R in D3 to D4. Brings an early read on technical feasibility through the Async Cross-Review (see the [RACI by phase](#/desarrollo/matriz-de-responsabilidades-raci-por-fase)). |
-| PM (Product Manager) | A in D1. Approves the scope of the Plan when it feeds the OST. Stands up for rigorous evidence under pressure. Signs the decision in the presentation, after discussing it with the team. |
+| PM (Product Manager) | A in D1. Approves the scope of the Plan when it feeds the OST. Stands up for rigorous evidence under pressure. Makes the decision in the presentation, after discussing it with the team. |
 
 An agent can help in any of these rows, always on someone's behalf. What it does at each stage is on the [Evidence Engine's main page](#/evidencia).
 

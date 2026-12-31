@@ -18,7 +18,7 @@ Every Product initiative goes through five validation milestones. The other [typ
 
 The work of two phases can overlap. While the D2 research is under way, one agent can be testing if the idea is technically feasible, and another can prepare the measurement events. If the verdict goes against it, you throw those drafts away and they cost very little.
 
-The decisions do go in order: first, which problem gets attention; then, which bets get tested; after that, what gets built and who gets it; and at the end, if it stays. Each one has its [gate](#/desarrollo/mecanismos-de-validacion-y-control) and someone who signs it.
+The decisions do go in order: first, which problem gets attention; then, which bets get tested; after that, what gets built and who gets it; and at the end, if it stays. Each one has its [gate](#/desarrollo/mecanismos-de-validacion-y-control) and someone who makes it.
 
 Your team can change how many phases there are and what they're called. The order of those five decisions is part of [what doesn't change](#/lo-que-no-cambia).
 

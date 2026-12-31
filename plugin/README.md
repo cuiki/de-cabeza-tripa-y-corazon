@@ -23,7 +23,7 @@ Empieza con `mesa`. Las otras tres funcionan sin ella y trabajan mejor cuando ya
 ## Qué hacen y qué no
 
 - Leen y escriben los documentos de tu proyecto con las herramientas que tu agente ya tiene. No se conectan a nada ni mandan datos a ningún lado.
-- No aprueban por nadie. Preparan la decisión y la firma una persona.
+- No aprueban por nadie. Preparan la decisión y la toma una persona.
 - La carpeta `references/` de cada skill se genera desde el wiki. Si quieres cambiar una regla, cámbiala ahí.
 
 ## Qué tan probado está

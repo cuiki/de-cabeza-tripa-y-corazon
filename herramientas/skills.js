@@ -20,13 +20,13 @@ const lee = (p) => fs.readFileSync(path.join(RAIZ, p), "utf8");
    del mismo nivel. */
 const REGLAS = { "reglas.md": "personas-y-agentes" };
 const SKILLS = {
-  mesa: { ...REGLAS, "la-mesa.md": "plantillas/la-mesa" },
+  mesa: { ...REGLAS, "la-mesa.md": "plantillas/la-mesa", "bitacora-del-equipo.md": "plantillas/bitacora-del-equipo" },
   cabeza: {
     ...REGLAS,
     "rutas.md": "desarrollo/la-bifurcacion-discovery-vs-delivery",
-    "evidencia.md": { titulo: "Evidencia: qué cuenta y qué tan firme es", partes: [
+    "evidencia.md": { titulo: "Evidencia: qué cuenta y qué tan confiable es", partes: [
       ["evidencia/fundamentos", ["## Principio rector: justo la investigación necesaria", "## Lo que genera una IA no es evidencia"]],
-      ["evidencia/analisis", ["## La pirámide Datos → Hallazgos → Aprendizajes", "## Anatomía de un aprendizaje bien formado", "## Análisis a ciegas", "## Qué tan firme es lo que sabemos"]],
+      ["evidencia/analisis", ["## La pirámide Datos → Hallazgos → Aprendizajes", "## Anatomía de un aprendizaje bien formado", "## Análisis a ciegas", "## Qué tan confiable es lo que sabemos"]],
       ["evidencia/estandares-de-calidad", ["## Estándares de planeación", "## Estándares de análisis", "## Tamaños de muestra"]],
       ["evidencia/anti-patrones-y-red-flags", ["## Anti-patrones en la planeación", "## Anti-patrones en el análisis y reporte"]],
     ] },
@@ -36,6 +36,7 @@ const SKILLS = {
     "plan-de-investigacion.md": "plantillas/plan-de-investigacion",
     "estrategia-de-analisis.md": "plantillas/estrategia-de-analisis",
     "reporte-de-hallazgos.md": "plantillas/reporte-de-hallazgos",
+    "explicar-una-decision.md": "guias/explicar-una-decision",
   },
   tripa: {
     ...REGLAS,
@@ -43,6 +44,7 @@ const SKILLS = {
       ["desarrollo/el-ciclo-de-las-5ds", null], ["desarrollo/mecanismos-de-validacion-y-control", null],
       ["desarrollo/la-cadencia-sprint-cooldown", ["## La junta diaria", "## Lo que corre", "## Lo que se cierra", "## La Retrospectiva"]],
     ] },
+    "iniciativas.md": "desarrollo/iniciativas",
     "urgencias.md": "desarrollo/protocolo-de-urgencias",
     "initiative-spec.md": "plantillas/initiative-spec",
     "product-design-brief.md": "plantillas/product-design-brief",
@@ -71,7 +73,7 @@ const SKILLS = {
 /* Las mismas skills en inglés, con sus nombres y sus encabezados. */
 const RULES = { "rules.md": "personas-y-agentes" };
 const SKILLS_EN = {
-  "the-table": { ...RULES, "the-table.md": "plantillas/la-mesa" },
+  "the-table": { ...RULES, "the-table.md": "plantillas/la-mesa", "team-log.md": "plantillas/bitacora-del-equipo" },
   head: {
     ...RULES,
     "routes.md": "desarrollo/la-bifurcacion-discovery-vs-delivery",
@@ -87,6 +89,7 @@ const SKILLS_EN = {
     "research-plan.md": "plantillas/plan-de-investigacion",
     "analysis-strategy.md": "plantillas/estrategia-de-analisis",
     "findings-report.md": "plantillas/reporte-de-hallazgos",
+    "explain-a-decision.md": "guias/explicar-una-decision",
   },
   guts: {
     ...RULES,
@@ -94,6 +97,7 @@ const SKILLS_EN = {
       ["desarrollo/el-ciclo-de-las-5ds", null], ["desarrollo/mecanismos-de-validacion-y-control", null],
       ["desarrollo/la-cadencia-sprint-cooldown", ["## The daily standup", "## What runs all cycle long", "## What gets closed", "## The cooldown week retrospectives"]],
     ] },
+    "initiatives.md": "desarrollo/iniciativas",
     "emergencies.md": "desarrollo/protocolo-de-urgencias",
     "initiative-spec.md": "plantillas/initiative-spec",
     "design-brief.md": "plantillas/product-design-brief",

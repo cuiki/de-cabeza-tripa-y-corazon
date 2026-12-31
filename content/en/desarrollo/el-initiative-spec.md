@@ -32,7 +32,7 @@ An agent can write the draft of any section, and several can be written at the s
 | Phase | Responsible | What approves it or sets it off |
 | --- | --- | --- |
 | D1: Discover | PM / Data and Analytics / PD | Approval of the initiative, in Opportunity Mapping or midway |
-| D2: Design (opening) | PD writes the Design Brief · a method consultant reviews it · PM signs · PD writes the Research Plan and does the research | D1 → D2 gate (the signed Brief sets off the research) |
+| D2: Design (opening) | PD writes the Design Brief · a method consultant reviews it · PM approves · PD writes the Research Plan and does the research | D1 → D2 gate (the approved Brief sets off the research) |
 | D2: Design (closing) | PD (Design Spec, the design part) + EM (RFC, the technical part) | The published Findings Report sets off the Spec · The kick-off closes D2 |
 | D3: Develop | EM | D2 → D3 gate, which is the kick-off |
 | D4: Deploy | EM + Customer Success + PD + Data and Analytics | D3 → D4 gate + D4 start |

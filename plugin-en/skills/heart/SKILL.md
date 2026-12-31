@@ -15,7 +15,9 @@ If the project uses Fiel (it has `PROJECT-STATE.md` and `ANSWERS.md`), two thing
 
 First, something you have to say: **if you did that work, in this session or in another one, you can't audit it.** Offer to prepare the material so a person or another agent can review it.
 
-Answer the five questions with what you see. What you can't check, say so.
+Read the assignment first. If what was asked for already carried the mistake, say so before anything else: a piece of work can meet everything and still be wrong. And if you're the one building and you see the assignment is wrong, say so before you start.
+
+Then answer the five questions with what you see. What you can't check, say so.
 
 | # | Question | What you do |
 | --- | --- | --- |
@@ -29,6 +31,7 @@ Deliver this, in under a page:
 
 ```
 **Audit: [job]** · [date]
+The assignment: [it's fine / this needs fixing: ...]
 What I found: [from most to least serious, each point with where you can see it]
 What I checked and is fine: [in one line]
 What I couldn't check: [...]
@@ -59,7 +62,11 @@ When you get corrected on something for the second time, or when someone says "I
 
 Show it to whoever has the call on that topic before you save it. If it contradicts another rule, point out the clash. If it can be checked with an automated test, propose it: a rule that checks itself is one less thing to remember.
 
-## 3. Preparing a design review
+## 3. Generating options and preparing a design review
+
+**Before you generate design options,** ask for three conditions, or propose them and wait until they're confirmed: what the person has to get done and in what moment, which rule doesn't get broken, and what rules an option out from the start. Write them down with their date, next to the exploration, and check every option against all three. If none of them meets the conditions, say so; don't pick the least bad one.
+
+**For the review:**
 
 1. Compare what was built against the Design Spec and the design system rules. Keep "the value doesn't exist in the system" apart from "it exists, and here it means something else."
 2. Deliver the list with where it is, which rule it breaks and how visible it is.
@@ -72,6 +79,7 @@ The format of the session is in `references/design-review.md`, and how design ru
 Use `references/rubrics.md` to help a person prepare their self-evaluation or their development plan.
 
 - Ask one question at a time, and ask for concrete examples: "when was the last time you changed your mind because of something a user said?"
+- Lean on what each level decides: one piece, a whole problem, one that cuts across areas, or which problems Design puts its time into. Ask them which decisions of that size they've made.
 - Point out what's missing: a dimension with no examples, a focus area in the plan that hasn't been touched.
 - **Don't grade them or tell them which level they're at**, even if they ask. They talk that over with their leader. You can tell them which examples support each cell and which cells have none.
 - What they tell you is theirs. Don't save it in shared documents or use it to compare people.

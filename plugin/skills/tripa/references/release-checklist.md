@@ -10,7 +10,7 @@ Es la lista de lo que tiene que estar hecho antes de un lanzamiento a producció
 
 Un agente puede correr las revisiones, juntar la evidencia y dejar listos los borradores de las guías. Las confirmaciones las da una persona.
 
-**Lo que va por la ruta [Directo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-bifurcacion/) no usa esta lista.** Le basta su línea en la bitácora y su muestra de auditoría.
+**Lo que va por la ruta [Directo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-bifurcacion/) no usa esta lista.** Le basta su línea en la [bitácora del equipo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/bitacora-del-equipo/) y su muestra de auditoría.
 
 ## Cómo se clasifica el lanzamiento
 
@@ -151,7 +151,7 @@ Abrir a todos requiere tres confirmaciones documentadas en la herramienta de ges
 
 EM confirma en la herramienta de gestión que todos los ítems de la Sección Técnica Base están completados, y los de Datos Críticos si aplica. La confirmación debe incluir evidencia: capturas del ambiente de pruebas, resultado de pruebas, registro del plan para dar marcha atrás.
 
-> Sin evidencia adjunta, la confirmación no es válida. Un agente la puede juntar. EM la abre y la firma.
+> Sin evidencia adjunta, la confirmación no es válida. Un agente la puede juntar. EM la abre y la aprueba.
 
 ### Data y Analítica confirma los materiales
 

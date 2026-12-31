@@ -24,7 +24,7 @@ It's three lines. If one of them is empty, you can't make the call yet:
 
 An agent can prepare all of the first one. You write the other two.
 
-*Drawing: An order slip with the three lines of a call. What it's based on, which an agent can prepare. What it commits you to and who it affects, which a person writes. At the bottom, Laura, PM, signs.*
+*Drawing: An order slip with the three lines of a call. What it's based on, which an agent can prepare. What it commits you to and who it affects, which a person writes. At the bottom, the name of who makes the call: Laura, PM.*
 
 *Here's what one looks like, in a made-up example:*
 
@@ -67,7 +67,7 @@ Each team defines how many is "few people" in [The table](https://cuiki.github.i
 
 | # | Rule | Why | How to check it |
 | --- | --- | --- | --- |
-| 1 | Every call belongs to a person with a name | Someone answers for what happens next | The log says who decided and when |
+| 1 | Every call belongs to a person with a name | Someone answers for what happens next | The [log](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/team-log/) says who decided and when |
 | 2 | Each topic is one person's call | With two people in charge, the topic goes in circles, and with agents it goes in circles faster | When two agents disagree, both know whose call it is. If the clash is about scope, it goes to Product |
 | 3 | A call says what it's based on, what it commits you to and who it affects | With an empty line, you're deciding blind | All three lines are written |
 | 4 | An agent goes solo only if it can be undone, a mistake affects few people and there's a written rule | If it fails, the damage is small and you can see it | The three answers are written down before starting |
@@ -77,7 +77,7 @@ Each team defines how many is "few people" in [The table](https://cuiki.github.i
 | 8 | Every conclusion goes all the way back to its data | An agent sounds just as sure when it's right as when it makes things up | You open three conclusions at random and each one leads to its source. The threshold was written before anyone saw the data |
 | 9 | What an AI generates doesn't count as a source | It tells you what the model already had. Your user wasn't part of it | In the evidence table, every source is a person, a record or a measurement |
 | 10 | Whoever makes the call has listened to someone who lives the problem | The summary leaves out exactly what you didn't expect | This quarter they were in at least one session, call or visit about that problem |
-| 11 | There's a limit to pending calls | With more than you can read, you sign without reading | Once you hit the limit, nobody starts work that needs another call |
+| 11 | There's a limit to pending calls | With more than you can read, you approve without reading | Once you hit the limit, nobody starts work that needs another call |
 | 12 | Everything that ships has an owner and a date to decide if it stays, gets adjusted or gets retired | Building it was cheap, and you pay to maintain it every month | Nothing is in production without those two facts |
 
 The numbers are a starting point: five pending calls per person, one session per quarter and the samples in the [audit guide](audit-an-agent.md). Change them based on what you see in your team, and write down why.
@@ -87,7 +87,7 @@ The numbers are a starting point: five pending calls per person, one session per
 | Phase | The agent goes solo | The agent prepares and a person makes the call | Up to a person |
 | --- | --- | --- | --- |
 | D1 · Discover | Gathers and sorts tickets, metrics and interviews. Looks for contradictions | Which opportunity gets in, and by which route (PM) | Talking with users. Choosing the outcome |
-| D2 · Design | Makes prototypes to learn, variations, and drafts of the Design Brief, the RFC and the Design Spec. Checks them against each other | The bets with their threshold, and build / pivot / no build (the team discusses it and PM signs) | Moderating sessions with users. Deciding which bet is worth testing |
+| D2 · Design | Makes prototypes to learn, variations, and drafts of the Design Brief, the RFC and the Design Spec. Checks them against each other | The bets with their threshold, and build / pivot / no build (the team discusses it and PM decides) | Moderating sessions with users. Deciding which bet is worth testing |
 | D3 · Develop | Builds, tests, documents and checks against the written rules | Scope changes (PM). Architecture and data (EM). Whatever the design didn't foresee (PD) | Using the first version in the Product Jam |
 | D4 · Deploy | Opens the release to the first small group when it meets rule 4. Gathers the evidence for the Release Checklist | Opening it to everyone (PM, with EM's confirmation) | Telling the people whose work will change |
 | D5 · Demonstrate | Measures, compares against the goal and drafts the Impact Report | If it stays, gets adjusted or gets retired (PM) | Listening to the people who already use it |
@@ -125,7 +125,15 @@ An agent wasn't in yesterday's meeting. Before you give it work, make sure it ca
 3. **Where its limit is.** What it does solo, what needs a call and whose.
 4. **Where it leaves a record.** What it did, what it decided without asking and what it left out.
 
-The first two are in the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/) and the other two in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/). If several people or several agents work on the same thing, have just one of them write the shared records, and let the others suggest changes. That way they don't step on each other.
+Three pieces of data keep it from being wrong with confidence:
+
+- **Which source wins** if two of them say different things.
+- **What's left out on purpose,** so it doesn't fill it in on its own.
+- **What isn't known, and who has it.** If you don't say so, it makes something up.
+
+Give it only what that task needs. With the whole history in front of it, it misses what matters. And call each thing by a single name in every document: if you sometimes say "fee" and sometimes "monthly payment," it'll think there are two.
+
+The first two are in the [Initiative Spec](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-initiative-spec/) and the other two in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/). If several people or several agents work on the same thing, have just one of them write the shared records, and let the others suggest changes. That way they don't step on each other. If the place warns you when two people change the same thing, one agent per person can write. For what gets decided, there's the [Team log](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/team-log/).
 
 [Fiel](https://github.com/cuiki/fiel) helps get all of that into every conversation and every tool. How they work side by side is in the [Overview](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/system/).
 

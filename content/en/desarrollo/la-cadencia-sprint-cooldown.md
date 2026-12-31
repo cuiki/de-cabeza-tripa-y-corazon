@@ -33,7 +33,7 @@ If you work on your own, it's five minutes with your list of pending calls.
 
 Two things get done when they come up, without waiting for the cooldown week:
 
-- **The research plan.** You write it when the question comes up, in any week. An agent can have the draft that same day; PM and PD sign it before anyone recruits.
+- **The research plan.** You write it when the question comes up, in any week. An agent can have the draft that same day; PM and PD approve it before anyone recruits.
 - **Small debt.** You pay it on the spot if it fits within the limits that EM (for technical debt) and PD (for design debt) left written in [The table](#/plantillas/la-mesa): which parts you can touch, how big the change can be and with which test. It belongs to the Debt and maintenance [initiative](#/desarrollo/iniciativas:debt-and-maintenance), which gets approved once a quarter with those limits. Whatever falls outside waits for the cooldown week.
 
 ## The cooldown week has two tracks

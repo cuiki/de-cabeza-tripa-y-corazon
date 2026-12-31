@@ -72,7 +72,7 @@ Este manual rige toda la práctica. Además, cada iniciativa lleva cuatro docume
 - **[Estrategia de Análisis](#/plantillas/estrategia-de-analisis)**, cómo se procesa el dato
 - **[Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos)**, cómo se comunica el veredicto
 
-> **Regla de oro:** ninguna prueba sin Ficha de Prueba firmada, ningún reporte sin Estrategia, ningún hallazgo a la Especificación de Iniciativa sin presentación al equipo.
+> **Regla de oro:** ninguna prueba sin Ficha de Prueba aprobada, ningún reporte sin Estrategia, ningún hallazgo a la Especificación de Iniciativa sin presentación al equipo.
 
 ## Quién participa
 
@@ -92,7 +92,7 @@ Un agente puede leer todos los tickets del trimestre en lo que tú abres el prim
 
 | Etapa | El agente ayuda a | Le toca a una persona |
 | --- | --- | --- |
-| Planear | Escribir el borrador del Plan, buscar qué estudio ya contestó algo parecido, señalar una apuesta sin umbral | Escoger la decisión que se quiere tomar y firmar el Plan |
+| Planear | Escribir el borrador del Plan, buscar qué estudio ya contestó algo parecido, señalar una apuesta sin umbral | Escoger la decisión que se quiere tomar y aprobar el Plan |
 | Ejecutar | Agendar, transcribir, tomar notas con permiso del participante | Hablar con la gente y observar |
 | Analizar | Ordenar, etiquetar, contar, buscar lo que contradice la hipótesis | Interpretar, y revisar que cada conclusión llegue a su dato |
 | Comunicar | Armar el borrador del Reporte | Presentarlo, discutirlo y decidir |

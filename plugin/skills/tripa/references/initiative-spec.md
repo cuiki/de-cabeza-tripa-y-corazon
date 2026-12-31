@@ -4,14 +4,14 @@
 
 *Plantilla de todo el equipo · fases D1 a D5*
 
-La Especificación de Iniciativa es **un solo documento por iniciativa**. Nace cuando la iniciativa se aprueba en el Mapeo de Oportunidades y se llena por partes. Un agente puede adelantar borradores; cada sub-página vale cuando la firma quien tiene el voto. Por qué funciona así está en [La Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-especificacion-de-iniciativa/).
+La Especificación de Iniciativa es **un solo documento por iniciativa**. Nace cuando la iniciativa se aprueba, en el Mapeo de Oportunidades o a medio camino, y se llena por partes. Un agente puede adelantar borradores; cada sub-página vale cuando la aprueba quien tiene el voto. Por qué funciona así está en [La Especificación de Iniciativa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-especificacion-de-iniciativa/).
 
 Esta plantilla trae la página raíz y los registros que no tienen documento propio. Lo demás tiene su propia plantilla y aquí solo se enlaza.
 
 | Sub-página | Qué contiene | Quién la llena | Cuándo se activa |
 | --- | --- | --- | --- |
-| Raíz | Resumen, metadatos, anclaje, RICE, bitácora y estado | PM | Aprobación en el Mapeo de Oportunidades |
-| D1 · Descubrir | [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/prd/) | PM, con Data y Analítica y PD | Aprobación en el Mapeo de Oportunidades |
+| Raíz | Resumen, metadatos, anclaje, RICE, bitácora y estado | PM | Aprobación de la iniciativa |
+| D1 · Descubrir | [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/prd/) | PM, con Data y Analítica y PD | Aprobación de la iniciativa |
 | D2 · Diseñar | [Resumen de Diseño](product-design-brief.md), [Plan de Investigación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/plan-de-investigacion/), [Reporte de Hallazgos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/reporte-de-hallazgos/), [RFC](rfc.md), [Especificación de Diseño](product-design-spec.md) y los registros de D2 | PD y EM | Compuerta D1 → D2 |
 | D3 · Desarrollar | Registros de D3 y [ADR](adr.md) si aplica | EM | Compuerta D2 → D3 |
 | D4 · Desplegar | [Lista de Lanzamiento](release-checklist.md) | EM, Data y Analítica, Customer Success y PD | Compuerta D3 → D4 |
@@ -19,7 +19,7 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 
 > **Regla:** una sub-página que no aplica se marca "No aplica" y se dice por qué. Si solo se deja vacía o no aparece, se confunde con un olvido.
 
-> **Lo que va por la ruta Directo no lleva Especificación de Iniciativa.** Le basta una línea en la bitácora del equipo. Las rutas están en [La Bifurcación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-bifurcacion/).
+> **Lo que va por la ruta Directo no lleva Especificación de Iniciativa.** Le basta una línea en la [bitácora del equipo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/bitacora-del-equipo/). Las rutas están en [La Bifurcación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-bifurcacion/).
 
 ## Página raíz
 
@@ -31,6 +31,7 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 
 | Campo | Valor |
 | --- | --- |
+| Tipo de iniciativa | [[Producto / Infraestructura / Deuda y mantenimiento / Apoyo a otras áreas](iniciativas.md)] |
 | Responsable de producto (PM) | [Nombre] |
 | Responsable técnico (EM) | [Nombre] |
 | Responsable de diseño (PD) | [Nombre] |
@@ -65,7 +66,7 @@ _Las escalas de cada variable están en el [Árbol de Oportunidades](https://cui
 
 _Registro cronológico, lo más reciente arriba. Aquí van las decisiones, los cambios de alcance aprobados y los hechos que después expliquen un resultado._
 
-- **[AAAA-MM-DD] · [Qué se decidió].** Se apoya en: [evidencia y qué tan firme es]. Compromete a: [qué se hace, qué se deja de hacer, cómo se regresa]. Afecta a: [quién lo va a notar y quién habló con ellos]. **Votó:** [Nombre]. Preparó: [persona o agente].
+- **[AAAA-MM-DD] · [Qué se decidió].** Se apoya en: [evidencia y qué tan confiable es]. Se descartó: [qué, y por qué]. Compromete a: [qué se hace, qué se deja de hacer, cómo se regresa]. Afecta a: [quién lo va a notar y quién habló con ellos]. **Votó:** [Nombre]. Preparó: [persona o agente].
 - **[AAAA-MM-DD] · [Qué pasó].** [Un hecho que sirva para entender un resultado después.]
 
 ### Estado actual y próximos pasos
@@ -82,6 +83,9 @@ _Lo que necesita saber alguien que no estuvo en ninguna junta._
 - **Puede hacer solo:** [tareas, con la regla contra la que se revisan]
 - **Lleva voto:** [qué, y de quién]
 - **Ya se descartó:** [qué, y por qué]
+- **Si dos fuentes no coinciden, manda:** [cuál, con enlace]
+- **Se queda fuera a propósito:** [qué podría creer que falta, y por qué no va]
+- **No se sabe:** [qué, y quién lo tiene]
 - **Deja registro en:** [dónde anota qué hizo, qué decidió sin preguntar y qué dejó fuera]
 
 ## D1 · Descubrir
@@ -94,7 +98,7 @@ El contenido es el [PRD](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plant
 
 **Objetivo:** definir la solución técnica y la de diseño, y fundirlas en un solo plan aprobado en el arranque.
 
-_Los borradores se pueden escribir al mismo tiempo. Las firmas van en orden: Resumen, Reporte de Hallazgos, y después RFC y Especificación de Diseño._
+_Los borradores se pueden escribir al mismo tiempo. Las aprobaciones van en orden: Resumen, Reporte de Hallazgos, y después RFC y Especificación de Diseño._
 
 ### Documentos de la fase
 
@@ -136,7 +140,7 @@ _Imaginen que la iniciativa ya salió y fracasó. ¿Qué la hizo fallar?_
 ### Definición de listo · compuerta D2 → D3
 
 - [ ] PRD, RFC y Especificación de Diseño aprobados en el arranque
-- [ ] En exploración completa: Resumen firmado y Reporte de Hallazgos publicado
+- [ ] En exploración completa: Resumen aprobado y Reporte de Hallazgos publicado
 - [ ] Revisión cruzada EM ↔ PD documentada y resuelta
 - [ ] Pre-mortem completado y mitigaciones acordadas
 - [ ] Eventos de analítica listados y validados contra el PRD

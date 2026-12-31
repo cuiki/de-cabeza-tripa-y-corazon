@@ -21,6 +21,12 @@ Quien tiene el voto de ese tema: PD audita lo de diseño, EM lo técnico, PM lo 
 - **Si trabajas en solitario**, audita al día siguiente. Recién terminado, todo se ve bien.
 - **Si quieres ayuda**, otro agente puede hacer la primera pasada y marcarte lo raro. Nunca revisa su propio trabajo, y el veredicto lo das tú.
 
+## Antes de las cinco: el encargo
+
+Lee primero lo que se pidió. Un trabajo puede cumplir con todo y aun así estar mal, porque el encargo ya traía el error: daba por bueno un permiso que nadie revisó, o contaba una falla donde había dos. Si es así, corrige el encargo y anótalo. El trabajo se vuelve a revisar contra el nuevo.
+
+A quien construye, persona o agente, pídele que te lo diga antes de empezar.
+
 ## Las cinco preguntas
 
 | # | Pregunta | Qué haces | Señal de alerta |
@@ -66,7 +72,7 @@ En el [Cierre de ciclo](#/plantillas/cierre-de-ciclo) se cuentan y se decide qu�
 
 ## Anti-patrones a evitar
 
-- **Leer por encima y firmar.** Tres conclusiones hasta el fondo dicen más que veinte páginas hojeadas.
+- **Leer por encima y aprobar.** Tres conclusiones hasta el fondo dicen más que veinte páginas hojeadas.
 - **Auditar solo lo que salió mal.** Así nunca sabes cuánto sale bien, y no puedes soltar nada.
 - **Corregir a mano y callarte.** El agente no se entera y lo vuelve a hacer. Anota la corrección en la [bitácora del equipo](#/plantillas/bitacora-del-equipo) y, si se repite, escribe la regla.
 - **Usar la auditoría para calificar a la persona.** Se revisa el trabajo y las reglas. El desempeño de alguien se platica en su 1:1.

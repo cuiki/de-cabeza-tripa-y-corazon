@@ -28,7 +28,7 @@ Pone lado a lado lo que dijeron que iban a hacer y lo que pasó. Lo que alguien 
 | --- | --- | --- | --- | --- | --- |
 | [Nombre] | [Fase o resultado esperado] | [Fase o resultado real] | [Nada / La fecha / El alcance / El resultado esperado / No se hizo / Sin datos] | [Nombre, con enlace al voto / Nadie / No consta] | [Una línea] |
 
-_Con un nombre es un cambio de rumbo. Con "Nadie" es deriva. "No consta" quiere decir que no está escrito: pregúntenlo antes de cerrar._
+_Si no llevan lista de iniciativas, pon un renglón por cada cosa que esperaban al abrir. Con un nombre es un cambio de rumbo. Con "Nadie" es deriva. "No consta" quiere decir que no está escrito: pregúntenlo antes de cerrar._
 
 **Lo que entró sin estar en el plan:** [cada cosa, con quién la decidió o "Nadie". Si no entró nada, "Nada"]
 
@@ -38,13 +38,21 @@ _Con un nombre es un cambio de rumbo. Con "Nadie" es deriva. "No consta" quiere 
 - **Deriva:** [qué, y a qué tema de La mesa le toca]
 - **Lo que haríamos distinto al planear:** [una cosa]
 
+### Las señales que pusimos al abrir
+
+_Cópialas de "Qué nos haría cambiar de rumbo", en el plan de este ciclo. Si una ya pasó y nadie la vio, aquí sale._
+
+| Señal | ¿Pasó? | Qué hicimos, o qué toca hacer |
+| --- | --- | --- |
+| [Señal] | [Sí, el AAAA-MM-DD / No / No se sabe] | [Una línea] |
+
 ### Lo que no sabíamos y ya sabemos
 
 _Para lo que todavía no está en uso. Así se ve el avance de una exploración, aunque no haya nada lanzado._
 
 | Qué no sabíamos al abrir | Qué supimos | Qué cambia con eso |
 | --- | --- | --- |
-| [Pregunta] | [Respuesta y qué tan firme es, o "Todavía no"] | [Decisión, apuesta o plan] |
+| [Pregunta] | [Respuesta y qué tan confiable es, o "Todavía no"] | [Decisión, apuesta o plan] |
 
 ### Votos
 

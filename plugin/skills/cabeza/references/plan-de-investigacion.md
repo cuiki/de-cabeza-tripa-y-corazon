@@ -6,7 +6,7 @@
 
 El Plan dice qué se va a investigar, con qué apuestas, con qué método y con qué umbrales de decisión, **antes** de ejecutar nada. Va acompañado de la [Ficha de Prueba](https://cuiki.github.io/de-cabeza-tripa-y-corazon/plantillas/ficha-de-prueba/), la [Estrategia de Análisis](estrategia-de-analisis.md) y el [Reporte de Hallazgos](reporte-de-hallazgos.md).
 
-Se escribe cuando aparece la duda y se firma antes de reclutar. Un agente puede preparar el borrador. Qué decisión bloquea lo escribe una persona.
+Se escribe cuando aparece la duda y se aprueba antes de reclutar. Un agente puede preparar el borrador. Qué decisión bloquea lo escribe una persona.
 
 > **Versión corta.** Para la ruta [Lanzar para aprender](rutas.md) bastan qué decisión bloquea, la pregunta principal, las apuestas, el perfil, el tamaño de muestra y el calendario, más la fecha en que se apaga y cómo se regresa.
 

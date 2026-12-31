@@ -20,8 +20,8 @@ En D2 hay tres R, cada una en lo suyo. PD es autor único del Resumen y de la Es
 
 ### Los controles que le tocan a PD
 
-- **D1→D2:** *"No se compromete una solución sin evidencia."* Sin PRD aprobado no tiene caso firmar el Resumen de Diseño. Prototipar para entender el problema sí se puede.
-- **D2→D3:** Arranque. Los borradores se pueden escribir al mismo tiempo y las firmas van en orden: el Resumen firmado dispara la investigación, el Reporte de Hallazgos publicado dispara la Especificación, y la Especificación y el RFC se aprueban en el arranque. Los cuatro tienen que estar publicados en la sub-página D2 antes del arranque. Con baja incertidumbre aplica el [D2 ligero](#/desarrollo/la-bifurcacion-discovery-vs-delivery): solo RFC y Especificación.
+- **D1→D2:** *"No se compromete una solución sin evidencia."* Sin PRD aprobado no tiene caso aprobar el Resumen de Diseño. Prototipar para entender el problema sí se puede.
+- **D2→D3:** Arranque. Los borradores se pueden escribir al mismo tiempo y las aprobaciones van en orden: el Resumen aprobado dispara la investigación, el Reporte de Hallazgos publicado dispara la Especificación, y la Especificación y el RFC se aprueban en el arranque. Los cuatro tienen que estar publicados en la sub-página D2 antes del arranque. Con baja incertidumbre aplica el [D2 ligero](#/desarrollo/la-bifurcacion-discovery-vs-delivery): solo RFC y Especificación.
 - **D3→D4:** Revisión de diseño doble. Entre una y otra, un agente compara cada cambio contra las reglas escritas. PD cuida lo que esas reglas no alcanzan a ver.
 - **D4→D5:** está "Terminada" cuando los datos confirman el JTBD. PD lo declara cuando la evidencia valida la hipótesis. Entregar el diseño todavía no cuenta.
 
@@ -43,9 +43,9 @@ Casi todo lo que PD documenta va dentro de la [Especificación de Iniciativa](#/
 
 **PRD (D1).** PD aporta evidencia, pero no es autor. Sus hallazgos se entregan a Data y Analítica antes del Mapeo de Oportunidades.
 
-**[Resumen de Diseño](#/plantillas/product-design-brief) (abre D2).** Es el documento estratégico del diseño y se escribe antes que cualquier otro de la fase. Define cómo abordar el problema del PRD, traduce sus aristas a lenguaje de diseño, declara las apuestas que la investigación debe validar y captura principios, tensiones y riesgos UX. Cuando aparezca una decisión difícil, se vuelve a él. PD es autor único. Sin Resumen firmado no se escribe el Plan de Investigación.
+**[Resumen de Diseño](#/plantillas/product-design-brief) (abre D2).** Es el documento estratégico del diseño y se escribe antes que cualquier otro de la fase. Define cómo abordar el problema del PRD, traduce sus aristas a lenguaje de diseño, declara las apuestas que la investigación debe validar y captura principios, tensiones y riesgos UX. Cuando aparezca una decisión difícil, se vuelve a él. PD es autor único. Sin Resumen aprobado no se escribe el Plan de Investigación.
 
-**[Especificación de Diseño](#/plantillas/product-design-spec) (cierra D2).** Es la entrega a Ingeniería y se escribe después del Reporte de Hallazgos. Recoge como decisiones firmes solo las apuestas que pasaron la investigación; las que no pasaron reabren el Resumen. Define entidades, máquina de estados, flujos finales, reglas, casos límite, accesibilidad, componentes y textos.
+**[Especificación de Diseño](#/plantillas/product-design-spec) (cierra D2).** Es la entrega a Ingeniería y se escribe después del Reporte de Hallazgos. Recoge como decisiones ya tomadas solo las apuestas que pasaron la investigación; las que no pasaron reabren el Resumen. Define entidades, máquina de estados, flujos finales, reglas, casos límite, accesibilidad, componentes y textos.
 
 **Revisión de diseño de la [Lista de Lanzamiento](#/plantillas/release-checklist) (D4).** PD documenta las dos revisiones de diseño y verifica que la implementación final respete el estándar.
 
@@ -57,7 +57,7 @@ La investigación que PD conduce produce cuatro documentos, y todos pertenecen a
 
 | Documento | Para qué sirve | Cuándo se usa |
 | --- | --- | --- |
-| [Plan de Investigación](#/plantillas/plan-de-investigacion) | Documento padre: objetivo, metodología, reclutamiento, logística y criterios de éxito. | Se redacta cuando aparece la duda. Sin Plan firmado no hay estudio. |
+| [Plan de Investigación](#/plantillas/plan-de-investigacion) | Documento padre: objetivo, metodología, reclutamiento, logística y criterios de éxito. | Se redacta cuando aparece la duda. Sin Plan aprobado no hay estudio. |
 | [Ficha de Prueba](#/plantillas/research-brief) | Anexo del Plan para cada sesión: guion, escenarios con guion, prompts y plantilla de notas. | Antes de cada prueba del Plan. |
 | [Estrategia de Análisis](#/plantillas/estrategia-de-analisis) | Cómo se procesa el dato en 4 pasos: revisar, codificar, encontrar temáticas, aprendizajes. | En cuanto se cierra la ejecución. |
 | [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) | Veredicto por apuesta (PASA / AMBIGUO / NO PASA) y global (Verde / Ámbar / Rojo). | Se anexa a D2 antes del arranque, o a D3 antes del punto de control 2. |
@@ -116,9 +116,9 @@ En total, los rituales le toman a PD entre 4 y 5 horas por semana, contando la j
 Un diseño está listo para entrega cuando:
 
 - [ ] Resuelve un problema documentado en un PRD aprobado (D1 de la Especificación de Iniciativa).
-- [ ] Existe un Resumen de Diseño firmado (D2) que define las apuestas que se validaron.
+- [ ] Existe un Resumen de Diseño aprobado (D2) que define las apuestas que se validaron.
 - [ ] Existe un Reporte de Hallazgos publicado, con veredicto por apuesta.
-- [ ] Existe una Especificación de Diseño (D2) que recoge como decisiones firmes solo las apuestas que pasaron.
+- [ ] Existe una Especificación de Diseño (D2) que recoge como decisiones ya tomadas solo las apuestas que pasaron.
 - [ ] Pasa el filtro de los siete principios. Si alguno no se cumplió, está justificado por escrito.
 - [ ] Usa solo componentes del sistema de diseño, o tiene sus excepciones documentadas como deuda.
 - [ ] Tiene definidos los estados de carga, vacío, error y éxito.
@@ -178,7 +178,7 @@ Cuando el equipo madura, PD puede diseñar Planes para otros equipos y enseñarl
 
 No todas las iniciativas piden investigación formal en cada fase. Aplica el principio del Motor de Evidencia: *"justo la investigación necesaria"*.
 
-**Cuándo se hace.** El Plan se escribe cuando aparece la duda y se firma antes de reclutar. En el Sprint PD ejecuta los estudios, y en la semana de cierre revisa hallazgos acumulados y consolida aprendizajes con Data y Analítica. Si el Plan describe la solución antes que la pregunta, es investigación que empieza por la solución ([anti-patrón de planeación](#/evidencia/anti-patrones-y-red-flags:anti-patrones-en-la-planeacion)) y se devuelve.
+**Cuándo se hace.** El Plan se escribe cuando aparece la duda y se aprueba antes de reclutar. En el Sprint PD ejecuta los estudios, y en la semana de cierre revisa hallazgos acumulados y consolida aprendizajes con Data y Analítica. Si el Plan describe la solución antes que la pregunta, es investigación que empieza por la solución ([anti-patrón de planeación](#/evidencia/anti-patrones-y-red-flags:anti-patrones-en-la-planeacion)) y se devuelve.
 
 **Cuando PD facilita algo que él diseñó** hay sesgo de confirmación. Tres medidas obligatorias [lo mitigan](#/evidencia/ejecucion:mitigacion-de-sesgo-del-facilitador):
 

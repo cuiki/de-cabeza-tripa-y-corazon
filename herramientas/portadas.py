@@ -37,7 +37,7 @@ def _(g):                                                        # nueve trabajo
     for x, y in ((250, 34), (86, 208)): g.pon(x, y, "palomita", .5)
     g.pon(163, 158, "lupa", 1.62, 0, "papel"); g.pon(143, 139, "tache", .62)
 @portada("explicar-una-decision")
-def _(g):                                                        # una hoja sobre la mesa, con sus opciones, y lo que contesta quien la firma
+def _(g):                                                        # una hoja sobre la mesa, con sus opciones, y lo que contesta quien la toma
     g.tabla(34, 214, 252, 26, "ambar"); g.linea("M62 240V268M258 240V268", punta="round")
     g.hoja(116, 142, "papel", 0, 18, 1, 112, 140)
     for y, c in ((112, "azul"), (146, "ambar"), (180, "rosa")): g.pieza(caja(68, y - 11, 22, 22, 4), c, luz=0, sombra=0, g=g.g * .8); g.linea(f"M102 {y}H150", g.g * .9, punta="round")

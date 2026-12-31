@@ -10,7 +10,7 @@ Cómo se escribe y se edita una página del wiki. Sirve para una persona y para 
 4. **Nada confidencial.** El repositorio es público: ni nombres de clientes, ni de sus personas, ni sus números.
 5. **Un archivo por página**, en `content/`, con la misma ruta que su `id` en `assets/manifest.js`.
 6. **El valor está en el juicio.** Producir con IA ya es rápido y barato, así que describe cómo decidir qué merece hacerse. No prometas velocidad.
-7. **El voto es de una persona.** Si una página dice que algo se decide, se aprueba o se firma, dice quién. Un agente prepara, construye y revisa. Las reglas están en `content/personas-y-agentes.md`, y ninguna página las contradice.
+7. **El voto es de una persona.** Si una página dice que algo se decide o se aprueba, dice quién. Un agente prepara, construye y revisa. Las reglas están en `content/personas-y-agentes.md`, y ninguna página las contradice.
 
 Si transcribes un documento que ya existe, respeta su texto. Pulirlo es otro paso y se hace aparte.
 
@@ -45,6 +45,8 @@ El nombre se escribe "Cabeza, Tripa y Corazón", completo y con esas mayúsculas
 | Deriva | Lo que se movió del plan sin que nadie lo decidiera |
 | No consta | No está escrito quién lo decidió. Se pregunta; no cuenta como deriva |
 | Bitácora del equipo | Donde queda qué se decidió, quién lo votó y qué se descartó |
+| Quien decide, quien toma la decisión | La persona que tiene la última palabra. Un documento se aprueba. "Firmar" se queda para un contrato o un consentimiento |
+| Qué tan confiable es | Cuánto te puedes apoyar en un dato: confirmado, respaldado, direccional, supuesto o simulado |
 | Sigue, se ajusta o se retira | Los tres resultados del voto de cierre |
 
 ## Cómo suena
@@ -223,7 +225,8 @@ En los catálogos, la app lee unas palabras de las tablas. En inglés van así, 
 | Control D1 → D2 · punto de control · voto de cierre · votos pendientes | D1 → D2 gate · checkpoint · closing call · pending calls |
 | Dato, hallazgo, aprendizaje · regla del salto · análisis a ciegas | Data, finding, insight · no-skip rule · blind analysis |
 | Repaso · valencia · observables · guion con escenarios · no moderada | Debrief · valence · observables · scripted scenarios · unmoderated |
-| Confirmado, respaldado, direccional, supuesto, simulado | Confirmed, supported, directional, assumed, simulated |
+| Qué tan confiable es: confirmado, respaldado, direccional, supuesto, simulado | How solid it is: confirmed, supported, directional, assumed, simulated |
+| Quien decide · aprobar un documento | Whoever decides · to approve a document |
 | PASA / AMBIGUO / NO PASA · Verde / Ámbar / Rojo | PASS / AMBIGUOUS / FAIL · Green / Amber / Red |
 | Revisión previa · observador silente · señal de alerta · urgencia | Pre-check · silent observer · red flag · emergency |
 | Célula · gremio · trío · sub-página | Cell · guild · trio · subpage |

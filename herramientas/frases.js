@@ -14,7 +14,7 @@ module.exports = {
     "User research methods: when each one applies, what information it gives you, what it doesn't, and how to choose."],
   "evidencia/ejecucion": ["Cómo llevar una sesión con usuarios: qué revisar antes, quién va, cómo moderar sin meter tu sesgo y dónde ayuda un agente.",
     "How to run a session with users: what to check first, who's there, how to moderate without adding your bias, and where an agent helps."],
-  "evidencia/analisis": ["Cómo pasar de los datos a los hallazgos, y de ahí a aprendizajes con los que se pueda decidir. También, qué tan firme es lo que sabes.",
+  "evidencia/analisis": ["Cómo pasar de los datos a los hallazgos, y de ahí a aprendizajes con los que se pueda decidir. También, qué tan confiable es lo que sabes.",
     "How to go from data to findings, and from there to insights you can decide with. Also, how solid what you know is."],
   "evidencia/comunicacion": ["Cómo se cuenta un estudio para que alguien lo use: el reporte de hallazgos, un veredicto por apuesta y una presentación en vivo.",
     "How to share a study so someone uses it: the findings report, a verdict per bet and a live presentation."],

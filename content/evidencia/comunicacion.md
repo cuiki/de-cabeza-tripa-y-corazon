@@ -56,10 +56,10 @@ Estructura sugerida (~30 min):
 | Validez | 3 min | Limitaciones del estudio. Qué se puede y no se puede afirmar. |
 | Hallazgos por apuesta | 12 min | Veredicto + evidencia + cita representativa por cada apuesta. |
 | Aprendizajes y recomendación | 7 min | Los 3 a 5 aprendizajes centrales. Recomendación global. |
-| Discusión y decisión | 5 min | El equipo discute y PM firma la decisión. El facilitador modera. |
+| Discusión y decisión | 5 min | El equipo discute y PM toma la decisión. El facilitador modera. |
 
 ## Quién decide
 
-El reporte recomienda. La decisión construir / cambiar / descartar se discute con el equipo en la sesión de presentación y la firma PM, con su nombre. Si la toma el investigador por su cuenta, la investigación ya no se distingue de su opinión.
+El reporte recomienda. La decisión construir / cambiar / descartar se discute con el equipo en la sesión de presentación y la toma PM, con su nombre. Si la toma el investigador por su cuenta, la investigación ya no se distingue de su opinión.
 
 Un reporte que preparó un agente se presenta igual, y lo presenta una persona. Si nadie del equipo lo puede defender sin leerlo, todavía no está listo.

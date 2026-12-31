@@ -41,7 +41,7 @@ Antes de publicar el reporte y presentarlo:
 
 - **Veredicto explícito.** ¿Cada apuesta tiene su veredicto (PASA / AMBIGUO / NO PASA) y el estudio tiene un veredicto global (Verde / Ámbar / Rojo)?
 - **Validez documentada.** ¿El reporte dice las limitaciones del estudio (sesgos, muestra, factores que comprometen los datos)?
-- **Firmeza declarada.** ¿Cada hallazgo principal dice si está confirmado, respaldado [o es direccional](#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos)?
+- **Qué tan confiable es.** ¿Cada hallazgo principal dice si está confirmado, respaldado [o es direccional](#/evidencia/analisis:que-tan-confiable-es-lo-que-sabemos)?
 - **Aprendizajes con la fórmula completa.** ¿Cada aprendizaje tiene Hallazgo · Interpretación · Implicación? Si le falta una, todavía no es un aprendizaje.
 - **Revisión cruzada.** Si el facilitador también diseñó la solución, ¿un par revisó el reporte antes de la presentación?
 - **Presentación en vivo agendada.** ¿Hay sesión de 30 min programada con el equipo? Slack no cuenta.

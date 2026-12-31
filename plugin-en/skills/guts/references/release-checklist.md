@@ -10,7 +10,7 @@ It's the list of what has to be done before something is released to production.
 
 An agent can run the checks, gather the evidence and get the drafts of the guides ready. The confirmations come from a person.
 
-**Whatever takes the [Direct](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-fork/) route doesn't use this checklist.** Its line in the log and its audit sample are enough.
+**Whatever takes the [Direct](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-fork/) route doesn't use this checklist.** Its line in the [team log](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/team-log/) and its audit sample are enough.
 
 ## How a release gets classified
 
@@ -151,7 +151,7 @@ Opening to everyone takes three confirmations documented in the project manageme
 
 EM confirms in the project management tool that every item in the Base technical section is complete, and the Critical Data ones if they apply. The confirmation has to include evidence: screenshots from staging, test results, the record of the rollback plan.
 
-> Without evidence attached, the confirmation isn't valid. An agent can gather it. EM opens it and signs it.
+> Without evidence attached, the confirmation isn't valid. An agent can gather it. EM opens it and approves it.
 
 ### Data and Analytics confirms the materials
 

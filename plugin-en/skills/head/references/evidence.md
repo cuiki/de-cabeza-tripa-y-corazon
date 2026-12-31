@@ -88,6 +88,8 @@ Every piece of data that goes into a PRD, a report or a call carries one of thes
 | Assumed | We take it as true and nobody has checked it | Moving ahead, with the doubt in writing |
 | Simulated | It was made up on purpose: prototype data, a synthetic user's answers | Rehearsing. It's never presented as real |
 
+What you notice when you use your own product counts too, as a single source. Label it directional, write down that it's your own use, and what you're going to check once someone from outside uses it. If the one who notices is the one who decides, say that as well.
+
 When there's no data, you also say which of these it is: it wasn't measured, nobody knows, it doesn't apply or it's zero. Those are four different things, and a blank space mixes them up.
 
 *The names of the labels come from Adrián Solca, [Arquitectura de Contexto](https://doi.org/10.5281/zenodo.23547546) (2026). The definitions are adapted to product work.*
@@ -137,8 +139,8 @@ With less than the minimum, you don't do the study. The recommended range gives 
 | Vague objective | "We want to know what users think." That's a wish. | Test the objective: "…and depending on what we find, we'll decide whether to do X or Y." |
 | Biased recruiting | The participants are the team's friends, or the power users who always answer. | Define quotas by usage level and by how long they've been customers. Save ≥30% of the spots for people with medium or low usage. |
 | Method before objective | "Let's do interviews" before knowing what you want to find out. | You choose the method at the end of planning, after the [four planning questions](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/anatomy-of-a-research-plan/#the-four-planning-questions). |
-| Skipping the Plan | A study that starts without an approved document. | Golden rule: no test without a signed Plan. |
-| The Plan nobody thought through | An agent wrote all of it and it got signed as is. It sounds great and doesn't name a single decision. | A person answers the fourth [planning question](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/anatomy-of-a-research-plan/#the-four-planning-questions) in their own words before signing. |
+| Skipping the Plan | A study that starts without an approved document. | Golden rule: no test without an approved Plan. |
+| The Plan nobody thought through | An agent wrote all of it and it got approved as is. It sounds great and doesn't name a single decision. | A person answers the fourth [planning question](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/anatomy-of-a-research-plan/#the-four-planning-questions) in their own words before approving it. |
 
 ## Analysis and reporting anti-patterns
 
@@ -151,4 +153,4 @@ With less than the minimum, you don't do the study. The recommended range gives 
 | Quoting the AI | The source of a finding is a model's answer, or a synthetic user. | Only people, records and measurements count. The rest [gets labeled as simulated](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/analysis/#how-solid-is-what-we-know). |
 | The summary of the summary | One agent summarized the sessions, another one summarized that summary, and the nuance that mattered got lost along the way. | Every analysis starts from the transcripts. A summary is never the source of another one. |
 | Not connecting to the decision | A report that describes what happened but doesn't recommend what to do. | Each finding ends in an explicit "Recommendation: …". A [verdict](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/sharing-findings/#an-explicit-verdict) per bet. |
-| Deciding from the researcher's chair | The researcher concludes build / pivot / no build and presents it as a decision that's already made. | The report recommends, the team discusses and [PM signs](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/sharing-findings/#who-decides). |
+| Deciding from the researcher's chair | The researcher concludes build / pivot / no build and presents it as a decision that's already made. | The report recommends, the team discusses and [PM decides](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/evidence/sharing-findings/#who-decides). |

@@ -2,7 +2,7 @@
 
 *A template for the whole team · phases D1 to D5*
 
-The Initiative Spec is **a single document per initiative**. It's born when the initiative gets approved, in Opportunity Mapping or midway, and it's filled in by parts. An agent can get ahead on drafts; each subpage counts once whoever has the call signs it. Why it works this way is in [The Initiative Spec](#/desarrollo/el-initiative-spec).
+The Initiative Spec is **a single document per initiative**. It's born when the initiative gets approved, in Opportunity Mapping or midway, and it's filled in by parts. An agent can get ahead on drafts; each subpage counts once whoever has the call approves it. Why it works this way is in [The Initiative Spec](#/desarrollo/el-initiative-spec).
 
 This template has the root page and the records that don't have a document of their own. Everything else has its own template and is only linked here.
 
@@ -98,7 +98,7 @@ The content is the [PRD](#/plantillas/prd), which includes the D1 → D2 gate.
 
 **Goal:** define the technical solution and the design solution, and merge them into a single plan approved in the kick-off.
 
-_The drafts can be written at the same time. The signatures go in order: Design Brief, Findings Report, and then the RFC and the Design Spec._
+_The drafts can be written at the same time. The approvals go in order: Design Brief, Findings Report, and then the RFC and the Design Spec._
 
 ### Documents for this phase
 
@@ -140,7 +140,7 @@ _Imagine the initiative already launched and failed. What made it fail?_
 ### Definition of ready · D2 → D3 gate
 
 - [ ] PRD, RFC and Design Spec approved in the kick-off
-- [ ] In full discovery: Design Brief signed and Findings Report published
+- [ ] In full discovery: Design Brief approved and Findings Report published
 - [ ] EM ↔ PD cross-review documented and resolved
 - [ ] Pre-mortem completed and mitigations agreed
 - [ ] Analytics events listed and validated against the PRD

@@ -2,11 +2,11 @@
 
 # Protocolo de Urgencias
 
-Toda iniciativa entra por el Mapeo de Oportunidades. Las urgencias son la excepción y se atienden de inmediato. Los ajustes chicos que caben en la [ruta Directo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-bifurcacion/) tampoco pasan por ahí, porque no llegan a ser una iniciativa.
+Una [iniciativa](iniciativas.md) entra cuando alguien con voto dice que sí, en el Mapeo de Oportunidades o a medio camino. Las urgencias son la excepción y se atienden de inmediato. Los ajustes chicos que caben en la [ruta Directo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-bifurcacion/) tampoco esperan, porque son parte de una iniciativa que ya está aprobada.
 
 ## ¿Qué califica como urgencia?
 
-*Gráfico: Una lista de cuatro criterios. Si cumple al menos uno, es urgencia: EM evalúa, PM autoriza, EM ejecuta y se hace un Post Mortem de 30 minutos. Si no cumple ninguno, entra al siguiente Mapeo de Oportunidades.*
+*Gráfico: Una lista de cuatro criterios. Si cumple al menos uno, es urgencia: EM evalúa, PM autoriza, EM ejecuta y se hace un Post Mortem de 30 minutos. Si no cumple ninguno, quien tiene el voto decide si entra.*
 
 Es urgencia si cumple al menos uno de estos criterios:
 
@@ -38,4 +38,4 @@ Un agente que vigila el sistema suele enterarse antes que nadie. Puede hacer tre
 
 Declarar la urgencia, tocar datos y avisarle a los usuarios le toca a una persona.
 
-> **Regla:** si el problema no pone en riesgo la operación, los datos o la seguridad, entra al proceso normal en el siguiente Mapeo de Oportunidades.
+> **Regla:** si el problema no pone en riesgo la operación, los datos o la seguridad, sigue el proceso normal: quien tiene el voto decide si entra ahora o en el siguiente Mapeo de Oportunidades.

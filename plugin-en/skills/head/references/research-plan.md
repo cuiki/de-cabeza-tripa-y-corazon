@@ -6,7 +6,7 @@
 
 The Plan says what's going to be researched, with which bets, with which method and with which decision thresholds, **before** you run anything. It goes with the [Research Brief](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/research-brief/), the [Analysis Strategy](analysis-strategy.md) and the [Findings Report](findings-report.md).
 
-You write it when the question comes up and sign it before you recruit. An agent can prepare the draft. A person writes which decision it's holding up.
+You write it when the question comes up and get it approved before you recruit. An agent can prepare the draft. A person writes which decision it's holding up.
 
 > **Short version.** For the [Ship to learn](routes.md) route, it's enough to have which decision it's holding up, the main question, the bets, the profile, the sample size and the calendar, plus the date it gets turned off and how you go back.
 

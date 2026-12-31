@@ -42,11 +42,18 @@ Sometimes the most honest way to settle a doubt is to have people use the real t
 2. **The threshold and the end date get written first.** What we'd have to see to keep going, and which day it gets switched off.
 3. **The way back is ready, and it's been tested.**
 4. **Someone talks with those people.** Usage data tells you what they did. To find out why, talk with at least three.
-5. **Never with money, personal data or anything legal.** That goes through full discovery.
+5. **Never with money, personal data or anything legal.** That goes through full discovery. There's a single exception, right below.
 
-It needs a short [Research Plan](#/plantillas/plan-de-investigacion), with the objective, the group, the threshold and the date. PM signs it.
+**The exception: an app people sign in to.** It always keeps personal data, even if it's just an email. It can take this route if all of this is true:
 
-On the end date, the team discusses build, pivot or no build, and PM signs. If it's build, the initiative moves into delivery with a light D2 so it can open to everyone. If it isn't, you switch it off and write down what it taught you. Leaving it on "while we see" is launching it without anyone having decided to.
+- Access and permissions have been tested: nobody sees or changes something that isn't theirs.
+- Every person agreed to try it.
+- Someone on the team says yes to each group that comes in, by name.
+- The privacy notice is ready, and people can read it before they sign in.
+
+It needs a short [Research Plan](#/plantillas/plan-de-investigacion), with the objective, the group, the threshold and the date. PM approves it.
+
+On the end date, the team discusses build, pivot or no build, and PM decides. If it's build, the initiative moves into delivery with a light D2 so it can open to everyone. If it isn't, you switch it off and write down what it taught you. Leaving it on "while we see" is launching it without anyone having decided to.
 
 *Example: we don't know if managers would find it useful to see the stalls on a map. We put together a simple map and open it to eight markets that agreed to try it, for three weeks. Threshold: at least five of them open it on three different market days. In the second week, PD talks with four of them.*
 

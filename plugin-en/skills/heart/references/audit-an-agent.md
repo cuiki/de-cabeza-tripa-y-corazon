@@ -23,6 +23,12 @@ Whoever has the call on that topic: PD audits design, EM audits the technical si
 - **If you work on your own**, audit the next day. Right after you finish, everything looks good.
 - **If you want help**, another agent can do the first pass and flag what looks odd. It never reviews its own work, and the verdict is yours.
 
+## Before the five: the assignment
+
+First, read what was asked for. A piece of work can meet everything and still be wrong, because the assignment already carried the mistake: it took for granted a permission nobody checked, or it counted one failure where there were two. If that's the case, fix the assignment and write it down. The work gets reviewed again against the new one.
+
+Ask whoever builds, person or agent, to tell you before starting.
+
 ## The five questions
 
 | # | Question | What you do | Red flag |
@@ -68,7 +74,7 @@ In the [Cycle Close](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templa
 
 ## Anti-patterns to avoid
 
-- **Skimming and signing.** Three conclusions followed all the way down tell you more than twenty pages you flipped through.
+- **Skimming and approving.** Three conclusions followed all the way down tell you more than twenty pages you flipped through.
 - **Auditing only what went wrong.** That way you never know how much comes out well, and you can't let go of anything.
-- **Fixing it by hand and keeping quiet.** The agent never finds out and does it again. Write the rule.
+- **Fixing it by hand and keeping quiet.** The agent never finds out and does it again. Write the correction down in the [team log](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/templates/team-log/) and, if it happens again, write the rule.
 - **Using the audit to grade a person.** You're reviewing the work and the rules. Someone's performance is a conversation for their 1:1.

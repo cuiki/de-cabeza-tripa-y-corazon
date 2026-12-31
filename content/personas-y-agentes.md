@@ -16,13 +16,13 @@ También cambió qué cuesta trabajo. Las formas de hacer producto se pensaron c
 
 Son tres renglones. Si uno queda vacío, todavía no se puede votar:
 
-1. **En qué se apoya.** La evidencia, con su fuente y qué tan firme es.
+1. **En qué se apoya.** La evidencia, con su fuente y qué tan confiable es.
 2. **A qué compromete.** Qué se va a hacer, qué se deja de hacer y cómo se regresa si sale mal.
 3. **A quién afecta.** Quién lo va a notar y quién de ustedes habló con esas personas.
 
 El primero lo puede preparar un agente completo. Los otros dos los escribes tú.
 
-![Una comanda con los tres renglones de un voto. En qué se apoya, que lo puede preparar un agente. A qué compromete y a quién afecta, que los escribe una persona. Abajo firma Laura, PM.](assets/graficos/voto-completo.svg)
+![Una comanda con los tres renglones de un voto. En qué se apoya, que lo puede preparar un agente. A qué compromete y a quién afecta, que los escribe una persona. Abajo va el nombre de quien vota: Laura, PM.](assets/graficos/voto-completo.svg)
 
 *Así se ve uno, en un ejemplo inventado:*
 
@@ -75,7 +75,7 @@ Cuánta es "poca gente" lo define cada equipo en [La mesa](#/plantillas/la-mesa)
 | 8 | Toda conclusión llega hasta su dato | Un agente suena igual de seguro cuando acierta que cuando inventa | Abres tres conclusiones al azar y cada una lleva a su fuente. El umbral se escribió antes de ver los datos |
 | 9 | Lo que genera una IA no cuenta como fuente | Te dice lo que el modelo ya traía. Tu usuario no participó | En la tabla de evidencia, cada fuente es una persona, un registro o una medición |
 | 10 | Quien vota oyó a quien lo vive | El resumen deja fuera justo lo que no esperabas | Este trimestre estuvo en al menos una sesión, llamada o visita sobre ese problema |
-| 11 | Los votos en espera tienen límite | Con más de los que alcanzas a leer, firmas sin leer | Al llegar al límite, nadie abre trabajo que necesite otro voto |
+| 11 | Los votos en espera tienen límite | Con más de los que alcanzas a leer, apruebas sin leer | Al llegar al límite, nadie abre trabajo que necesite otro voto |
 | 12 | Todo lo que se lanza tiene responsable y fecha para decidir si sigue, se ajusta o se retira | Construirlo fue barato y mantenerlo se paga cada mes | Nada está en producción sin esos dos datos |
 
 Los números son un punto de partida: cinco votos en espera por persona, una sesión por trimestre y las muestras de la [guía de auditoría](#/guias/auditar-a-un-agente). Cámbialos con lo que veas en tu equipo y anota por qué.
@@ -85,7 +85,7 @@ Los números son un punto de partida: cinco votos en espera por persona, una ses
 | Fase | El agente va solo | El agente prepara y una persona vota | Le toca a una persona |
 | --- | --- | --- | --- |
 | D1 · Descubrir | Junta y clasifica tickets, métricas y entrevistas. Busca lo que se contradice | Qué oportunidad entra y por qué ruta (PM) | Hablar con usuarios. Escoger el resultado |
-| D2 · Diseñar | Hace prototipos para aprender, variantes y borradores del Resumen, el RFC y la Especificación. Los cruza entre sí | Las apuestas con su umbral, y construir / cambiar / descartar (lo discute el equipo y firma PM) | Moderar las sesiones con usuarios. Decidir qué apuesta vale la pena probar |
+| D2 · Diseñar | Hace prototipos para aprender, variantes y borradores del Resumen, el RFC y la Especificación. Los cruza entre sí | Las apuestas con su umbral, y construir / cambiar / descartar (lo discute el equipo y decide PM) | Moderar las sesiones con usuarios. Decidir qué apuesta vale la pena probar |
 | D3 · Desarrollar | Construye, prueba, documenta y revisa contra las reglas escritas | Cambios de alcance (PM). Arquitectura y datos (EM). Lo que el diseño no tenía previsto (PD) | Usar la primera versión en el Taller de Producto |
 | D4 · Desplegar | Abre el lanzamiento al primer grupo chico cuando cumple la regla 4. Junta la evidencia de la Lista de Lanzamiento | Abrirlo a todos (PM, con la confirmación de EM) | Avisarle a la gente a la que le cambia algo |
 | D5 · Demostrar | Mide, compara contra la meta y arma el borrador del Reporte de Impacto | Si sigue, se ajusta o se retira (PM) | Oír a quien ya lo usa |
@@ -104,7 +104,7 @@ Llevas por tu cuenta la app con la que los administradores cobran las cuotas del
 
 A mediodía te espera un voto. Los otros dos trabajos siguieron sin ti. El viernes abres uno de cada cinco de los que salieron solos y los [auditas](#/guias/auditar-a-un-agente).
 
-Cuando trabajas en solitario todos los votos son tuyos, y el riesgo es firmarlos con el mismo sombrero. Antes de votar, di en voz alta desde cuál estás decidiendo: producto, diseño o ingeniería.
+Cuando trabajas en solitario todos los votos son tuyos, y el riesgo es darlos con el mismo sombrero. Antes de votar, di en voz alta desde cuál estás decidiendo: producto, diseño o ingeniería.
 
 ### Son un equipo completo
 

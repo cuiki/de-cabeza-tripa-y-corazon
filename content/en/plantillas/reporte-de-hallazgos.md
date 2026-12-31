@@ -2,7 +2,7 @@
 
 *A research template (practice from the [Evidence Engine](#/evidencia)) · phases D2, D3 and D5*
 
-It closes the study with a verdict per bet and a recommendation. PD writes it and presents it live, in a 30-minute session where the team discusses it and PM signs the decision. If an agent prepared the draft, it's still presented by a person who can defend it without reading from it.
+It closes the study with a verdict per bet and a recommendation. PD writes it and presents it live, in a 30-minute session where the team discusses it and PM makes the decision. If an agent prepared the draft, it's still presented by a person who can defend it without reading from it.
 
 <!-- plantilla -->
 
@@ -195,7 +195,7 @@ They came up during the analysis and don't match any bet. You report them becaus
 _You fill it in at the end of the presentation session._
 
 - **Decision:** [build / pivot / no build]
-- **Signed by (PM):** [Name] · [YYYY-MM-DD]
+- **Decided by (PM):** [Name] · [YYYY-MM-DD]
 - **What was discussed and carried weight:** [one or two lines, with the objections that remained]
 
 #### Findings for future initiatives

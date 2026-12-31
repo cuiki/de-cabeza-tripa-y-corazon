@@ -22,7 +22,7 @@ It's three lines. If one of them is empty, you can't make the call yet:
 
 An agent can prepare all of the first one. You write the other two.
 
-![An order slip with the three lines of a call. What it's based on, which an agent can prepare. What it commits you to and who it affects, which a person writes. At the bottom, Laura, PM, signs.](assets/graficos/en/voto-completo.svg)
+![An order slip with the three lines of a call. What it's based on, which an agent can prepare. What it commits you to and who it affects, which a person writes. At the bottom, the name of who makes the call: Laura, PM.](assets/graficos/en/voto-completo.svg)
 
 *Here's what one looks like, in a made-up example:*
 
@@ -75,7 +75,7 @@ Each team defines how many is "few people" in [The table](#/plantillas/la-mesa),
 | 8 | Every conclusion goes all the way back to its data | An agent sounds just as sure when it's right as when it makes things up | You open three conclusions at random and each one leads to its source. The threshold was written before anyone saw the data |
 | 9 | What an AI generates doesn't count as a source | It tells you what the model already had. Your user wasn't part of it | In the evidence table, every source is a person, a record or a measurement |
 | 10 | Whoever makes the call has listened to someone who lives the problem | The summary leaves out exactly what you didn't expect | This quarter they were in at least one session, call or visit about that problem |
-| 11 | There's a limit to pending calls | With more than you can read, you sign without reading | Once you hit the limit, nobody starts work that needs another call |
+| 11 | There's a limit to pending calls | With more than you can read, you approve without reading | Once you hit the limit, nobody starts work that needs another call |
 | 12 | Everything that ships has an owner and a date to decide if it stays, gets adjusted or gets retired | Building it was cheap, and you pay to maintain it every month | Nothing is in production without those two facts |
 
 The numbers are a starting point: five pending calls per person, one session per quarter and the samples in the [audit guide](#/guias/auditar-a-un-agente). Change them based on what you see in your team, and write down why.
@@ -85,7 +85,7 @@ The numbers are a starting point: five pending calls per person, one session per
 | Phase | The agent goes solo | The agent prepares and a person makes the call | Up to a person |
 | --- | --- | --- | --- |
 | D1 · Discover | Gathers and sorts tickets, metrics and interviews. Looks for contradictions | Which opportunity gets in, and by which route (PM) | Talking with users. Choosing the outcome |
-| D2 · Design | Makes prototypes to learn, variations, and drafts of the Design Brief, the RFC and the Design Spec. Checks them against each other | The bets with their threshold, and build / pivot / no build (the team discusses it and PM signs) | Moderating sessions with users. Deciding which bet is worth testing |
+| D2 · Design | Makes prototypes to learn, variations, and drafts of the Design Brief, the RFC and the Design Spec. Checks them against each other | The bets with their threshold, and build / pivot / no build (the team discusses it and PM decides) | Moderating sessions with users. Deciding which bet is worth testing |
 | D3 · Develop | Builds, tests, documents and checks against the written rules | Scope changes (PM). Architecture and data (EM). Whatever the design didn't foresee (PD) | Using the first version in the Product Jam |
 | D4 · Deploy | Opens the release to the first small group when it meets rule 4. Gathers the evidence for the Release Checklist | Opening it to everyone (PM, with EM's confirmation) | Telling the people whose work will change |
 | D5 · Demonstrate | Measures, compares against the goal and drafts the Impact Report | If it stays, gets adjusted or gets retired (PM) | Listening to the people who already use it |

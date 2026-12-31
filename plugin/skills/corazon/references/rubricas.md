@@ -15,6 +15,19 @@ Hay **cuatro niveles en el carril de colaborador individual (IC)**. El carril de
 | Senior PD | Influye sin autoridad. Sus decisiones cambian decisiones del equipo. | En el producto completo |
 | Lead PD | Define estrategia de la función. Construye músculo en otros. | En el negocio completo |
 
+### Qué decide cada nivel
+
+Con IA, alguien que empieza puede producir tantas pantallas como un Senior. El nivel se nota en el tamaño de la decisión que cada quien puede sostener con su nombre:
+
+| Nivel | Qué decide |
+| --- | --- |
+| PD I | Una pieza: cómo se resuelve una pantalla o un flujo, con reglas que ya existen. Alguien con más nivel la revisa antes de que salga |
+| PD II | Un problema completo de su área: el Resumen y la Especificación de Diseño de una iniciativa |
+| Senior PD | Cómo se aborda un problema que cruza varias áreas, y las reglas de diseño que siguen los demás |
+| Lead PD | En qué problemas vale la pena que Diseño ponga su tiempo, y en cuáles no |
+
+Un agente puede preparar cualquiera de las cuatro. La decisión sigue siendo de la persona. Qué se construye lo decide PM, como dice la [RACI](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/matriz-de-responsabilidades-raci/).
+
 ### Por qué 4 niveles
 
 - Con más, parece que subes más rápido, pero se inflan los títulos y se discute sin fin si alguien es "Lead PD o Staff". Con 1 a 4 diseñadores, tanto detalle cuesta más de lo que aporta.
@@ -86,7 +99,7 @@ Hacer las preguntas correctas, escoger el método adecuado, conducir la investig
 | PD I | Asiste a sesiones de investigación que otros conducen. Toma notas útiles. Lee reportes de investigación previos y los aplica a su trabajo. Pregunta por evidencia cuando va a tomar una decisión importante. Reconoce cuando una decisión se está tomando por opinión, y distingue una fuente de algo que contestó una IA. |
 | PD II | Conduce entrevistas de usuarios y pruebas de usabilidad bajo guía mínima. Sabe diseñar una prueba de Maze que produce señal útil. Sintetiza hallazgos en 3 a 5 aprendizajes accionables. Distingue entre "el usuario dijo X" y "el usuario necesita Y". Detecta su propio sesgo de confirmación cuando alguien se lo señala. Usa agentes para ordenar y etiquetar, y sigue al menos tres hallazgos hasta la cita original antes de presentarlos. |
 | Senior PD | Diseña estudios completos: define la pregunta, escoge el método, recluta participantes, conduce, sintetiza. Usa al menos tres métodos distintos con criterio (cuándo entrevista, cuándo prueba no moderada, cuándo análisis de comportamiento en producto). Detecta sesgos en su propia investigación antes de presentarla. Sabe usar un agente como segundo codificador sin contarle qué espera encontrar. Sus reportes de investigación cambian decisiones del equipo de forma trazable. |
-| Lead PD | Define la estrategia de investigación del producto: qué se investiga, cuándo, cómo y quién participa. Construye el músculo de investigación del equipo, incluyendo el de personas no-diseñadoras (Data y Analítica, Customer Success). Identifica cuando la organización está tomando decisiones sin evidencia y la confronta constructivamente. Conecta hallazgos de investigación con decisiones de negocio que mueven métricas. Define qué tan firme tiene que ser la evidencia para cada tipo de decisión. |
+| Lead PD | Define la estrategia de investigación del producto: qué se investiga, cuándo, cómo y quién participa. Construye el músculo de investigación del equipo, incluyendo el de personas no-diseñadoras (Data y Analítica, Customer Success). Identifica cuando la organización está tomando decisiones sin evidencia y la confronta constructivamente. Conecta hallazgos de investigación con decisiones de negocio que mueven métricas. Define qué tan confiable tiene que ser la evidencia para cada tipo de decisión. |
 
 Qué método usar, cómo mitigar el sesgo y cómo analizar a ciegas está en el Motor de Evidencia: [métodos](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/metodos-disponibles/), [mitigación de sesgo](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/ejecucion/) y [análisis a ciegas](https://cuiki.github.io/de-cabeza-tripa-y-corazon/evidencia/analisis/#analisis-a-ciegas).
 

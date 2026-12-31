@@ -30,6 +30,7 @@ window.WIKI = {
   ],
   // Páginas que cambiaron de dirección: la de antes -> la de ahora. Un enlace viejo sigue llegando
   mudanzas: { "disciplinas/diseno/agentic-design-system": "sistema-de-diseno" },
+  secciones: { "que-tan-firme-es-lo-que-sabemos": "que-tan-confiable-es-lo-que-sabemos" },      // secciones que cambiaron de nombre: un enlace de antes sigue llegando
   repo: "https://github.com/cuiki/de-cabeza-tripa-y-corazon",      // el botón de GitHub en la barra de arriba
   // Logos de las herramientas: nombre como se escribe en las páginas -> archivo en assets/logos/.
   // De dónde salió cada uno está en assets/logos/LEEME.md. Sin logo, la tarjeta lleva su inicial.
@@ -194,7 +195,7 @@ window.WIKI = {
       hijos: "probado",
       children: [
         { id: "guias/auditar-a-un-agente", estado: "nuevo", title: "Cómo auditar el trabajo de un agente", section: "plantillas" },
-        { id: "guias/explicar-una-decision", estado: "nuevo", title: "Cómo explicarle una decisión a quien la firma", section: "plantillas" },
+        { id: "guias/explicar-una-decision", estado: "nuevo", title: "Cómo presentarle una decisión a quien la toma", section: "plantillas" },
         { id: "guias/design-review", estado: "validar",        title: "Cómo llevar una revisión de diseño",          section: "plantillas" },
         { id: "guias/design-debt-review", estado: "validar",   title: "Cómo llevar una Revisión de Deuda de Diseño",     section: "plantillas" },
         { id: "guias/design-critique",      title: "Cómo llevar una crítica de diseño informal", section: "plantillas" },

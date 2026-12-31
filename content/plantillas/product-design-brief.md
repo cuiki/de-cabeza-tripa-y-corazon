@@ -2,7 +2,7 @@
 
 *Plantilla de Diseño · fase D2*
 
-Abre la fase D2. Aquí Diseño dice cómo va a abordar el problema del [PRD](#/plantillas/prd) y qué apuestas tiene que validar la investigación. Lo escribe PD y lo firma PM.
+Abre la fase D2. Aquí Diseño dice cómo va a abordar el problema del [PRD](#/plantillas/prd) y qué apuestas tiene que validar la investigación. Lo escribe PD y lo aprueba PM.
 
 <!-- plantilla -->
 
@@ -133,5 +133,5 @@ _Es más específica que la hipótesis de valor del PRD. Se conecta con las apue
 - **Máximo 7 apuestas.** Si salen más, están escritas como funciones. Sube el nivel de abstracción.
 - **Sin bocetos, maquetas ni entidades de datos.** Todo eso va en la Especificación.
 - **Apuestas escritas como hipótesis verificables.** Con la forma "creemos que X porque Y. Lo sabremos si Z". Si no, la investigación no las puede probar.
-- **En orden.** El Resumen firmado dispara el [Plan de Investigación](#/plantillas/plan-de-investigacion), y el [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) dispara la Especificación.
+- **En orden.** El Resumen aprobado dispara el [Plan de Investigación](#/plantillas/plan-de-investigacion), y el [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos) dispara la Especificación.
 - **Las apuestas las escoge PD.** Un agente te puede proponer veinte en un minuto. El trabajo está en quedarse con las cinco que, si salen mal, cambian la decisión.

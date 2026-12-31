@@ -9,7 +9,7 @@ This whole wiki is also packed so your agents can read it. It's four **skills**:
 | **the-table** | Who decides each topic, what an agent can do solo and how it asks you for a call | *"Set up my team's table"* |
 | **head** | What's worth building, and with what evidence | *"A customer asked for an Excel export. Is it worth it?"* |
 | **guts** | Taking an initiative all the way, from the kick-off to the close | *"What's this missing before we can release it?"* |
-| **heart** | Auditing what an agent did, writing rules and growing with the rubrics | *"Audit this report before I sign it"* |
+| **heart** | Auditing what an agent did, writing rules and growing with the rubrics | *"Audit this report before I approve it"* |
 
 Start with **the-table**. The other three work without it, and work better once it exists.
 

@@ -217,7 +217,7 @@ Por cada oportunidad priorizada, el equipo propone mínimo 2 soluciones candidat
 
 Por cada solución candidata, PM define el carril y la ruta con dos preguntas: qué tanto sabemos y qué pasa si nos equivocamos.
 
-*Gráfico: Una matriz de dos ejes: qué tanto sabemos y cuánto cuesta equivocarse. Con alta incertidumbre, si es fácil de arreglar se lanza para aprender, y si cuesta caro va a exploración completa. Con baja incertidumbre, si es fácil de arreglar va directo, y si cuesta caro lleva un D2 ligero. Lo que no mueve el resultado o no tiene evidencia no entra.*
+*Gráfico: Una matriz de dos ejes: qué tanto sabemos y cuánto cuesta equivocarse. Con alta incertidumbre, si es fácil de arreglar se lanza para aprender, y si cuesta caro va a exploración completa. Con baja incertidumbre, si es fácil de arreglar va directo, y si cuesta caro lleva un D2 ligero. Lo que no dice para qué es o no tiene evidencia no entra.*
 
 | Nivel de incertidumbre | Carril | Si es fácil de arreglar | Si equivocarse cuesta caro |
 | --- | --- | --- | --- |
@@ -240,6 +240,7 @@ Al cierre del Mapeo de Oportunidades, el equipo tiene:
 
 - El resultado del trimestre lo define PM antes de la sesión. No se debate en la reunión.
 - Cambiar el resultado o una apuesta a mitad del trimestre requiere justificación explícita y aprobación de PM.
+- Una iniciativa también puede entrar a mitad del trimestre, si quien vota la prioridad dice que sí. Ese sí dice qué se detiene mientras, y la iniciativa se agrega al árbol.
 - El árbol se construye de abajo hacia arriba en la sesión: todos traen fricciones, PM ordena hacia el resultado.
 - Una idea sin evidencia no es una oportunidad. Va a los pendientes de exploración.
 

@@ -23,7 +23,7 @@ Un proyecto usa Fiel si sus instrucciones lo dicen o si tiene `PROJECT-STATE.md`
 
 Lee primero lo que ya haya: documentos, instrucciones, README, tickets. No preguntes lo que puedas encontrar. Después haz en un solo mensaje las preguntas que falten, seis como máximo:
 
-1. ¿Quiénes son y qué decide cada quien? (prioridad y alcance, diseño, lo técnico, lanzar a todos, qué se retira, qué se le dice al usuario)
+1. ¿Quiénes son y qué decide cada quien? (prioridad y alcance, diseño, lo técnico, lanzar a todos, qué se retira, qué se le dice al usuario) ¿Y quién cubre a quien no esté?
 2. ¿Qué quieren mover este trimestre, y de cuánto a cuánto?
 3. ¿A cuánta gente le puede llegar algo nuevo sin que sea grave si sale mal?
 4. Si algo sale mal, ¿cómo se regresa y quién sabe hacerlo?
@@ -32,7 +32,7 @@ Lee primero lo que ya haya: documentos, instrucciones, README, tickets. No pregu
 
 Con eso llena la plantilla de `references/la-mesa.md`:
 
-- En la columna "Vota" va un solo nombre por tema. Si te contestan "el equipo", pregunta quién firma cuando no se ponen de acuerdo.
+- En la columna "Vota" va un solo nombre por tema. Si te contestan "el equipo", pregunta quién decide cuando no se ponen de acuerdo.
 - Si es una persona sola, escribe su nombre en cada tema. Al votar tiene que saber con qué sombrero lo está haciendo.
 - Lo que no sepas se queda como "falta". Un dato inventado aquí se vuelve una regla falsa para todos los agentes.
 - En "Qué puede hacer un agente solo" empieza con una sola tarea.
@@ -66,13 +66,15 @@ La mesa sigue diciendo de quién es cada voto. Si ella o las instrucciones del p
 
 Un permiso vale para lo que se pidió. Si el trabajo cambió de tamaño, vuelve a contestar las tres.
 
+Si te dan uno por un rato, como trabajar de noche, escríbelo antes de usarlo en "Permisos con fecha de fin", en la mesa: qué puedes hacer, cuántas veces, hasta cuándo y quién lo permitió. Al vencer, vuelves a pedir voto.
+
 ## 4. Pide un voto
 
 Un buen voto se contesta en un minuto porque ya trae todo:
 
 ```
 **Voto: [qué se decide, en una línea]** · para [Nombre]
-Se apoya en: [evidencia, con su fuente y qué tan firme es]
+Se apoya en: [evidencia, con su fuente y qué tan confiable es]
 Compromete a: [qué se hace, qué se deja de hacer, cómo se regresa]
 Afecta a: [quién lo va a notar] · [quién del equipo habló con ellos, o "nadie todavía"]
 Opciones: A) [...] (recomendada, porque [...]) · B) [...]
@@ -83,7 +85,8 @@ Mientras contestas: [qué queda detenido y con qué sigo]
 - Junta los votos en un mensaje, del que más detiene al que menos. Uno por uno, la persona termina aprobando sin leer.
 - Antes de pedir otro, cuenta los que siguen en espera. Si llegaste al límite de la mesa (cinco por persona, si no dice otra cosa), no abras trabajo que vaya a necesitar uno más y ofrece ayudar a vaciar la lista. En un proyecto con Fiel no cuentan las líneas "confirmar", las sorteadas para revisar ni las que están "a prueba", porque eso ya está hecho. Si se juntan cinco líneas "confirmar" sin contestar, dilo antes de abrir otro bloque.
 - El silencio no es un sí. Sigue con lo que no dependa de ese voto.
-- No firmes por nadie ni escribas "aprobado" sin que te lo hayan dicho.
+- Si quien vota no está, vota quien la mesa tenga anotado para cubrirlo, con su propio nombre. Si no hay nadie anotado, espera.
+- No votes por nadie ni escribas "aprobado" sin que te lo hayan dicho.
 
 ## 5. Cuando dos agentes no coinciden
 
@@ -96,13 +99,15 @@ No lo resuelvan entre ustedes, aunque el acuerdo parezca obvio. Si nadie con vot
 
 ## 6. Deja registro
 
-Una línea por trabajo, donde la mesa diga. Si no dice, en la bitácora que el proyecto ya tenga; si no hay, en `BITACORA.md`:
+Una línea por trabajo, donde la mesa diga. Si no dice, en la bitácora que el proyecto ya tenga; si no hay, en `BITACORA.md`, con la plantilla de `references/bitacora-del-equipo.md`:
 
 ```
 AAAA-MM-DD hh:mm · [trabajo] · Hice: [...] · Decidí sin preguntar: [... o "nada"] · Dejé fuera: [...] · Revisado contra: [regla] · Se deshace con: [...]
 ```
 
 "Decidí sin preguntar" y "Dejé fuera" son lo primero que lee quien te audita. Si los dejas vacíos por costumbre, tu trabajo no se puede auditar y te van a revisar todo.
+
+Al cerrar un trabajo, propón también los renglones de lo que se decidió: qué, en qué se apoya, qué se descartó y por qué, de quién salió la idea y quién votó. La persona los corrige. Si no está escrito quién votó, pon "No consta" y pregúntalo.
 
 **Si el proyecto usa Fiel**, no abras otra bitácora. Los votos dados van en `DECISIONS.md` con su ID, y los que esperan respuesta, en "Decisiones abiertas" de `PROJECT-STATE.md`. Lo que ya hiciste y falta confirmar va en ese mismo archivo, en "Por resolver": una sola línea "confirmar" por bloque de trabajo, con sus puntos numerados y el tipo de cada uno (texto, interfaz, datos o proceso). Copia el formato de las líneas que ya están ahí. Si hay mesa, se guarda junto a esos documentos.
 
@@ -116,4 +121,4 @@ Los cambios a la mesa también llevan voto.
 
 ## De dónde sale
 
-[Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. El reparto con agentes es nuevo y todavía no tiene resultados que lo respalden. Los números (cinco votos, diez auditorías) son puntos de partida: ajústalos con lo que veas y anota por qué.
+[Cabeza, Tripa y Corazón](https://cuiki.github.io/de-cabeza-tripa-y-corazon/), de Darío Muñoz (Cuiki), con licencia CC BY 4.0. El reparto con agentes es nuevo y todavía no tiene resultados que lo respalden. Se usó tres días en un producto, con una sola persona. Los números (cinco votos, diez auditorías) son puntos de partida: ajústalos con lo que veas y anota por qué.

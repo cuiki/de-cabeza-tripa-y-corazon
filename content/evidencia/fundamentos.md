@@ -61,7 +61,7 @@ Por este principio la investigación se asigna por iniciativa, y el motor es una
 
 - **No agrega un proceso encima del [Marco de Desarrollo](#/desarrollo).** Hace explícito lo que el Marco de Desarrollo ya da por hecho.
 - **No es propiedad de una sola área.** Diseño de Producto lo facilita: conduce los estudios cualitativos, organiza la información y convierte los datos en aprendizajes. Las demás áreas aportan evidencia.
-- **No decide.** La investigación le pone a cada apuesta un veredicto (PASA / AMBIGUO / NO PASA) y al conjunto un color (Verde / Ámbar / Rojo). La decisión construir / cambiar / descartar la discute el equipo cuando se le presenta el reporte, y la firma PM.
+- **No decide.** La investigación le pone a cada apuesta un veredicto (PASA / AMBIGUO / NO PASA) y al conjunto un color (Verde / Ámbar / Rojo). La decisión construir / cambiar / descartar la discute el equipo cuando se le presenta el reporte, y la toma PM.
 
 ## Lo que genera una IA no es evidencia
 

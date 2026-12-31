@@ -61,7 +61,7 @@ Because of this principle, research is assigned per initiative, and the engine i
 
 - **It doesn't add a process on top of the [Development Framework](#/desarrollo).** It spells out what the Development Framework already takes for granted.
 - **It doesn't belong to a single area.** Product Design facilitates it: they run the qualitative studies, organize the information and turn data into insights. The other areas bring evidence.
-- **It doesn't decide.** Research gives each bet a verdict (PASS / AMBIGUOUS / FAIL) and the whole set a color (Green / Amber / Red). The team discusses the build / pivot / no build decision when the report is presented, and PM signs it.
+- **It doesn't decide.** Research gives each bet a verdict (PASS / AMBIGUOUS / FAIL) and the whole set a color (Green / Amber / Red). The team discusses the build / pivot / no build decision when the report is presented, and PM makes it.
 
 ## What an AI generates isn't evidence
 

@@ -113,7 +113,7 @@ window.WIKI_EN = {
     "plantillas/preguntas-dashboard": "Questions for researching a dashboard",
     "guias": "Process guides",
     "guias/auditar-a-un-agente": "How to audit an agent's work",
-    "guias/explicar-una-decision": "How to explain a decision to whoever signs it",
+    "guias/explicar-una-decision": "How to present a decision to whoever makes it",
     "guias/design-review": "How to run a design review",
     "guias/design-debt-review": "How to run a Design Debt Review",
     "guias/design-critique": "How to run an informal design critique",

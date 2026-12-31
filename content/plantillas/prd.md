@@ -26,10 +26,10 @@ El PRD (Product Requirements Document, o documento de requerimientos de producto
 
 ## Por qué ahora
 
-_Para quien firma sin haber estado en la investigación. Cómo se prepara está en la [guía para explicar una decisión](#/guias/explicar-una-decision)._
+_Para quien decide sin haber estado en la investigación. Cómo se prepara está en la [guía para presentar una decisión](#/guias/explicar-una-decision)._
 
-- **Por qué le importa a quien firma:** [qué cambia en lo que esa persona tiene que lograr este trimestre]
-- **Cuánto cuesta no hacer nada:** [cuántas veces pasa × cuánto cuesta cada vez] · **qué tan firme es:** [Confirmado / Respaldado / Direccional / Supuesto / No se sabe]
+- **Por qué le importa a quien decide:** [qué cambia en lo que esa persona tiene que lograr este trimestre]
+- **Cuánto cuesta no hacer nada:** [cuántas veces pasa × cuánto cuesta cada vez] · **qué tan confiable es:** [Confirmado / Respaldado / Direccional / Supuesto / No se sabe]
 - **El primer paso con lo que ya tenemos:** [algo que se puede empezar esta semana, con la gente y las herramientas de hoy]
 
 ## JTBD
@@ -40,9 +40,9 @@ _El trabajo que el usuario intenta resolver, en el formato de Alan Klement._
 
 ## Evidencia
 
-_Cada fuente es una persona, un registro o una medición. Lo que genera una IA no va en esta tabla. Las etiquetas de firmeza están en [Análisis](#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos)._
+_Cada fuente es una persona, un registro o una medición. Lo que genera una IA no va en esta tabla. Las etiquetas que dicen qué tan confiable es un dato están en [Análisis](#/evidencia/analisis:que-tan-confiable-es-lo-que-sabemos)._
 
-| Fuente | Tipo | Dato concreto | Fecha | Firmeza |
+| Fuente | Tipo | Dato concreto | Fecha | Qué tan confiable es |
 | --- | --- | --- | --- | --- |
 | [De dónde sale, con enlace] | [Cuantitativa / Cualitativa] | [El dato, sin conclusiones] | [AAAA-MM-DD] | [Confirmado / Respaldado / Direccional / Supuesto] |
 

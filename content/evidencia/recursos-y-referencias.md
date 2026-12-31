@@ -67,7 +67,7 @@
 - Judy Hanwen Shen y Alex Tamkin · [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245) (preprint, 2026). Qué se aprende y qué no cuando la IA hace el trabajo.
 - DORA · [State of AI-assisted Software Development](https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf) (2025).
 - Teresa Torres y Petra Wille · [Delivery Isn't Free](https://www.producttalk.org/delivery-isnt-free-all-things-product-podcast-with-teresa-torres-petra-wille) (podcast, 2026).
-- Adrián Solca · [Arquitectura de Contexto](https://doi.org/10.5281/zenodo.23547546) (preprint, 2026). De ahí salen las [etiquetas de firmeza](#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos) y la base de [Fiel](https://github.com/cuiki/fiel).
+- Adrián Solca · [Arquitectura de Contexto](https://doi.org/10.5281/zenodo.23547546) (preprint, 2026). De ahí salen las [etiquetas que dicen qué tan confiable es un dato](#/evidencia/analisis:que-tan-confiable-es-lo-que-sabemos) y la base de [Fiel](https://github.com/cuiki/fiel).
 
 ## Libros y autores referenciados
 

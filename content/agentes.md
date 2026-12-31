@@ -9,7 +9,7 @@ Todo este wiki también está empacado para que lo lean tus agentes. Son cuatro 
 | **mesa** | Quién decide cada tema, qué puede hacer un agente solo y cómo te pide un voto | *"Arma la mesa de mi equipo"* |
 | **cabeza** | Qué vale la pena construir y con qué evidencia | *"Un cliente pidió exportar a Excel. ¿Vale la pena?"* |
 | **tripa** | Llevar una iniciativa hasta el final, del arranque al cierre | *"¿Qué le falta a esto para poder lanzarse?"* |
-| **corazon** | Auditar lo que hizo un agente, escribir reglas y crecer con las rúbricas | *"Audita este reporte antes de que lo firme"* |
+| **corazon** | Auditar lo que hizo un agente, escribir reglas y crecer con las rúbricas | *"Audita este reporte antes de que lo apruebe"* |
 
 Empieza por **mesa**. Las otras tres funcionan sin ella y trabajan mejor cuando ya existe.
 

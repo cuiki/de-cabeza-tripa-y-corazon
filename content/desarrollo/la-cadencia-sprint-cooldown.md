@@ -33,7 +33,7 @@ Si trabajas en solitario, son cinco minutos con tu lista de votos en espera.
 
 Hay dos cosas que se hacen cuando aparecen, sin esperar a la semana de cierre:
 
-- **El plan de investigación.** Se escribe cuando aparece la duda, en cualquier semana. Un agente puede tener el borrador ese mismo día; PM y PD lo firman antes de reclutar.
+- **El plan de investigación.** Se escribe cuando aparece la duda, en cualquier semana. Un agente puede tener el borrador ese mismo día; PM y PD lo aprueban antes de reclutar.
 - **La deuda chica.** Se paga en el momento si cabe en los límites que EM (la técnica) y PD (la de diseño) dejaron escritos en [La mesa](#/plantillas/la-mesa): qué partes se pueden tocar, de qué tamaño y con qué prueba. Pertenece a la [iniciativa](#/desarrollo/iniciativas:deuda-y-mantenimiento) de Deuda y mantenimiento, que se aprueba una vez por trimestre con esos límites. Lo que se sale de ahí espera a la semana de cierre.
 
 ## La semana de cierre tiene dos carriles

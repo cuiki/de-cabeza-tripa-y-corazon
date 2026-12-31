@@ -4,11 +4,11 @@
 
 ## The 5Ds cycle
 
-Every initiative goes through five validation milestones. The 5Ds tell the team which stage of the thinking they're in, and inside each D there are working phases that say what to do.
+Every Product initiative goes through five validation milestones. The other [types of initiative](initiatives.md) follow them if the team decides so. The 5Ds tell the team which stage of the thinking they're in, and inside each D there are working phases that say what to do.
 
 | D | Phase | Working focus | Inner phases | Deliverable |
 | --- | --- | --- | --- | --- |
-| D1 | Discover | Identify the problem with objective evidence | Opportunity Mapping → Business exploration | Approved initiative + the D1 subpage of the Initiative Spec filled in (JTBD, evidence, hypothesis, causal hypothesis) |
+| D1 | Discover | Identify the problem with objective evidence | Approval of the initiative, almost always in Opportunity Mapping → Business exploration | Approved initiative + the D1 subpage of the Initiative Spec filled in (JTBD, evidence, hypothesis, causal hypothesis) |
 | D2 | Design | Define how to approach the problem, validate bets and produce the solution | Design Brief → Research → Design Spec → Kick-off | Design Brief + Findings Report + RFC + Design Spec approved in the kick-off (in a light D2, RFC + Design Spec) |
 | D3 | Develop | Build while keeping cost and technical risk down | Delivery planning → First version → Product Jam → Development cycle | Software in staging that passes both design reviews |
 | D4 | Deploy | Launch in steps, fully prepared | [Release Checklist](release-checklist.md) → Small group → Go to market | Feature in production + Release Checklist completed + materials published + review date |
@@ -20,7 +20,9 @@ Every initiative goes through five validation milestones. The 5Ds tell the team 
 
 The work of two phases can overlap. While the D2 research is under way, one agent can be testing if the idea is technically feasible, and another can prepare the measurement events. If the verdict goes against it, you throw those drafts away and they cost very little.
 
-The decisions do go in order: first, which problem gets attention; then, which bets get tested; after that, what gets built and who gets it; and at the end, if it stays. Each one has its [gate](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/validation-and-control/) and someone who signs it.
+The decisions do go in order: first, which problem gets attention; then, which bets get tested; after that, what gets built and who gets it; and at the end, if it stays. Each one has its [gate](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/validation-and-control/) and someone who makes it.
+
+Your team can change how many phases there are and what they're called. The order of those five decisions is part of [what doesn't change](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/what-doesnt-change/).
 
 What an agent does and what a person does in each phase is in [People and agents](rules.md).
 
@@ -35,9 +37,9 @@ The gate holds back commitments: taking up the team's time, promising something 
 *Drawing: A road from D1 to D5 with a barrier between phases. From D1 to D2, you need the approved PRD. From D2 to D3, the kick-off. From D3 to D4, two design reviews. From D4 to D5, usage data. At the end, PM's closing call. Below, how the short routes get through: Light D2, Ship to learn and Direct.*
 
 - **D1 → D2 gate:** you don't commit to a solution without evidence. Intuition alone isn't enough to spend design and engineering resources. A prototype to understand the problem is fine before this gate, as long as nobody treats it as the approved design.
-- **D2 → D3 gate:** you don't build for production without going through the kick-off, which requires D2's four artifacts to be published: Design Brief (with signed bets), Findings Report (from the research that validated the bets), RFC and Design Spec. The drafts can be written at the same time. The signatures go in order: the signed Brief sets off the research, the published Report sets off the final Spec, and the Spec and the RFC get approved in the kick-off.
+- **D2 → D3 gate:** you don't build for production without going through the kick-off, which requires D2's four artifacts to be published: Design Brief (with approved bets), Findings Report (from the research that validated the bets), RFC and Design Spec. The drafts can be written at the same time. The approvals go in order: the approved Brief sets off the research, the published Report sets off the final Spec, and the Spec and the RFC get approved in the kick-off.
     - **Light D2:** the kick-off only requires two artifacts, the RFC and the Design Spec. There's no Brief or Findings Report, because there are no bets to validate.
-    - **Ship to learn:** the gate is PM's signature on the experiment plan, with its group, its threshold and its end date.
+    - **Ship to learn:** the gate is PM approving the experiment plan, with its group, its threshold and its end date.
     - **Direct:** it doesn't go through this gate. It's checked against its rule, and you audit a sample. The four routes are in [The Fork](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/development/the-fork/).
 - **D3 → D4 gate (a double design review):**
     - **Checkpoint 1, in the Product Jam:** with the first version people can use, PD and the team see what no rule manages to check. Deviations get fixed before moving on.
@@ -106,8 +108,8 @@ If you work on your own, it's five minutes with your list of pending calls.
 
 Two things get done when they come up, without waiting for the cooldown week:
 
-- **The research plan.** You write it when the question comes up, in any week. An agent can have the draft that same day; PM and PD sign it before anyone recruits.
-- **Small debt.** You pay it on the spot if it fits within the limits that EM (for technical debt) and PD (for design debt) left written in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/): which parts you can touch, how big the change can be and with which test. Whatever falls outside waits for the cooldown week.
+- **The research plan.** You write it when the question comes up, in any week. An agent can have the draft that same day; PM and PD approve it before anyone recruits.
+- **Small debt.** You pay it on the spot if it fits within the limits that EM (for technical debt) and PD (for design debt) left written in [The table](https://cuiki.github.io/de-cabeza-tripa-y-corazon/en/the-table/): which parts you can touch, how big the change can be and with which test. It belongs to the Debt and maintenance [initiative](initiatives.md), which gets approved once a quarter with those limits. Whatever falls outside waits for the cooldown week.
 
 ## What gets closed every cooldown week
 

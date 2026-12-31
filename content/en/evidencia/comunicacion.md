@@ -56,10 +56,10 @@ Suggested structure (~30 min):
 | Validity | 3 min | Limitations of the study. What you can and can't claim. |
 | Findings per bet | 12 min | Verdict + evidence + a representative quote for each bet. |
 | Insights and recommendation | 7 min | The 3 to 5 central insights. Overall recommendation. |
-| Discussion and decision | 5 min | The team discusses and PM signs the decision. The facilitator moderates. |
+| Discussion and decision | 5 min | The team discusses and PM makes the decision. The facilitator moderates. |
 
 ## Who decides
 
-The report recommends. The team discusses the build / pivot / no build decision in the presentation, and PM signs it, by name. If the researcher makes it on their own, you can't tell the research from their opinion anymore.
+The report recommends. The team discusses the build / pivot / no build decision in the presentation, and PM makes it, by name. If the researcher makes it on their own, you can't tell the research from their opinion anymore.
 
 A report prepared by an agent gets presented the same way, and a person presents it. If nobody on the team can defend it without reading from it, it isn't ready yet.

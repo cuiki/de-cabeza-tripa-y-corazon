@@ -32,7 +32,7 @@ Un agente puede escribir el borrador de cualquier sección, y varias se pueden e
 | Fase | Responsable | Qué la aprueba o la dispara |
 | --- | --- | --- |
 | D1: Descubrir | PM / Data y Analítica / PD | Aprobación de la iniciativa, en el Mapeo de Oportunidades o a medio camino |
-| D2: Diseñar (apertura) | PD escribe el Resumen de Diseño · consultor de método revisa · PM firma · PD escribe el Plan de Investigación y ejecuta la investigación | Compuerta D1 → D2 (Resumen firmado dispara la investigación) |
+| D2: Diseñar (apertura) | PD escribe el Resumen de Diseño · consultor de método revisa · PM aprueba · PD escribe el Plan de Investigación y ejecuta la investigación | Compuerta D1 → D2 (Resumen aprobado dispara la investigación) |
 | D2: Diseñar (cierre) | PD (Especificación de Diseño, parte diseño) + EM (RFC, parte técnica) | Reporte de Hallazgos publicado dispara la Especificación · Arranque cierra D2 |
 | D3: Desarrollar | EM | Compuerta D2 → D3, que es el arranque |
 | D4: Desplegar | EM + Customer Success + PD + Data y Analítica | Compuerta D3 → D4 + arranque de D4 |

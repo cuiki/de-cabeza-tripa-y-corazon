@@ -4,8 +4,8 @@
 
 | Term | Definition |
 | --- | --- |
-| Design Brief | D2's strategic document, written by PD when the phase opens. It translates the PRD's problems into design language, states the bets the research is going to validate, and captures principles and tensions. It's signed before the Research Plan gets written. Without a signed Brief there's no research. [Template](#/plantillas/product-design-brief). |
-| Design Spec | The working document that closes D2, written by PD (the design part) and EM (the technical part, RFC). It's written after the research's Findings Report. It takes in the bets that passed as firm decisions and specifies entities, states, flows, rules, edge cases and the handoff to Engineering. It's approved in the kick-off. [Template](#/plantillas/product-design-spec). |
+| Design Brief | D2's strategic document, written by PD when the phase opens. It translates the PRD's problems into design language, states the bets the research is going to validate, and captures principles and tensions. It's approved before the Research Plan gets written. Without an approved Brief there's no research. [Template](#/plantillas/product-design-brief). |
+| Design Spec | The working document that closes D2, written by PD (the design part) and EM (the technical part, RFC). It's written after the research's Findings Report. It takes in the bets that passed as decisions already made and specifies entities, states, flows, rules, edge cases and the handoff to Engineering. It's approved in the kick-off. [Template](#/plantillas/product-design-spec). |
 | Design review (checkpoints) | Two required reviews during D3: one in the Product Jam, with the first version that works (corrective), and one at the end of D3 (a formal gate). If the design isn't respected, the feature doesn't go into deployment. |
 | Continuous review | An agent compares every change against the written rules in the Design Spec and the design system, and leaves a list of what deviated. It runs all through D3. |
 | Design Review Deck | The 5 fixed slides PD uses to present work in each design review. |

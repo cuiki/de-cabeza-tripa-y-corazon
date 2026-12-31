@@ -4,11 +4,11 @@
 
 ## El Ciclo de las 5Ds
 
-Cada iniciativa pasa por cinco hitos de validación. Las 5Ds le dicen al equipo en qué etapa del pensamiento está, y dentro de cada D hay fases operativas que dicen qué hacer.
+Cada iniciativa de Producto pasa por cinco hitos de validación. Los otros [tipos de iniciativa](iniciativas.md) los siguen si el equipo lo decide. Las 5Ds le dicen al equipo en qué etapa del pensamiento está, y dentro de cada D hay fases operativas que dicen qué hacer.
 
 | D | Fase | Foco operativo | Fases internas | Entregable |
 | --- | --- | --- | --- | --- |
-| D1 | Descubrir | Identificar el problema con evidencia objetiva | Mapeo de Oportunidades → Exploración del negocio | Iniciativa aprobada + sub-página D1 de la Especificación de Iniciativa completada (JTBD, evidencia, hipótesis, hipótesis causal) |
+| D1 | Descubrir | Identificar el problema con evidencia objetiva | Aprobación de la iniciativa, casi siempre en el Mapeo de Oportunidades → Exploración del negocio | Iniciativa aprobada + sub-página D1 de la Especificación de Iniciativa completada (JTBD, evidencia, hipótesis, hipótesis causal) |
 | D2 | Diseñar | Definir cómo abordar el problema, validar apuestas y producir la solución | Resumen de Diseño → Investigación → Especificación de Diseño → Arranque (*kick-off*) | Resumen de Diseño + Reporte de Hallazgos + RFC + Especificación de Diseño aprobados en el arranque (en un D2 ligero, RFC + Especificación de Diseño) |
 | D3 | Desarrollar | Construir minimizando costo y riesgo técnico | Planeación de la construcción → Primera versión → Taller de Producto → Ciclo de desarrollo | Software en el ambiente de pruebas que pasa las dos revisiones de diseño |
 | D4 | Desplegar | Lanzamiento por pasos, con preparación total | [Lista de Lanzamiento](release-checklist.md) → Grupo chico → Salida al mercado | Función en producción + Lista de Lanzamiento completada + materiales publicados + fecha de revisión |
@@ -20,7 +20,9 @@ Cada iniciativa pasa por cinco hitos de validación. Las 5Ds le dicen al equipo 
 
 El trabajo de dos fases se puede traslapar. Mientras la investigación de D2 está en marcha, un agente puede ir probando si la idea es viable técnicamente, y otro puede preparar los eventos de medición. Si el veredicto sale en contra, esos borradores se tiran y costaron poco.
 
-Las decisiones sí llevan orden: primero qué problema se atiende, luego qué apuestas se prueban, después qué se construye, a quién se le abre y al final si se queda. Cada una tiene su [control](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/validacion-y-control/) y alguien que la firma.
+Las decisiones sí llevan orden: primero qué problema se atiende, luego qué apuestas se prueban, después qué se construye, a quién se le abre y al final si se queda. Cada una tiene su [control](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/validacion-y-control/) y alguien que la toma.
+
+Tu equipo puede cambiar cuántas fases hay y cómo se llaman. El orden de esas cinco decisiones es parte de [lo que no cambia](https://cuiki.github.io/de-cabeza-tripa-y-corazon/lo-que-no-cambia/).
 
 Qué hace un agente y qué hace una persona en cada fase está en [Personas y agentes](reglas.md).
 
@@ -35,9 +37,9 @@ El control detiene los compromisos: ocupar al equipo, prometerle algo a un usuar
 *Gráfico: Un camino de D1 a D5 con una pluma entre fase y fase. De D1 a D2 se pide el PRD aprobado. De D2 a D3, el arranque. De D3 a D4, dos revisiones de diseño. De D4 a D5, datos de uso. Al final, el voto de cierre de PM. Abajo, cómo pasan las rutas cortas: D2 ligero, Lanzar para aprender y Directo.*
 
 - **Control D1 → D2:** no se compromete una solución sin evidencia. La intuición sola no alcanza para gastar recursos de diseño e ingeniería. Un prototipo para entender el problema sí se vale antes de este control, si nadie lo trata como el diseño aprobado.
-- **Control D2 → D3:** no se construye para producción sin haber pasado el arranque, que requiere que los cuatro artefactos de D2 estén publicados: Resumen de Diseño (con apuestas firmadas), Reporte de Hallazgos (de la investigación que validó las apuestas), RFC y Especificación de Diseño. Los borradores se pueden escribir al mismo tiempo. Las firmas van en orden: el Resumen firmado dispara la investigación, el Reporte publicado dispara la Especificación definitiva, y la Especificación y el RFC se aprueban en el arranque.
+- **Control D2 → D3:** no se construye para producción sin haber pasado el arranque, que requiere que los cuatro artefactos de D2 estén publicados: Resumen de Diseño (con apuestas aprobadas), Reporte de Hallazgos (de la investigación que validó las apuestas), RFC y Especificación de Diseño. Los borradores se pueden escribir al mismo tiempo. Las aprobaciones van en orden: el Resumen aprobado dispara la investigación, el Reporte publicado dispara la Especificación definitiva, y la Especificación y el RFC se aprueban en el arranque.
     - **D2 ligero:** el arranque requiere solo dos artefactos, el RFC y la Especificación de Diseño. No hay Resumen ni Reporte de Hallazgos porque no hay apuestas que validar.
-    - **Lanzar para aprender:** el control es la firma de PM en el plan del experimento, con su grupo, su umbral y su fecha de cierre.
+    - **Lanzar para aprender:** el control es que PM apruebe el plan del experimento, con su grupo, su umbral y su fecha de cierre.
     - **Directo:** no pasa por este control. Se revisa contra su regla y se audita una muestra. Las cuatro rutas están en [La Bifurcación](https://cuiki.github.io/de-cabeza-tripa-y-corazon/desarrollo/la-bifurcacion/).
 - **Control D3 → D4 (revisión de diseño doble):**
     - **Punto de control 1, en el Taller de Producto:** con la primera versión que se puede usar, PD y el equipo ven lo que ninguna regla alcanza a revisar. Las desviaciones se corrigen antes de continuar.
@@ -106,8 +108,8 @@ Si trabajas en solitario, son cinco minutos con tu lista de votos en espera.
 
 Hay dos cosas que se hacen cuando aparecen, sin esperar a la semana de cierre:
 
-- **El plan de investigación.** Se escribe cuando aparece la duda, en cualquier semana. Un agente puede tener el borrador ese mismo día; PM y PD lo firman antes de reclutar.
-- **La deuda chica.** Se paga en el momento si cabe en los límites que EM (la técnica) y PD (la de diseño) dejaron escritos en [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/la-mesa/): qué partes se pueden tocar, de qué tamaño y con qué prueba. Lo que se sale de ahí espera a la semana de cierre.
+- **El plan de investigación.** Se escribe cuando aparece la duda, en cualquier semana. Un agente puede tener el borrador ese mismo día; PM y PD lo aprueban antes de reclutar.
+- **La deuda chica.** Se paga en el momento si cabe en los límites que EM (la técnica) y PD (la de diseño) dejaron escritos en [La mesa](https://cuiki.github.io/de-cabeza-tripa-y-corazon/la-mesa/): qué partes se pueden tocar, de qué tamaño y con qué prueba. Pertenece a la [iniciativa](iniciativas.md) de Deuda y mantenimiento, que se aprueba una vez por trimestre con esos límites. Lo que se sale de ahí espera a la semana de cierre.
 
 ## Lo que se cierra en cada semana de cierre
 

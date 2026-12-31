@@ -151,9 +151,9 @@
 <text x="0" y="0" text-anchor="middle" fill="#eb9c22" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="4.9" stroke-linejoin="round" paint-order="stroke">¿Qué tan</text>
 </g>
 <g transform="translate(208 105.6) rotate(-1.2)">
-<text x="0" y="0" text-anchor="middle" fill="#eb9c22" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="4.9" stroke-linejoin="round" paint-order="stroke">firme es?</text>
+<text x="0" y="0" text-anchor="middle" fill="#eb9c22" style="font:400 30px Bungee,sans-serif;letter-spacing:-.01em" stroke="#1a0101" stroke-width="4.9" stroke-linejoin="round" paint-order="stroke">confiable es?</text>
 </g>
-<path d="M130.5 119.6Q208.0 114.4 287.5 116.4Q208.0 122.0 130.5 119.6Z" fill="#e0607f"/>
+<path d="M91.1 119.6Q208.0 114.4 326.9 116.4Q208.0 122.0 91.1 119.6Z" fill="#e0607f"/>
 <g transform="translate(33 143.6)">
 <path d="M15 0Q176 -1 337 0C341.9 0 346 4 346 9Q347 39 346 69C346 74 341.9 78 337 78Q176 79 15 78C10.1 78 6 74 6 69Q5 39 6 9C6 4 10.1 0 15 0Z" fill="#6ba3da"/>
 <path d="M346.1 64.7c-1.5 2.2-4.7 11.1-9.4 13.3c-4.7 2.2-12.5 .1-18.7 .1c-6.3 0-12.6 .1-18.8 .1c-6.3 0-12.5 .1-18.8 .1c-6.2 0-12.5 0-18.7 .1c-6.3 0-12.5 0-18.8 0c-6.2 0-12.5 0-18.7 .1c-6.3 0-12.5 0-18.8 0c-6.2 0-12.5 0-18.7 0c-6.3 0-12.5 0-18.8 0c-6.2 0-12.5 0-18.7 0c-6.3 0-12.5 0-18.8 0c-6.2-.1-12.5-.1-18.8-.1c-6.2 0-15.6 0-18.7 0L92.9 78.4c3.1-.2 12.5-.8 18.8-1.1c6.2-.3 12.5-.5 18.7-.8c6.3-.2 12.5-.4 18.8-.6c6.2-.2 12.5-.3 18.7-.5c6.3-.1 12.5-.3 18.8-.4c6.2-.1 12.5-.1 18.7-.2c6.3-.1 12.5-.1 18.8-.1c6.2 0 12.5 0 18.7 0c6.3 .1 12.5 .1 18.8 .2c6.2 .1 12.5 .2 18.7 .3c6.3 .1 12.5 .3 18.8 .4c6.2 .2 12.5 .4 18.6 .6c6.2 .2 13.6 2.7 18.3 .8c4.8-1.9 8.4-10.3 10-12.3Z" fill="#4479b3"/>

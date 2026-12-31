@@ -28,7 +28,7 @@ It puts what you said you were going to do next to what happened. What someone d
 | --- | --- | --- | --- | --- | --- |
 | [Name] | [Expected phase or result] | [Actual phase or result] | [Nothing / The date / The scope / The expected result / It didn't get done / No data] | [Name, with a link to the call / Nobody / Not on record] | [One line] |
 
-_With a name, it's a change of course. With "Nobody," it's drift. "Not on record" means it isn't written down: ask before you close._
+_If you don't keep a list of initiatives, use one row for each thing you expected when you opened. With a name, it's a change of course. With "Nobody," it's drift. "Not on record" means it isn't written down: ask before you close._
 
 **What got in without being in the plan:** [each thing, with who decided it or "Nobody." If nothing got in, "Nothing"]
 
@@ -37,6 +37,14 @@ _With a name, it's a change of course. With "Nobody," it's drift. "Not on record
 - **Changes of course:** [what, and where the evidence is]
 - **Drift:** [what, and which topic on The table it belongs to]
 - **What we'd do differently when planning:** [one thing]
+
+### The signals we set when we opened
+
+_Copy them from "What would make us change course," in this cycle's plan. If one already happened and nobody saw it, it shows up here._
+
+| Signal | Did it happen? | What we did, or what needs doing |
+| --- | --- | --- |
+| [Signal] | [Yes, on YYYY-MM-DD / No / Unknown] | [One line] |
 
 ### What we didn't know and now do
 

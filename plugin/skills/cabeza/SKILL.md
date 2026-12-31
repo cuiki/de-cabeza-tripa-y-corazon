@@ -19,18 +19,19 @@ Si el proyecto usa Fiel (tiene `PROJECT-STATE.md` y `ANSWERS.md`), cambian dos c
 - **Qué intenta lograr** y qué hace hoy para resolverlo.
 - **Qué mueve** del resultado (*outcome*) del trimestre, y por qué. Si no hay uno, dilo: sin él no se puede priorizar.
 
-Si no hay respuesta con evidencia para las tres, sigue siendo una solicitud. Va a los pendientes (*backlog*) de exploración, y lo dices sin rodeos.
+Si no hay respuesta con evidencia para las tres, sigue siendo una solicitud. Va a los pendientes (*backlog*) de exploración, y lo dices sin rodeos. Solo se vuelve iniciativa cuando alguien con voto dice que sí.
 
 ## 2. Revisa la evidencia
 
-Haz la tabla y ponle a cada dato qué tan firme es:
+Haz la tabla y ponle a cada dato qué tan confiable es:
 
-| Fuente | Dato concreto | Fecha | Firmeza |
+| Fuente | Dato concreto | Fecha | Qué tan confiable es |
 | --- | --- | --- | --- |
 | [persona, registro o medición, con enlace] | [sin conclusiones] | [...] | [Confirmado / Respaldado / Direccional / Supuesto] |
 
 - **Lo que genera una IA no es una fuente.** Tampoco lo que tú sabes en general sobre el tema, ni un usuario sintético, ni dos modelos que coinciden. Si alguien lo trae como evidencia, sácalo del conteo y explica por qué en una línea.
 - Un patrón cuenta como hallazgo desde tres fuentes independientes. Con una o dos, dilo así: "un administrador comentó…".
+- Lo que descubre quien decide al usar su propio producto cuenta como una sola fuente. Etiquétalo "direccional, uso propio" y anota qué se va a revisar cuando lo use alguien de fuera.
 - Una métrica te dice qué pasa. Para el porqué hace falta haber hablado con alguien.
 - Si falta el dato, escribe cuál de estas es: no se midió, no se sabe, no aplica o es cero.
 - Busca también lo que contradice la idea. Si no buscaste, no digas que no hay.
@@ -49,7 +50,7 @@ Dos preguntas:
 | **Sabemos poco** | Lanzar para aprender: versión chica, grupo chico, umbral y fecha de cierre escritos antes | Exploración completa: Resumen, investigación y Especificación de Diseño |
 | **Sabemos bastante** | Directo: se hace, se anota y se audita una muestra | D2 ligero: RFC y Especificación de Diseño aprobados en el arranque |
 
-Lo que no mueve el resultado o no tiene evidencia no entra a ninguna. El detalle y las condiciones están en `references/rutas.md`.
+Lo que no mueve el resultado o no tiene evidencia no entra a ninguna. Lo que toca datos personales no va por Lanzar para aprender, con una excepción: una app donde se entra con cuenta, si cumple las cuatro condiciones. El detalle está en `references/rutas.md`.
 
 Que se pueda construir en una tarde no baja la incertidumbre. Si alguien usa ese argumento, separa las dos cosas: es barato probarlo, y todavía no sabemos si sirve.
 
@@ -59,7 +60,7 @@ Termina con un voto para quien lo tiene (casi siempre PM):
 
 ```
 **Voto: [hacer / investigar / dejar fuera] [qué]** · para [Nombre]
-Se apoya en: [lo más firme que hay] · Falta saber: [lo que podría cambiar la decisión]
+Se apoya en: [lo más confiable que hay] · Falta saber: [lo que podría cambiar la decisión]
 Compromete a: [ruta, qué se hace y qué se deja de hacer]
 Afecta a: [quién lo va a notar] · [quién del equipo habló con ellos, o "nadie todavía"]
 ```
@@ -70,12 +71,13 @@ Si recomiendas dejarlo fuera, di qué tendría que aparecer para volver a verlo.
 
 | Te piden | Qué haces | Referencia |
 | --- | --- | --- |
-| Un PRD | Llénalo sin soluciones de interfaz ni de tecnología. Marca qué escribiste tú | `references/prd.md` |
+| Un PRD | Llénalo sin soluciones de interfaz ni de tecnología. Marca qué escribiste tú. Incluye cuánto cuesta no hacer nada y cuándo pararían; si no hay dato, pon "no se sabe" y quién lo tiene | `references/prd.md` |
+| Llevarle la decisión a alguien que no estuvo en el trabajo | Empieza por qué le importa a esa persona. Prepara el mensaje de una hoja con opciones de verdad. Hablar con ella le toca a la persona del equipo | `references/explicar-una-decision.md` |
 | Decidir qué va primero | RICE con esfuerzo medido en tiempo de personas, desde la primera decisión hasta sostenerlo un trimestre. Las horas de agentes no cuentan. El puntaje ayuda y PM decide | `references/opportunity-solution-tree.md` |
 | Un árbol de oportunidades | Un resultado, oportunidades con hipótesis causal, dos soluciones mínimo por oportunidad | `references/opportunity-solution-tree.md` |
 | Un plan de investigación | Empieza por la decisión que se va a tomar. Pídele a la persona esa respuesta con sus palabras. Umbral antes de ver datos | `references/plan-de-investigacion.md`, `references/metodos.md` |
 | Analizar entrevistas o tickets | Etiqueta con código de participante y minuto. Reporta también lo que contradice la hipótesis. Ofrece tres hallazgos al azar con su cita para que los revisen | `references/estrategia-de-analisis.md` |
-| Un reporte | Veredicto por apuesta y recomendación. La decisión la discute el equipo y la firma PM | `references/reporte-de-hallazgos.md` |
+| Un reporte | Veredicto por apuesta y recomendación. La decisión la discute el equipo y la toma PM | `references/reporte-de-hallazgos.md` |
 
 **Si eres el segundo codificador** de un análisis a ciegas, pide que no te digan quién diseñó la solución ni qué esperan encontrar. Si ya lo sabes, dilo: tu coincidencia ya no prueba nada.
 

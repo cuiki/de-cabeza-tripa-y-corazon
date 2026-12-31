@@ -151,7 +151,7 @@ Abrir a todos requiere tres confirmaciones documentadas en la herramienta de ges
 
 EM confirma en la herramienta de gestión que todos los ítems de la Sección Técnica Base están completados, y los de Datos Críticos si aplica. La confirmación debe incluir evidencia: capturas del ambiente de pruebas, resultado de pruebas, registro del plan para dar marcha atrás.
 
-> Sin evidencia adjunta, la confirmación no es válida. Un agente la puede juntar. EM la abre y la firma.
+> Sin evidencia adjunta, la confirmación no es válida. Un agente la puede juntar. EM la abre y la aprueba.
 
 ### Data y Analítica confirma los materiales
 

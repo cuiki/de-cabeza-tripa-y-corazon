@@ -41,7 +41,7 @@ Why it works this way is in [People and agents](rules.md).
 
 - **Last reviewed:** [YYYY-MM-DD]
 - **Outcome for the quarter:** [from baseline to goal, with a date]
-- **Where decisions are kept:** [link to the log or to the Initiative Specs]
+- **Where decisions are kept:** [link to the [Team log](team-log.md) and to the Initiative Specs]
 
 ### Who's at the table
 
@@ -63,7 +63,9 @@ Why it works this way is in [People and agents](rules.md).
 
 **If two topics clash:** [Name] decides.
 
-**If the person with the call isn't around:** [who covers for them, or "we wait"].
+**If the person with the call isn't around:** [Name of who covers each topic, who makes the call under their own name. If nobody is listed, you wait].
+
+**Changes to this sheet are decided by:** [Name].
 
 ### What an agent can do solo
 
@@ -77,6 +79,14 @@ _It can be undone today, a mistake affects few people and there's a written rule
 | [Sort tickets] | [Link to the categories] | [All / 1 in 5 / 1 in 10] |
 | [Fix copy] | [Link to the tone guide] | [ ] |
 | [Task] | [Rule] | [ ] |
+
+### Permissions with an end date
+
+_What an agent can do solo for a while, like working overnight. When it runs out, it goes back to asking for a call._
+
+| What it can do | Until when | How many times | Who allowed it |
+| --- | --- | --- | --- |
+| [Task, with its limit] | [YYYY-MM-DD hh:mm] | [Number or "no limit"] | [Name] |
 
 ### What always needs a call
 
@@ -98,7 +108,7 @@ _It can be undone today, a mistake affects few people and there's a written rule
 - **What each agent did:** [where]
 - **The calls, with their three lines:** [where]
 - **The audits:** [where]
-- **Who writes the shared records:** [a single person or agent]
+- **Who writes the shared records:** [a single person or agent. If the place warns you when two change the same thing, one agent per person]
 
 ### Rules we've already learned
 

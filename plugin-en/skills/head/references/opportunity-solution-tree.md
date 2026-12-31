@@ -217,7 +217,7 @@ For each prioritized opportunity, the team proposes at least 2 candidate solutio
 
 For each candidate solution, PM defines the track and the route with two questions: how much we know and what happens if we're wrong.
 
-*Drawing: A matrix with two axes: how much we know and how much it costs to be wrong. With high uncertainty, if it's easy to fix you ship to learn, and if it's costly it goes to full discovery. With low uncertainty, if it's easy to fix it goes direct, and if it's costly it takes a light D2. What doesn't move the outcome or has no evidence doesn't go in.*
+*Drawing: A matrix with two axes: how much we know and how much it costs to be wrong. With high uncertainty, if it's easy to fix you ship to learn, and if it's costly it goes to full discovery. With low uncertainty, if it's easy to fix it goes direct, and if it's costly it takes a light D2. What doesn't say what it's for or has no evidence doesn't go in.*
 
 | Level of uncertainty | Track | If it's easy to fix | If being wrong is costly |
 | --- | --- | --- | --- |
@@ -240,6 +240,7 @@ At the close of Opportunity Mapping, the team has:
 
 - PM defines the outcome for the quarter before the session. It isn't debated in the meeting.
 - Changing the outcome or a bet halfway through the quarter requires an explicit justification and PM's approval.
+- An initiative can also come in halfway through the quarter, if whoever makes the call on priority says yes. That yes says what stops in the meantime, and the initiative gets added to the tree.
 - The tree is built from the bottom up in the session: everyone brings frictions, PM sorts them toward the outcome.
 - An idea without evidence isn't an opportunity. It goes to the discovery backlog.
 

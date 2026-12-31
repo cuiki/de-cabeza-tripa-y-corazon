@@ -4,7 +4,7 @@
 
 The Plan says what's going to be researched, with which bets, with which method and with which decision thresholds, **before** you run anything. It goes with the [Research Brief](#/plantillas/research-brief), the [Analysis Strategy](#/plantillas/estrategia-de-analisis) and the [Findings Report](#/plantillas/reporte-de-hallazgos).
 
-You write it when the question comes up and sign it before you recruit. An agent can prepare the draft. A person writes which decision it's holding up.
+You write it when the question comes up and get it approved before you recruit. An agent can prepare the draft. A person writes which decision it's holding up.
 
 > **Short version.** For the [Ship to learn](#/desarrollo/la-bifurcacion-discovery-vs-delivery) route, it's enough to have which decision it's holding up, the main question, the bets, the profile, the sample size and the calendar, plus the date it gets turned off and how you go back.
 

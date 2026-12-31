@@ -18,7 +18,7 @@ It works with any rhythm. What else you keep when a team adjusts the system is i
 
 | | People and agents, and The table | Design system |
 | --- | --- | --- |
-| [Evidence](#/evidencia) | An agent sorts and searches; a person interprets and signs | The prototypes you test already follow the rules |
+| [Evidence](#/evidencia) | An agent sorts and searches; a person interprets and decides | The prototypes you test already follow the rules |
 | [Development](#/desarrollo) | Each phase says what goes solo, what needs a call and whose call it is | What gets built is checked against written rules |
 | [Disciplines](#/disciplinas) | Each craft chooses what to let go of and what to keep looking after | Design writes the decisions, Engineering turns them into code |
 

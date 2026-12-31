@@ -25,9 +25,9 @@ El [Marco de Desarrollo](#/desarrollo) organiza el trabajo en ciclos de **3 sema
 | Sprint (3 sem) | Iniciativas activas en D1/D2. Evaluaciones de concepto con prototipo, sesiones moderadas, análisis. | Evaluativo descriptivo (evaluaciones de concepto). Análisis de estudios concluidos. |
 | Semana de cierre (1 sem) | Preparación del siguiente ciclo. Revisión de comentarios acumulados. Repaso de los Planes abiertos y auditoría de lo que analizaron los agentes. | Generativo (entrevistas exploratorias). Triangulación de tickets de Customer Success con métricas de Data y Analítica. Consolidación de aprendizajes. |
 
-**Regla operativa:** el Plan de Investigación se escribe cuando aparece la duda, en cualquier semana, y se firma antes de reclutar. Esperar a la semana de cierre tenía sentido cuando redactarlo tomaba días.
+**Regla operativa:** el Plan de Investigación se escribe cuando aparece la duda, en cualquier semana, y se aprueba antes de reclutar. Esperar a la semana de cierre tenía sentido cuando redactarlo tomaba días.
 
-Lo que sí delata una investigación que empieza por la solución ([anti-patrón de planeación](#/evidencia/anti-patrones-y-red-flags:anti-patrones-en-la-planeacion)) es que el Plan describa la solución antes que la pregunta. Eso puede pasar en cualquier semana, y es lo primero que se revisa al firmar.
+Lo que sí delata una investigación que empieza por la solución ([anti-patrón de planeación](#/evidencia/anti-patrones-y-red-flags:anti-patrones-en-la-planeacion)) es que el Plan describa la solución antes que la pregunta. Eso puede pasar en cualquier semana, y es lo primero que se revisa al aprobarlo.
 
 ## RACI: quién hace qué en cada estudio
 
@@ -39,7 +39,7 @@ El [Marco de Desarrollo](#/desarrollo) define la RACI por fase. En investigació
 | Data y Analítica (Growth) | R en D1 (capa cuantitativa). Aporta datos de comportamiento y triangula lo cualitativo con lo cuantitativo para el facilitador. Lleva los aprendizajes consolidados al Mapeo de Oportunidades. Bajo Product-Led Growth, conecta el comportamiento medido con la evidencia cualitativa. |
 | Customer Success | C en investigación formal. Es el canal de voz del cliente: recopila comentarios cualitativos continuos, categoriza tickets con dimensiones etnográficas y recluta a los participantes. Presenta en el Mapeo de Oportunidades las fricciones de los clientes. |
 | EM / Ingeniería | C en D1, R en D3 a D4. Aporta evaluación temprana de viabilidad técnica vía Revisión Cruzada Asincrónica (ver la [RACI por fase](#/desarrollo/matriz-de-responsabilidades-raci-por-fase)). |
-| PM (Product Manager) | A en D1. Visto bueno del alcance del Plan cuando alimenta el OST. Defiende el rigor de evidencia bajo presión. Firma la decisión en la sesión de presentación, después de discutirla con el equipo. |
+| PM (Product Manager) | A en D1. Visto bueno del alcance del Plan cuando alimenta el OST. Defiende el rigor de evidencia bajo presión. Toma la decisión en la sesión de presentación, después de discutirla con el equipo. |
 
 Un agente puede ayudar en cualquiera de estas filas, siempre de parte de alguien. Qué le toca en cada etapa está en la [portada del Motor de Evidencia](#/evidencia).
 

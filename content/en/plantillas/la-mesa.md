@@ -80,6 +80,14 @@ _It can be undone today, a mistake affects few people and there's a written rule
 | [Fix copy] | [Link to the tone guide] | [ ] |
 | [Task] | [Rule] | [ ] |
 
+### Permissions with an end date
+
+_What an agent can do solo for a while, like working overnight. When it runs out, it goes back to asking for a call._
+
+| What it can do | Until when | How many times | Who allowed it |
+| --- | --- | --- | --- |
+| [Task, with its limit] | [YYYY-MM-DD hh:mm] | [Number or "no limit"] | [Name] |
+
 ### What always needs a call
 
 - [ ] Money: charges, prices, refunds, invoices

@@ -15,7 +15,7 @@ The standard flow uses 5 templates.
 
 ![The Research Plan is the initiative's parent document. Hanging from it are the Research Brief, one per test, with its Session Notes; the Analysis Strategy, which says how the data gets processed; and the Findings Report, which is attached to the Initiative Spec.](assets/graficos/en/plantillas-de-research.svg)
 
-**Golden rule:** no test without a signed Research Brief · no report without a Strategy · no finding goes into the Initiative Spec until it's been presented to the team.
+**Golden rule:** no test without an approved Research Brief · no report without a Strategy · no finding goes into the Initiative Spec until it's been presented to the team.
 
 <!-- tarjetas -->
 
@@ -27,7 +27,7 @@ The parent document for each initiative. It covers objective, methodology, recru
 
 | Field | Detail |
 | --- | --- |
-| When you use it | In Planning · at the start of each discovery initiative, before recruiting. You write it when the question comes up and sign it before you look for participants. |
+| When you use it | In Planning · at the start of each discovery initiative, before recruiting. You write it when the question comes up and get it approved before you look for participants. |
 | Phase | D1 (generative research) · D2 (concept tests) · D3 (unmoderated usability). It lives in the matching subpage of the Initiative Spec. |
 | Who uses it | Responsible: PD (writes it and runs it). Approval: PM + PD. Observer: Data and Analytics. Recruiter: Customer Success. |
 | How it relates | It's the parent. Inside live the Research Brief (one or more) and the Analysis Strategy, and it points to the Findings Report as the deliverable. |
@@ -91,7 +91,7 @@ The study's final deliverable. Executive summary with a verdict (Green / Amber /
 | When you use it | In Communication · when the analysis closes. You present it live to the team in a 30 min session. Don't send it over Slack. |
 | Phase | It's attached to the matching subpage of the Initiative Spec: D2 (concept test, before the kick-off), D3 (usability after the UI, before checkpoint 2), D5 (post-launch, in the Impact Report). |
 | Who uses it | Responsible: PD (writes it and presents it). Audience: the whole team (decides in the session). |
-| How it relates | Final deliverable. It closes the study. The team discusses the build / pivot / no build decision in the live presentation and PM signs it, with the report as input. |
+| How it relates | Final deliverable. It closes the study. The team discusses the build / pivot / no build decision in the live presentation and PM makes it, with the report as input. |
 
 [Open the template](#/plantillas/reporte-de-hallazgos)
 

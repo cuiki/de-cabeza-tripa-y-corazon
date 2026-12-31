@@ -32,11 +32,11 @@
 - **Hallazgos:** Patrones que aparecen en los datos y se categorizan. Se construyen con N≥3 fuentes independientes. Con N=1 solo hay una anécdota.
 - **Aprendizaje:** Interpretación de un hallazgo en el contexto del problema, con la fórmula Hallazgo · Interpretación · Implicación. Hacen falta las tres partes.
 - **Evidencia:** Hallazgo triangulado: respaldado por ≥2 fuentes independientes. Sin triangulación, sigue siendo hipótesis.
-- **Firmeza de un dato:** Qué tanto se puede confiar en él: confirmado, respaldado, direccional, supuesto o simulado. Está en [Análisis](#/evidencia/analisis:que-tan-firme-es-lo-que-sabemos).
+- **Qué tan confiable es un dato:** Cuánto te puedes apoyar en él para decidir: confirmado, respaldado, direccional, supuesto o simulado. Está en [Análisis](#/evidencia/analisis:que-tan-confiable-es-lo-que-sabemos).
 - **Usuario sintético:** Una IA que contesta como si fuera tu usuario. Sirve para ensayar y [no cuenta como fuente](#/evidencia/fundamentos:lo-que-genera-una-ia-no-es-evidencia).
 - **Triangulación:** Confirmar un hallazgo con ≥2 fuentes independientes (dos métodos cualitativos, cuali + cuanti, o primario + secundario). En la consolidación le toca a Data y Analítica.
 - **Valencia:** Etiqueta de codificación: Positivo · Negativo · Neutro · fricción · Ambiguo. Junto con la apuesta, define el código completo de cada observación.
-- **Veredicto:** Clasificación por apuesta (PASA / AMBIGUO / NO PASA) y global (Verde / Ámbar / Rojo). Umbrales definidos antes de ver datos. El veredicto recomienda; la decisión se discute con el equipo y la firma PM.
+- **Veredicto:** Clasificación por apuesta (PASA / AMBIGUO / NO PASA) y global (Verde / Ámbar / Rojo). Umbrales definidos antes de ver datos. El veredicto recomienda; la decisión se discute con el equipo y la toma PM.
 - **Regla del salto:** Cada aprendizaje se tiene que poder reconstruir hacia abajo hasta los datos crudos. Brincarse un nivel es el error más común y el más caro.
 - **Regla del N≥3:** Un patrón se considera hallazgo solo cuando aparece en ≥3 fuentes independientes. N=1 o N=2 se reportan como observaciones aisladas.
 - **Análisis a ciegas:** Codificación independiente entre facilitador y observador sin ver el etiquetado del otro. Coincidencias = código confiable. Diferencias = observación ambigua. Es la mejor defensa contra el sesgo de confirmación.
