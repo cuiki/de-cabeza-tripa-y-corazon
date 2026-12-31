@@ -179,7 +179,7 @@ The three of them hand the same things along: the plan, the decision and the dri
 
 A plan that changed because new evidence came in changed well. That's a change of course, and it carries its call. Drift is information too: it tells you what moved without anyone deciding it, and nobody gets graded on it. Both come back as evidence to the next Opportunity Mapping, and the cycle starts again.
 
-You can use the system without the other two. To remember, a dated list is enough: what was decided, by whom, what it was based on and what was ruled out. To compare, there's the [Cycle Close](#/plantillas/cierre-de-ciclo) template.
+You can use the system without the other two. To remember, there's the [Team log](#/plantillas/bitacora-del-equipo) template, and to compare, the [Cycle Close](#/plantillas/cierre-de-ciclo) one.
 
 ## The salsa bar: templates, guides and specialties
 

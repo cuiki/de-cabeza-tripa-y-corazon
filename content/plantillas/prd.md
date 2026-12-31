@@ -24,6 +24,14 @@ El PRD (Product Requirements Document, o documento de requerimientos de producto
 
 [1 o 2 párrafos: qué está pasando, desde cuándo, a quién le pasa y por qué atenderlo ahora.]
 
+## Por qué ahora
+
+_Para quien firma sin haber estado en la investigación. Cómo se prepara está en la [guía para explicar una decisión](#/guias/explicar-una-decision)._
+
+- **Por qué le importa a quien firma:** [qué cambia en lo que esa persona tiene que lograr este trimestre]
+- **Cuánto cuesta no hacer nada:** [cuántas veces pasa × cuánto cuesta cada vez] · **qué tan firme es:** [Confirmado / Respaldado / Direccional / Supuesto / No se sabe]
+- **El primer paso con lo que ya tenemos:** [algo que se puede empezar esta semana, con la gente y las herramientas de hoy]
+
 ## JTBD
 
 _El trabajo que el usuario intenta resolver, en el formato de Alan Klement._
@@ -77,9 +85,9 @@ _Después del arranque, todo cambio de alcance pasa por el Registro de cambios d
 
 _Lo que damos por cierto sin haberlo comprobado. Es crítico si, al ser falso, tumba la iniciativa._
 
-| Supuesto | ¿Crítico? | Cómo lo validamos |
-| --- | --- | --- |
-| [Supuesto] | [Sí / No] | [Método y momento] |
+| Supuesto o dato que falta | ¿Crítico? | Quién lo tiene | Cómo lo validamos |
+| --- | --- | --- | --- |
+| [Supuesto] | [Sí / No] | [Nombre, área o "no se sabe"] | [Método y momento] |
 
 ## Criterios de éxito comprometidos
 
@@ -97,6 +105,14 @@ _Lo que no debe empeorar mientras mejora lo demás._
 - **Evento de analítica:** `[nombre_del_evento]`
 - **Umbral de alerta:** [valor en el que nos detenemos a revisar]
 
+### Cuándo paramos
+
+_Se escribe antes de empezar. Después, siempre hay una razón para seguir un poco más._
+
+- **Señal:** [qué tendríamos que ver, con número]
+- **Fecha para revisarla:** [AAAA-MM-DD]
+- **Quién decide parar:** [Nombre]
+
 ### Enfoque de medición
 
 - [ ] **Continuo:** la adopción se puede medir semana a semana
@@ -113,7 +129,8 @@ _Lo que no debe empeorar mientras mejora lo demás._
 - [ ] Requerimientos de producto y alcance definidos
 - [ ] Supuestos críticos identificados, con su forma de validarlos
 - [ ] Criterios de éxito con línea base, meta y evento de analítica
-- [ ] Contramétrica y enfoque de medición definidos
+- [ ] Contramétrica, regla para parar y enfoque de medición definidos
+- [ ] Escrito cuánto cuesta no hacer nada, o que no se sabe
 - [ ] Puntaje RICE calculado en la página raíz de la Especificación de Iniciativa
 - [ ] PM define el carril y la ruta, y aprueba el paso a D2
 

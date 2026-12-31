@@ -179,7 +179,7 @@ Las tres se pasan lo mismo de mano en mano: el plan, la decisión y la deriva.
 
 Un plan que cambió porque llegó evidencia nueva cambió bien. Ese es un cambio de rumbo, y trae su voto. La deriva también es información: te dice qué se movió sin que nadie lo decidiera, y nadie sale calificado por ella. Las dos regresan como evidencia al siguiente Mapeo de Oportunidades y el ciclo vuelve a empezar.
 
-El sistema se puede usar sin las otras dos. Para recordar basta una lista con fecha: qué se decidió, quién, en qué se apoyó y qué se descartó. Para comparar está la plantilla de [Cierre de ciclo](#/plantillas/cierre-de-ciclo).
+El sistema se puede usar sin las otras dos. Para recordar está la plantilla de [Bitácora del equipo](#/plantillas/bitacora-del-equipo), y para comparar, la de [Cierre de ciclo](#/plantillas/cierre-de-ciclo).
 
 ## La barra: plantillas, guías y especialidad
 

@@ -108,7 +108,11 @@ Lo que se movió del plan porque alguien lo decidió. Trae su voto: quién, en q
 
 ## Deriva
 
-Lo que se movió del plan sin que nadie lo decidiera. Se registra en el [Cierre de ciclo](#/plantillas/cierre-de-ciclo) para preguntar qué pasó. Nadie sale calificado por ella.
+Lo que se movió del plan sin que nadie lo decidiera. Se registra en el [Cierre de ciclo](#/plantillas/cierre-de-ciclo) para preguntar qué pasó. Nadie sale calificado por ella. Si no está escrito quién lo decidió, se pone "No consta" y se pregunta: puede ser un cambio de rumbo que nadie anotó.
+
+## Bitácora del equipo
+
+Donde queda qué se decidió, quién lo votó, en qué se apoyó y qué se descartó. La propone un agente y la corrige una persona. Tiene su [plantilla](#/plantillas/bitacora-del-equipo).
 
 ## Retirar
 

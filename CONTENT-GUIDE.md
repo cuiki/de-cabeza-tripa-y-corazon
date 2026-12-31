@@ -43,6 +43,8 @@ El nombre se escribe "Cabeza, Tripa y Corazón", completo y con esas mayúsculas
 | Muestra | Los trabajos que se auditan de lo que un agente hizo solo |
 | Cambio de rumbo | Lo que se movió del plan porque alguien lo decidió |
 | Deriva | Lo que se movió del plan sin que nadie lo decidiera |
+| No consta | No está escrito quién lo decidió. Se pregunta; no cuenta como deriva |
+| Bitácora del equipo | Donde queda qué se decidió, quién lo votó y qué se descartó |
 | Sigue, se ajusta o se retira | Los tres resultados del voto de cierre |
 
 ## Cómo suena
@@ -209,7 +211,8 @@ En los catálogos, la app lee unas palabras de las tablas. En inglés van así, 
 | La mesa: quién decide qué | The table: who decides what |
 | Voto, votar · con voto · visto bueno | A call, to make the call · needs a call · go-ahead, or sign-off if it's a document |
 | Solo · tuyo · muestra | Solo · yours · sample |
-| Cambio de rumbo · deriva | Change of course · drift |
+| Cambio de rumbo · deriva · "No consta" | Change of course · drift · "Not on record" |
+| Bitácora del equipo · renglón | Team log · line |
 | Sigue, se ajusta o se retira | Stays, gets adjusted or gets retired |
 | Descubrir, Diseñar, Desarrollar, Desplegar, Demostrar | Discover, Design, Develop, Deploy, Demonstrate |
 | La Bifurcación · Exploración · resultado · apuesta · umbral | The Fork · Discovery · outcome · bet · threshold |

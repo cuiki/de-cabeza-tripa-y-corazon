@@ -12,6 +12,7 @@ If you're at a point in the flow and you want to know what to grab:
 | --- | --- | --- |
 | Before you start | [The table](#/plantillas/la-mesa) | Saying who makes which call and what an agent can do solo |
 | All | [Initiative Spec](#/plantillas/initiative-spec) | Keeping everything about an initiative together, from start to finish |
+| All | [Team log](#/plantillas/bitacora-del-equipo) | Remembering what was decided, who made the call and what was ruled out |
 | D1 · Discover | [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) | Deciding which opportunities are worth going after this quarter |
 | D1 · Discover | [PRD](#/plantillas/prd) | Defining the problem, the evidence and the product requirements |
 | D1 to D3 | [Research Plan](#/plantillas/plan-de-investigacion) | Planning a study |
@@ -31,7 +32,7 @@ If you're at a point in the flow and you want to know what to grab:
 | D4 · Deploy | [Release Checklist](#/plantillas/release-checklist) | Launching with everything ready |
 | D5 · Demonstrate | [Impact Report](#/plantillas/impact-report) | Measuring what changed and deciding if it stays, gets adjusted or gets retired |
 | D5 · Demonstrate | [Post Mortem](#/plantillas/post-mortem), if it applies | Learning from an incident, or from an initiative that didn't work |
-| Every cooldown week | [Cycle Close](#/plantillas/cierre-de-ciclo) | Comparing what was planned with what happened |
+| When each cycle closes | [Cycle Close](#/plantillas/cierre-de-ciclo) | Comparing what was planned with what happened |
 | Any | [Probing Questions](#/plantillas/probing-questions) | Having questions at hand in a moderated session |
 | Any | [Interview Discussion Guide](#/plantillas/guia-de-discusion) | Running an interview |
 | Any | [Usability Test Script](#/plantillas/script-usabilidad) | Running a moderated usability test |
@@ -49,7 +50,7 @@ If you want to sharpen your craft, whatever the phase:
 | Research (a practice of the [Evidence Engine](#/evidencia), facilitated by Design) | [Research Plan](#/plantillas/plan-de-investigacion), [Research Brief](#/plantillas/research-brief), [Session Notes](#/plantillas/notas-de-sesion), [Debrief and quick synthesis](#/plantillas/debrief-sintesis), [Analysis Strategy](#/plantillas/estrategia-de-analisis), [Findings Report](#/plantillas/reporte-de-hallazgos), [Probing Questions](#/plantillas/probing-questions), [Discussion Guide](#/plantillas/guia-de-discusion), [Usability Script](#/plantillas/script-usabilidad), [Questions for researching a dashboard](#/plantillas/preguntas-dashboard) |
 | Growth and Data | [Impact Report](#/plantillas/impact-report). Still to be written: measurement plan and KPIs (D2 and D5) |
 | Customer Success | Still to be written: self-service materials for users (D4) |
-| The whole team ([Development Framework](#/desarrollo)) | [The table](#/plantillas/la-mesa), [Cycle Close](#/plantillas/cierre-de-ciclo), [Initiative Spec](#/plantillas/initiative-spec), [Release Checklist](#/plantillas/release-checklist), [Post Mortem](#/plantillas/post-mortem) |
+| The whole team ([Development Framework](#/desarrollo)) | [The table](#/plantillas/la-mesa), [Team log](#/plantillas/bitacora-del-equipo), [Cycle Close](#/plantillas/cierre-de-ciclo), [Initiative Spec](#/plantillas/initiative-spec), [Release Checklist](#/plantillas/release-checklist), [Post Mortem](#/plantillas/post-mortem) |
 
 ## How they work with everything else
 

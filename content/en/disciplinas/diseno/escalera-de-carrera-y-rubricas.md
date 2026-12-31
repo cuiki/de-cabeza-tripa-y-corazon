@@ -15,6 +15,19 @@ There are **four levels on the individual contributor (IC) track**. The leadersh
 | Senior PD | Influences without authority. Their decisions change the team's decisions. | On the whole product |
 | Lead PD | Defines the function's strategy. Builds muscle in others. | On the whole business |
 
+### What each level signs
+
+With AI, someone who's just starting can produce as many screens as a Senior. The level shows in the size of the decision each person can stand behind with their name:
+
+| Level | What they sign |
+| --- | --- |
+| PD I | One piece: how a screen or a flow gets solved, with rules that already exist. Someone at a higher level reviews it before it goes out |
+| PD II | A whole problem in their area: the Design Brief and the Design Spec for an initiative |
+| Senior PD | How to approach a problem that cuts across several areas, and the design rules everyone else follows |
+| Lead PD | Which problems are worth Design's time, and which aren't |
+
+An agent can prepare any of the four. The signature is still the person's. PM decides what gets built, as the [RACI](#/desarrollo/matriz-de-responsabilidades-raci-por-fase) says.
+
 ### Why 4 levels
 
 - With more, it looks like you move up faster, but titles get inflated and you argue endlessly over whether someone is "Lead PD or Staff." With 1 to 4 designers, that much detail costs more than it's worth.

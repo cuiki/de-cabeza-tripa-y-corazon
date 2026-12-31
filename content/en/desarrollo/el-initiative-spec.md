@@ -38,4 +38,4 @@ An agent can write the draft of any section, and several can be written at the s
 | D4: Deploy | EM + Customer Success + PD + Data and Analytics | D3 → D4 gate + D4 start |
 | D5: Demonstrate | Data and Analytics + PM | D4 → D5 gate · the closing call says if it stays, gets adjusted or gets retired |
 
-> **Light D2:** in low-uncertainty initiatives, D2 has no opening. You write the RFC and the Design Spec, and they get approved in the kick-off. Whatever takes the Direct route doesn't have an Initiative Spec, just its line in the log. See [The Fork](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
+> **Light D2:** in low-uncertainty initiatives, D2 has no opening. You write the RFC and the Design Spec, and they get approved in the kick-off. Whatever takes the Direct route doesn't have an Initiative Spec, just its line in the [team log](#/plantillas/bitacora-del-equipo). See [The Fork](#/desarrollo/la-bifurcacion-discovery-vs-delivery).

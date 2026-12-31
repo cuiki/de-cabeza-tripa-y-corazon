@@ -17,7 +17,7 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 
 > **Regla:** una sub-página que no aplica se marca "No aplica" y se dice por qué. Si solo se deja vacía o no aparece, se confunde con un olvido.
 
-> **Lo que va por la ruta Directo no lleva Especificación de Iniciativa.** Le basta una línea en la bitácora del equipo. Las rutas están en [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
+> **Lo que va por la ruta Directo no lleva Especificación de Iniciativa.** Le basta una línea en la [bitácora del equipo](#/plantillas/bitacora-del-equipo). Las rutas están en [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
 
 <!-- plantilla -->
 
@@ -31,6 +31,7 @@ Esta plantilla trae la página raíz y los registros que no tienen documento pro
 
 | Campo | Valor |
 | --- | --- |
+| Tipo de iniciativa | [[Producto / Infraestructura / Deuda y mantenimiento / Apoyo a otras áreas](#/desarrollo/iniciativas)] |
 | Responsable de producto (PM) | [Nombre] |
 | Responsable técnico (EM) | [Nombre] |
 | Responsable de diseño (PD) | [Nombre] |
@@ -65,7 +66,7 @@ _Las escalas de cada variable están en el [Árbol de Oportunidades](#/plantilla
 
 _Registro cronológico, lo más reciente arriba. Aquí van las decisiones, los cambios de alcance aprobados y los hechos que después expliquen un resultado._
 
-- **[AAAA-MM-DD] · [Qué se decidió].** Se apoya en: [evidencia y qué tan firme es]. Compromete a: [qué se hace, qué se deja de hacer, cómo se regresa]. Afecta a: [quién lo va a notar y quién habló con ellos]. **Votó:** [Nombre]. Preparó: [persona o agente].
+- **[AAAA-MM-DD] · [Qué se decidió].** Se apoya en: [evidencia y qué tan firme es]. Se descartó: [qué, y por qué]. Compromete a: [qué se hace, qué se deja de hacer, cómo se regresa]. Afecta a: [quién lo va a notar y quién habló con ellos]. **Votó:** [Nombre]. Preparó: [persona o agente].
 - **[AAAA-MM-DD] · [Qué pasó].** [Un hecho que sirva para entender un resultado después.]
 
 ### Estado actual y próximos pasos
@@ -82,6 +83,9 @@ _Lo que necesita saber alguien que no estuvo en ninguna junta._
 - **Puede hacer solo:** [tareas, con la regla contra la que se revisan]
 - **Lleva voto:** [qué, y de quién]
 - **Ya se descartó:** [qué, y por qué]
+- **Si dos fuentes no coinciden, manda:** [cuál, con enlace]
+- **Se queda fuera a propósito:** [qué podría creer que falta, y por qué no va]
+- **No se sabe:** [qué, y quién lo tiene]
 - **Deja registro en:** [dónde anota qué hizo, qué decidió sin preguntar y qué dejó fuera]
 
 ## D1 · Descubrir

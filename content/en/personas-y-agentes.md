@@ -65,7 +65,7 @@ Each team defines how many is "few people" in [The table](#/plantillas/la-mesa),
 
 | # | Rule | Why | How to check it |
 | --- | --- | --- | --- |
-| 1 | Every call belongs to a person with a name | Someone answers for what happens next | The log says who decided and when |
+| 1 | Every call belongs to a person with a name | Someone answers for what happens next | The [log](#/plantillas/bitacora-del-equipo) says who decided and when |
 | 2 | Each topic is one person's call | With two people in charge, the topic goes in circles, and with agents it goes in circles faster | When two agents disagree, both know whose call it is. If the clash is about scope, it goes to Product |
 | 3 | A call says what it's based on, what it commits you to and who it affects | With an empty line, you're deciding blind | All three lines are written |
 | 4 | An agent goes solo only if it can be undone, a mistake affects few people and there's a written rule | If it fails, the damage is small and you can see it | The three answers are written down before starting |
@@ -123,7 +123,15 @@ An agent wasn't in yesterday's meeting. Before you give it work, make sure it ca
 3. **Where its limit is.** What it does solo, what needs a call and whose.
 4. **Where it leaves a record.** What it did, what it decided without asking and what it left out.
 
-The first two are in the [Initiative Spec](#/desarrollo/el-initiative-spec) and the other two in [The table](#/plantillas/la-mesa). If several people or several agents work on the same thing, have just one of them write the shared records, and let the others suggest changes. That way they don't step on each other.
+Three pieces of data keep it from being wrong with confidence:
+
+- **Which source wins** if two of them say different things.
+- **What's left out on purpose,** so it doesn't fill it in on its own.
+- **What isn't known, and who has it.** If you don't say so, it makes something up.
+
+Give it only what that task needs. With the whole history in front of it, it misses what matters. And call each thing by a single name in every document: if you sometimes say "fee" and sometimes "monthly payment," it'll think there are two.
+
+The first two are in the [Initiative Spec](#/desarrollo/el-initiative-spec) and the other two in [The table](#/plantillas/la-mesa). If several people or several agents work on the same thing, have just one of them write the shared records, and let the others suggest changes. That way they don't step on each other. If the place warns you when two people change the same thing, one agent per person can write. For what gets decided, there's the [Team log](#/plantillas/bitacora-del-equipo).
 
 [Fiel](https://github.com/cuiki/fiel) helps get all of that into every conversation and every tool. How they work side by side is in the [Overview](#/sistema).
 

@@ -36,6 +36,12 @@ def _(g):                                                        # nueve trabajo
         if i != 4: g.hoja(60, 70, "azul-c" if i in (2, 6) else "papel", 2, 12, 1, x, y)
     for x, y in ((250, 34), (86, 208)): g.pon(x, y, "palomita", .5)
     g.pon(163, 158, "lupa", 1.62, 0, "papel"); g.pon(143, 139, "tache", .62)
+@portada("explicar-una-decision")
+def _(g):                                                        # una hoja sobre la mesa, con sus opciones, y lo que contesta quien la firma
+    g.tabla(34, 214, 252, 26, "ambar"); g.linea("M62 240V268M258 240V268", punta="round")
+    g.hoja(116, 142, "papel", 0, 18, 1, 112, 140)
+    for y, c in ((112, "azul"), (146, "ambar"), (180, "rosa")): g.pieza(caja(68, y - 11, 22, 22, 4), c, luz=0, sombra=0, g=g.g * .8); g.linea(f"M102 {y}H150", g.g * .9, punta="round")
+    g.pon(79, 146, "palomita", .34); g.burbuja(104, 76, "ambar-c", -1, 18, 232, 92); g.letrota("?", 46, 232, 109, COLOR["rosa"][0])
 @portada("ost-paso-a-paso")
 def _(g):
     g.linea("M160 60V108M64 116V100Q64 92 72 92H248Q256 92 256 100V116M64 150V196M34 200V184Q34 176 42 176H86Q94 176 94 184V200M160 150V200M256 150V176M226 200V184Q226 176 234 176H278Q286 176 286 184V200"); g.tabla(104, 24, 112, 46, "rosa", 9)

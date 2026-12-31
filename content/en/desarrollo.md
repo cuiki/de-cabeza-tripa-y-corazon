@@ -47,10 +47,11 @@ The PM approves any change to this process.
 | Template | When you use it | What's in it |
 | --- | --- | --- |
 | [The table](#/plantillas/la-mesa) | Before you start | Who's on the team, who makes the call on each topic and what an agent can do solo |
+| [Team log](#/plantillas/bitacora-del-equipo) | All cycle long | What was decided, who made the call, what it was based on and what was ruled out |
 | [Opportunity Solution Tree](#/plantillas/opportunity-solution-tree) | D1 · Discover | The tree's 4 levels, how to build it step by step, the RICE score and an example |
 | [Release Checklist](#/plantillas/release-checklist) | D4 · Deploy | Launch and risk dimensions, sections by area, approval chain and calendar |
 | [Impact Report](#/plantillas/impact-report) | D5 · Demonstrate | Structure, quality standard, how to share it and an example. It closes the loop back to Opportunity Mapping |
-| [Cycle Close](#/plantillas/cierre-de-ciclo) | Every cooldown week | What was planned next to what happened, the calls, the audits and what gets retired |
+| [Cycle Close](#/plantillas/cierre-de-ciclo) | When each cycle closes | What was planned next to what happened, the calls, the audits and what gets retired |
 
 The rest are in [Resources](#/recursos).
 

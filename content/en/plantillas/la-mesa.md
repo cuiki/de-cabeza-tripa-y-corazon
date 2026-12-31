@@ -41,7 +41,7 @@ Why it works this way is in [People and agents](#/personas-y-agentes).
 
 - **Last reviewed:** [YYYY-MM-DD]
 - **Outcome for the quarter:** [from baseline to goal, with a date]
-- **Where decisions are kept:** [link to the log or to the Initiative Specs]
+- **Where decisions are kept:** [link to the [Team log](#/plantillas/bitacora-del-equipo) and to the Initiative Specs]
 
 ### Who's at the table
 
@@ -63,7 +63,9 @@ Why it works this way is in [People and agents](#/personas-y-agentes).
 
 **If two topics clash:** [Name] decides.
 
-**If the person with the call isn't around:** [who covers for them, or "we wait"].
+**If the person with the call isn't around:** [Name of who covers each topic, who makes the call under their own name. If nobody is listed, you wait].
+
+**Changes to this sheet are decided by:** [Name].
 
 ### What an agent can do solo
 
@@ -98,7 +100,7 @@ _It can be undone today, a mistake affects few people and there's a written rule
 - **What each agent did:** [where]
 - **The calls, with their three lines:** [where]
 - **The audits:** [where]
-- **Who writes the shared records:** [a single person or agent]
+- **Who writes the shared records:** [a single person or agent. If the place warns you when two change the same thing, one agent per person]
 
 ### Rules we've already learned
 

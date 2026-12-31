@@ -22,7 +22,7 @@ Son siete cosas. La última columna sirve para revisar si les falta alguna.
 
 Hay dos atajos, y ya son parte del sistema. Un ajuste chico va por la [ruta Directo](#/desarrollo/la-bifurcacion-discovery-vs-delivery:directo) y le basta una línea en la bitácora. Una [urgencia](#/desarrollo/protocolo-de-urgencias) se resuelve primero y se documenta después.
 
-Para la bitácora sirve una lista con fecha, donde el equipo ya guarda sus cosas: qué se decidió, quién, en qué se apoyó y qué se descartó. Un agente la puede ir llenando y tú la corriges.
+Para la bitácora hay una [plantilla](#/plantillas/bitacora-del-equipo): qué se decidió, quién, en qué se apoyó y qué se descartó. Un agente la puede ir llenando y tú la corriges.
 
 ## Qué ajusta cada equipo
 
@@ -73,7 +73,7 @@ Esto no te da el voto ni resuelve que alguien frene un proyecto por otros intere
 
 ### Llévaselo a tu líder
 
-Para que lo use todo el equipo hace falta alguien que pueda decidirlo. Copia este mensaje, llénalo con tu caso y mándaselo:
+Para que lo use todo el equipo hace falta alguien que pueda decidirlo. Cómo se prepara esa plática está en la [guía para explicar una decisión](#/guias/explicar-una-decision). Copia este mensaje, llénalo con tu caso y mándaselo:
 
 <!-- mensaje -->
 

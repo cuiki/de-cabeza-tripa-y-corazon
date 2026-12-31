@@ -108,7 +108,11 @@ What moved from the plan because someone decided it. It comes with its call: who
 
 ## Drift
 
-What moved from the plan without anyone deciding it. You record it in the [Cycle Close](#/plantillas/cierre-de-ciclo) so you can ask what happened. Nobody gets graded on it.
+What moved from the plan without anyone deciding it. You record it in the [Cycle Close](#/plantillas/cierre-de-ciclo) so you can ask what happened. Nobody gets graded on it. If it isn't written down who decided it, you put "Not on record" and ask: it could be a change of course that nobody wrote down.
+
+## Team log
+
+Where you keep what was decided, who made the call, what it was based on and what was ruled out. An agent suggests it and a person corrects it. It has its own [template](#/plantillas/bitacora-del-equipo).
 
 ## Retire
 

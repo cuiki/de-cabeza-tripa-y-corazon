@@ -66,11 +66,17 @@ El candidato presenta 1 a 2 proyectos en profundidad. Las preguntas van a:
 
 ![](assets/portadas/etapa-reto.svg)
 
-*Etapa 3, opcional · 90 min, asíncrono o en vivo, con líder de diseño*
+*Etapa 3, opcional · 60 a 90 min, en vivo, con líder de diseño*
 
 **Objetivo:** ver al candidato pensar en tiempo real con un problema parecido al que va a enfrentar en el equipo.
 
-**Formato:** un problema acotado relacionado con gestión de mercados o un dominio análogo (que no sea el producto del equipo, para no terminar pidiendo una solución gratis). El candidato presenta su proceso, su razonamiento y un esbozo de solución. Se evalúa el cómo: qué preguntas hizo, qué asunciones declaró, cómo manejó la ambigüedad. Puede usar IA. Si la usa, se le pide que enseñe qué descartó de lo que le propuso y por qué.
+**Formato:** un problema acotado relacionado con gestión de mercados o un dominio análogo (que no sea el producto del equipo, para no terminar pidiendo una solución gratis). Se resuelve ahí mismo, sin tarea para su casa: una entrega bien hecha ya no dice quién la pensó. El candidato explica su proceso, su razonamiento y un esbozo de solución. Se evalúa el cómo: qué preguntas hizo, qué asunciones declaró, cómo manejó la ambigüedad. Puede usar IA. Si la usa, se le pide que enseñe qué descartó de lo que le propuso y por qué.
+
+**Preguntas tipo:**
+
+- *¿Qué parte del problema dejaste fuera, y por qué?*
+- *¿Qué tendrías que averiguar antes de construir esto?*
+- *¿Qué te haría cambiar de solución?*
 
 ### Valores y colaboración
 

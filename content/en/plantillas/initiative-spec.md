@@ -17,7 +17,7 @@ This template has the root page and the records that don't have a document of th
 
 > **Rule:** a subpage that doesn't apply gets marked "Not applicable," and you say why. If you just leave it blank or it isn't there, it looks like someone forgot.
 
-> **Whatever takes the Direct route doesn't have an Initiative Spec.** One line in the team's log is enough. The routes are in [The Fork](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
+> **Whatever takes the Direct route doesn't have an Initiative Spec.** One line in the [team log](#/plantillas/bitacora-del-equipo) is enough. The routes are in [The Fork](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
 
 <!-- plantilla -->
 
@@ -31,6 +31,7 @@ This template has the root page and the records that don't have a document of th
 
 | Field | Value |
 | --- | --- |
+| Type of initiative | [[Product / Infrastructure / Debt and maintenance / Support for other areas](#/desarrollo/iniciativas)] |
 | Product owner (PM) | [Name] |
 | Technical owner (EM) | [Name] |
 | Design owner (PD) | [Name] |
@@ -65,7 +66,7 @@ _The scale for each variable is in the [Opportunity Solution Tree](#/plantillas/
 
 _A chronological record, most recent on top. This is where you put decisions, approved scope changes and facts that will help explain a result later._
 
-- **[YYYY-MM-DD] · [What was decided].** Based on: [evidence, and how solid it is]. Commits us to: [what gets done, what stops getting done, how to go back]. Affects: [who's going to notice, and who talked with them]. **Made the call:** [Name]. Prepared by: [person or agent].
+- **[YYYY-MM-DD] · [What was decided].** Based on: [evidence, and how solid it is]. Ruled out: [what, and why]. Commits us to: [what gets done, what stops getting done, how to go back]. Affects: [who's going to notice, and who talked with them]. **Made the call:** [Name]. Prepared by: [person or agent].
 - **[YYYY-MM-DD] · [What happened].** [A fact that will help make sense of a result later.]
 
 ### Current status and next steps
@@ -82,6 +83,9 @@ _What someone who wasn't in any meeting needs to know._
 - **It can do solo:** [tasks, with the rule they're checked against]
 - **Needs a call:** [what, and whose]
 - **Already ruled out:** [what, and why]
+- **If two sources disagree, this one wins:** [which one, with a link]
+- **Left out on purpose:** [what it might think is missing, and why it isn't there]
+- **Not known:** [what, and who has it]
 - **It leaves a record in:** [where it writes down what it did, what it decided without asking and what it left out]
 
 ## D1 · Discover

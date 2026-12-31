@@ -25,7 +25,7 @@ Being able to build something in an afternoon tells you nothing about the proble
 We already know what's correct and, if it goes wrong, it's undone the same day and hardly anyone is hurt by it.
 
 - **What gets in:** errors against a clear rule, copy, adjustments that respect the design system, small debt.
-- **What it asks for:** one line in the log with what changed, which rule it was checked against and how to go back.
+- **What it asks for:** one line in the [team log](#/plantillas/bitacora-del-equipo) with what changed, which rule it was checked against and how to go back.
 - **Who does it:** whoever sees it first, or an agent solo.
 
 It doesn't need an Initiative Spec or a kick-off, and it doesn't wait for a call of its own either. It belongs to the initiative under way or, if it fixes something that's already in use, to the one for [Debt and maintenance](#/desarrollo/iniciativas:debt-and-maintenance). Afterwards, [you audit a sample](#/guias/auditar-a-un-agente).

@@ -7,6 +7,7 @@ Una guía explica paso a paso cómo llevar una sesión, una revisión o un cálc
 | Guía | Fase | Disciplina | Para qué |
 | --- | --- | --- | --- |
 | [Cómo auditar el trabajo de un agente](#/guias/auditar-a-un-agente) | Transversal | Todo el equipo | Escoger una muestra y revisarla a fondo, con cinco preguntas |
+| [Cómo explicarle una decisión a quien la firma](#/guias/explicar-una-decision) | Transversal | Todo el equipo | Preparar una decisión para alguien que no estuvo en el trabajo |
 | [Construir el árbol paso a paso](#/guias/ost-paso-a-paso) | D1 | Producto | Llevar la sesión donde se arma el Árbol de Oportunidades |
 | [Priorizar con RICE](#/guias/rice) | D1 | Producto | Decidir qué va primero cuando varias iniciativas compiten por el mismo carril |
 | [Cómo llevar una revisión de diseño](#/guias/design-review) | D3 y D4 | Diseño | Revisar el diseño construido en dos puntos de control, a tiempo para corregir |

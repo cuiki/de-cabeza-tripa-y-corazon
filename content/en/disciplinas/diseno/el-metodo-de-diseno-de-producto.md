@@ -25,6 +25,16 @@ In D2 there are three Rs, each on their own part. PD is the only author of the B
 - **D3→D4:** Double design review. Between one and the other, an agent compares every change against the written rules. PD looks after what those rules can't see.
 - **D4→D5:** it's "Done" when the data confirms the JTBD. PD declares it when the evidence validates the hypothesis. Handing over the design doesn't count yet.
 
+### Before you ask AI for options
+
+With ten well-made screens in front of you, it's easy to keep the one you like best and find the reason afterwards. That's why, before asking for the first one, PD writes three conditions:
+
+1. **What the person has to get done, and in what moment.** _Example: the collector records a payment standing up, with one hand and a weak signal._
+2. **Which rule doesn't get broken.** A business, design system or accessibility rule. _Example: the late fee shows before charging._
+3. **What rules it out from the start.** _Example: if the amount has to be typed twice, it's out._
+
+They're kept with the exploration, with their date, and every option gets checked against all three. If none of them meets the conditions, change what you asked for. If you're drawn to one that doesn't, check whether the condition was wrong: fix it in writing, say why and look at all the options again with it.
+
 ## The central artifact: the Design Brief and the Design Spec
 
 Almost everything PD documents goes inside the [Initiative Spec](#/desarrollo/el-initiative-spec). There are three groups: what's in the Initiative Spec, the Evidence Engine's research documents and Design's internal tools.

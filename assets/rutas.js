@@ -98,6 +98,7 @@ window.RUTAS = {
   "plantillas/release-checklist": ["plantillas/lista-de-lanzamiento", "templates/release-checklist"],
   "plantillas/impact-report": ["plantillas/reporte-de-impacto", "templates/impact-report"],
   "plantillas/post-mortem": ["plantillas/post-mortem", "templates/post-mortem"],
+  "plantillas/bitacora-del-equipo": ["plantillas/bitacora-del-equipo", "templates/team-log"],
   "plantillas/cierre-de-ciclo": ["plantillas/cierre-de-ciclo", "templates/cycle-close"],
   "plantillas/probing-questions": ["plantillas/preguntas-para-profundizar", "templates/probing-questions"],
   "plantillas/guia-de-discusion": ["plantillas/guia-de-discusion", "templates/interview-discussion-guide"],
@@ -106,6 +107,7 @@ window.RUTAS = {
 
   "guias": ["guias", "guides"],
   "guias/auditar-a-un-agente": ["guias/auditar-a-un-agente", "guides/audit-an-agent"],
+  "guias/explicar-una-decision": ["guias/explicar-una-decision", "guides/explain-a-decision"],
   "guias/design-review": ["guias/revision-de-diseno", "guides/design-review"],
   "guias/design-debt-review": ["guias/revision-de-deuda-de-diseno", "guides/design-debt-review"],
   "guias/design-critique": ["guias/critica-de-diseno", "guides/design-critique"],

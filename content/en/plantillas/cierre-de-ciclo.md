@@ -1,6 +1,6 @@
 # Cycle Close
 
-*A template for the whole team · you fill it in every cooldown week*
+*A template for the whole team · you fill it in every time a cycle ends*
 
 It puts what you said you were going to do next to what happened. What someone decided to move is a **change of course**. What moved without anyone deciding it is **drift**. Both help you decide better in the next cycle, and nobody gets graded on them. A plan that changed because new evidence came in changed well.
 
@@ -9,6 +9,7 @@ It puts what you said you were going to do next to what happened. What someone d
 | Who prepares it | An agent can fill in "What was planned and what happened," "Calls" and "Agents" with what's in the records |
 | Who closes it | PM, with the team, in the [Results Retrospective](#/desarrollo/la-cadencia-sprint-cooldown) |
 | How long it takes | 45 minutes, with the draft already read |
+| If you don't have a cooldown week | You fill it in all the same when your cycle ends, however long it is: a Sprint, six weeks or a month |
 | What it feeds | The next Sprint, and [Opportunity Mapping](#/plantillas/opportunity-solution-tree) if a quarter is starting |
 
 > **Rule:** the "What was planned" column gets copied from what was written when the cycle opened. If it wasn't written down, you put "It wasn't written down." Rebuilding it from memory defeats the purpose.
@@ -25,9 +26,9 @@ It puts what you said you were going to do next to what happened. What someone d
 
 | Initiative | What was planned | What happened | What moved | Who decided it | Why |
 | --- | --- | --- | --- | --- | --- |
-| [Name] | [Expected phase or result] | [Actual phase or result] | [Nothing / The date / The scope / The expected result / It didn't get done / No data] | [Name, with a link to the call / Nobody] | [One line] |
+| [Name] | [Expected phase or result] | [Actual phase or result] | [Nothing / The date / The scope / The expected result / It didn't get done / No data] | [Name, with a link to the call / Nobody / Not on record] | [One line] |
 
-_With a name, it's a change of course. With "Nobody," it's drift._
+_With a name, it's a change of course. With "Nobody," it's drift. "Not on record" means it isn't written down: ask before you close._
 
 **What got in without being in the plan:** [each thing, with who decided it or "Nobody." If nothing got in, "Nothing"]
 
@@ -36,6 +37,14 @@ _With a name, it's a change of course. With "Nobody," it's drift._
 - **Changes of course:** [what, and where the evidence is]
 - **Drift:** [what, and which topic on The table it belongs to]
 - **What we'd do differently when planning:** [one thing]
+
+### What we didn't know and now do
+
+_For what isn't in use yet. It shows how a discovery is moving, even with nothing launched._
+
+| What we didn't know when we opened | What we found out | What changes with that |
+| --- | --- | --- |
+| [Question] | [Answer and how solid it is, or "Not yet"] | [Decision, bet or plan] |
 
 ### Calls
 

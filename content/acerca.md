@@ -60,7 +60,7 @@ También suma lo que faltaba. Todo esto se escribió para personas, y hoy mucho 
 | [Teresa Torres](https://www.linkedin.com/in/teresatorres/) | El [Árbol de Oportunidades](#/plantillas/opportunity-solution-tree) y la exploración continua |
 | [37signals](https://37signals.com/06) | Shape Up, una de las referencias del [Marco de Desarrollo](#/desarrollo) |
 | [Dr. Nick Fine](https://www.linkedin.com/in/drnickfine/) | El diseño como práctica científica, base de todo el [sistema](#/sistema) |
-| [Adrián Solca](https://www.linkedin.com/in/adriansolca/) | El vocabulario de investigación del [Motor de Evidencia](#/evidencia), el paso de datos a hallazgos y aprendizajes, y las etiquetas que dicen [qué tan firme es un dato](#/evidencia/analisis) |
+| [Adrián Solca](https://www.linkedin.com/in/adriansolca/) | El vocabulario de investigación del [Motor de Evidencia](#/evidencia), el paso de datos a hallazgos y aprendizajes, y las etiquetas que dicen [qué tan firme es un dato](#/evidencia/analisis). De sus artículos y su curso, tres ideas: empezar por lo que le importa a [quien toma la decisión](#/guias/explicar-una-decision), escribir las condiciones [antes de pedirle opciones a la IA](#/disciplinas/diseno/el-metodo-de-diseno-de-producto) y ver [el nivel de cada quien](#/disciplinas/diseno/escalera-de-carrera-y-rubricas) en el tamaño de lo que decide |
 | [Cristian Morales Achiardi](https://www.linkedin.com/in/cristian-morales-achiardi/) | La base del [sistema de diseño](#/sistema-de-diseno): las decisiones escritas como reglas que un agente puede leer |
 | [Fernando Trasviña](https://www.linkedin.com/in/azendal/) | X-Workflow, el método del [manual de Ingeniería](#/disciplinas/ingenieria), que nació en Freshout |
 

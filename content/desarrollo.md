@@ -47,10 +47,11 @@ Los cambios a este proceso los aprueba el PM.
 | Plantilla | Cuándo se usa | Qué trae |
 | --- | --- | --- |
 | [La mesa](#/plantillas/la-mesa) | Antes de empezar | Quién está, quién vota cada tema y qué puede hacer un agente solo |
+| [Bitácora del equipo](#/plantillas/bitacora-del-equipo) | Todo el ciclo | Qué se decidió, quién lo votó, en qué se apoyó y qué se descartó |
 | [Árbol de Oportunidades](#/plantillas/opportunity-solution-tree) | D1 · Descubrir | Los 4 niveles del árbol, cómo se construye paso a paso, el puntaje RICE y un ejemplo |
 | [Lista de Lanzamiento](#/plantillas/release-checklist) | D4 · Desplegar | Dimensiones de lanzamiento y de riesgo, secciones por área, cadena de aprobación y calendario |
 | [Reporte de Impacto](#/plantillas/impact-report) | D5 · Demostrar | Estructura, estándar de calidad, cómo se comparte y un ejemplo. Cierra el ciclo hacia el Mapeo de Oportunidades |
-| [Cierre de ciclo](#/plantillas/cierre-de-ciclo) | Cada semana de cierre | Lo planeado junto a lo que pasó, los votos, las auditorías y qué se retira |
+| [Cierre de ciclo](#/plantillas/cierre-de-ciclo) | Al cerrar cada ciclo | Lo planeado junto a lo que pasó, los votos, las auditorías y qué se retira |
 
 Las demás están en [Recursos](#/recursos).
 

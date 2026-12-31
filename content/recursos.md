@@ -12,13 +12,13 @@ En una taquería, lo que acompaña está en la barra: las salsas, las cebollitas
 
 ![](assets/portadas/recurso-plantillas.svg)
 
-El molde que se llena. Son 26: cada una se copia con un botón y se pega en la herramienta que ya usas. [Ver las plantillas](#/plantillas)
+El molde que se llena. Son 27: cada una se copia con un botón y se pega en la herramienta que ya usas. [Ver las plantillas](#/plantillas)
 
 ### Guías de proceso
 
 ![](assets/portadas/recurso-guias.svg)
 
-La receta, paso a paso: cómo llevar una sesión, una revisión o un cálculo. Son 12. [Ver las guías](#/guias)
+La receta, paso a paso: cómo llevar una sesión, una revisión o un cálculo. Son 13. [Ver las guías](#/guias)
 
 ### Especialidad
 
@@ -41,6 +41,7 @@ Todo lo anterior empacado en cuatro skills, para que un agente trabaje con tus m
 | Vas a trabajar con agentes por primera vez | [La mesa](#/plantillas/la-mesa) | La skill [mesa](#/agentes) |
 | Alguien pidió algo y no sabes si vale la pena | [PRD](#/plantillas/prd) | [Priorizar con RICE](#/guias/rice) |
 | Hay muchas ideas y ninguna va primero | [Árbol de Oportunidades](#/plantillas/opportunity-solution-tree) | [Construir el árbol paso a paso](#/guias/ost-paso-a-paso) |
+| Necesitas el sí de alguien que no estuvo en el trabajo | [Cómo explicarle una decisión a quien la firma](#/guias/explicar-una-decision) | [PRD](#/plantillas/prd) |
 | Vas a platicar con usuarios | [Plan de Investigación](#/plantillas/plan-de-investigacion) | [Matriz para elegir método](#/guias/matriz-metodo) |
 | Ya tienes entrevistas y no sabes qué dicen | [Estrategia de Análisis](#/plantillas/estrategia-de-analisis) | [Técnicas de análisis](#/craft/tecnicas-analisis) |
 | Vas a lanzar | [Lista de Lanzamiento](#/plantillas/release-checklist) | [Cadena de aprobación del lanzamiento](#/guias/cadena-release) |

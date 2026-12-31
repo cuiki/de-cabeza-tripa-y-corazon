@@ -25,7 +25,7 @@ Que algo se pueda construir en una tarde no te dice nada del problema. Si sabes 
 Ya sabemos qué es correcto y, si sale mal, se regresa el mismo día sin que casi nadie lo resienta.
 
 - **Qué entra:** errores contra una regla clara, textos, ajustes que respetan el sistema de diseño, deuda chica.
-- **Qué pide:** una línea en la bitácora con qué cambió, contra qué regla se revisó y cómo se regresa.
+- **Qué pide:** una línea en la [bitácora del equipo](#/plantillas/bitacora-del-equipo) con qué cambió, contra qué regla se revisó y cómo se regresa.
 - **Quién lo hace:** quien lo vea primero, o un agente solo.
 
 No lleva Especificación de Iniciativa ni arranque, y tampoco espera un voto aparte. Pertenece a la iniciativa que esté en curso o, si arregla algo que ya está en uso, a la de [Deuda y mantenimiento](#/desarrollo/iniciativas:deuda-y-mantenimiento). Después se [audita una muestra](#/guias/auditar-a-un-agente).

@@ -8,7 +8,7 @@ It's the list of what has to be done before something is released to production.
 
 An agent can run the checks, gather the evidence and get the drafts of the guides ready. The confirmations come from a person.
 
-**Whatever takes the [Direct](#/desarrollo/la-bifurcacion-discovery-vs-delivery) route doesn't use this checklist.** Its line in the log and its audit sample are enough.
+**Whatever takes the [Direct](#/desarrollo/la-bifurcacion-discovery-vs-delivery) route doesn't use this checklist.** Its line in the [team log](#/plantillas/bitacora-del-equipo) and its audit sample are enough.
 
 ## How a release gets classified
 

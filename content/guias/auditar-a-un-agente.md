@@ -68,5 +68,5 @@ En el [Cierre de ciclo](#/plantillas/cierre-de-ciclo) se cuentan y se decide qu�
 
 - **Leer por encima y firmar.** Tres conclusiones hasta el fondo dicen más que veinte páginas hojeadas.
 - **Auditar solo lo que salió mal.** Así nunca sabes cuánto sale bien, y no puedes soltar nada.
-- **Corregir a mano y callarte.** El agente no se entera y lo vuelve a hacer. Escribe la regla.
+- **Corregir a mano y callarte.** El agente no se entera y lo vuelve a hacer. Anota la corrección en la [bitácora del equipo](#/plantillas/bitacora-del-equipo) y, si se repite, escribe la regla.
 - **Usar la auditoría para calificar a la persona.** Se revisa el trabajo y las reglas. El desempeño de alguien se platica en su 1:1.

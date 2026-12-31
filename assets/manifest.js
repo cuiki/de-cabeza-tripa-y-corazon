@@ -177,6 +177,7 @@ window.WIKI = {
         { id: "plantillas/release-checklist", estado: "validar",        title: "Lista de Lanzamiento",                    section: "plantillas" },
         { id: "plantillas/impact-report", estado: "validar",            title: "Reporte de Impacto",                        section: "plantillas" },
         { id: "plantillas/post-mortem", estado: null,              title: "Post Mortem",                        section: "plantillas" },
+        { id: "plantillas/bitacora-del-equipo", estado: "nuevo", title: "Bitácora del equipo",            section: "plantillas" },
         { id: "plantillas/cierre-de-ciclo", estado: "nuevo", title: "Cierre de ciclo",                    section: "plantillas" },
         { id: "plantillas/probing-questions",        title: "Preguntas para Profundizar",                    section: "plantillas" },
         { id: "plantillas/guia-de-discusion",        title: "Guía de Discusión para Entrevista",    section: "plantillas" },
@@ -193,6 +194,7 @@ window.WIKI = {
       hijos: "probado",
       children: [
         { id: "guias/auditar-a-un-agente", estado: "nuevo", title: "Cómo auditar el trabajo de un agente", section: "plantillas" },
+        { id: "guias/explicar-una-decision", estado: "nuevo", title: "Cómo explicarle una decisión a quien la firma", section: "plantillas" },
         { id: "guias/design-review", estado: "validar",        title: "Cómo llevar una revisión de diseño",          section: "plantillas" },
         { id: "guias/design-debt-review", estado: "validar",   title: "Cómo llevar una Revisión de Deuda de Diseño",     section: "plantillas" },
         { id: "guias/design-critique",      title: "Cómo llevar una crítica de diseño informal", section: "plantillas" },

@@ -22,7 +22,7 @@ There are seven things. The last column helps you check if you're missing one.
 
 There are two shortcuts, and they're already part of the system. A small adjustment takes the [Direct route](#/desarrollo/la-bifurcacion-discovery-vs-delivery:direct), and one line in the log is enough. An [emergency](#/desarrollo/protocolo-de-urgencias) gets solved first and documented later.
 
-For the log, a dated list works, wherever your team already keeps its things: what was decided, by whom, what it was based on and what was ruled out. An agent can fill it in as you go, and you correct it.
+For the log there's a [template](#/plantillas/bitacora-del-equipo): what was decided, by whom, what it was based on and what was ruled out. An agent can fill it in as you go, and you correct it.
 
 ## What each team adjusts
 
@@ -73,7 +73,7 @@ This doesn't give you the call, and it doesn't solve someone holding a project b
 
 ### Take it to your lead
 
-For the whole team to use it, you need someone who can decide that. Copy this message, fill it in with your case and send it:
+For the whole team to use it, you need someone who can decide that. How to prepare that conversation is in the [guide to explaining a decision](#/guias/explicar-una-decision). Copy this message, fill it in with your case and send it:
 
 <!-- mensaje -->
 

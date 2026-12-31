@@ -12,6 +12,7 @@ Si estás en un momento del flujo y quieres saber qué tomar:
 | --- | --- | --- |
 | Antes de empezar | [La mesa](#/plantillas/la-mesa) | Decir quién vota qué y qué puede hacer un agente solo |
 | Todas | [Especificación de Iniciativa](#/plantillas/initiative-spec) | Reúne todo lo de una iniciativa, de principio a fin |
+| Todas | [Bitácora del equipo](#/plantillas/bitacora-del-equipo) | Recordar qué se decidió, quién lo votó y qué se descartó |
 | D1 · Descubrir | [Árbol de Oportunidades](#/plantillas/opportunity-solution-tree) | Decidir qué oportunidades vale la pena perseguir en el trimestre |
 | D1 · Descubrir | [PRD](#/plantillas/prd) | Definir el problema, la evidencia y los requerimientos de producto |
 | D1 a D3 | [Plan de Investigación](#/plantillas/plan-de-investigacion) | Planear un estudio |
@@ -31,7 +32,7 @@ Si estás en un momento del flujo y quieres saber qué tomar:
 | D4 · Desplegar | [Lista de Lanzamiento](#/plantillas/release-checklist) | Lanzar con todo listo |
 | D5 · Demostrar | [Reporte de Impacto](#/plantillas/impact-report) | Medir qué cambió y decidir si sigue, se ajusta o se retira |
 | D5 · Demostrar | [Post Mortem](#/plantillas/post-mortem), si aplica | Aprender de un incidente o de una iniciativa que no funcionó |
-| Cada semana de cierre | [Cierre de ciclo](#/plantillas/cierre-de-ciclo) | Comparar lo planeado con lo que pasó |
+| Al cerrar cada ciclo | [Cierre de ciclo](#/plantillas/cierre-de-ciclo) | Comparar lo planeado con lo que pasó |
 | Cualquiera | [Preguntas para Profundizar](#/plantillas/probing-questions) | Tener preguntas a la mano en una sesión moderada |
 | Cualquiera | [Guía de Discusión para Entrevista](#/plantillas/guia-de-discusion) | Llevar una entrevista |
 | Cualquiera | [Guion para Prueba de Usabilidad](#/plantillas/script-usabilidad) | Llevar una prueba de usabilidad moderada |
@@ -49,7 +50,7 @@ Si quieres afilar tu oficio, sin importar la fase:
 | Investigación (práctica del [Motor de Evidencia](#/evidencia), facilitada por Diseño) | [Plan de Investigación](#/plantillas/plan-de-investigacion), [Ficha de Prueba](#/plantillas/research-brief), [Notas de Sesión](#/plantillas/notas-de-sesion), [Repaso y síntesis rápida](#/plantillas/debrief-sintesis), [Estrategia de Análisis](#/plantillas/estrategia-de-analisis), [Reporte de Hallazgos](#/plantillas/reporte-de-hallazgos), [Preguntas para Profundizar](#/plantillas/probing-questions), [Guía de Discusión](#/plantillas/guia-de-discusion), [Guion de Usabilidad](#/plantillas/script-usabilidad), [Preguntas para investigar un tablero](#/plantillas/preguntas-dashboard) |
 | Growth y Data | [Reporte de Impacto](#/plantillas/impact-report). Por escribirse: plan de medición y KPIs (D2 y D5) |
 | Customer Success | Por escribirse: materiales de autonomía del usuario (D4) |
-| Todo el equipo ([Marco de Desarrollo](#/desarrollo)) | [La mesa](#/plantillas/la-mesa), [Cierre de ciclo](#/plantillas/cierre-de-ciclo), [Especificación de Iniciativa](#/plantillas/initiative-spec), [Lista de Lanzamiento](#/plantillas/release-checklist), [Post Mortem](#/plantillas/post-mortem) |
+| Todo el equipo ([Marco de Desarrollo](#/desarrollo)) | [La mesa](#/plantillas/la-mesa), [Bitácora del equipo](#/plantillas/bitacora-del-equipo), [Cierre de ciclo](#/plantillas/cierre-de-ciclo), [Especificación de Iniciativa](#/plantillas/initiative-spec), [Lista de Lanzamiento](#/plantillas/release-checklist), [Post Mortem](#/plantillas/post-mortem) |
 
 ## Cómo se usan junto con lo demás
 

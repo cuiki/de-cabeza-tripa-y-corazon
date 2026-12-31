@@ -15,6 +15,19 @@ Hay **cuatro niveles en el carril de colaborador individual (IC)**. El carril de
 | Senior PD | Influye sin autoridad. Sus decisiones cambian decisiones del equipo. | En el producto completo |
 | Lead PD | Define estrategia de la función. Construye músculo en otros. | En el negocio completo |
 
+### Qué firma cada nivel
+
+Con IA, alguien que empieza puede producir tantas pantallas como un Senior. El nivel se nota en el tamaño de la decisión que cada quien puede sostener con su nombre:
+
+| Nivel | Qué firma |
+| --- | --- |
+| PD I | Una pieza: cómo se resuelve una pantalla o un flujo, con reglas que ya existen. Alguien con más nivel la revisa antes de que salga |
+| PD II | Un problema completo de su área: el Resumen y la Especificación de Diseño de una iniciativa |
+| Senior PD | Cómo se aborda un problema que cruza varias áreas, y las reglas de diseño que siguen los demás |
+| Lead PD | En qué problemas vale la pena que Diseño ponga su tiempo, y en cuáles no |
+
+Un agente puede preparar cualquiera de las cuatro. La firma sigue siendo de la persona. Qué se construye lo decide PM, como dice la [RACI](#/desarrollo/matriz-de-responsabilidades-raci-por-fase).
+
 ### Por qué 4 niveles
 
 - Con más, parece que subes más rápido, pero se inflan los títulos y se discute sin fin si alguien es "Lead PD o Staff". Con 1 a 4 diseñadores, tanto detalle cuesta más de lo que aporta.

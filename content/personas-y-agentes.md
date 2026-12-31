@@ -65,7 +65,7 @@ Cuánta es "poca gente" lo define cada equipo en [La mesa](#/plantillas/la-mesa)
 
 | # | Regla | Por qué | Cómo se comprueba |
 | --- | --- | --- | --- |
-| 1 | Cada voto es de una persona con nombre | Alguien responde por lo que pase después | La bitácora dice quién decidió y cuándo |
+| 1 | Cada voto es de una persona con nombre | Alguien responde por lo que pase después | La [bitácora](#/plantillas/bitacora-del-equipo) dice quién decidió y cuándo |
 | 2 | Cada tema tiene un solo voto | Con dos autoridades el tema da vueltas, y con agentes da vueltas más rápido | Cuando dos agentes no coinciden, los dos saben a quién le toca. Si el choque es de alcance, a Producto |
 | 3 | Un voto dice en qué se apoya, a qué compromete y a quién afecta | Con un renglón vacío se decide a ciegas | Los tres renglones están escritos |
 | 4 | Un agente actúa solo si se puede deshacer, un error afecta a poca gente y hay regla escrita | Si falla, el daño es chico y se nota | Las tres respuestas están anotadas antes de empezar |
@@ -123,7 +123,15 @@ Un agente no estuvo en la junta de ayer. Antes de darle trabajo, asegúrate de q
 3. **Cuál es su límite.** Qué hace solo, qué lleva voto y de quién.
 4. **Dónde deja registro.** Qué hizo, qué decidió sin preguntar y qué dejó fuera.
 
-Las dos primeras están en la [Especificación de Iniciativa](#/desarrollo/el-initiative-spec) y las otras dos en [La mesa](#/plantillas/la-mesa). Si varias personas o varios agentes trabajan en lo mismo, que uno solo escriba los registros compartidos y los demás le propongan los cambios. Así no se pisan.
+Tres datos le ahorran equivocarse con seguridad:
+
+- **Qué fuente manda** si dos dicen cosas distintas.
+- **Qué se queda fuera a propósito,** para que no lo complete por su cuenta.
+- **Qué no se sabe, y quién lo tiene.** Si no lo dices, lo rellena.
+
+Dale solo lo que necesita esa tarea. Con todo el historial enfrente se le va lo importante. Y que cada cosa se llame de una sola manera en todos los documentos: si a veces dices "cuota" y a veces "mensualidad", va a creer que son dos.
+
+Las dos primeras están en la [Especificación de Iniciativa](#/desarrollo/el-initiative-spec) y las otras dos en [La mesa](#/plantillas/la-mesa). Si varias personas o varios agentes trabajan en lo mismo, que uno solo escriba los registros compartidos y los demás le propongan los cambios. Así no se pisan. Si el lugar avisa cuando dos cambian lo mismo, puede escribir un agente por persona. Para lo que se decide sirve la [Bitácora del equipo](#/plantillas/bitacora-del-equipo).
 
 Para que todo eso llegue a cada conversación y a cada herramienta sirve [Fiel](https://github.com/cuiki/fiel). Cómo se acompañan está en el [Panorama](#/sistema).
 

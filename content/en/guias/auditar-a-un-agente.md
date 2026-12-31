@@ -68,5 +68,5 @@ In the [Cycle Close](#/plantillas/cierre-de-ciclo) you count them and decide whi
 
 - **Skimming and signing.** Three conclusions followed all the way down tell you more than twenty pages you flipped through.
 - **Auditing only what went wrong.** That way you never know how much comes out well, and you can't let go of anything.
-- **Fixing it by hand and keeping quiet.** The agent never finds out and does it again. Write the rule.
+- **Fixing it by hand and keeping quiet.** The agent never finds out and does it again. Write the correction down in the [team log](#/plantillas/bitacora-del-equipo) and, if it happens again, write the rule.
 - **Using the audit to grade a person.** You're reviewing the work and the rules. Someone's performance is a conversation for their 1:1.

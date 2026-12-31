@@ -8,7 +8,7 @@ Es la lista de lo que tiene que estar hecho antes de un lanzamiento a producció
 
 Un agente puede correr las revisiones, juntar la evidencia y dejar listos los borradores de las guías. Las confirmaciones las da una persona.
 
-**Lo que va por la ruta [Directo](#/desarrollo/la-bifurcacion-discovery-vs-delivery) no usa esta lista.** Le basta su línea en la bitácora y su muestra de auditoría.
+**Lo que va por la ruta [Directo](#/desarrollo/la-bifurcacion-discovery-vs-delivery) no usa esta lista.** Le basta su línea en la [bitácora del equipo](#/plantillas/bitacora-del-equipo) y su muestra de auditoría.
 
 ## Cómo se clasifica el lanzamiento
 

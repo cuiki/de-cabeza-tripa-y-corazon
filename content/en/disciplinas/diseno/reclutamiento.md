@@ -66,11 +66,17 @@ The candidate presents 1 or 2 projects in depth. The questions go to:
 
 ![](assets/portadas/etapa-reto.svg)
 
-*Stage 3, optional · 90 min, async or live, with the design leader*
+*Stage 3, optional · 60 to 90 min, live, with the design leader*
 
 **Goal:** see the candidate think in real time about a problem similar to the ones they'll face on the team.
 
-**Format:** a contained problem related to managing markets or a similar domain (not the team's own product, so you don't end up asking for a free solution). The candidate presents their process, their reasoning and a sketch of a solution. You evaluate the how: what questions they asked, what assumptions they stated, how they handled ambiguity. They can use AI. If they do, you ask them to show what they threw out from what it proposed, and why.
+**Format:** a contained problem related to managing markets or a similar domain (not the team's own product, so you don't end up asking for a free solution). It gets solved right there, with no take-home work: a well-made deliverable no longer tells you who thought it through. The candidate explains their process, their reasoning and a sketch of a solution. You evaluate the how: what questions they asked, what assumptions they stated, how they handled ambiguity. They can use AI. If they do, you ask them to show what they threw out from what it proposed, and why.
+
+**Sample questions:**
+
+- *What part of the problem did you leave out, and why?*
+- *What would you need to find out before building this?*
+- *What would make you change your solution?*
 
 ### Values and collaboration
 

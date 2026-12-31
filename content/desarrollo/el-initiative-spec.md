@@ -38,4 +38,4 @@ Un agente puede escribir el borrador de cualquier sección, y varias se pueden e
 | D4: Desplegar | EM + Customer Success + PD + Data y Analítica | Compuerta D3 → D4 + arranque de D4 |
 | D5: Demostrar | Data y Analítica + PM | Compuerta D4 → D5 · el voto de cierre dice si sigue, se ajusta o se retira |
 
-> **D2 ligero:** en las iniciativas de baja incertidumbre, D2 no tiene apertura. Se escriben el RFC y la Especificación de Diseño, y se aprueban en el arranque. Lo que va por la ruta Directo no lleva Especificación de Iniciativa, solo su línea en la bitácora. Ver [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).
+> **D2 ligero:** en las iniciativas de baja incertidumbre, D2 no tiene apertura. Se escriben el RFC y la Especificación de Diseño, y se aprueban en el arranque. Lo que va por la ruta Directo no lleva Especificación de Iniciativa, solo su línea en la [bitácora del equipo](#/plantillas/bitacora-del-equipo). Ver [La Bifurcación](#/desarrollo/la-bifurcacion-discovery-vs-delivery).

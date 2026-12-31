@@ -20,7 +20,7 @@
   --solid: #1a0101; --on-solid: #f2efe8; --deep: #292315; --on-deep: #f2efe8; --on-deep-2: #cbc3b1; --deep-line: rgba(242, 239, 232, .22);
   --radius: 6px;                       /* todo lo que se toca: botones, menú, filtros. Los letreros van en ángulo recto */
   --marco: #111110; --marco-suave: #d0c6ae; --hoja: 12px; --aire: 16px;   /* el marco negro y la hoja de papel de tu Figma */
-  --topbar: 71px; --measure: 41rem; --column: 46rem; --breakout: 54rem;
+  --topbar: 71px; --measure: 43rem; --column: 48rem; --breakout: 54rem;
   /* un color por pieza: el del rótulo, el mismo para texto chico y su versión clara */
   --azul: #8aa9cb;  --azul-t: #2f5a8c;  --azul-c: #d5dfe9;  --azul-l: #6089b8;   /* el azul de las paredes va claro, para que se lea el texto; --azul-l es el de las líneas y las palabras sueltas */
   --ambar: #d78b15; --ambar-t: #875200; --ambar-c: #f3dfb9;
@@ -33,12 +33,13 @@
   --style-display-l-line-height: 1.03;
   --style-heading-l-line-height: 1.08; --style-heading-m-line-height: 1.12; --style-title-l-line-height: 1.12;
   --style-heading-s-line-height: 1.2; --style-heading-xs-line-height: 1.2; --style-title-m-line-height: 1.2;
-  /* PROPUESTA: la lectura a 18 px, y lo demás un paso arriba para que no se quede chico junto a ella */
-  --style-body-m-font-size: 1.125rem; --style-body-m-line-height: 1.5;
-  --style-body-m-semibold-font-size: 1.125rem; --style-body-m-semibold-line-height: 1.5;
-  --style-body-l-font-size: clamp(1.1875rem, 1.1rem + .35vw, 1.4375rem); --style-body-l-line-height: 1.45;
-  --style-body-s-font-size: .875rem; --style-body-s-semibold-font-size: .875rem;
-  --style-label-m-font-size: 1.0625rem;
+  /* PROPUESTA: la lectura a 20 px en la computadora y 19 en el teléfono, y lo demás un paso arriba para que no se quede chico junto a ella */
+  --style-body-m-font-size: clamp(1.1875rem, 1.12rem + .25vw, 1.25rem); --style-body-m-line-height: 1.5;
+  --style-body-m-semibold-font-size: clamp(1.1875rem, 1.12rem + .25vw, 1.25rem); --style-body-m-semibold-line-height: 1.5;
+  --style-body-l-font-size: clamp(1.3125rem, 1.22rem + .35vw, 1.5625rem); --style-body-l-line-height: 1.45;
+  --style-body-s-font-size: 1rem; --style-body-s-semibold-font-size: 1rem;
+  --style-label-m-font-size: 1.125rem;
+  --style-heading-s-font-size: clamp(1.25rem, 1.17rem + .3vw, 1.5rem); --style-heading-xs-font-size: clamp(1.25rem, 1.17rem + .3vw, 1.5rem);
   --style-heading-l-font-size: clamp(2.125rem, 1.5rem + 2.1vw, 3.375rem);
   --style-heading-m-font-size: clamp(1.5rem, 1.25rem + 1vw, 2.125rem);
 }

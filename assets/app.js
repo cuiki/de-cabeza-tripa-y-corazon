@@ -1084,7 +1084,7 @@
     "plantillas/research-brief", "guias/cadena-release", "plantillas/product-design-brief", "guias/design-review", "plantillas/rfc", "guias/analisis-ciegas",
     "craft/ui-motion-microcopy", "plantillas/post-mortem", "guias/anti-bias", "plantillas/reporte-de-hallazgos", "guias/design-debt-review", "plantillas/adr",
     "plantillas/design-review-deck", "guias/matriz-metodo", "plantillas/notas-de-sesion", "guias/sesion-research", "plantillas/plan-de-investigacion", "craft/catalogo-metodos"];
-  const TONES = { "tecnicas-analisis": "azul", "analisis-ciegas": "azul", "anti-bias": "azul", "matriz-metodo": "azul", "sesion-research": "azul", "catalogo-metodos": "azul", "auditar-a-un-agente": "ambar", "cadena-release": "ambar" };   // el mismo color que en su catálogo
+  const TONES = { "tecnicas-analisis": "azul", "analisis-ciegas": "azul", "anti-bias": "azul", "matriz-metodo": "azul", "sesion-research": "azul", "catalogo-metodos": "azul", "auditar-a-un-agente": "ambar", "explicar-una-decision": "ambar", "cadena-release": "ambar" };   // el mismo color que en su catálogo
   function collage(box) {
     const cols = Array.from({ length: 6 }, () => box.appendChild(el("div", "col")));
     const items = WALL.filter((id) => BY_ID[id]).map((id, i) => {

@@ -25,6 +25,16 @@ En D2 hay tres R, cada una en lo suyo. PD es autor único del Resumen y de la Es
 - **D3→D4:** Revisión de diseño doble. Entre una y otra, un agente compara cada cambio contra las reglas escritas. PD cuida lo que esas reglas no alcanzan a ver.
 - **D4→D5:** está "Terminada" cuando los datos confirman el JTBD. PD lo declara cuando la evidencia valida la hipótesis. Entregar el diseño todavía no cuenta.
 
+### Antes de pedirle opciones a la IA
+
+Con diez pantallas bien hechas enfrente es fácil quedarse con la que más gusta y buscarle la razón después. Por eso, antes de pedir la primera, PD escribe tres condiciones:
+
+1. **Qué tiene que lograr la persona, y en qué momento.** _Ejemplo: el cobrador registra un pago de pie, con una mano y con poca señal._
+2. **Qué regla no se rompe.** Del negocio, del sistema de diseño o de accesibilidad. _Ejemplo: el recargo se ve antes de cobrar._
+3. **Qué la descarta de entrada.** _Ejemplo: si hay que escribir el monto dos veces, queda fuera._
+
+Se guardan junto con la exploración, con su fecha, y cada opción se revisa contra las tres. Si ninguna las cumple, cambia lo que pediste. Si te convence una que no las cumple, revisa si la condición estaba mal: corrígela por escrito, di por qué y vuelve a ver todas las opciones con ella.
+
 ## El artefacto central: el Resumen y la Especificación de Diseño
 
 Casi todo lo que PD documenta va dentro de la [Especificación de Iniciativa](#/desarrollo/el-initiative-spec). Hay tres grupos: lo que está en la Especificación de Iniciativa, los documentos de investigación del Motor de Evidencia y las herramientas internas de Diseño.
